@@ -11,3 +11,6 @@ node_modules/
 dist/
 .DS_Store
 *.log
+
+# extracted content goes to the database, not git
+data/*.json
