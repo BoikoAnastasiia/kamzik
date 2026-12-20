@@ -1,0 +1,13 @@
+# secrets and login session — never commit or deploy
+.env
+.env.*
+!.env.example
+.auth/
+
+# raw scraped HTML — local only
+data/raw/
+
+node_modules/
+dist/
+.DS_Store
+*.log
