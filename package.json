@@ -11,14 +11,17 @@
     "build-exercises": "tsx scripts/build-exercises.ts",
     "typecheck": "tsc",
     "lesson-context": "tsx scripts/lesson-context.ts",
-    "import-sentences": "tsx scripts/import-sentences.ts"
+    "import-sentences": "tsx scripts/import-sentences.ts",
+    "test": "vitest run",
+    "check-answers": "tsx scripts/check-answers.ts"
   },
   "devDependencies": {
     "@types/node": "^26.6.12",
     "cheerio": "^1.2.0",
     "playwright": "^1.66.1",
     "tsx": "^4.23.16",
-    "typescript": "^7.1.2"
+    "typescript": "^7.1.2",
+    "vitest": "^5.1.2"
   },
   "workspaces": [
     "packages/*",
