@@ -14,3 +14,5 @@ dist/
 
 # extracted content goes to the database, not git
 data/*.json
+data/sentences/
+data/exercises/

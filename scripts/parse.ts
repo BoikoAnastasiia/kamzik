@@ -68,6 +68,35 @@ function kindOf(title: string, unitTitle: string): LessonKind {
   return 'grammar';
 }
 
+// Translations on the site that give the wrong meaning.
+const RU_FIXES: Record<string, string> = {
+  mena: 'валюта',
+  porada: 'совещание',
+  dôvera: 'доверие',
+};
+
+// The site writes grammar labels into the word itself, not always the same way:
+// "kútik (M)", "noviny (Ž, mn. číslo)", "trasa Ž)", "egoista (Mž), egoista",
+// "esemeska (Ž) hovorovo". Returns the bare word and the gender, if it says one.
+function splitLabels(left: string): { sk: string; gender?: Gender } {
+  let s = left.replace(/,?\s*\b(hovorovo|hovor\.)\s*$/, '').trim();
+  // No \b here: JavaScript does not count Ž or ž as word letters.
+  const LABEL = /,?\s*(?:\(|(?<=\s))(Mž|Mn|M|Ž|S|N|mn\. ?číslo)(?:,\s*(Mn|mn\. ?číslo))?\)/gu;
+  const labels = [...s.matchAll(LABEL)];
+  s = s.replace(LABEL, '').trim();
+  let gender: Gender | undefined;
+  // Two labels ("egoista (Mž), egoista (Ž)") mean one form for both genders.
+  if (labels.length === 1) {
+    const [, g, plural] = labels[0];
+    if (plural || g.startsWith('mn')) gender = 'plural_only';
+    else if (g === 'N' || g === 'S') gender = 'neut';
+    else if (g !== 'M') gender = GENDERS[g];
+  }
+  const parts = s.split(/,\s*/).filter(Boolean);
+  if (parts.length > 1 && parts.every((p) => p === parts[0])) s = parts[0];
+  return { sk: s.replace(/,\s*$/, ''), gender };
+}
+
 function parseVocab($: cheerio.CheerioAPI, content: cheerio.Cheerio<any>): VocabItem[] {
   const items: VocabItem[] = [];
   content.find('div.row').each((_, row) => {
@@ -80,16 +109,14 @@ function parseVocab($: cheerio.CheerioAPI, content: cheerio.Cheerio<any>): Vocab
     if (!left || !ru) return;
 
     const group = clean($(row).prevAll('h2, h3').first().text());
-    const m = left.match(/^(.*?)\s*\((Mž|Mn|Ž|S|mn\. ?číslo)\)$/);
-    const sk = m ? m[1] : left;
-    const genderKey = m?.[2].replace(/mn\. ?číslo/, 'mn. číslo');
+    const { sk, gender } = splitLabels(left);
     const pos = posFor(group, sk);
     items.push({
       sk,
-      ru,
+      ru: RU_FIXES[sk] ?? ru.replace(/\/\//g, ''),
       pos,
       group,
-      ...(genderKey ? { gender: GENDERS[genderKey] } : {}),
+      ...(gender ? { gender } : {}),
     });
   });
   return items;

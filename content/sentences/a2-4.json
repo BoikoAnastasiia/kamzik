@@ -1,0 +1,3045 @@
+{
+  "unitId": "a2-4",
+  "lessons": {
+    "a2-4-1": [
+      {
+        "sk": "Na diaľnici sa stala autonehoda.",
+        "ru": "На шоссе произошла авария.",
+        "targetWords": [
+          "autonehoda"
+        ],
+        "skAlternatives": [
+          "Na diaľnici sa stala nehoda."
+        ],
+        "ruAlternatives": [
+          "На автостраде произошла авария.",
+          "На трассе произошла авария.",
+          "На шоссе случилась авария."
+        ],
+        "gap": {
+          "form": "stala",
+          "baseForm": "stať sa",
+          "otherForms": [
+            "stal",
+            "stalo"
+          ],
+          "noteRu": "прошедшее время ж. р. (autonehoda)"
+        }
+      },
+      {
+        "sk": "Auto je v autoopravovni.",
+        "ru": "Машина в автомастерской.",
+        "targetWords": [
+          "autoopravovňa"
+        ],
+        "ruAlternatives": [
+          "Машина в авторемонтной мастерской.",
+          "Машина стоит в автомастерской.",
+          "Машина находится в автомастерской."
+        ],
+        "gap": {
+          "form": "autoopravovni",
+          "baseForm": "autoopravovňa",
+          "otherForms": [
+            "autoopravovňa",
+            "autoopravovňu"
+          ],
+          "noteRu": "местный падеж после v (где?)"
+        }
+      },
+      {
+        "sk": "Musíme natankovať benzín.",
+        "ru": "Нам нужно заправиться бензином.",
+        "targetWords": [
+          "benzín"
+        ],
+        "ruAlternatives": [
+          "Нам надо заправиться бензином.",
+          "Нам нужно залить бензин.",
+          "Надо залить бензин."
+        ],
+        "gap": {
+          "form": "natankovať",
+          "baseForm": "natankovať",
+          "otherForms": [
+            "natankujem",
+            "natankoval"
+          ],
+          "noteRu": "инфинитив после musieť"
+        }
+      },
+      {
+        "sk": "Je to veľmi dobrý človek.",
+        "ru": "Он очень хороший человек.",
+        "targetWords": [
+          "človek"
+        ],
+        "skAlternatives": [
+          "To je veľmi dobrý človek."
+        ],
+        "ruAlternatives": [
+          "Это очень хороший человек.",
+          "Она очень хороший человек."
+        ],
+        "gap": {
+          "form": "dobrý",
+          "baseForm": "dobrý",
+          "otherForms": [
+            "dobrá",
+            "dobré"
+          ],
+          "noteRu": "м. р., согласуется с človek"
+        }
+      },
+      {
+        "sk": "Chodec prechádza cez cestu.",
+        "ru": "Пешеход переходит через дорогу.",
+        "targetWords": [
+          "chodec"
+        ],
+        "ruAlternatives": [
+          "Пешеход переходит дорогу."
+        ],
+        "gap": {
+          "form": "cestu",
+          "baseForm": "cesta",
+          "otherForms": [
+            "cesta",
+            "ceste"
+          ],
+          "noteRu": "винительный падеж после cez"
+        }
+      },
+      {
+        "sk": "Dostal som pokutu za rýchlu jazdu.",
+        "ru": "Я получил штраф за превышение скорости.",
+        "targetWords": [
+          "pokuta"
+        ],
+        "skAlternatives": [
+          "Dostala som pokutu za rýchlu jazdu.",
+          "Za rýchlu jazdu som dostal pokutu.",
+          "Za rýchlu jazdu som dostala pokutu."
+        ],
+        "ruAlternatives": [
+          "Я получила штраф за превышение скорости.",
+          "Я получил штраф за быструю езду.",
+          "Я получила штраф за быструю езду."
+        ],
+        "gap": {
+          "form": "pokutu",
+          "baseForm": "pokuta",
+          "otherForms": [
+            "pokuta",
+            "pokute"
+          ],
+          "noteRu": "винительный падеж: что?"
+        }
+      },
+      {
+        "sk": "Zavolajte rýchlo políciu!",
+        "ru": "Быстро вызовите полицию!",
+        "targetWords": [
+          "polícia"
+        ],
+        "skAlternatives": [
+          "Rýchlo zavolajte políciu!"
+        ],
+        "ruAlternatives": [
+          "Скорее вызовите полицию!",
+          "Быстро позвоните в полицию!"
+        ],
+        "gap": {
+          "form": "políciu",
+          "baseForm": "polícia",
+          "otherForms": [
+            "polícia",
+            "polícii"
+          ],
+          "noteRu": "винительный падеж: кого/что?"
+        }
+      },
+      {
+        "sk": "V hoteli máme polpenziu.",
+        "ru": "В отеле у нас полупансион.",
+        "targetWords": [
+          "polpenzia"
+        ],
+        "ruAlternatives": [
+          "В гостинице у нас полупансион.",
+          "У нас в отеле полупансион."
+        ],
+        "gap": {
+          "form": "hoteli",
+          "baseForm": "hotel",
+          "otherForms": [
+            "hotel",
+            "hotela"
+          ],
+          "noteRu": "местный падеж после v"
+        }
+      },
+      {
+        "sk": "Deti potrebujú zdravé prostredie.",
+        "ru": "Детям нужна здоровая среда.",
+        "targetWords": [
+          "prostredie"
+        ],
+        "ruAlternatives": [
+          "Детям нужна здоровая обстановка.",
+          "Детям нужно здоровое окружение."
+        ],
+        "gap": {
+          "form": "zdravé",
+          "baseForm": "zdravý",
+          "otherForms": [
+            "zdravý",
+            "zdravá"
+          ],
+          "noteRu": "ср. р. (prostredie)"
+        }
+      },
+      {
+        "sk": "Auto musí ísť do servisu.",
+        "ru": "Машину нужно отвезти в сервис.",
+        "targetWords": [
+          "servis"
+        ],
+        "ruAlternatives": [
+          "Машине нужно в сервис.",
+          "Машину надо отвезти в сервис."
+        ],
+        "gap": {
+          "form": "servisu",
+          "baseForm": "servis",
+          "otherForms": [
+            "servis",
+            "servise"
+          ],
+          "noteRu": "родительный падеж после do"
+        }
+      },
+      {
+        "sk": "Náš šofér jazdí veľmi opatrne.",
+        "ru": "Наш шофёр ездит очень осторожно.",
+        "targetWords": [
+          "šofér"
+        ],
+        "ruAlternatives": [
+          "Наш водитель ездит очень осторожно.",
+          "Наш шофер ездит очень осторожно.",
+          "Наш водитель водит очень осторожно."
+        ],
+        "gap": {
+          "form": "jazdí",
+          "baseForm": "jazdiť",
+          "otherForms": [
+            "jazdím",
+            "jazdia"
+          ],
+          "noteRu": "3 л. ед. ч."
+        }
+      },
+      {
+        "sk": "Šoférovanie v meste ma unavuje.",
+        "ru": "Вождение по городу меня утомляет.",
+        "targetWords": [
+          "šoférovanie"
+        ],
+        "ruAlternatives": [
+          "Езда по городу меня утомляет.",
+          "Вождение в городе меня утомляет."
+        ],
+        "gap": {
+          "form": "meste",
+          "baseForm": "mesto",
+          "otherForms": [
+            "mesto",
+            "mesta"
+          ],
+          "noteRu": "местный падеж после v"
+        }
+      },
+      {
+        "sk": "Záchranka prišla o desať minút.",
+        "ru": "Скорая приехала через десять минут.",
+        "targetWords": [
+          "záchranka"
+        ],
+        "ruAlternatives": [
+          "Скорая помощь приехала через десять минут."
+        ],
+        "gap": {
+          "form": "prišla",
+          "baseForm": "prísť",
+          "otherForms": [
+            "prišiel",
+            "prišlo"
+          ],
+          "noteRu": "прошедшее время ж. р. (záchranka)"
+        }
+      },
+      {
+        "sk": "Benzín je čoraz drahší.",
+        "ru": "Бензин всё дороже.",
+        "targetWords": [
+          "benzín"
+        ],
+        "ruAlternatives": [
+          "Бензин становится всё дороже.",
+          "Бензин всё дороже и дороже."
+        ],
+        "gap": {
+          "form": "drahší",
+          "baseForm": "drahý",
+          "otherForms": [
+            "drahšia",
+            "drahšie"
+          ],
+          "noteRu": "сравнительная степень, м. р."
+        }
+      },
+      {
+        "sk": "Polícia zastavila nášho šoféra.",
+        "ru": "Полиция остановила нашего водителя.",
+        "targetWords": [
+          "polícia",
+          "šofér"
+        ],
+        "ruAlternatives": [
+          "Полиция остановила нашего шофёра.",
+          "Полиция остановила нашего шофера."
+        ],
+        "gap": {
+          "form": "šoféra",
+          "baseForm": "šofér",
+          "otherForms": [
+            "šofér",
+            "šoférovi"
+          ],
+          "noteRu": "винительный падеж м. р. одуш."
+        }
+      }
+    ],
+    "a2-4-2": [
+      {
+        "sk": "V lete ideme na výlet do Tatier.",
+        "ru": "Летом мы едем на экскурсию в Татры.",
+        "skAlternatives": [
+          "V lete pôjdeme na výlet do Tatier."
+        ],
+        "ruAlternatives": [
+          "Летом едем в Татры.",
+          "Летом мы поедем в Татры.",
+          "Летом мы едем в поездку в Татры.",
+          "Летом мы поедем на экскурсию в Татры."
+        ],
+        "gap": {
+          "form": "Tatier",
+          "baseForm": "Tatry",
+          "otherForms": [
+            "Tatry",
+            "Tatrách"
+          ],
+          "noteRu": "родительный падеж после do"
+        }
+      },
+      {
+        "sk": "Ubytovali sme sa v horskom hoteli.",
+        "ru": "Мы поселились в горном отеле.",
+        "ruAlternatives": [
+          "Мы остановились в горной гостинице.",
+          "Мы поселились в горной гостинице.",
+          "Мы остановились в горном отеле."
+        ],
+        "gap": {
+          "form": "horskom",
+          "baseForm": "horský",
+          "otherForms": [
+            "horský",
+            "horskej"
+          ],
+          "noteRu": "местный падеж м. р. после v"
+        }
+      },
+      {
+        "sk": "V cene je polpenzia.",
+        "ru": "В стоимость входит полупансион.",
+        "targetWords": [
+          "polpenzia"
+        ],
+        "skAlternatives": [
+          "Polpenzia je v cene."
+        ],
+        "ruAlternatives": [
+          "Полупансион включён в стоимость.",
+          "Полупансион входит в стоимость."
+        ],
+        "gap": {
+          "form": "cene",
+          "baseForm": "cena",
+          "otherForms": [
+            "cena",
+            "cenu"
+          ],
+          "noteRu": "местный падеж после v"
+        }
+      },
+      {
+        "sk": "Ráno sme išli na túru k plesu.",
+        "ru": "Утром мы пошли в поход к озеру.",
+        "ruAlternatives": [
+          "Утром мы пошли в поход к горному озеру.",
+          "Утром пошли в поход к озеру."
+        ],
+        "gap": {
+          "form": "plesu",
+          "baseForm": "pleso",
+          "otherForms": [
+            "pleso",
+            "plese"
+          ],
+          "noteRu": "дательный падеж после k"
+        }
+      },
+      {
+        "sk": "V horách je čisté prostredie.",
+        "ru": "В горах чистая окружающая среда.",
+        "targetWords": [
+          "prostredie"
+        ],
+        "ruAlternatives": [
+          "В горах чистая среда."
+        ],
+        "gap": {
+          "form": "horách",
+          "baseForm": "hory",
+          "otherForms": [
+            "hory",
+            "hôr"
+          ],
+          "noteRu": "местный падеж мн. ч. после v"
+        }
+      },
+      {
+        "sk": "Večer sme sedeli pri ohni.",
+        "ru": "Вечером мы сидели у костра.",
+        "ruAlternatives": [
+          "Вечером сидели у костра."
+        ],
+        "gap": {
+          "form": "ohni",
+          "baseForm": "oheň",
+          "otherForms": [
+            "oheň",
+            "ohňa"
+          ],
+          "noteRu": "местный падеж после pri"
+        }
+      },
+      {
+        "sk": "Z vrchu bol krásny výhľad.",
+        "ru": "С вершины был красивый вид.",
+        "ruAlternatives": [
+          "С вершины открывался красивый вид.",
+          "С горы был красивый вид.",
+          "С горы открывался красивый вид."
+        ],
+        "gap": {
+          "form": "vrchu",
+          "baseForm": "vrch",
+          "otherForms": [
+            "vrch",
+            "vrchom"
+          ],
+          "noteRu": "родительный падеж после z"
+        }
+      },
+      {
+        "sk": "Zobrali sme si teplé oblečenie.",
+        "ru": "Мы взяли с собой тёплую одежду.",
+        "ruAlternatives": [
+          "Мы взяли тёплую одежду.",
+          "Взяли с собой тёплую одежду."
+        ],
+        "gap": {
+          "form": "teplé",
+          "baseForm": "teplý",
+          "otherForms": [
+            "teplý",
+            "teplá"
+          ],
+          "noteRu": "ср. р. (oblečenie)"
+        }
+      },
+      {
+        "sk": "Na výlet sme išli vlakom.",
+        "ru": "На экскурсию мы поехали поездом.",
+        "ruAlternatives": [
+          "Мы поехали на экскурсию на поезде.",
+          "В поездку мы поехали на поезде.",
+          "На экскурсию мы поехали на поезде."
+        ],
+        "gap": {
+          "form": "vlakom",
+          "baseForm": "vlak",
+          "otherForms": [
+            "vlak",
+            "vlaku"
+          ],
+          "noteRu": "творительный падеж: на чём?"
+        }
+      },
+      {
+        "sk": "Počasie v horách sa rýchlo mení.",
+        "ru": "Погода в горах быстро меняется.",
+        "skAlternatives": [
+          "V horách sa počasie rýchlo mení."
+        ],
+        "ruAlternatives": [
+          "В горах погода быстро меняется."
+        ],
+        "gap": {
+          "form": "mení",
+          "baseForm": "meniť sa",
+          "otherForms": [
+            "menia",
+            "mením"
+          ],
+          "noteRu": "3 л. ед. ч."
+        }
+      },
+      {
+        "sk": "Chodíme len po vyznačených chodníkoch.",
+        "ru": "Мы ходим только по размеченным тропам.",
+        "ruAlternatives": [
+          "Мы ходим только по маркированным тропам.",
+          "Ходим только по размеченным тропам."
+        ],
+        "gap": {
+          "form": "vyznačených",
+          "baseForm": "vyznačený",
+          "otherForms": [
+            "vyznačené",
+            "vyznačeným"
+          ],
+          "noteRu": "местный падеж мн. ч. после po"
+        }
+      },
+      {
+        "sk": "Nezabudni si mapu a vodu!",
+        "ru": "Не забудь карту и воду!",
+        "ruAlternatives": [
+          "Не забудь взять карту и воду!"
+        ],
+        "gap": {
+          "form": "mapu",
+          "baseForm": "mapa",
+          "otherForms": [
+            "mapa",
+            "mape"
+          ],
+          "noteRu": "винительный падеж: что?"
+        }
+      },
+      {
+        "sk": "Na vrchole sme si urobili fotku.",
+        "ru": "На вершине мы сфотографировались.",
+        "ruAlternatives": [
+          "На вершине мы сделали фото.",
+          "На вершине мы сделали фотографию."
+        ],
+        "gap": {
+          "form": "vrchole",
+          "baseForm": "vrchol",
+          "otherForms": [
+            "vrchol",
+            "vrcholu"
+          ],
+          "noteRu": "местный падеж после na"
+        }
+      },
+      {
+        "sk": "Turisti boli večer veľmi unavení.",
+        "ru": "Туристы вечером очень устали.",
+        "skAlternatives": [
+          "Večer boli turisti veľmi unavení."
+        ],
+        "ruAlternatives": [
+          "Вечером туристы очень устали.",
+          "Туристы вечером были очень уставшими."
+        ],
+        "gap": {
+          "form": "unavení",
+          "baseForm": "unavený",
+          "otherForms": [
+            "unavený",
+            "unavené"
+          ],
+          "noteRu": "мн. ч. м. р. одуш.: -í"
+        }
+      },
+      {
+        "sk": "Tatry sú najvyššie hory na Slovensku.",
+        "ru": "Татры — самые высокие горы в Словакии.",
+        "ruAlternatives": [
+          "Татры — самые высокие горы Словакии."
+        ],
+        "gap": {
+          "form": "Slovensku",
+          "baseForm": "Slovensko",
+          "otherForms": [
+            "Slovensko",
+            "Slovenska"
+          ],
+          "noteRu": "местный падеж после na"
+        }
+      }
+    ],
+    "a2-4-3": [
+      {
+        "sk": "Obchod je dnes zatvorený.",
+        "ru": "Магазин сегодня закрыт.",
+        "skAlternatives": [
+          "Dnes je obchod zatvorený."
+        ],
+        "ruAlternatives": [
+          "Сегодня магазин закрыт."
+        ],
+        "gap": {
+          "form": "zatvorený",
+          "baseForm": "zatvoriť",
+          "otherForms": [
+            "zatvorená",
+            "zatvorené"
+          ],
+          "noteRu": "страдательное причастие, м. р. (obchod)"
+        }
+      },
+      {
+        "sk": "Auto je už opravené.",
+        "ru": "Машина уже отремонтирована.",
+        "ruAlternatives": [
+          "Машину уже починили.",
+          "Машина уже починена.",
+          "Машину уже отремонтировали."
+        ],
+        "gap": {
+          "form": "opravené",
+          "baseForm": "opraviť",
+          "otherForms": [
+            "opravený",
+            "opravená"
+          ],
+          "noteRu": "страдательное причастие, ср. р. (auto)"
+        }
+      },
+      {
+        "sk": "Riad je umytý.",
+        "ru": "Посуда вымыта.",
+        "ruAlternatives": [
+          "Посуда помыта."
+        ],
+        "gap": {
+          "form": "umytý",
+          "baseForm": "umyť",
+          "otherForms": [
+            "umytá",
+            "umyté"
+          ],
+          "noteRu": "страдательное причастие, м. р. (riad)"
+        }
+      },
+      {
+        "sk": "Dvere boli otvorené.",
+        "ru": "Дверь была открыта.",
+        "ruAlternatives": [
+          "Двери были открыты."
+        ],
+        "gap": {
+          "form": "otvorené",
+          "baseForm": "otvoriť",
+          "otherForms": [
+            "otvorený",
+            "otvorená"
+          ],
+          "noteRu": "страдательное причастие, мн. ч. (dvere)"
+        }
+      },
+      {
+        "sk": "List je napísaný po slovensky.",
+        "ru": "Письмо написано по-словацки.",
+        "ruAlternatives": [
+          "Письмо написано на словацком."
+        ],
+        "gap": {
+          "form": "napísaný",
+          "baseForm": "napísať",
+          "otherForms": [
+            "napísaná",
+            "napísané"
+          ],
+          "noteRu": "страдательное причастие, м. р. (list)"
+        }
+      },
+      {
+        "sk": "Pokuta už bola zaplatená.",
+        "ru": "Штраф уже был оплачен.",
+        "ruAlternatives": [
+          "Штраф уже оплачен."
+        ],
+        "gap": {
+          "form": "zaplatená",
+          "baseForm": "zaplatiť",
+          "otherForms": [
+            "zaplatený",
+            "zaplatené"
+          ],
+          "noteRu": "страдательное причастие, ж. р. (pokuta)"
+        }
+      },
+      {
+        "sk": "Večera je pripravená.",
+        "ru": "Ужин готов.",
+        "ruAlternatives": [
+          "Ужин приготовлен."
+        ],
+        "gap": {
+          "form": "pripravená",
+          "baseForm": "pripraviť",
+          "otherForms": [
+            "pripravený",
+            "pripravené"
+          ],
+          "noteRu": "страдательное причастие, ж. р. (večera)"
+        }
+      },
+      {
+        "sk": "Táto cesta je uzavretá.",
+        "ru": "Эта дорога перекрыта.",
+        "ruAlternatives": [
+          "Эта дорога закрыта."
+        ],
+        "gap": {
+          "form": "uzavretá",
+          "baseForm": "uzavrieť",
+          "otherForms": [
+            "uzavretý",
+            "uzavreté"
+          ],
+          "noteRu": "страдательное причастие, ж. р. (cesta)"
+        }
+      },
+      {
+        "sk": "Hrad bol postavený v trinástom storočí.",
+        "ru": "Замок был построен в тринадцатом веке.",
+        "ruAlternatives": [
+          "Замок построили в тринадцатом веке."
+        ],
+        "gap": {
+          "form": "postavený",
+          "baseForm": "postaviť",
+          "otherForms": [
+            "postavená",
+            "postavené"
+          ],
+          "noteRu": "страдательное причастие, м. р. (hrad)"
+        }
+      },
+      {
+        "sk": "Izba je uprataná a vyvetraná.",
+        "ru": "Комната убрана и проветрена.",
+        "gap": {
+          "form": "uprataná",
+          "baseForm": "upratať",
+          "otherForms": [
+            "uprataný",
+            "upratané"
+          ],
+          "noteRu": "страдательное причастие, ж. р. (izba)"
+        }
+      },
+      {
+        "sk": "Lístky sú už kúpené.",
+        "ru": "Билеты уже куплены.",
+        "ruAlternatives": [
+          "Билеты уже купили."
+        ],
+        "gap": {
+          "form": "kúpené",
+          "baseForm": "kúpiť",
+          "otherForms": [
+            "kúpený",
+            "kúpená"
+          ],
+          "noteRu": "страдательное причастие, мн. ч. неодуш."
+        }
+      },
+      {
+        "sk": "Kniha je preložená do ruštiny.",
+        "ru": "Книга переведена на русский язык.",
+        "ruAlternatives": [
+          "Книга переведена на русский."
+        ],
+        "gap": {
+          "form": "preložená",
+          "baseForm": "preložiť",
+          "otherForms": [
+            "preložený",
+            "preložené"
+          ],
+          "noteRu": "страдательное причастие, ж. р. (kniha)"
+        }
+      },
+      {
+        "sk": "Raňajky sú zahrnuté v cene.",
+        "ru": "Завтрак включён в стоимость.",
+        "ruAlternatives": [
+          "Завтрак входит в стоимость.",
+          "Завтрак включён в цену.",
+          "Завтрак включен в стоимость."
+        ],
+        "gap": {
+          "form": "zahrnuté",
+          "baseForm": "zahrnúť",
+          "otherForms": [
+            "zahrnutý",
+            "zahrnutá"
+          ],
+          "noteRu": "страдательное причастие, мн. ч. (raňajky)"
+        }
+      },
+      {
+        "sk": "Ten film je natočený podľa knihy.",
+        "ru": "Этот фильм снят по книге.",
+        "ruAlternatives": [
+          "Этот фильм снят по мотивам книги.",
+          "Тот фильм снят по книге."
+        ],
+        "gap": {
+          "form": "natočený",
+          "baseForm": "natočiť",
+          "otherForms": [
+            "natočená",
+            "natočené"
+          ],
+          "noteRu": "страдательное причастие, м. р. (film)"
+        }
+      },
+      {
+        "sk": "Parkovanie je tu zakázané.",
+        "ru": "Парковка здесь запрещена.",
+        "skAlternatives": [
+          "Tu je parkovanie zakázané."
+        ],
+        "ruAlternatives": [
+          "Здесь запрещено парковаться.",
+          "Парковаться здесь запрещено.",
+          "Здесь парковка запрещена."
+        ],
+        "gap": {
+          "form": "zakázané",
+          "baseForm": "zakázať",
+          "otherForms": [
+            "zakázaný",
+            "zakázaná"
+          ],
+          "noteRu": "страдательное причастие, ср. р. (parkovanie)"
+        }
+      }
+    ],
+    "a2-4-4": [
+      {
+        "sk": "Vlak je rýchlejší ako autobus.",
+        "ru": "Поезд быстрее, чем автобус.",
+        "skAlternatives": [
+          "Vlak je rýchlejší než autobus."
+        ],
+        "ruAlternatives": [
+          "Поезд быстрее автобуса."
+        ],
+        "gap": {
+          "form": "rýchlejší",
+          "baseForm": "rýchly",
+          "otherForms": [
+            "rýchlejšia",
+            "najrýchlejší"
+          ],
+          "noteRu": "сравнительная степень, м. р."
+        }
+      },
+      {
+        "sk": "Moja sestra je staršia ako ja.",
+        "ru": "Моя сестра старше меня.",
+        "skAlternatives": [
+          "Moja sestra je staršia než ja."
+        ],
+        "ruAlternatives": [
+          "Моя сестра старше, чем я."
+        ],
+        "gap": {
+          "form": "staršia",
+          "baseForm": "starý",
+          "otherForms": [
+            "starší",
+            "najstaršia"
+          ],
+          "noteRu": "сравнительная степень, ж. р."
+        }
+      },
+      {
+        "sk": "Dnes je teplejšie ako včera.",
+        "ru": "Сегодня теплее, чем вчера.",
+        "skAlternatives": [
+          "Dnes je teplejšie než včera."
+        ],
+        "ruAlternatives": [
+          "Сегодня теплее, чем было вчера."
+        ],
+        "gap": {
+          "form": "teplejšie",
+          "baseForm": "teplo",
+          "otherForms": [
+            "teplejší",
+            "najteplejšie"
+          ],
+          "noteRu": "сравнительная степень наречия"
+        }
+      },
+      {
+        "sk": "Hovor, prosím, pomalšie.",
+        "ru": "Говори, пожалуйста, медленнее.",
+        "skAlternatives": [
+          "Hovor pomalšie, prosím.",
+          "Prosím, hovor pomalšie."
+        ],
+        "ruAlternatives": [
+          "Говори помедленнее, пожалуйста.",
+          "Пожалуйста, говори медленнее.",
+          "Говори медленнее, пожалуйста."
+        ],
+        "gap": {
+          "form": "pomalšie",
+          "baseForm": "pomaly",
+          "otherForms": [
+            "pomalší",
+            "najpomalšie"
+          ],
+          "noteRu": "сравнительная степень наречия"
+        }
+      },
+      {
+        "sk": "Toto je najlepšia kaviareň v meste.",
+        "ru": "Это лучшее кафе в городе.",
+        "ruAlternatives": [
+          "Это самое лучшее кафе в городе."
+        ],
+        "gap": {
+          "form": "najlepšia",
+          "baseForm": "dobrý",
+          "otherForms": [
+            "lepšia",
+            "najlepší"
+          ],
+          "noteRu": "превосходная степень, ж. р. (kaviareň)"
+        }
+      },
+      {
+        "sk": "Lomnický štít je vyšší ako Kriváň.",
+        "ru": "Ломницкий штит выше Криваня.",
+        "skAlternatives": [
+          "Lomnický štít je vyšší než Kriváň."
+        ],
+        "ruAlternatives": [
+          "Ломницкий пик выше Криваня.",
+          "Ломницкий штит выше, чем Кривань."
+        ],
+        "gap": {
+          "form": "vyšší",
+          "baseForm": "vysoký",
+          "otherForms": [
+            "vyššia",
+            "najvyšší"
+          ],
+          "noteRu": "сравнительная степень, м. р."
+        }
+      },
+      {
+        "sk": "Čím skôr, tým lepšie.",
+        "ru": "Чем раньше, тем лучше.",
+        "ruAlternatives": [
+          "Чем скорее, тем лучше."
+        ],
+        "gap": {
+          "form": "lepšie",
+          "baseForm": "dobre",
+          "otherForms": [
+            "lepší",
+            "najlepšie"
+          ],
+          "noteRu": "сравнительная степень наречия"
+        }
+      },
+      {
+        "sk": "Cesta autom je kratšia.",
+        "ru": "Дорога на машине короче.",
+        "ruAlternatives": [
+          "Путь на машине короче."
+        ],
+        "gap": {
+          "form": "kratšia",
+          "baseForm": "krátky",
+          "otherForms": [
+            "kratší",
+            "najkratšia"
+          ],
+          "noteRu": "сравнительная степень, ж. р. (cesta)"
+        }
+      },
+      {
+        "sk": "Najviac sa mi páčil posledný deň.",
+        "ru": "Больше всего мне понравился последний день.",
+        "ruAlternatives": [
+          "Мне больше всего понравился последний день."
+        ],
+        "gap": {
+          "form": "Najviac",
+          "baseForm": "veľa",
+          "otherForms": [
+            "Viac",
+            "Veľa"
+          ],
+          "noteRu": "превосходная степень наречия"
+        }
+      },
+      {
+        "sk": "Šoférujem horšie ako môj otec.",
+        "ru": "Я вожу хуже, чем мой отец.",
+        "skAlternatives": [
+          "Šoférujem horšie než môj otec."
+        ],
+        "ruAlternatives": [
+          "Я вожу машину хуже, чем мой отец.",
+          "Я вожу хуже отца.",
+          "Я вожу хуже моего отца.",
+          "Я вожу хуже, чем отец."
+        ],
+        "gap": {
+          "form": "horšie",
+          "baseForm": "zle",
+          "otherForms": [
+            "horší",
+            "najhoršie"
+          ],
+          "noteRu": "сравнительная степень наречия"
+        }
+      },
+      {
+        "sk": "V zime sú noci dlhšie.",
+        "ru": "Зимой ночи длиннее.",
+        "skAlternatives": [
+          "Noci sú v zime dlhšie."
+        ],
+        "gap": {
+          "form": "dlhšie",
+          "baseForm": "dlhý",
+          "otherForms": [
+            "dlhší",
+            "dlhšia"
+          ],
+          "noteRu": "сравнительная степень, мн. ч. ж. р. (noci)"
+        }
+      },
+      {
+        "sk": "Je to najkrajší deň môjho života.",
+        "ru": "Это самый красивый день в моей жизни.",
+        "ruAlternatives": [
+          "Это лучший день в моей жизни.",
+          "Это самый прекрасный день в моей жизни.",
+          "Это самый красивый день моей жизни."
+        ],
+        "gap": {
+          "form": "najkrajší",
+          "baseForm": "krásny",
+          "otherForms": [
+            "krajší",
+            "najkrajšia"
+          ],
+          "noteRu": "превосходная степень, м. р. (deň)"
+        }
+      },
+      {
+        "sk": "Tento hotel je lacnejší.",
+        "ru": "Эта гостиница дешевле.",
+        "ruAlternatives": [
+          "Этот отель дешевле."
+        ],
+        "gap": {
+          "form": "lacnejší",
+          "baseForm": "lacný",
+          "otherForms": [
+            "lacnejšia",
+            "najlacnejší"
+          ],
+          "noteRu": "сравнительная степень, м. р. (hotel)"
+        }
+      },
+      {
+        "sk": "Príď zajtra skôr, prosím.",
+        "ru": "Приди, пожалуйста, завтра пораньше.",
+        "skAlternatives": [
+          "Príď, prosím, zajtra skôr."
+        ],
+        "ruAlternatives": [
+          "Приходи завтра пораньше, пожалуйста.",
+          "Приди завтра раньше, пожалуйста.",
+          "Приходи завтра раньше, пожалуйста."
+        ],
+        "gap": {
+          "form": "skôr",
+          "baseForm": "skoro",
+          "otherForms": [
+            "skorší",
+            "skoršie"
+          ],
+          "noteRu": "сравнительная степень наречия"
+        }
+      },
+      {
+        "sk": "Ktoré auto je najrýchlejšie?",
+        "ru": "Какая машина самая быстрая?",
+        "gap": {
+          "form": "najrýchlejšie",
+          "baseForm": "rýchly",
+          "otherForms": [
+            "najrýchlejší",
+            "najrýchlejšia"
+          ],
+          "noteRu": "превосходная степень, ср. р. (auto)"
+        }
+      }
+    ],
+    "a2-4-5": [
+      {
+        "sk": "Peter je rovnako vysoký ako jeho brat.",
+        "ru": "Петер такой же высокий, как его брат.",
+        "ruAlternatives": [
+          "Пётр такой же высокий, как его брат.",
+          "Петр такой же высокий, как его брат.",
+          "Петер такого же роста, как его брат."
+        ],
+        "gap": {
+          "form": "vysoký",
+          "baseForm": "vysoký",
+          "otherForms": [
+            "vyšší",
+            "vysoká"
+          ],
+          "noteRu": "rovnako … ako + положительная степень"
+        }
+      },
+      {
+        "sk": "Vlakom je to oveľa pohodlnejšie.",
+        "ru": "На поезде это гораздо удобнее.",
+        "ruAlternatives": [
+          "На поезде гораздо удобнее.",
+          "Поездом намного удобнее.",
+          "На поезде это намного удобнее."
+        ],
+        "gap": {
+          "form": "pohodlnejšie",
+          "baseForm": "pohodlne",
+          "otherForms": [
+            "pohodlnejší",
+            "najpohodlnejšie"
+          ],
+          "noteRu": "сравнительная степень наречия"
+        }
+      },
+      {
+        "sk": "Bratislava je menšia ako Praha.",
+        "ru": "Братислава меньше, чем Прага.",
+        "skAlternatives": [
+          "Bratislava je menšia než Praha."
+        ],
+        "ruAlternatives": [
+          "Братислава меньше Праги."
+        ],
+        "gap": {
+          "form": "menšia",
+          "baseForm": "malý",
+          "otherForms": [
+            "menší",
+            "najmenšia"
+          ],
+          "noteRu": "сравнительная степень, ж. р."
+        }
+      },
+      {
+        "sk": "Tento byt nie je taký veľký ako náš.",
+        "ru": "Эта квартира не такая большая, как наша.",
+        "ruAlternatives": [
+          "Эта квартира не такая большая, как у нас."
+        ],
+        "gap": {
+          "form": "veľký",
+          "baseForm": "veľký",
+          "otherForms": [
+            "väčší",
+            "veľká"
+          ],
+          "noteRu": "taký … ako + положительная степень, м. р. (byt)"
+        }
+      },
+      {
+        "sk": "Mám viac času než ty.",
+        "ru": "У меня больше времени, чем у тебя.",
+        "skAlternatives": [
+          "Mám viac času ako ty."
+        ],
+        "gap": {
+          "form": "času",
+          "baseForm": "čas",
+          "otherForms": [
+            "čas",
+            "časom"
+          ],
+          "noteRu": "родительный падеж после viac"
+        }
+      },
+      {
+        "sk": "Polícia prišla rýchlejšie ako záchranka.",
+        "ru": "Полиция приехала быстрее, чем скорая.",
+        "skAlternatives": [
+          "Polícia prišla rýchlejšie než záchranka."
+        ],
+        "ruAlternatives": [
+          "Полиция приехала быстрее скорой.",
+          "Полиция приехала быстрее, чем скорая помощь."
+        ],
+        "gap": {
+          "form": "rýchlejšie",
+          "baseForm": "rýchlo",
+          "otherForms": [
+            "rýchlejší",
+            "najrýchlejšie"
+          ],
+          "noteRu": "сравнительная степень наречия"
+        }
+      },
+      {
+        "sk": "Jeho auto je dvakrát drahšie ako moje.",
+        "ru": "Его машина в два раза дороже моей.",
+        "skAlternatives": [
+          "Jeho auto je dvakrát drahšie než moje."
+        ],
+        "ruAlternatives": [
+          "Его машина вдвое дороже моей.",
+          "Его машина в два раза дороже, чем моя."
+        ],
+        "gap": {
+          "form": "drahšie",
+          "baseForm": "drahý",
+          "otherForms": [
+            "drahší",
+            "drahšia"
+          ],
+          "noteRu": "сравнительная степень, ср. р. (auto)"
+        }
+      },
+      {
+        "sk": "Čím je človek starší, tým je múdrejší.",
+        "ru": "Чем человек старше, тем он мудрее.",
+        "ruAlternatives": [
+          "Чем старше человек, тем он мудрее."
+        ],
+        "gap": {
+          "form": "múdrejší",
+          "baseForm": "múdry",
+          "otherForms": [
+            "múdrejšia",
+            "najmúdrejší"
+          ],
+          "noteRu": "сравнительная степень, м. р."
+        }
+      },
+      {
+        "sk": "Slovenčina je podobná ruštine.",
+        "ru": "Словацкий язык похож на русский.",
+        "ruAlternatives": [
+          "Словацкий похож на русский."
+        ],
+        "gap": {
+          "form": "ruštine",
+          "baseForm": "ruština",
+          "otherForms": [
+            "ruština",
+            "ruštinu"
+          ],
+          "noteRu": "дательный падеж после podobný"
+        }
+      },
+      {
+        "sk": "Ty variš lepšie ako moja mama.",
+        "ru": "Ты готовишь лучше, чем моя мама.",
+        "skAlternatives": [
+          "Ty variš lepšie než moja mama.",
+          "Variš lepšie ako moja mama."
+        ],
+        "ruAlternatives": [
+          "Ты готовишь лучше моей мамы."
+        ],
+        "gap": {
+          "form": "lepšie",
+          "baseForm": "dobre",
+          "otherForms": [
+            "lepší",
+            "najlepšie"
+          ],
+          "noteRu": "сравнительная степень наречия"
+        }
+      },
+      {
+        "sk": "Jana je najmladšia z troch sestier.",
+        "ru": "Яна самая младшая из трёх сестёр.",
+        "ruAlternatives": [
+          "Яна младшая из трёх сестёр."
+        ],
+        "gap": {
+          "form": "najmladšia",
+          "baseForm": "mladý",
+          "otherForms": [
+            "mladšia",
+            "najmladší"
+          ],
+          "noteRu": "превосходная степень, ж. р."
+        }
+      },
+      {
+        "sk": "Na dedine je ticho, v meste je hlučnejšie.",
+        "ru": "В деревне тихо, в городе шумнее.",
+        "ruAlternatives": [
+          "На деревне тихо, в городе шумнее."
+        ],
+        "gap": {
+          "form": "hlučnejšie",
+          "baseForm": "hlučno",
+          "otherForms": [
+            "hlučnejší",
+            "najhlučnejšie"
+          ],
+          "noteRu": "сравнительная степень наречия"
+        }
+      },
+      {
+        "sk": "Ty si rovnaký ako tvoj otec!",
+        "ru": "Ты такой же, как твой отец!",
+        "ruAlternatives": [
+          "Ты точно такой же, как твой отец!"
+        ],
+        "gap": {
+          "form": "rovnaký",
+          "baseForm": "rovnaký",
+          "otherForms": [
+            "rovnaká",
+            "rovnaké"
+          ],
+          "noteRu": "м. р. (ty — о мужчине)"
+        }
+      },
+      {
+        "sk": "Moja izba je väčšia ako tvoja.",
+        "ru": "Моя комната больше, чем твоя.",
+        "skAlternatives": [
+          "Moja izba je väčšia než tvoja."
+        ],
+        "ruAlternatives": [
+          "Моя комната больше твоей."
+        ],
+        "gap": {
+          "form": "väčšia",
+          "baseForm": "veľký",
+          "otherForms": [
+            "väčší",
+            "najväčšia"
+          ],
+          "noteRu": "сравнительная степень, ж. р. (izba)"
+        }
+      },
+      {
+        "sk": "Najdôležitejšie je zdravie.",
+        "ru": "Самое важное — здоровье.",
+        "skAlternatives": [
+          "Zdravie je najdôležitejšie."
+        ],
+        "ruAlternatives": [
+          "Главное — здоровье.",
+          "Самое главное — здоровье.",
+          "Важнее всего здоровье."
+        ],
+        "gap": {
+          "form": "Najdôležitejšie",
+          "baseForm": "dôležitý",
+          "otherForms": [
+            "Najdôležitejší",
+            "Najdôležitejšia"
+          ],
+          "noteRu": "превосходная степень, ср. р."
+        }
+      }
+    ],
+    "a2-4-6": [
+      {
+        "sk": "Neber cudzie veci!",
+        "ru": "Не бери чужие вещи!",
+        "gap": {
+          "form": "cudzie",
+          "baseForm": "cudzí",
+          "otherForms": [
+            "cudzí",
+            "cudzích"
+          ],
+          "noteRu": "вин. п. мн. ч. неодуш.: -ie"
+        }
+      },
+      {
+        "sk": "S cudzím človekom sa nerozprávaj.",
+        "ru": "Не разговаривай с чужим человеком.",
+        "targetWords": [
+          "človek"
+        ],
+        "skAlternatives": [
+          "Nerozprávaj sa s cudzím človekom."
+        ],
+        "ruAlternatives": [
+          "Не разговаривай с незнакомым человеком.",
+          "С чужим человеком не разговаривай.",
+          "С незнакомым человеком не разговаривай."
+        ],
+        "gap": {
+          "form": "cudzím",
+          "baseForm": "cudzí",
+          "otherForms": [
+            "cudzí",
+            "cudzom"
+          ],
+          "noteRu": "творительный падеж м. р. после s: -ím"
+        }
+      },
+      {
+        "sk": "Čítal si včerajšie noviny?",
+        "ru": "Ты читал вчерашнюю газету?",
+        "skAlternatives": [
+          "Čítala si včerajšie noviny?"
+        ],
+        "ruAlternatives": [
+          "Ты читала вчерашнюю газету?"
+        ],
+        "gap": {
+          "form": "včerajšie",
+          "baseForm": "včerajší",
+          "otherForms": [
+            "včerajší",
+            "včerajších"
+          ],
+          "noteRu": "вин. п. мн. ч. (noviny): -ie"
+        }
+      },
+      {
+        "sk": "Máme domáce zvieratá.",
+        "ru": "У нас есть домашние животные.",
+        "ruAlternatives": [
+          "У нас домашние животные."
+        ],
+        "gap": {
+          "form": "domáce",
+          "baseForm": "domáci",
+          "otherForms": [
+            "domáci",
+            "domácich"
+          ],
+          "noteRu": "вин. п. мн. ч. ср. р.: -e"
+        }
+      },
+      {
+        "sk": "Na ďalšej zastávke vystupujeme.",
+        "ru": "На следующей остановке мы выходим.",
+        "ruAlternatives": [
+          "Выходим на следующей остановке.",
+          "На следующей остановке выходим."
+        ],
+        "gap": {
+          "form": "ďalšej",
+          "baseForm": "ďalší",
+          "otherForms": [
+            "ďalšia",
+            "ďalšom"
+          ],
+          "noteRu": "местный падеж ж. р.: -ej"
+        }
+      },
+      {
+        "sk": "V cudzej krajine je všetko nové.",
+        "ru": "В чужой стране всё новое.",
+        "ruAlternatives": [
+          "В чужой стране всё ново.",
+          "В чужой стране всё в новинку."
+        ],
+        "gap": {
+          "form": "cudzej",
+          "baseForm": "cudzí",
+          "otherForms": [
+            "cudzia",
+            "cudziu"
+          ],
+          "noteRu": "местный падеж ж. р.: -ej"
+        }
+      },
+      {
+        "sk": "Mám staršieho brata.",
+        "ru": "У меня есть старший брат.",
+        "ruAlternatives": [
+          "У меня старший брат."
+        ],
+        "gap": {
+          "form": "staršieho",
+          "baseForm": "starší",
+          "otherForms": [
+            "starší",
+            "staršiemu"
+          ],
+          "noteRu": "вин. п. м. р. одуш.: -ieho"
+        }
+      },
+      {
+        "sk": "Pomohol som cudziemu turistovi.",
+        "ru": "Я помог незнакомому туристу.",
+        "skAlternatives": [
+          "Pomohla som cudziemu turistovi."
+        ],
+        "ruAlternatives": [
+          "Я помогла незнакомому туристу.",
+          "Я помог иностранному туристу.",
+          "Я помогла иностранному туристу."
+        ],
+        "gap": {
+          "form": "cudziemu",
+          "baseForm": "cudzí",
+          "otherForms": [
+            "cudzí",
+            "cudzieho"
+          ],
+          "noteRu": "дательный падеж м. р.: -iemu"
+        }
+      },
+      {
+        "sk": "Daj mi väčšiu tašku.",
+        "ru": "Дай мне сумку побольше.",
+        "ruAlternatives": [
+          "Дай мне сумку больше."
+        ],
+        "gap": {
+          "form": "väčšiu",
+          "baseForm": "väčší",
+          "otherForms": [
+            "väčšia",
+            "väčšej"
+          ],
+          "noteRu": "вин. п. ж. р.: -iu"
+        }
+      },
+      {
+        "sk": "Ďakujem za domácu polievku.",
+        "ru": "Спасибо за домашний суп.",
+        "gap": {
+          "form": "domácu",
+          "baseForm": "domáci",
+          "otherForms": [
+            "domáca",
+            "domácej"
+          ],
+          "noteRu": "вин. п. ж. р. после za: -u"
+        }
+      },
+      {
+        "sk": "O zajtrajšom výlete sa porozprávame večer.",
+        "ru": "О завтрашней экскурсии поговорим вечером.",
+        "skAlternatives": [
+          "Večer sa porozprávame o zajtrajšom výlete."
+        ],
+        "ruAlternatives": [
+          "О завтрашней поездке поговорим вечером.",
+          "Про завтрашнюю поездку поговорим вечером.",
+          "Вечером поговорим о завтрашней экскурсии."
+        ],
+        "gap": {
+          "form": "zajtrajšom",
+          "baseForm": "zajtrajší",
+          "otherForms": [
+            "zajtrajší",
+            "zajtrajšej"
+          ],
+          "noteRu": "местный падеж м. р. после o: -om"
+        }
+      },
+      {
+        "sk": "Hovorím dvoma cudzími jazykmi.",
+        "ru": "Я говорю на двух иностранных языках.",
+        "ruAlternatives": [
+          "Говорю на двух иностранных языках."
+        ],
+        "gap": {
+          "form": "cudzími",
+          "baseForm": "cudzí",
+          "otherForms": [
+            "cudzie",
+            "cudzích"
+          ],
+          "noteRu": "творительный падеж мн. ч.: -ími"
+        }
+      },
+      {
+        "sk": "Mladší brat ešte chodí do škôlky.",
+        "ru": "Младший брат ещё ходит в детский сад.",
+        "ruAlternatives": [
+          "Младший брат ещё ходит в садик."
+        ],
+        "gap": {
+          "form": "Mladší",
+          "baseForm": "mladší",
+          "otherForms": [
+            "Mladšia",
+            "Mladšieho"
+          ],
+          "noteRu": "им. п. м. р.: -í"
+        }
+      },
+      {
+        "sk": "Je to najlepší film tohto roka.",
+        "ru": "Это лучший фильм этого года.",
+        "skAlternatives": [
+          "To je najlepší film tohto roka."
+        ],
+        "ruAlternatives": [
+          "Это лучший фильм года.",
+          "Это самый лучший фильм этого года."
+        ],
+        "gap": {
+          "form": "najlepší",
+          "baseForm": "najlepší",
+          "otherForms": [
+            "najlepšia",
+            "najlepšieho"
+          ],
+          "noteRu": "им. п. м. р. (film)"
+        }
+      },
+      {
+        "sk": "Na ďalší deň sme išli do Tatier.",
+        "ru": "На следующий день мы поехали в Татры.",
+        "ruAlternatives": [
+          "На следующий день поехали в Татры."
+        ],
+        "gap": {
+          "form": "ďalší",
+          "baseForm": "ďalší",
+          "otherForms": [
+            "ďalšieho",
+            "ďalšom"
+          ],
+          "noteRu": "вин. п. м. р. неодуш. = им. п."
+        }
+      }
+    ],
+    "a2-4-7": [
+      {
+        "sk": "Na križovatke sa stala nehoda.",
+        "ru": "На перекрёстке произошла авария.",
+        "skAlternatives": [
+          "Na križovatke sa stala autonehoda."
+        ],
+        "ruAlternatives": [
+          "На перекрёстке случилась авария.",
+          "На перекрестке произошла авария."
+        ],
+        "gap": {
+          "form": "križovatke",
+          "baseForm": "križovatka",
+          "otherForms": [
+            "križovatka",
+            "križovatku"
+          ],
+          "noteRu": "местный падеж после na"
+        }
+      },
+      {
+        "sk": "Mám pokazené auto, nemôžem prísť.",
+        "ru": "У меня сломалась машина, я не могу приехать.",
+        "targetWords": [
+          "mám pokazené auto"
+        ],
+        "ruAlternatives": [
+          "У меня неисправна машина, я не могу приехать.",
+          "Машина сломалась, не могу приехать.",
+          "У меня сломалась машина, не могу приехать."
+        ],
+        "gap": {
+          "form": "pokazené",
+          "baseForm": "pokazený",
+          "otherForms": [
+            "pokazený",
+            "pokazená"
+          ],
+          "noteRu": "ср. р. (auto)"
+        }
+      },
+      {
+        "sk": "Nemám benzín, auto stojí na ceste.",
+        "ru": "У меня нет бензина, машина стоит на дороге.",
+        "targetWords": [
+          "nemám benzín"
+        ],
+        "ruAlternatives": [
+          "Нет бензина, машина стоит на дороге.",
+          "У меня кончился бензин, машина стоит на дороге."
+        ],
+        "gap": {
+          "form": "ceste",
+          "baseForm": "cesta",
+          "otherForms": [
+            "cesta",
+            "cestu"
+          ],
+          "noteRu": "местный падеж после na (где?)"
+        }
+      },
+      {
+        "sk": "Niekto mi ukradol auto!",
+        "ru": "Кто-то украл у меня машину!",
+        "targetWords": [
+          "niekto mi ukradol auto"
+        ],
+        "ruAlternatives": [
+          "У меня украли машину!"
+        ],
+        "gap": {
+          "form": "ukradol",
+          "baseForm": "ukradnúť",
+          "otherForms": [
+            "ukradla",
+            "ukradli"
+          ],
+          "noteRu": "прошедшее время: niekto — м. р. ед. ч."
+        }
+      },
+      {
+        "sk": "Auto zrazilo človeka na priechode.",
+        "ru": "Машина сбила человека на пешеходном переходе.",
+        "targetWords": [
+          "auto zrazilo človeka"
+        ],
+        "ruAlternatives": [
+          "Машина сбила человека на переходе."
+        ],
+        "gap": {
+          "form": "človeka",
+          "baseForm": "človek",
+          "otherForms": [
+            "človek",
+            "človeku"
+          ],
+          "noteRu": "винительный падеж м. р. одуш."
+        }
+      },
+      {
+        "sk": "Stala sa autonehoda, volajte záchranku!",
+        "ru": "Произошла авария, вызывайте скорую!",
+        "targetWords": [
+          "stala sa autonehoda"
+        ],
+        "ruAlternatives": [
+          "Произошла авария, вызовите скорую!",
+          "Случилась авария, вызывайте скорую помощь!",
+          "Произошла авария, вызывайте скорую помощь!"
+        ],
+        "gap": {
+          "form": "volajte",
+          "baseForm": "volať",
+          "otherForms": [
+            "voláte",
+            "volá"
+          ],
+          "noteRu": "повелительное наклонение, vy"
+        }
+      },
+      {
+        "sk": "Dostal som pokutu, lebo som išiel rýchlo.",
+        "ru": "Я получил штраф, потому что ехал быстро.",
+        "targetWords": [
+          "dostal som pokutu"
+        ],
+        "skAlternatives": [
+          "Dostala som pokutu, lebo som išla rýchlo.",
+          "Dostal som pokutu, pretože som išiel rýchlo.",
+          "Dostala som pokutu, pretože som išla rýchlo."
+        ],
+        "ruAlternatives": [
+          "Я получила штраф, потому что ехала быстро.",
+          "Меня оштрафовали, потому что я ехал быстро.",
+          "Меня оштрафовали, потому что я ехала быстро."
+        ],
+        "gap": {
+          "form": "pokutu",
+          "baseForm": "pokuta",
+          "otherForms": [
+            "pokuta",
+            "pokuty"
+          ],
+          "noteRu": "винительный падеж: что?"
+        }
+      },
+      {
+        "sk": "Prešiel som na červenú, to bola chyba.",
+        "ru": "Я перешёл на красный, это была ошибка.",
+        "targetWords": [
+          "prešiel som na červenú"
+        ],
+        "skAlternatives": [
+          "Prešla som na červenú, to bola chyba."
+        ],
+        "ruAlternatives": [
+          "Я перешла на красный, это была ошибка.",
+          "Я перешёл дорогу на красный свет, это была ошибка.",
+          "Я перешла дорогу на красный свет, это была ошибка."
+        ],
+        "gap": {
+          "form": "červenú",
+          "baseForm": "červený",
+          "otherForms": [
+            "červená",
+            "červenej"
+          ],
+          "noteRu": "вин. п. ж. р. (na červenú — на красный свет)"
+        }
+      },
+      {
+        "sk": "Je niekto zranený?",
+        "ru": "Кто-нибудь ранен?",
+        "ruAlternatives": [
+          "Кто-то ранен?",
+          "Есть раненые?",
+          "Кто-нибудь пострадал?"
+        ],
+        "gap": {
+          "form": "zranený",
+          "baseForm": "zranený",
+          "otherForms": [
+            "zranená",
+            "zranení"
+          ],
+          "noteRu": "м. р. ед. ч. (niekto)"
+        }
+      },
+      {
+        "sk": "Polícia zisťuje, čo sa stalo.",
+        "ru": "Полиция выясняет, что случилось.",
+        "ruAlternatives": [
+          "Полиция выясняет, что произошло."
+        ],
+        "gap": {
+          "form": "zisťuje",
+          "baseForm": "zisťovať",
+          "otherForms": [
+            "zisťujem",
+            "zisťujú"
+          ],
+          "noteRu": "3 л. ед. ч."
+        }
+      },
+      {
+        "sk": "Videli ste, ako sa to stalo?",
+        "ru": "Вы видели, как это произошло?",
+        "ruAlternatives": [
+          "Вы видели, как это случилось?"
+        ],
+        "gap": {
+          "form": "Videli",
+          "baseForm": "vidieť",
+          "otherForms": [
+            "Videl",
+            "Videla"
+          ],
+          "noteRu": "вежливая форма vy: -li"
+        }
+      },
+      {
+        "sk": "Vodič išiel príliš rýchlo.",
+        "ru": "Водитель ехал слишком быстро.",
+        "ruAlternatives": [
+          "Шофёр ехал слишком быстро."
+        ],
+        "gap": {
+          "form": "išiel",
+          "baseForm": "ísť",
+          "otherForms": [
+            "išla",
+            "išli"
+          ],
+          "noteRu": "прошедшее время, м. р. (vodič)"
+        }
+      },
+      {
+        "sk": "Mal som šťastie, nič sa mi nestalo.",
+        "ru": "Мне повезло, со мной ничего не случилось.",
+        "skAlternatives": [
+          "Mala som šťastie, nič sa mi nestalo."
+        ],
+        "ruAlternatives": [
+          "Мне повезло, ничего со мной не случилось.",
+          "Мне повезло, со мной ничего не произошло."
+        ],
+        "gap": {
+          "form": "nestalo",
+          "baseForm": "stať sa",
+          "otherForms": [
+            "nestal",
+            "nestala"
+          ],
+          "noteRu": "прошедшее время ср. р. (nič)"
+        }
+      },
+      {
+        "sk": "Ukážte mi vodičský preukaz, prosím.",
+        "ru": "Покажите мне, пожалуйста, водительские права.",
+        "skAlternatives": [
+          "Ukážte mi, prosím, vodičský preukaz."
+        ],
+        "ruAlternatives": [
+          "Покажите, пожалуйста, водительские права.",
+          "Покажите мне водительские права, пожалуйста.",
+          "Покажите мне водительское удостоверение, пожалуйста."
+        ],
+        "gap": {
+          "form": "vodičský",
+          "baseForm": "vodičský",
+          "otherForms": [
+            "vodičská",
+            "vodičské"
+          ],
+          "noteRu": "м. р. (preukaz)"
+        }
+      },
+      {
+        "sk": "Na ceste je poľadovica, jazdite opatrne.",
+        "ru": "На дороге гололёд, езжайте осторожно.",
+        "ruAlternatives": [
+          "На дороге гололёд, ездите осторожно.",
+          "На дороге гололед, езжайте осторожно."
+        ],
+        "gap": {
+          "form": "jazdite",
+          "baseForm": "jazdiť",
+          "otherForms": [
+            "jazdíte",
+            "jazdia"
+          ],
+          "noteRu": "повелительное наклонение, vy"
+        }
+      }
+    ],
+    "a2-4-8": [
+      {
+        "sk": "Plnú nádrž, prosím.",
+        "ru": "Полный бак, пожалуйста.",
+        "ruAlternatives": [
+          "Пожалуйста, полный бак."
+        ],
+        "gap": {
+          "form": "Plnú",
+          "baseForm": "plný",
+          "otherForms": [
+            "Plná",
+            "Plný"
+          ],
+          "noteRu": "вин. п. ж. р. (nádrž)"
+        }
+      },
+      {
+        "sk": "Kde je najbližšia benzínová pumpa?",
+        "ru": "Где ближайшая заправка?",
+        "skAlternatives": [
+          "Kde je najbližšia benzínka?",
+          "Kde je najbližšia pumpa?"
+        ],
+        "ruAlternatives": [
+          "Где ближайшая автозаправка?",
+          "Где ближайшая заправочная станция?"
+        ],
+        "gap": {
+          "form": "najbližšia",
+          "baseForm": "blízky",
+          "otherForms": [
+            "najbližší",
+            "najbližšie"
+          ],
+          "noteRu": "превосходная степень, ж. р. (pumpa)"
+        }
+      },
+      {
+        "sk": "Kedy bude auto hotové?",
+        "ru": "Когда машина будет готова?",
+        "ruAlternatives": [
+          "Когда будет готова машина?"
+        ],
+        "gap": {
+          "form": "hotové",
+          "baseForm": "hotový",
+          "otherForms": [
+            "hotový",
+            "hotová"
+          ],
+          "noteRu": "ср. р. (auto)"
+        }
+      },
+      {
+        "sk": "Koľko bude stáť oprava?",
+        "ru": "Сколько будет стоить ремонт?",
+        "skAlternatives": [
+          "Koľko bude oprava stáť?"
+        ],
+        "ruAlternatives": [
+          "Сколько будет стоить починка?"
+        ],
+        "gap": {
+          "form": "oprava",
+          "baseForm": "oprava",
+          "otherForms": [
+            "opravu",
+            "opravy"
+          ],
+          "noteRu": "им. п. (подлежащее)"
+        }
+      },
+      {
+        "sk": "Mám rezerváciu na meno Kováčová.",
+        "ru": "У меня бронь на имя Ковачова.",
+        "ruAlternatives": [
+          "У меня забронировано на имя Ковачова.",
+          "У меня бронирование на имя Ковачова."
+        ],
+        "gap": {
+          "form": "meno",
+          "baseForm": "meno",
+          "otherForms": [
+            "mena",
+            "mene"
+          ],
+          "noteRu": "винительный падеж после na"
+        }
+      },
+      {
+        "sk": "Chceli by sme izbu s polpenziou.",
+        "ru": "Мы хотели бы номер с полупансионом.",
+        "targetWords": [
+          "polpenzia"
+        ],
+        "ruAlternatives": [
+          "Мы бы хотели номер с полупансионом.",
+          "Мы хотели бы комнату с полупансионом."
+        ],
+        "gap": {
+          "form": "polpenziou",
+          "baseForm": "polpenzia",
+          "otherForms": [
+            "polpenzia",
+            "polpenziu"
+          ],
+          "noteRu": "творительный падеж после s"
+        }
+      },
+      {
+        "sk": "Pomoc! Stala sa nehoda!",
+        "ru": "Помогите! Произошла авария!",
+        "ruAlternatives": [
+          "На помощь! Произошла авария!",
+          "Помогите! Случилась авария!"
+        ],
+        "gap": {
+          "form": "Stala",
+          "baseForm": "stať sa",
+          "otherForms": [
+            "Stal",
+            "Stalo"
+          ],
+          "noteRu": "прошедшее время ж. р. (nehoda)"
+        }
+      },
+      {
+        "sk": "Prosím, zavolajte políciu a záchranku.",
+        "ru": "Пожалуйста, вызовите полицию и скорую.",
+        "targetWords": [
+          "polícia",
+          "záchranka"
+        ],
+        "skAlternatives": [
+          "Zavolajte, prosím, políciu a záchranku."
+        ],
+        "ruAlternatives": [
+          "Вызовите, пожалуйста, полицию и скорую.",
+          "Пожалуйста, вызовите полицию и скорую помощь."
+        ],
+        "gap": {
+          "form": "zavolajte",
+          "baseForm": "zavolať",
+          "otherForms": [
+            "zavoláte",
+            "zavolá"
+          ],
+          "noteRu": "повелительное наклонение, vy"
+        }
+      },
+      {
+        "sk": "Môžem zaplatiť pokutu kartou?",
+        "ru": "Могу я оплатить штраф картой?",
+        "targetWords": [
+          "pokuta"
+        ],
+        "ruAlternatives": [
+          "Можно оплатить штраф картой?"
+        ],
+        "gap": {
+          "form": "kartou",
+          "baseForm": "karta",
+          "otherForms": [
+            "karta",
+            "kartu"
+          ],
+          "noteRu": "творительный падеж: чем?"
+        }
+      },
+      {
+        "sk": "Moje auto nechce naštartovať.",
+        "ru": "Моя машина не заводится.",
+        "ruAlternatives": [
+          "Моя машина не хочет заводиться.",
+          "У меня машина не заводится."
+        ],
+        "gap": {
+          "form": "Moje",
+          "baseForm": "môj",
+          "otherForms": [
+            "Môj",
+            "Moja"
+          ],
+          "noteRu": "ср. р. (auto), хотя «машина» — ж. р."
+        }
+      },
+      {
+        "sk": "Bolí ma noha, nemôžem ísť.",
+        "ru": "У меня болит нога, я не могу идти.",
+        "ruAlternatives": [
+          "Болит нога, не могу идти.",
+          "У меня болит нога, не могу идти."
+        ],
+        "gap": {
+          "form": "noha",
+          "baseForm": "noha",
+          "otherForms": [
+            "nohu",
+            "nohy"
+          ],
+          "noteRu": "им. п. (bolí čo?)"
+        }
+      },
+      {
+        "sk": "Kde je tu autoopravovňa?",
+        "ru": "Где здесь автомастерская?",
+        "targetWords": [
+          "autoopravovňa"
+        ],
+        "ruAlternatives": [
+          "Где тут автомастерская?",
+          "Где здесь авторемонтная мастерская?"
+        ]
+      },
+      {
+        "sk": "Môžete skontrolovať aj brzdy?",
+        "ru": "Можете проверить ещё и тормоза?",
+        "ruAlternatives": [
+          "Можете также проверить тормоза?",
+          "Вы можете проверить и тормоза?",
+          "Можете проверить и тормоза?"
+        ],
+        "gap": {
+          "form": "brzdy",
+          "baseForm": "brzda",
+          "otherForms": [
+            "brzda",
+            "bŕzd"
+          ],
+          "noteRu": "вин. п. мн. ч."
+        }
+      },
+      {
+        "sk": "Raňajky sú od siedmej do deviatej.",
+        "ru": "Завтрак с семи до девяти.",
+        "ruAlternatives": [
+          "Завтрак с семи до девяти часов."
+        ],
+        "gap": {
+          "form": "deviatej",
+          "baseForm": "deviata",
+          "otherForms": [
+            "deviata",
+            "deviatu"
+          ],
+          "noteRu": "родительный падеж после do (do deviatej hodiny)"
+        }
+      },
+      {
+        "sk": "Nič vážne, len malá škoda na aute.",
+        "ru": "Ничего серьёзного, только небольшое повреждение машины.",
+        "ruAlternatives": [
+          "Ничего серьёзного, лишь небольшое повреждение машины.",
+          "Ничего серьезного, только небольшое повреждение машины."
+        ],
+        "gap": {
+          "form": "aute",
+          "baseForm": "auto",
+          "otherForms": [
+            "auto",
+            "auta"
+          ],
+          "noteRu": "местный падеж после na"
+        }
+      }
+    ],
+    "a2-4-9": [
+      {
+        "sk": "Šoférovanie je pre mňa ťažké.",
+        "ru": "Вождение для меня трудное.",
+        "targetWords": [
+          "šoférovanie"
+        ],
+        "ruAlternatives": [
+          "Водить машину мне тяжело.",
+          "Вождение для меня тяжёлое."
+        ],
+        "gap": {
+          "form": "ťažké",
+          "baseForm": "ťažký",
+          "otherForms": [
+            "ťažký",
+            "ťažká"
+          ],
+          "noteRu": "ср. р. (šoférovanie)"
+        }
+      },
+      {
+        "sk": "Chodec čaká na zelenú.",
+        "ru": "Пешеход ждёт зелёного.",
+        "targetWords": [
+          "chodec"
+        ],
+        "ruAlternatives": [
+          "Пешеход ждёт зелёного света.",
+          "Пешеход ждёт зелёный свет."
+        ],
+        "gap": {
+          "form": "zelenú",
+          "baseForm": "zelený",
+          "otherForms": [
+            "zelená",
+            "zelenej"
+          ],
+          "noteRu": "вин. п. ж. р. (na zelenú — на зелёный свет)"
+        }
+      },
+      {
+        "sk": "Ľudia v meste sa ponáhľajú.",
+        "ru": "Люди в городе спешат.",
+        "targetWords": [
+          "človek"
+        ],
+        "ruAlternatives": [
+          "Люди в городе торопятся."
+        ],
+        "gap": {
+          "form": "ponáhľajú",
+          "baseForm": "ponáhľať sa",
+          "otherForms": [
+            "ponáhľa",
+            "ponáhľam"
+          ],
+          "noteRu": "3 л. мн. ч."
+        }
+      },
+      {
+        "sk": "Päťdesiat eur pokuty je veľa.",
+        "ru": "Пятьдесят евро штрафа — это много.",
+        "targetWords": [
+          "pokuta"
+        ],
+        "ruAlternatives": [
+          "Штраф пятьдесят евро — это много."
+        ],
+        "gap": {
+          "form": "pokuty",
+          "baseForm": "pokuta",
+          "otherForms": [
+            "pokuta",
+            "pokutu"
+          ],
+          "noteRu": "родительный падеж"
+        }
+      },
+      {
+        "sk": "Čo sa stalo s tvojím autom?",
+        "ru": "Что случилось с твоей машиной?",
+        "ruAlternatives": [
+          "Что произошло с твоей машиной?"
+        ],
+        "gap": {
+          "form": "tvojím",
+          "baseForm": "tvoj",
+          "otherForms": [
+            "tvoje",
+            "tvojom"
+          ],
+          "noteRu": "творительный падеж ср. р. после s"
+        }
+      },
+      {
+        "sk": "Záchranka išla do nemocnice.",
+        "ru": "Скорая поехала в больницу.",
+        "targetWords": [
+          "záchranka"
+        ],
+        "ruAlternatives": [
+          "Скорая помощь поехала в больницу."
+        ],
+        "gap": {
+          "form": "nemocnice",
+          "baseForm": "nemocnica",
+          "otherForms": [
+            "nemocnica",
+            "nemocnici"
+          ],
+          "noteRu": "родительный падеж после do"
+        }
+      },
+      {
+        "sk": "Životné prostredie je dôležité.",
+        "ru": "Окружающая среда важна.",
+        "targetWords": [
+          "prostredie"
+        ],
+        "ruAlternatives": [
+          "Окружающая среда — это важно."
+        ],
+        "gap": {
+          "form": "dôležité",
+          "baseForm": "dôležitý",
+          "otherForms": [
+            "dôležitý",
+            "dôležitá"
+          ],
+          "noteRu": "ср. р. (prostredie)"
+        }
+      },
+      {
+        "sk": "Mechanik v servise opravil brzdy.",
+        "ru": "Механик в сервисе починил тормоза.",
+        "targetWords": [
+          "servis"
+        ],
+        "ruAlternatives": [
+          "Механик в сервисе отремонтировал тормоза."
+        ],
+        "gap": {
+          "form": "servise",
+          "baseForm": "servis",
+          "otherForms": [
+            "servis",
+            "servisu"
+          ],
+          "noteRu": "местный падеж после v"
+        }
+      },
+      {
+        "sk": "Ďakujem vám za pomoc.",
+        "ru": "Благодарю вас за помощь.",
+        "ruAlternatives": [
+          "Спасибо вам за помощь."
+        ],
+        "gap": {
+          "form": "vám",
+          "baseForm": "vy",
+          "otherForms": [
+            "vás",
+            "vy"
+          ],
+          "noteRu": "дательный падеж: кому?"
+        }
+      },
+      {
+        "sk": "Nádrž je takmer prázdna.",
+        "ru": "Бак почти пустой.",
+        "ruAlternatives": [
+          "Бак почти пуст."
+        ],
+        "gap": {
+          "form": "prázdna",
+          "baseForm": "prázdny",
+          "otherForms": [
+            "prázdny",
+            "prázdne"
+          ],
+          "noteRu": "ж. р. (nádrž), хотя «бак» — м. р."
+        }
+      },
+      {
+        "sk": "Cesta do Tatier je dlhá.",
+        "ru": "Дорога в Татры длинная.",
+        "ruAlternatives": [
+          "Дорога в Татры долгая."
+        ],
+        "gap": {
+          "form": "dlhá",
+          "baseForm": "dlhý",
+          "otherForms": [
+            "dlhý",
+            "dlhé"
+          ],
+          "noteRu": "ж. р. (cesta)"
+        }
+      },
+      {
+        "sk": "Benzínka je hneď za mostom.",
+        "ru": "Заправка сразу за мостом.",
+        "ruAlternatives": [
+          "Заправка находится сразу за мостом."
+        ],
+        "gap": {
+          "form": "mostom",
+          "baseForm": "most",
+          "otherForms": [
+            "most",
+            "moste"
+          ],
+          "noteRu": "творительный падеж после za (где?)"
+        }
+      },
+      {
+        "sk": "Polícia hľadá svedkov nehody.",
+        "ru": "Полиция ищет свидетелей аварии.",
+        "targetWords": [
+          "polícia"
+        ],
+        "ruAlternatives": [
+          "Полиция ищет свидетелей происшествия."
+        ],
+        "gap": {
+          "form": "svedkov",
+          "baseForm": "svedok",
+          "otherForms": [
+            "svedkovia",
+            "svedkom"
+          ],
+          "noteRu": "вин. п. мн. ч. одуш."
+        }
+      },
+      {
+        "sk": "Prajem vám šťastnú cestu!",
+        "ru": "Желаю вам счастливого пути!",
+        "ruAlternatives": [
+          "Счастливого вам пути!"
+        ],
+        "gap": {
+          "form": "šťastnú",
+          "baseForm": "šťastný",
+          "otherForms": [
+            "šťastná",
+            "šťastný"
+          ],
+          "noteRu": "вин. п. ж. р. (cesta)"
+        }
+      },
+      {
+        "sk": "Väčšina ľudí jazdí autom.",
+        "ru": "Большинство людей ездит на машине.",
+        "targetWords": [
+          "človek"
+        ],
+        "ruAlternatives": [
+          "Большинство людей ездят на машине."
+        ],
+        "gap": {
+          "form": "ľudí",
+          "baseForm": "človek",
+          "otherForms": [
+            "ľudia",
+            "ľuďom"
+          ],
+          "noteRu": "родительный падеж мн. ч. после väčšina"
+        }
+      }
+    ],
+    "a2-4-10": [
+      {
+        "sk": "Hotel bol lepší, ako sme čakali.",
+        "ru": "Отель был лучше, чем мы ожидали.",
+        "skAlternatives": [
+          "Hotel bol lepší, než sme čakali."
+        ],
+        "ruAlternatives": [
+          "Гостиница была лучше, чем мы ожидали.",
+          "Отель оказался лучше, чем мы ожидали."
+        ],
+        "gap": {
+          "form": "lepší",
+          "baseForm": "dobrý",
+          "otherForms": [
+            "lepšia",
+            "najlepší"
+          ],
+          "noteRu": "сравнительная степень, м. р. (hotel)"
+        }
+      },
+      {
+        "sk": "Cestou do Tatier sme mali nehodu.",
+        "ru": "По дороге в Татры мы попали в аварию.",
+        "ruAlternatives": [
+          "По дороге в Татры у нас была авария."
+        ],
+        "gap": {
+          "form": "nehodu",
+          "baseForm": "nehoda",
+          "otherForms": [
+            "nehoda",
+            "nehode"
+          ],
+          "noteRu": "винительный падеж: что?"
+        }
+      },
+      {
+        "sk": "Auto bolo poškodené, ale nikto nebol zranený.",
+        "ru": "Машина была повреждена, но никто не пострадал.",
+        "ruAlternatives": [
+          "Машина была повреждена, но никто не был ранен."
+        ],
+        "gap": {
+          "form": "poškodené",
+          "baseForm": "poškodiť",
+          "otherForms": [
+            "poškodený",
+            "poškodená"
+          ],
+          "noteRu": "страдательное причастие, ср. р. (auto)"
+        }
+      },
+      {
+        "sk": "Šofér zavolal políciu.",
+        "ru": "Водитель вызвал полицию.",
+        "targetWords": [
+          "šofér",
+          "polícia"
+        ],
+        "ruAlternatives": [
+          "Шофёр вызвал полицию.",
+          "Водитель позвонил в полицию."
+        ],
+        "gap": {
+          "form": "zavolal",
+          "baseForm": "zavolať",
+          "otherForms": [
+            "zavolala",
+            "zavolali"
+          ],
+          "noteRu": "прошедшее время, м. р. (šofér)"
+        }
+      },
+      {
+        "sk": "Oprava v servise trvala dva dni.",
+        "ru": "Ремонт в сервисе длился два дня.",
+        "targetWords": [
+          "servis"
+        ],
+        "ruAlternatives": [
+          "Ремонт в сервисе занял два дня."
+        ],
+        "gap": {
+          "form": "dni",
+          "baseForm": "deň",
+          "otherForms": [
+            "dňa",
+            "dní"
+          ],
+          "noteRu": "после dva — им. п. мн. ч."
+        }
+      },
+      {
+        "sk": "Cudzí ľudia nám pomohli.",
+        "ru": "Незнакомые люди нам помогли.",
+        "ruAlternatives": [
+          "Чужие люди нам помогли.",
+          "Нам помогли незнакомые люди."
+        ],
+        "gap": {
+          "form": "Cudzí",
+          "baseForm": "cudzí",
+          "otherForms": [
+            "Cudzie",
+            "Cudzích"
+          ],
+          "noteRu": "мн. ч. м. р. одуш.: -í"
+        }
+      },
+      {
+        "sk": "V Tatrách bolo chladnejšie ako doma.",
+        "ru": "В Татрах было холоднее, чем дома.",
+        "skAlternatives": [
+          "V Tatrách bolo chladnejšie než doma."
+        ],
+        "gap": {
+          "form": "chladnejšie",
+          "baseForm": "chladno",
+          "otherForms": [
+            "chladnejší",
+            "najchladnejšie"
+          ],
+          "noteRu": "сравнительная степень наречия"
+        }
+      },
+      {
+        "sk": "Mali sme izbu s výhľadom na hory.",
+        "ru": "У нас был номер с видом на горы.",
+        "ruAlternatives": [
+          "У нас была комната с видом на горы."
+        ],
+        "gap": {
+          "form": "výhľadom",
+          "baseForm": "výhľad",
+          "otherForms": [
+            "výhľad",
+            "výhľadu"
+          ],
+          "noteRu": "творительный падеж после s"
+        }
+      },
+      {
+        "sk": "Benzín na Slovensku je drahší ako v Rusku.",
+        "ru": "Бензин в Словакии дороже, чем в России.",
+        "targetWords": [
+          "benzín"
+        ],
+        "skAlternatives": [
+          "Benzín je na Slovensku drahší ako v Rusku.",
+          "Benzín na Slovensku je drahší než v Rusku."
+        ],
+        "ruAlternatives": [
+          "В Словакии бензин дороже, чем в России."
+        ],
+        "gap": {
+          "form": "Rusku",
+          "baseForm": "Rusko",
+          "otherForms": [
+            "Rusko",
+            "Ruska"
+          ],
+          "noteRu": "местный падеж после v"
+        }
+      },
+      {
+        "sk": "Chodci musia chodiť po chodníku.",
+        "ru": "Пешеходы должны ходить по тротуару.",
+        "targetWords": [
+          "chodec"
+        ],
+        "ruAlternatives": [
+          "Пешеходы должны идти по тротуару."
+        ],
+        "gap": {
+          "form": "chodníku",
+          "baseForm": "chodník",
+          "otherForms": [
+            "chodník",
+            "chodníkom"
+          ],
+          "noteRu": "местный падеж после po"
+        }
+      },
+      {
+        "sk": "Tento výlet bol najkrajší zo všetkých.",
+        "ru": "Эта поездка была самой красивой из всех.",
+        "ruAlternatives": [
+          "Эта экскурсия была самой красивой из всех.",
+          "Эта поездка была лучшей из всех."
+        ],
+        "gap": {
+          "form": "najkrajší",
+          "baseForm": "krásny",
+          "otherForms": [
+            "najkrajšia",
+            "krajší"
+          ],
+          "noteRu": "превосходная степень, м. р. (výlet)"
+        }
+      },
+      {
+        "sk": "Vstupenky boli objednané vopred.",
+        "ru": "Билеты были заказаны заранее.",
+        "ruAlternatives": [
+          "Билеты заказали заранее."
+        ],
+        "gap": {
+          "form": "objednané",
+          "baseForm": "objednať",
+          "otherForms": [
+            "objednaný",
+            "objednaná"
+          ],
+          "noteRu": "страдательное причастие, мн. ч. неодуш."
+        }
+      },
+      {
+        "sk": "Človek sa učí celý život.",
+        "ru": "Человек учится всю жизнь.",
+        "targetWords": [
+          "človek"
+        ],
+        "gap": {
+          "form": "celý",
+          "baseForm": "celý",
+          "otherForms": [
+            "celá",
+            "celé"
+          ],
+          "noteRu": "вин. п. м. р. (život)"
+        }
+      },
+      {
+        "sk": "Polpenzia znamená raňajky a večeru.",
+        "ru": "Полупансион означает завтрак и ужин.",
+        "targetWords": [
+          "polpenzia"
+        ],
+        "ruAlternatives": [
+          "Полупансион — это завтрак и ужин."
+        ],
+        "gap": {
+          "form": "večeru",
+          "baseForm": "večera",
+          "otherForms": [
+            "večera",
+            "večeri"
+          ],
+          "noteRu": "винительный падеж: что?"
+        }
+      },
+      {
+        "sk": "Choďte opatrne, cesta je šmykľavá.",
+        "ru": "Идите осторожно, дорога скользкая.",
+        "ruAlternatives": [
+          "Будьте осторожны, дорога скользкая."
+        ],
+        "gap": {
+          "form": "šmykľavá",
+          "baseForm": "šmykľavý",
+          "otherForms": [
+            "šmykľavý",
+            "šmykľavé"
+          ],
+          "noteRu": "ж. р. (cesta)"
+        }
+      }
+    ],
+    "a2-4-11": [
+      {
+        "sk": "Tatry sú krajšie ako Alpy.",
+        "ru": "Татры красивее, чем Альпы.",
+        "skAlternatives": [
+          "Tatry sú krajšie než Alpy."
+        ],
+        "ruAlternatives": [
+          "Татры красивее Альп."
+        ],
+        "gap": {
+          "form": "krajšie",
+          "baseForm": "krásny",
+          "otherForms": [
+            "krajší",
+            "krajšia"
+          ],
+          "noteRu": "сравнительная степень, мн. ч. неодуш."
+        }
+      },
+      {
+        "sk": "Autonehodu spôsobil opitý šofér.",
+        "ru": "Аварию вызвал пьяный водитель.",
+        "targetWords": [
+          "autonehoda",
+          "šofér"
+        ],
+        "skAlternatives": [
+          "Opitý šofér spôsobil autonehodu."
+        ],
+        "ruAlternatives": [
+          "Аварию устроил пьяный водитель.",
+          "Аварию совершил пьяный водитель.",
+          "Аварию вызвал пьяный шофёр.",
+          "Пьяный водитель устроил аварию."
+        ],
+        "gap": {
+          "form": "Autonehodu",
+          "baseForm": "autonehoda",
+          "otherForms": [
+            "Autonehoda",
+            "Autonehode"
+          ],
+          "noteRu": "винительный падеж: что?"
+        }
+      },
+      {
+        "sk": "Záchranka ho odviezla do nemocnice.",
+        "ru": "Скорая отвезла его в больницу.",
+        "targetWords": [
+          "záchranka"
+        ],
+        "ruAlternatives": [
+          "Скорая помощь отвезла его в больницу."
+        ],
+        "gap": {
+          "form": "ho",
+          "baseForm": "on",
+          "otherForms": [
+            "mu",
+            "ním"
+          ],
+          "noteRu": "винительный падеж: кого?"
+        }
+      },
+      {
+        "sk": "Okno bolo rozbité.",
+        "ru": "Окно было разбито.",
+        "gap": {
+          "form": "rozbité",
+          "baseForm": "rozbiť",
+          "otherForms": [
+            "rozbitý",
+            "rozbitá"
+          ],
+          "noteRu": "страдательное причастие, ср. р. (okno)"
+        }
+      },
+      {
+        "sk": "Rozprávať sa s cudzími ľuďmi je zaujímavé.",
+        "ru": "Разговаривать с незнакомыми людьми интересно.",
+        "ruAlternatives": [
+          "Общаться с незнакомыми людьми интересно."
+        ],
+        "gap": {
+          "form": "cudzími",
+          "baseForm": "cudzí",
+          "otherForms": [
+            "cudzí",
+            "cudzích"
+          ],
+          "noteRu": "творительный падеж мн. ч.: -ími"
+        }
+      },
+      {
+        "sk": "Najstarší brat šoféruje najlepšie.",
+        "ru": "Старший брат водит лучше всех.",
+        "ruAlternatives": [
+          "Самый старший брат водит лучше всех.",
+          "Старший брат лучше всех водит машину.",
+          "Старший брат водит машину лучше всех."
+        ],
+        "gap": {
+          "form": "najlepšie",
+          "baseForm": "dobre",
+          "otherForms": [
+            "najlepší",
+            "najlepšia"
+          ],
+          "noteRu": "превосходная степень наречия"
+        }
+      },
+      {
+        "sk": "Za parkovanie som dostal pokutu.",
+        "ru": "Я получил штраф за парковку.",
+        "targetWords": [
+          "pokuta"
+        ],
+        "skAlternatives": [
+          "Za parkovanie som dostala pokutu.",
+          "Dostal som pokutu za parkovanie.",
+          "Dostala som pokutu za parkovanie."
+        ],
+        "ruAlternatives": [
+          "Я получила штраф за парковку.",
+          "Меня оштрафовали за парковку."
+        ],
+        "gap": {
+          "form": "parkovanie",
+          "baseForm": "parkovanie",
+          "otherForms": [
+            "parkovania",
+            "parkovaní"
+          ],
+          "noteRu": "винительный падеж после za"
+        }
+      },
+      {
+        "sk": "Hotel ponúka polpenziu aj plnú penziu.",
+        "ru": "Отель предлагает полупансион и полный пансион.",
+        "targetWords": [
+          "polpenzia"
+        ],
+        "ruAlternatives": [
+          "Гостиница предлагает полупансион и полный пансион."
+        ],
+        "gap": {
+          "form": "plnú",
+          "baseForm": "plný",
+          "otherForms": [
+            "plná",
+            "plnej"
+          ],
+          "noteRu": "вин. п. ж. р. (penzia)"
+        }
+      },
+      {
+        "sk": "Chodec bol vážne zranený.",
+        "ru": "Пешеход был серьёзно ранен.",
+        "targetWords": [
+          "chodec"
+        ],
+        "ruAlternatives": [
+          "Пешеход был тяжело ранен.",
+          "Пешеход серьёзно пострадал."
+        ],
+        "gap": {
+          "form": "zranený",
+          "baseForm": "zraniť",
+          "otherForms": [
+            "zranená",
+            "zranení"
+          ],
+          "noteRu": "страдательное причастие, м. р. (chodec)"
+        }
+      },
+      {
+        "sk": "Vrátime sa zajtra skoro ráno.",
+        "ru": "Мы вернёмся завтра рано утром.",
+        "skAlternatives": [
+          "Zajtra skoro ráno sa vrátime."
+        ],
+        "ruAlternatives": [
+          "Вернёмся завтра рано утром.",
+          "Завтра рано утром мы вернёмся."
+        ],
+        "gap": {
+          "form": "Vrátime",
+          "baseForm": "vrátiť sa",
+          "otherForms": [
+            "Vrátim",
+            "Vrátia"
+          ],
+          "noteRu": "1 л. мн. ч., будущее время"
+        }
+      },
+      {
+        "sk": "Ktorá cesta je bezpečnejšia?",
+        "ru": "Какая дорога безопаснее?",
+        "ruAlternatives": [
+          "Какой путь безопаснее?"
+        ],
+        "gap": {
+          "form": "bezpečnejšia",
+          "baseForm": "bezpečný",
+          "otherForms": [
+            "bezpečnejší",
+            "bezpečnejšie"
+          ],
+          "noteRu": "сравнительная степень, ж. р. (cesta)"
+        }
+      },
+      {
+        "sk": "Mechanik v autoopravovni bol veľmi milý.",
+        "ru": "Механик в автомастерской был очень приятный.",
+        "targetWords": [
+          "autoopravovňa"
+        ],
+        "ruAlternatives": [
+          "Механик в автомастерской был очень милым.",
+          "Механик в автомастерской был очень приятным."
+        ],
+        "gap": {
+          "form": "autoopravovni",
+          "baseForm": "autoopravovňa",
+          "otherForms": [
+            "autoopravovňa",
+            "autoopravovne"
+          ],
+          "noteRu": "местный падеж после v"
+        }
+      },
+      {
+        "sk": "Ochrana životného prostredia je dôležitá.",
+        "ru": "Защита окружающей среды важна.",
+        "targetWords": [
+          "prostredie"
+        ],
+        "ruAlternatives": [
+          "Охрана окружающей среды важна."
+        ],
+        "gap": {
+          "form": "prostredia",
+          "baseForm": "prostredie",
+          "otherForms": [
+            "prostredie",
+            "prostredí"
+          ],
+          "noteRu": "родительный падеж: защита чего?"
+        }
+      },
+      {
+        "sk": "Polícia uzavrela cestu na dve hodiny.",
+        "ru": "Полиция перекрыла дорогу на два часа.",
+        "targetWords": [
+          "polícia"
+        ],
+        "ruAlternatives": [
+          "Полиция закрыла дорогу на два часа."
+        ],
+        "gap": {
+          "form": "hodiny",
+          "baseForm": "hodina",
+          "otherForms": [
+            "hodín",
+            "hodinu"
+          ],
+          "noteRu": "после dve — им./вин. п. мн. ч."
+        }
+      },
+      {
+        "sk": "Zastavíme na pumpe a natankujeme.",
+        "ru": "Остановимся на заправке и заправимся.",
+        "ruAlternatives": [
+          "Мы остановимся на заправке и заправимся."
+        ],
+        "gap": {
+          "form": "natankujeme",
+          "baseForm": "natankovať",
+          "otherForms": [
+            "natankujem",
+            "natankujú"
+          ],
+          "noteRu": "1 л. мн. ч., будущее время"
+        }
+      }
+    ]
+  }
+}

@@ -7,7 +7,11 @@
     "login": "tsx scripts/login.ts",
     "extract": "tsx scripts/extract.ts",
     "parse": "tsx scripts/parse.ts",
-    "validate": "tsx scripts/validate.ts"
+    "validate": "tsx scripts/validate.ts",
+    "build-exercises": "tsx scripts/build-exercises.ts",
+    "typecheck": "tsc",
+    "lesson-context": "tsx scripts/lesson-context.ts",
+    "import-sentences": "tsx scripts/import-sentences.ts"
   },
   "devDependencies": {
     "@types/node": "^26.6.12",

@@ -1,0 +1,3655 @@
+{
+  "unitId": "a2-3",
+  "lessons": {
+    "a2-3-1": [
+      {
+        "sk": "Syn sa hrá s autíčkom.",
+        "ru": "Сын играет с машинкой.",
+        "targetWords": [
+          "autíčko"
+        ],
+        "ruAlternatives": [
+          "Сын играет машинкой."
+        ],
+        "gap": {
+          "form": "autíčkom",
+          "baseForm": "autíčko",
+          "otherForms": [
+            "autíčko",
+            "autíčka"
+          ],
+          "noteRu": "творительный падеж после s"
+        }
+      },
+      {
+        "sk": "Bábätko spí v postieľke.",
+        "ru": "Младенец спит в кроватке.",
+        "targetWords": [
+          "bábätko",
+          "postieľka"
+        ],
+        "ruAlternatives": [
+          "Малыш спит в кроватке.",
+          "Ребёночек спит в кроватке.",
+          "Младенчик спит в кроватке."
+        ],
+        "gap": {
+          "form": "postieľke",
+          "baseForm": "postieľka",
+          "otherForms": [
+            "postieľka",
+            "postieľku"
+          ],
+          "noteRu": "местный падеж после v (где?)"
+        }
+      },
+      {
+        "sk": "Dcéra dostala na Vianoce novú bábiku.",
+        "ru": "Дочь получила на Рождество новую куклу.",
+        "targetWords": [
+          "bábika"
+        ],
+        "skAlternatives": [
+          "Na Vianoce dostala dcéra novú bábiku."
+        ],
+        "ruAlternatives": [
+          "Дочка получила на Рождество новую куклу.",
+          "На Рождество дочь получила новую куклу."
+        ],
+        "gap": {
+          "form": "bábiku",
+          "baseForm": "bábika",
+          "otherForms": [
+            "bábika",
+            "bábike"
+          ],
+          "noteRu": "винительный падеж: что?"
+        }
+      },
+      {
+        "sk": "Kde sú tvoje hračky?",
+        "ru": "Где твои игрушки?",
+        "targetWords": [
+          "hračka"
+        ],
+        "gap": {
+          "form": "hračky",
+          "baseForm": "hračka",
+          "otherForms": [
+            "hračka",
+            "hračiek"
+          ],
+          "noteRu": "им. п. мн. ч."
+        }
+      },
+      {
+        "sk": "Popoludní ideme na ihrisko.",
+        "ru": "Днём мы идём на игровую площадку.",
+        "targetWords": [
+          "ihrisko"
+        ],
+        "skAlternatives": [
+          "Poobede ideme na ihrisko."
+        ],
+        "ruAlternatives": [
+          "После обеда мы идём на детскую площадку.",
+          "Днём идём на площадку.",
+          "После обеда идём на игровую площадку.",
+          "Днём мы идём на детскую площадку."
+        ],
+        "gap": {
+          "form": "ihrisko",
+          "baseForm": "ihrisko",
+          "otherForms": [
+            "ihrisku",
+            "ihriska"
+          ],
+          "noteRu": "винительный падеж после na (куда?)"
+        }
+      },
+      {
+        "sk": "Mamička tlačí kočík.",
+        "ru": "Мамочка толкает коляску.",
+        "targetWords": [
+          "mamička",
+          "kočík"
+        ],
+        "ruAlternatives": [
+          "Мамочка везёт коляску.",
+          "Мама везёт коляску."
+        ],
+        "gap": {
+          "form": "kočík",
+          "baseForm": "kočík",
+          "otherForms": [
+            "kočíka",
+            "kočíku"
+          ],
+          "noteRu": "винительный падеж м. р. неодуш. = им. п."
+        }
+      },
+      {
+        "sk": "Malý Jakub má rád svojho medvedíka.",
+        "ru": "Маленький Якуб любит своего медвежонка.",
+        "targetWords": [
+          "medvedík"
+        ],
+        "ruAlternatives": [
+          "Маленький Якуб любит своего мишку.",
+          "Маленький Якоб любит своего медвежонка."
+        ],
+        "gap": {
+          "form": "medvedíka",
+          "baseForm": "medvedík",
+          "otherForms": [
+            "medvedík",
+            "medvedíkovi"
+          ],
+          "noteRu": "винительный падеж м. р. одуш."
+        }
+      },
+      {
+        "sk": "V tvojej izbe je strašný neporiadok!",
+        "ru": "В твоей комнате ужасный беспорядок!",
+        "targetWords": [
+          "neporiadok"
+        ],
+        "ruAlternatives": [
+          "У тебя в комнате ужасный беспорядок!"
+        ],
+        "gap": {
+          "form": "tvojej",
+          "baseForm": "tvoj",
+          "otherForms": [
+            "tvoja",
+            "tvojom"
+          ],
+          "noteRu": "местный падеж ж. р. после v"
+        }
+      },
+      {
+        "sk": "Zahráme si pexeso?",
+        "ru": "Сыграем в лото «пары»?",
+        "targetWords": [
+          "pexeso"
+        ],
+        "ruAlternatives": [
+          "Сыграем в «пары»?",
+          "Поиграем в «пары»?"
+        ],
+        "gap": {
+          "form": "Zahráme",
+          "baseForm": "zahrať si",
+          "otherForms": [
+            "Zahrám",
+            "Zahráte"
+          ],
+          "noteRu": "1 л. мн. ч. (мы)"
+        }
+      },
+      {
+        "sk": "Puzzle má päťsto dielikov.",
+        "ru": "В пазле пятьсот деталей.",
+        "targetWords": [
+          "puzzle"
+        ],
+        "ruAlternatives": [
+          "Пазл состоит из пятисот деталей."
+        ],
+        "gap": {
+          "form": "dielikov",
+          "baseForm": "dielik",
+          "otherForms": [
+            "dieliky",
+            "dielikmi"
+          ],
+          "noteRu": "родительный падеж мн. ч. после päťsto"
+        }
+      },
+      {
+        "sk": "Po obede umyjem riad.",
+        "ru": "После обеда я помою посуду.",
+        "targetWords": [
+          "riad"
+        ],
+        "skAlternatives": [
+          "Riad umyjem po obede."
+        ],
+        "ruAlternatives": [
+          "После обеда помою посуду.",
+          "Я помою посуду после обеда."
+        ],
+        "gap": {
+          "form": "umyjem",
+          "baseForm": "umyť",
+          "otherForms": [
+            "umyješ",
+            "umyjú"
+          ],
+          "noteRu": "1 л. ед. ч., будущее время"
+        }
+      },
+      {
+        "sk": "Deti sa hrajú na schovávačku.",
+        "ru": "Дети играют в прятки.",
+        "targetWords": [
+          "schovávačka"
+        ],
+        "gap": {
+          "form": "schovávačku",
+          "baseForm": "schovávačka",
+          "otherForms": [
+            "schovávačka",
+            "schovávačke"
+          ],
+          "noteRu": "hrať sa na + винительный падеж"
+        }
+      },
+      {
+        "sk": "Zápalky nie sú hračka!",
+        "ru": "Спички — не игрушка!",
+        "targetWords": [
+          "zápalka",
+          "hračka"
+        ],
+        "ruAlternatives": [
+          "Спички не игрушка!"
+        ],
+        "gap": {
+          "form": "hračka",
+          "baseForm": "hračka",
+          "otherForms": [
+            "hračky",
+            "hračku"
+          ],
+          "noteRu": "им. п. ед. ч. (что?)"
+        }
+      },
+      {
+        "sk": "Môj brat stavia hrad zo stavebnice.",
+        "ru": "Мой брат строит замок из конструктора.",
+        "targetWords": [
+          "stavebnica"
+        ],
+        "ruAlternatives": [
+          "Брат строит замок из конструктора."
+        ],
+        "gap": {
+          "form": "stavebnice",
+          "baseForm": "stavebnica",
+          "otherForms": [
+            "stavebnica",
+            "stavebnicu"
+          ],
+          "noteRu": "родительный падеж после z"
+        }
+      },
+      {
+        "sk": "Večer hráme stolové hry.",
+        "ru": "Вечером мы играем в настольные игры.",
+        "targetWords": [
+          "stolová hra"
+        ],
+        "skAlternatives": [
+          "Večer hrávame stolové hry."
+        ],
+        "ruAlternatives": [
+          "Вечером играем в настольные игры."
+        ],
+        "gap": {
+          "form": "stolové",
+          "baseForm": "stolový",
+          "otherForms": [
+            "stolová",
+            "stolových"
+          ],
+          "noteRu": "винительный падеж мн. ч."
+        }
+      },
+      {
+        "sk": "Hľadáme vhodný názov pre náš domček.",
+        "ru": "Мы ищем подходящее название для нашего домика.",
+        "targetWords": [
+          "názov",
+          "domček"
+        ],
+        "skAlternatives": [
+          "Hľadáme pre náš domček vhodný názov."
+        ],
+        "ruAlternatives": [
+          "Ищем подходящее название для нашего домика."
+        ],
+        "gap": {
+          "form": "vhodný",
+          "baseForm": "vhodný",
+          "otherForms": [
+            "vhodná",
+            "vhodné"
+          ],
+          "noteRu": "м. р., согласуется с názov"
+        }
+      }
+    ],
+    "a2-3-2": [
+      {
+        "sk": "V detskej izbe je postieľka a skriňa.",
+        "ru": "В детской комнате кроватка и шкаф.",
+        "ruAlternatives": [
+          "В детской есть кроватка и шкаф.",
+          "В детской комнате есть кроватка и шкаф.",
+          "В детской кроватка и шкаф."
+        ],
+        "gap": {
+          "form": "detskej",
+          "baseForm": "detský",
+          "otherForms": [
+            "detská",
+            "detskom"
+          ],
+          "noteRu": "местный падеж ж. р. после v"
+        }
+      },
+      {
+        "sk": "Hračky sú v krabici pod posteľou.",
+        "ru": "Игрушки в коробке под кроватью.",
+        "ruAlternatives": [
+          "Игрушки лежат в коробке под кроватью."
+        ],
+        "gap": {
+          "form": "posteľou",
+          "baseForm": "posteľ",
+          "otherForms": [
+            "posteľ",
+            "postele"
+          ],
+          "noteRu": "творительный падеж после pod (где?)"
+        }
+      },
+      {
+        "sk": "Na stene visí veľký obraz.",
+        "ru": "На стене висит большая картина.",
+        "skAlternatives": [
+          "Veľký obraz visí na stene."
+        ],
+        "ruAlternatives": [
+          "Большая картина висит на стене."
+        ],
+        "gap": {
+          "form": "stene",
+          "baseForm": "stena",
+          "otherForms": [
+            "stena",
+            "stenu"
+          ],
+          "noteRu": "местный падеж после na (где?)"
+        }
+      },
+      {
+        "sk": "Naša izbička je malá, ale útulná.",
+        "ru": "Наша комнатка маленькая, но уютная.",
+        "targetWords": [
+          "izbička"
+        ],
+        "gap": {
+          "form": "útulná",
+          "baseForm": "útulný",
+          "otherForms": [
+            "útulný",
+            "útulné"
+          ],
+          "noteRu": "ж. р., согласуется с izbička"
+        }
+      },
+      {
+        "sk": "Na poličke sedí medvedík.",
+        "ru": "На полке сидит медвежонок.",
+        "targetWords": [
+          "medvedík"
+        ],
+        "ruAlternatives": [
+          "На полочке сидит мишка.",
+          "На полке сидит мишка.",
+          "На полочке сидит медвежонок."
+        ],
+        "gap": {
+          "form": "poličke",
+          "baseForm": "polička",
+          "otherForms": [
+            "polička",
+            "poličku"
+          ],
+          "noteRu": "местный падеж после na"
+        }
+      },
+      {
+        "sk": "Pri okne stojí písací stôl.",
+        "ru": "У окна стоит письменный стол.",
+        "skAlternatives": [
+          "Písací stôl stojí pri okne."
+        ],
+        "ruAlternatives": [
+          "Письменный стол стоит у окна."
+        ],
+        "gap": {
+          "form": "okne",
+          "baseForm": "okno",
+          "otherForms": [
+            "okno",
+            "okna"
+          ],
+          "noteRu": "местный падеж после pri"
+        }
+      },
+      {
+        "sk": "Detská izba má modré steny.",
+        "ru": "В детской комнате голубые стены.",
+        "ruAlternatives": [
+          "В детской синие стены.",
+          "В детской комнате синие стены.",
+          "В детской голубые стены."
+        ],
+        "gap": {
+          "form": "modré",
+          "baseForm": "modrý",
+          "otherForms": [
+            "modrý",
+            "modrá"
+          ],
+          "noteRu": "мн. ч. ж. р. (steny)"
+        }
+      },
+      {
+        "sk": "Na koberci ležia kocky.",
+        "ru": "На ковре лежат кубики.",
+        "targetWords": [
+          "kocky"
+        ],
+        "skAlternatives": [
+          "Kocky ležia na koberci."
+        ],
+        "ruAlternatives": [
+          "Кубики лежат на ковре."
+        ],
+        "gap": {
+          "form": "koberci",
+          "baseForm": "koberec",
+          "otherForms": [
+            "koberec",
+            "koberca"
+          ],
+          "noteRu": "местный падеж после na"
+        }
+      },
+      {
+        "sk": "Lampa stojí vedľa postieľky.",
+        "ru": "Лампа стоит рядом с кроваткой.",
+        "targetWords": [
+          "postieľka"
+        ],
+        "ruAlternatives": [
+          "Лампа стоит возле кроватки."
+        ],
+        "gap": {
+          "form": "postieľky",
+          "baseForm": "postieľka",
+          "otherForms": [
+            "postieľka",
+            "postieľke"
+          ],
+          "noteRu": "родительный падеж после vedľa"
+        }
+      },
+      {
+        "sk": "Kočík je v predsieni.",
+        "ru": "Коляска в прихожей.",
+        "targetWords": [
+          "kočík"
+        ],
+        "ruAlternatives": [
+          "Коляска стоит в прихожей."
+        ],
+        "gap": {
+          "form": "predsieni",
+          "baseForm": "predsieň",
+          "otherForms": [
+            "predsieň",
+            "predsiene"
+          ],
+          "noteRu": "местный падеж после v"
+        }
+      },
+      {
+        "sk": "V izbe sú dve okná.",
+        "ru": "В комнате два окна.",
+        "gap": {
+          "form": "okná",
+          "baseForm": "okno",
+          "otherForms": [
+            "okno",
+            "okien"
+          ],
+          "noteRu": "им. п. мн. ч. после dve"
+        }
+      },
+      {
+        "sk": "Skriňa je plná oblečenia.",
+        "ru": "Шкаф полон одежды.",
+        "ruAlternatives": [
+          "Шкаф полный одежды."
+        ],
+        "gap": {
+          "form": "oblečenia",
+          "baseForm": "oblečenie",
+          "otherForms": [
+            "oblečenie",
+            "oblečením"
+          ],
+          "noteRu": "родительный падеж после plný"
+        }
+      },
+      {
+        "sk": "Domček pre bábiky stojí v rohu.",
+        "ru": "Кукольный домик стоит в углу.",
+        "targetWords": [
+          "domček pre bábiky"
+        ],
+        "ruAlternatives": [
+          "Кукольный домик в углу."
+        ],
+        "gap": {
+          "form": "rohu",
+          "baseForm": "roh",
+          "otherForms": [
+            "roh",
+            "rohom"
+          ],
+          "noteRu": "местный падеж после v"
+        }
+      },
+      {
+        "sk": "Deti majú spoločnú izbu.",
+        "ru": "У детей общая комната.",
+        "gap": {
+          "form": "spoločnú",
+          "baseForm": "spoločný",
+          "otherForms": [
+            "spoločná",
+            "spoločnej"
+          ],
+          "noteRu": "винительный падеж ж. р."
+        }
+      },
+      {
+        "sk": "Upracte si izbu, prosím.",
+        "ru": "Уберите свою комнату, пожалуйста.",
+        "skAlternatives": [
+          "Upracte si, prosím, izbu."
+        ],
+        "ruAlternatives": [
+          "Уберите, пожалуйста, свою комнату.",
+          "Пожалуйста, уберите комнату.",
+          "Уберите комнату, пожалуйста."
+        ],
+        "gap": {
+          "form": "izbu",
+          "baseForm": "izba",
+          "otherForms": [
+            "izba",
+            "izbe"
+          ],
+          "noteRu": "винительный падеж: что?"
+        }
+      }
+    ],
+    "a2-3-3": [
+      {
+        "sk": "Toto autíčko je červené.",
+        "ru": "Эта машинка красная.",
+        "targetWords": [
+          "autíčko"
+        ],
+        "gap": {
+          "form": "červené",
+          "baseForm": "červený",
+          "otherForms": [
+            "červený",
+            "červená"
+          ],
+          "noteRu": "ср. р. (autíčko)"
+        }
+      },
+      {
+        "sk": "Bábika má dlhé vlasy.",
+        "ru": "У куклы длинные волосы.",
+        "targetWords": [
+          "bábika"
+        ],
+        "gap": {
+          "form": "dlhé",
+          "baseForm": "dlhý",
+          "otherForms": [
+            "dlhý",
+            "dlhá"
+          ],
+          "noteRu": "мн. ч. неодуш. (vlasy)"
+        }
+      },
+      {
+        "sk": "Kúpime mu novú stavebnicu.",
+        "ru": "Мы купим ему новый конструктор.",
+        "targetWords": [
+          "stavebnica"
+        ],
+        "ruAlternatives": [
+          "Купим ему новый конструктор."
+        ],
+        "gap": {
+          "form": "stavebnicu",
+          "baseForm": "stavebnica",
+          "otherForms": [
+            "stavebnica",
+            "stavebnice"
+          ],
+          "noteRu": "винительный падеж: что?"
+        }
+      },
+      {
+        "sk": "Medvedík je mäkký a hnedý.",
+        "ru": "Медвежонок мягкий и коричневый.",
+        "targetWords": [
+          "medvedík"
+        ],
+        "ruAlternatives": [
+          "Мишка мягкий и коричневый."
+        ],
+        "gap": {
+          "form": "mäkký",
+          "baseForm": "mäkký",
+          "otherForms": [
+            "mäkká",
+            "mäkké"
+          ],
+          "noteRu": "м. р., согласуется с medvedík"
+        }
+      },
+      {
+        "sk": "Daj mi tú loptu!",
+        "ru": "Дай мне этот мяч!",
+        "ruAlternatives": [
+          "Дай мне тот мяч!"
+        ],
+        "gap": {
+          "form": "loptu",
+          "baseForm": "lopta",
+          "otherForms": [
+            "lopta",
+            "lopte"
+          ],
+          "noteRu": "винительный падеж: что?"
+        }
+      },
+      {
+        "sk": "Švihadlo je v skrini.",
+        "ru": "Скакалка в шкафу.",
+        "targetWords": [
+          "švihadlo"
+        ],
+        "ruAlternatives": [
+          "Скакалка лежит в шкафу."
+        ],
+        "gap": {
+          "form": "skrini",
+          "baseForm": "skriňa",
+          "otherForms": [
+            "skriňa",
+            "skriňu"
+          ],
+          "noteRu": "местный падеж после v"
+        }
+      },
+      {
+        "sk": "S kockami sa hrá celé hodiny.",
+        "ru": "Он часами играет с кубиками.",
+        "targetWords": [
+          "kocky"
+        ],
+        "ruAlternatives": [
+          "Она часами играет с кубиками.",
+          "Он играет с кубиками часами."
+        ],
+        "gap": {
+          "form": "kockami",
+          "baseForm": "kocky",
+          "otherForms": [
+            "kocky",
+            "kociek"
+          ],
+          "noteRu": "творительный падеж мн. ч. после s"
+        }
+      },
+      {
+        "sk": "Chlapci majú radi autíčka a vláčiky.",
+        "ru": "Мальчики любят машинки и паровозики.",
+        "targetWords": [
+          "autíčko"
+        ],
+        "ruAlternatives": [
+          "Мальчики любят машинки и поезда."
+        ],
+        "gap": {
+          "form": "autíčka",
+          "baseForm": "autíčko",
+          "otherForms": [
+            "autíčko",
+            "autíčok"
+          ],
+          "noteRu": "винительный падеж мн. ч."
+        }
+      },
+      {
+        "sk": "Táto hračka je pre malé deti.",
+        "ru": "Эта игрушка для маленьких детей.",
+        "targetWords": [
+          "hračka"
+        ],
+        "gap": {
+          "form": "malé",
+          "baseForm": "malý",
+          "otherForms": [
+            "malý",
+            "malých"
+          ],
+          "noteRu": "винительный падеж мн. ч. после pre"
+        }
+      },
+      {
+        "sk": "Ktorá hračka je tvoja obľúbená?",
+        "ru": "Какая игрушка твоя любимая?",
+        "targetWords": [
+          "hračka"
+        ],
+        "skAlternatives": [
+          "Ktorá je tvoja obľúbená hračka?"
+        ],
+        "ruAlternatives": [
+          "Какая твоя любимая игрушка?"
+        ],
+        "gap": {
+          "form": "obľúbená",
+          "baseForm": "obľúbený",
+          "otherForms": [
+            "obľúbený",
+            "obľúbené"
+          ],
+          "noteRu": "ж. р., согласуется с hračka"
+        }
+      },
+      {
+        "sk": "Dieťa skladá puzzle so zvieratkami.",
+        "ru": "Ребёнок собирает пазл с животными.",
+        "targetWords": [
+          "puzzle"
+        ],
+        "ruAlternatives": [
+          "Ребёнок собирает пазл со зверушками."
+        ],
+        "gap": {
+          "form": "skladá",
+          "baseForm": "skladať",
+          "otherForms": [
+            "skladám",
+            "skladajú"
+          ],
+          "noteRu": "3 л. ед. ч."
+        }
+      },
+      {
+        "sk": "Hračky patria do krabice.",
+        "ru": "Игрушкам место в коробке.",
+        "targetWords": [
+          "hračka"
+        ],
+        "ruAlternatives": [
+          "Игрушки должны лежать в коробке.",
+          "Место игрушек — в коробке."
+        ],
+        "gap": {
+          "form": "krabice",
+          "baseForm": "krabica",
+          "otherForms": [
+            "krabica",
+            "krabici"
+          ],
+          "noteRu": "родительный падеж после do"
+        }
+      },
+      {
+        "sk": "Bábätká potrebujú mäkké hračky.",
+        "ru": "Малышам нужны мягкие игрушки.",
+        "targetWords": [
+          "bábätko",
+          "hračka"
+        ],
+        "ruAlternatives": [
+          "Младенцам нужны мягкие игрушки."
+        ],
+        "gap": {
+          "form": "hračky",
+          "baseForm": "hračka",
+          "otherForms": [
+            "hračka",
+            "hračkám"
+          ],
+          "noteRu": "винительный падеж мн. ч."
+        }
+      },
+      {
+        "sk": "Toto autíčko nefunguje, je pokazené.",
+        "ru": "Эта машинка не работает, она сломана.",
+        "targetWords": [
+          "autíčko"
+        ],
+        "ruAlternatives": [
+          "Эта машинка не работает, она сломалась.",
+          "Эта машинка не едет, она сломана."
+        ],
+        "gap": {
+          "form": "pokazené",
+          "baseForm": "pokazený",
+          "otherForms": [
+            "pokazený",
+            "pokazená"
+          ],
+          "noteRu": "ср. р. (autíčko)"
+        }
+      },
+      {
+        "sk": "Požičiaš mi svoju bábiku?",
+        "ru": "Одолжишь мне свою куклу?",
+        "targetWords": [
+          "bábika"
+        ],
+        "ruAlternatives": [
+          "Дашь мне свою куклу?",
+          "Ты одолжишь мне свою куклу?"
+        ],
+        "gap": {
+          "form": "svoju",
+          "baseForm": "svoj",
+          "otherForms": [
+            "svoja",
+            "svojej"
+          ],
+          "noteRu": "винительный падеж ж. р."
+        }
+      }
+    ],
+    "a2-3-4": [
+      {
+        "sk": "Máme malý domček pri lese.",
+        "ru": "У нас маленький домик у леса.",
+        "targetWords": [
+          "domček"
+        ],
+        "ruAlternatives": [
+          "У нас маленький домик возле леса."
+        ],
+        "gap": {
+          "form": "domček",
+          "baseForm": "dom",
+          "otherForms": [
+            "domčeka",
+            "domčeku"
+          ],
+          "noteRu": "уменьшительная форма от dom"
+        }
+      },
+      {
+        "sk": "Bábätko má malé rúčky.",
+        "ru": "У малыша маленькие ручки.",
+        "targetWords": [
+          "bábätko"
+        ],
+        "ruAlternatives": [
+          "У младенца маленькие ручки.",
+          "У младенчика маленькие ручки."
+        ],
+        "gap": {
+          "form": "rúčky",
+          "baseForm": "ruka",
+          "otherForms": [
+            "rúčok",
+            "rúčkami"
+          ],
+          "noteRu": "уменьшительная форма мн. ч. от ruka"
+        }
+      },
+      {
+        "sk": "Mamička, môžem ísť von?",
+        "ru": "Мамочка, можно мне пойти на улицу?",
+        "targetWords": [
+          "mamička"
+        ],
+        "ruAlternatives": [
+          "Мамочка, можно я пойду на улицу?",
+          "Мамочка, можно мне погулять?"
+        ],
+        "gap": {
+          "form": "Mamička",
+          "baseForm": "mama",
+          "otherForms": [
+            "Mamičku",
+            "Mamičke"
+          ],
+          "noteRu": "уменьшительно-ласкательная форма от mama"
+        }
+      },
+      {
+        "sk": "Dieťatko plače, je hladné.",
+        "ru": "Малыш плачет, он голодный.",
+        "targetWords": [
+          "dieťatko"
+        ],
+        "ruAlternatives": [
+          "Ребёночек плачет, он голодный.",
+          "Малыш плачет, он голоден.",
+          "Детка плачет, она голодная."
+        ],
+        "gap": {
+          "form": "hladné",
+          "baseForm": "hladný",
+          "otherForms": [
+            "hladný",
+            "hladná"
+          ],
+          "noteRu": "ср. р. (dieťatko)"
+        }
+      },
+      {
+        "sk": "Daj si lyžičku medu.",
+        "ru": "Съешь ложечку мёда.",
+        "ruAlternatives": [
+          "Возьми ложечку мёда.",
+          "Съешь ложечку меда."
+        ],
+        "gap": {
+          "form": "lyžičku",
+          "baseForm": "lyžica",
+          "otherForms": [
+            "lyžička",
+            "lyžičky"
+          ],
+          "noteRu": "уменьшительная форма от lyžica, винительный падеж"
+        }
+      },
+      {
+        "sk": "Mačička spí na gauči.",
+        "ru": "Кошечка спит на диване.",
+        "ruAlternatives": [
+          "Котик спит на диване."
+        ],
+        "gap": {
+          "form": "Mačička",
+          "baseForm": "mačka",
+          "otherForms": [
+            "Mačičku",
+            "Mačičky"
+          ],
+          "noteRu": "уменьшительная форма от mačka"
+        }
+      },
+      {
+        "sk": "Bývame v tichej uličke.",
+        "ru": "Мы живём на тихой улочке.",
+        "targetWords": [
+          "ulička"
+        ],
+        "ruAlternatives": [
+          "Живём на тихой улочке."
+        ],
+        "gap": {
+          "form": "uličke",
+          "baseForm": "ulica",
+          "otherForms": [
+            "ulička",
+            "uličku"
+          ],
+          "noteRu": "уменьшительная форма от ulica, местный падеж"
+        }
+      },
+      {
+        "sk": "Malé dievčatko sa hrá s bábikou.",
+        "ru": "Маленькая девочка играет с куклой.",
+        "ruAlternatives": [
+          "Девочка играет с куклой.",
+          "Маленькая девочка играет с куколкой."
+        ],
+        "gap": {
+          "form": "dievčatko",
+          "baseForm": "dievča",
+          "otherForms": [
+            "dievčatka",
+            "dievčatku"
+          ],
+          "noteRu": "уменьшительная форма от dievča"
+        }
+      },
+      {
+        "sk": "Psíček beží za loptičkou.",
+        "ru": "Собачка бежит за мячиком.",
+        "ruAlternatives": [
+          "Пёсик бежит за мячиком."
+        ],
+        "gap": {
+          "form": "loptičkou",
+          "baseForm": "lopta",
+          "otherForms": [
+            "loptička",
+            "loptičku"
+          ],
+          "noteRu": "уменьшительная форма от lopta, творительный падеж после za"
+        }
+      },
+      {
+        "sk": "Ukáž mi svoju izbičku!",
+        "ru": "Покажи мне свою комнатку!",
+        "targetWords": [
+          "izbička"
+        ],
+        "ruAlternatives": [
+          "Покажи свою комнатку!"
+        ],
+        "gap": {
+          "form": "izbičku",
+          "baseForm": "izba",
+          "otherForms": [
+            "izbička",
+            "izbičke"
+          ],
+          "noteRu": "уменьшительная форма от izba, винительный падеж"
+        }
+      },
+      {
+        "sk": "Babka nám upiekla malé koláčiky.",
+        "ru": "Бабушка испекла нам маленькие пирожки.",
+        "skAlternatives": [
+          "Stará mama nám upiekla malé koláčiky."
+        ],
+        "ruAlternatives": [
+          "Бабушка испекла нам маленькие пирожные.",
+          "Бабушка испекла нам пирожочки."
+        ],
+        "gap": {
+          "form": "koláčiky",
+          "baseForm": "koláč",
+          "otherForms": [
+            "koláčikov",
+            "koláčikmi"
+          ],
+          "noteRu": "уменьшительная форма от koláč, вин. п. мн. ч."
+        }
+      },
+      {
+        "sk": "Postieľka je pre bábätko.",
+        "ru": "Кроватка — для малыша.",
+        "targetWords": [
+          "postieľka",
+          "bábätko"
+        ],
+        "ruAlternatives": [
+          "Кроватка для младенца.",
+          "Кроватка для малыша."
+        ],
+        "gap": {
+          "form": "Postieľka",
+          "baseForm": "posteľ",
+          "otherForms": [
+            "Postieľku",
+            "Postieľky"
+          ],
+          "noteRu": "уменьшительная форма от posteľ"
+        }
+      },
+      {
+        "sk": "Malý zajačik sedí v tráve.",
+        "ru": "Маленький зайчик сидит в траве.",
+        "ruAlternatives": [
+          "Зайчик сидит в траве."
+        ],
+        "gap": {
+          "form": "zajačik",
+          "baseForm": "zajac",
+          "otherForms": [
+            "zajačika",
+            "zajačikovi"
+          ],
+          "noteRu": "уменьшительная форма от zajac"
+        }
+      },
+      {
+        "sk": "Vtáčik spieva na strome.",
+        "ru": "Птичка поёт на дереве.",
+        "ruAlternatives": [
+          "Птичка поет на дереве."
+        ],
+        "gap": {
+          "form": "Vtáčik",
+          "baseForm": "vták",
+          "otherForms": [
+            "Vtáčika",
+            "Vtáčikovi"
+          ],
+          "noteRu": "уменьшительная форма от vták"
+        }
+      },
+      {
+        "sk": "Dáš si kúsok čokolády?",
+        "ru": "Будешь кусочек шоколада?",
+        "ruAlternatives": [
+          "Хочешь кусочек шоколада?"
+        ],
+        "gap": {
+          "form": "kúsok",
+          "baseForm": "kus",
+          "otherForms": [
+            "kúska",
+            "kúsky"
+          ],
+          "noteRu": "уменьшительная форма от kus"
+        }
+      }
+    ],
+    "a2-3-5": [
+      {
+        "sk": "Hráme sa na naháňačku.",
+        "ru": "Мы играем в салочки.",
+        "targetWords": [
+          "naháňačka"
+        ],
+        "ruAlternatives": [
+          "Играем в салки.",
+          "Мы играем в догонялки.",
+          "Играем в салочки."
+        ],
+        "gap": {
+          "form": "naháňačku",
+          "baseForm": "naháňačka",
+          "otherForms": [
+            "naháňačka",
+            "naháňačke"
+          ],
+          "noteRu": "hrať sa na + винительный падеж"
+        }
+      },
+      {
+        "sk": "Ty sa schovaj, ja budem hľadať!",
+        "ru": "Ты прячься, а я буду искать!",
+        "ruAlternatives": [
+          "Ты прячься, я буду искать!"
+        ],
+        "gap": {
+          "form": "schovaj",
+          "baseForm": "schovať sa",
+          "otherForms": [
+            "schovám",
+            "schová"
+          ],
+          "noteRu": "повелительное наклонение, ty"
+        }
+      },
+      {
+        "sk": "Dievčatá skáču cez švihadlo.",
+        "ru": "Девочки прыгают через скакалку.",
+        "targetWords": [
+          "švihadlo"
+        ],
+        "ruAlternatives": [
+          "Девочки прыгают на скакалке."
+        ],
+        "gap": {
+          "form": "švihadlo",
+          "baseForm": "švihadlo",
+          "otherForms": [
+            "švihadla",
+            "švihadle"
+          ],
+          "noteRu": "винительный падеж после cez"
+        }
+      },
+      {
+        "sk": "Skákanie po jednej nohe je ťažké.",
+        "ru": "Прыгать на одной ноге трудно.",
+        "targetWords": [
+          "skákanie"
+        ],
+        "ruAlternatives": [
+          "Прыгать на одной ноге тяжело.",
+          "Прыжки на одной ноге — это трудно."
+        ],
+        "gap": {
+          "form": "jednej",
+          "baseForm": "jeden",
+          "otherForms": [
+            "jedna",
+            "jednu"
+          ],
+          "noteRu": "местный падеж ж. р. после po"
+        }
+      },
+      {
+        "sk": "Pri pexese musíš mať dobrú pamäť.",
+        "ru": "В «парах» нужна хорошая память.",
+        "targetWords": [
+          "pexeso"
+        ],
+        "ruAlternatives": [
+          "В лото «пары» нужна хорошая память.",
+          "Чтобы играть в «пары», нужна хорошая память."
+        ],
+        "gap": {
+          "form": "pamäť",
+          "baseForm": "pamäť",
+          "otherForms": [
+            "pamäte",
+            "pamäti"
+          ],
+          "noteRu": "винительный падеж ж. р. = им. п."
+        }
+      },
+      {
+        "sk": "Kto vyhral, ty alebo Jakub?",
+        "ru": "Кто выиграл, ты или Якуб?",
+        "ruAlternatives": [
+          "Кто победил, ты или Якуб?"
+        ],
+        "gap": {
+          "form": "vyhral",
+          "baseForm": "vyhrať",
+          "otherForms": [
+            "vyhrali",
+            "vyhrám"
+          ],
+          "noteRu": "прошедшее время: kto — м. р. ед. ч."
+        }
+      },
+      {
+        "sk": "Deti sa naháňajú po dvore.",
+        "ru": "Дети гоняются друг за другом по двору.",
+        "ruAlternatives": [
+          "Дети бегают друг за другом по двору.",
+          "Дети догоняют друг друга во дворе."
+        ],
+        "gap": {
+          "form": "dvore",
+          "baseForm": "dvor",
+          "otherForms": [
+            "dvor",
+            "dvora"
+          ],
+          "noteRu": "местный падеж после po"
+        }
+      },
+      {
+        "sk": "Zahráme sa ešte raz!",
+        "ru": "Давай сыграем ещё раз!",
+        "ruAlternatives": [
+          "Сыграем ещё раз!",
+          "Давайте сыграем ещё раз!",
+          "Поиграем ещё раз!"
+        ],
+        "gap": {
+          "form": "Zahráme",
+          "baseForm": "zahrať sa",
+          "otherForms": [
+            "Zahrám",
+            "Zahrajú"
+          ],
+          "noteRu": "1 л. мн. ч. (давай/давайте)"
+        }
+      },
+      {
+        "sk": "Ktorú stolovú hru máš najradšej?",
+        "ru": "Какую настольную игру ты любишь больше всего?",
+        "targetWords": [
+          "stolová hra"
+        ],
+        "ruAlternatives": [
+          "Какая твоя любимая настольная игра?",
+          "Какую настольную игру ты любишь больше всех?"
+        ],
+        "gap": {
+          "form": "stolovú",
+          "baseForm": "stolový",
+          "otherForms": [
+            "stolová",
+            "stolovej"
+          ],
+          "noteRu": "винительный падеж ж. р."
+        }
+      },
+      {
+        "sk": "Hráme futbal na ihrisku za školou.",
+        "ru": "Мы играем в футбол на площадке за школой.",
+        "targetWords": [
+          "ihrisko"
+        ],
+        "ruAlternatives": [
+          "Играем в футбол на площадке за школой.",
+          "Мы играем в футбол на игровой площадке за школой."
+        ],
+        "gap": {
+          "form": "ihrisku",
+          "baseForm": "ihrisko",
+          "otherForms": [
+            "ihrisko",
+            "ihriska"
+          ],
+          "noteRu": "местный падеж после na (где?)"
+        }
+      },
+      {
+        "sk": "Pri hre treba dodržiavať pravidlá.",
+        "ru": "В игре нужно соблюдать правила.",
+        "ruAlternatives": [
+          "Во время игры нужно соблюдать правила.",
+          "В игре надо соблюдать правила."
+        ],
+        "gap": {
+          "form": "pravidlá",
+          "baseForm": "pravidlo",
+          "otherForms": [
+            "pravidlo",
+            "pravidiel"
+          ],
+          "noteRu": "винительный падеж мн. ч."
+        }
+      },
+      {
+        "sk": "Nehraj sa s loptou na ulici!",
+        "ru": "Не играй с мячом на улице!",
+        "skAlternatives": [
+          "Nehraj sa na ulici s loptou!"
+        ],
+        "ruAlternatives": [
+          "Не играй на улице с мячом!"
+        ],
+        "gap": {
+          "form": "loptou",
+          "baseForm": "lopta",
+          "otherForms": [
+            "lopta",
+            "loptu"
+          ],
+          "noteRu": "творительный падеж после s"
+        }
+      },
+      {
+        "sk": "Teraz si na rade ty.",
+        "ru": "Теперь твоя очередь.",
+        "skAlternatives": [
+          "Teraz si ty na rade."
+        ],
+        "ruAlternatives": [
+          "Сейчас твоя очередь."
+        ],
+        "gap": {
+          "form": "rade",
+          "baseForm": "rad",
+          "otherForms": [
+            "rad",
+            "radu"
+          ],
+          "noteRu": "na rade — чья очередь (местный падеж)"
+        }
+      },
+      {
+        "sk": "Hádžeme kockou a posúvame figúrky.",
+        "ru": "Мы бросаем кубик и двигаем фишки.",
+        "ruAlternatives": [
+          "Бросаем кубик и передвигаем фишки.",
+          "Мы кидаем кубик и двигаем фишки.",
+          "Бросаем кубик и двигаем фишки."
+        ],
+        "gap": {
+          "form": "kockou",
+          "baseForm": "kocka",
+          "otherForms": [
+            "kocka",
+            "kocku"
+          ],
+          "noteRu": "творительный падеж: чем?"
+        }
+      },
+      {
+        "sk": "Kto prehrá, upratuje hračky.",
+        "ru": "Кто проиграет, тот убирает игрушки.",
+        "targetWords": [
+          "hračka"
+        ],
+        "ruAlternatives": [
+          "Кто проиграет, убирает игрушки."
+        ],
+        "gap": {
+          "form": "prehrá",
+          "baseForm": "prehrať",
+          "otherForms": [
+            "prehrám",
+            "prehrajú"
+          ],
+          "noteRu": "3 л. ед. ч., будущее время"
+        }
+      }
+    ],
+    "a2-3-6": [
+      {
+        "sk": "Jakub kreslí obrázok pre mamu.",
+        "ru": "Якуб рисует картинку для мамы.",
+        "gap": {
+          "form": "kreslí",
+          "baseForm": "kresliť",
+          "otherForms": [
+            "kreslím",
+            "kreslia"
+          ],
+          "noteRu": "3 л. ед. ч."
+        }
+      },
+      {
+        "sk": "Pomôžeš mi upratať hračky?",
+        "ru": "Поможешь мне убрать игрушки?",
+        "targetWords": [
+          "hračka"
+        ],
+        "ruAlternatives": [
+          "Ты поможешь мне убрать игрушки?"
+        ],
+        "gap": {
+          "form": "Pomôžeš",
+          "baseForm": "pomôcť",
+          "otherForms": [
+            "Pomôžem",
+            "Pomôže"
+          ],
+          "noteRu": "2 л. ед. ч. (ty)"
+        }
+      },
+      {
+        "sk": "Môžem si požičať tvoje autíčko?",
+        "ru": "Можно мне взять твою машинку?",
+        "targetWords": [
+          "autíčko"
+        ],
+        "ruAlternatives": [
+          "Можно одолжить твою машинку?",
+          "Могу я взять твою машинку?",
+          "Можно мне одолжить твою машинку?",
+          "Можно взять твою машинку?"
+        ],
+        "gap": {
+          "form": "požičať",
+          "baseForm": "požičať",
+          "otherForms": [
+            "požičiam",
+            "požičal"
+          ],
+          "noteRu": "инфинитив после môcť"
+        }
+      },
+      {
+        "sk": "Deti rady kreslia farbičkami.",
+        "ru": "Дети любят рисовать цветными карандашами.",
+        "ruAlternatives": [
+          "Дети охотно рисуют цветными карандашами."
+        ],
+        "gap": {
+          "form": "kreslia",
+          "baseForm": "kresliť",
+          "otherForms": [
+            "kreslí",
+            "kreslím"
+          ],
+          "noteRu": "3 л. мн. ч."
+        }
+      },
+      {
+        "sk": "Bábätko sa práve zobudilo.",
+        "ru": "Малыш только что проснулся.",
+        "targetWords": [
+          "bábätko"
+        ],
+        "ruAlternatives": [
+          "Младенец только что проснулся.",
+          "Ребёночек только что проснулся."
+        ],
+        "gap": {
+          "form": "zobudilo",
+          "baseForm": "zobudiť sa",
+          "otherForms": [
+            "zobudil",
+            "zobudila"
+          ],
+          "noteRu": "прошедшее время ср. р. (bábätko)"
+        }
+      },
+      {
+        "sk": "Obleč sa, ideme von.",
+        "ru": "Одевайся, мы идём гулять.",
+        "ruAlternatives": [
+          "Одевайся, идём на улицу.",
+          "Оденься, мы идём на улицу.",
+          "Одевайся, мы идём на улицу.",
+          "Одевайся, идём гулять."
+        ],
+        "gap": {
+          "form": "Obleč",
+          "baseForm": "obliecť sa",
+          "otherForms": [
+            "Oblečiem",
+            "Oblečie"
+          ],
+          "noteRu": "повелительное наклонение, ty"
+        }
+      },
+      {
+        "sk": "Kto ti to dal?",
+        "ru": "Кто тебе это дал?",
+        "ruAlternatives": [
+          "Кто дал тебе это?"
+        ],
+        "gap": {
+          "form": "ti",
+          "baseForm": "ty",
+          "otherForms": [
+            "ťa",
+            "teba"
+          ],
+          "noteRu": "дательный падеж: кому?"
+        }
+      },
+      {
+        "sk": "Musíš si umyť ruky pred jedlom.",
+        "ru": "Тебе нужно помыть руки перед едой.",
+        "ruAlternatives": [
+          "Ты должен помыть руки перед едой.",
+          "Ты должна помыть руки перед едой.",
+          "Нужно помыть руки перед едой."
+        ],
+        "gap": {
+          "form": "umyť",
+          "baseForm": "umyť",
+          "otherForms": [
+            "umyješ",
+            "umyl"
+          ],
+          "noteRu": "инфинитив после musieť"
+        }
+      },
+      {
+        "sk": "Mama číta deťom rozprávku.",
+        "ru": "Мама читает детям сказку.",
+        "skAlternatives": [
+          "Mama číta rozprávku deťom."
+        ],
+        "gap": {
+          "form": "deťom",
+          "baseForm": "deti",
+          "otherForms": [
+            "deti",
+            "detí"
+          ],
+          "noteRu": "дательный падеж мн. ч."
+        }
+      },
+      {
+        "sk": "Nemôžem nájsť druhú ponožku.",
+        "ru": "Не могу найти второй носок.",
+        "ruAlternatives": [
+          "Я не могу найти второй носок."
+        ],
+        "gap": {
+          "form": "nájsť",
+          "baseForm": "nájsť",
+          "otherForms": [
+            "nájdem",
+            "našiel"
+          ],
+          "noteRu": "инфинитив после môcť"
+        }
+      },
+      {
+        "sk": "Choď si ľahnúť, je neskoro.",
+        "ru": "Иди ложись, уже поздно.",
+        "ruAlternatives": [
+          "Иди ложись спать, уже поздно.",
+          "Иди ложись, поздно."
+        ],
+        "gap": {
+          "form": "ľahnúť",
+          "baseForm": "ľahnúť si",
+          "otherForms": [
+            "ľahne",
+            "ľahol"
+          ],
+          "noteRu": "инфинитив после ísť"
+        }
+      },
+      {
+        "sk": "Sestra mi vždy pomáha s úlohami.",
+        "ru": "Сестра всегда помогает мне с уроками.",
+        "ruAlternatives": [
+          "Сестра мне всегда помогает с уроками.",
+          "Сестра всегда помогает мне с домашними заданиями."
+        ],
+        "gap": {
+          "form": "pomáha",
+          "baseForm": "pomáhať",
+          "otherForms": [
+            "pomáham",
+            "pomáhajú"
+          ],
+          "noteRu": "3 л. ед. ч."
+        }
+      },
+      {
+        "sk": "Dieťa sa učí chodiť.",
+        "ru": "Ребёнок учится ходить.",
+        "gap": {
+          "form": "chodiť",
+          "baseForm": "chodiť",
+          "otherForms": [
+            "chodí",
+            "chodím"
+          ],
+          "noteRu": "инфинитив после učiť sa"
+        }
+      },
+      {
+        "sk": "Hračky si odnes do izby.",
+        "ru": "Отнеси игрушки в комнату.",
+        "targetWords": [
+          "hračka"
+        ],
+        "skAlternatives": [
+          "Odnes si hračky do izby."
+        ],
+        "ruAlternatives": [
+          "Отнеси свои игрушки в комнату."
+        ],
+        "gap": {
+          "form": "odnes",
+          "baseForm": "odniesť",
+          "otherForms": [
+            "odnesiem",
+            "odnesie"
+          ],
+          "noteRu": "повелительное наклонение, ty"
+        }
+      },
+      {
+        "sk": "Zatvor dvere, prosím.",
+        "ru": "Закрой дверь, пожалуйста.",
+        "skAlternatives": [
+          "Zatvor, prosím, dvere.",
+          "Prosím, zatvor dvere."
+        ],
+        "ruAlternatives": [
+          "Закрой, пожалуйста, дверь.",
+          "Пожалуйста, закрой дверь."
+        ],
+        "gap": {
+          "form": "Zatvor",
+          "baseForm": "zatvoriť",
+          "otherForms": [
+            "Zatvorím",
+            "Zatvorí"
+          ],
+          "noteRu": "повелительное наклонение, ty"
+        }
+      }
+    ],
+    "a2-3-7": [
+      {
+        "sk": "Uprac si izbu!",
+        "ru": "Убери свою комнату!",
+        "ruAlternatives": [
+          "Убери в комнате!",
+          "Убери комнату!"
+        ],
+        "gap": {
+          "form": "Uprac",
+          "baseForm": "upratať",
+          "otherForms": [
+            "Upracem",
+            "Uprace"
+          ],
+          "noteRu": "повелительное наклонение, ty"
+        }
+      },
+      {
+        "sk": "Neber mu hračku!",
+        "ru": "Не отнимай у него игрушку!",
+        "targetWords": [
+          "hračka"
+        ],
+        "ruAlternatives": [
+          "Не бери его игрушку!",
+          "Не отбирай у него игрушку!"
+        ],
+        "gap": {
+          "form": "Neber",
+          "baseForm": "brať",
+          "otherForms": [
+            "Neberie",
+            "Neberiem"
+          ],
+          "noteRu": "повелительное наклонение, ty"
+        }
+      },
+      {
+        "sk": "Deti, umyte si ruky!",
+        "ru": "Дети, помойте руки!",
+        "ruAlternatives": [
+          "Дети, мойте руки!"
+        ],
+        "gap": {
+          "form": "umyte",
+          "baseForm": "umyť",
+          "otherForms": [
+            "umyjete",
+            "umyjú"
+          ],
+          "noteRu": "повелительное наклонение, мн. ч."
+        }
+      },
+      {
+        "sk": "Poďme sa hrať na ihrisko!",
+        "ru": "Пойдём играть на площадку!",
+        "targetWords": [
+          "ihrisko"
+        ],
+        "ruAlternatives": [
+          "Пошли играть на площадку!",
+          "Давайте пойдём играть на площадку!",
+          "Пойдёмте играть на площадку!"
+        ],
+        "gap": {
+          "form": "Poďme",
+          "baseForm": "ísť",
+          "otherForms": [
+            "Pôjdeme",
+            "Ideme"
+          ],
+          "noteRu": "повелительное наклонение, 1 л. мн. ч.: давайте"
+        }
+      },
+      {
+        "sk": "Nekrič, bábätko spí!",
+        "ru": "Не кричи, малыш спит!",
+        "targetWords": [
+          "bábätko"
+        ],
+        "ruAlternatives": [
+          "Не кричи, младенец спит!",
+          "Не кричи, ребёночек спит!"
+        ],
+        "gap": {
+          "form": "Nekrič",
+          "baseForm": "kričať",
+          "otherForms": [
+            "Nekričím",
+            "Nekričí"
+          ],
+          "noteRu": "повелительное наклонение с отрицанием, ty"
+        }
+      },
+      {
+        "sk": "Pozrite sa, aký pekný domček!",
+        "ru": "Посмотрите, какой красивый домик!",
+        "targetWords": [
+          "domček"
+        ],
+        "ruAlternatives": [
+          "Посмотрите, какой хорошенький домик!"
+        ],
+        "gap": {
+          "form": "Pozrite",
+          "baseForm": "pozrieť sa",
+          "otherForms": [
+            "Pozriete",
+            "Pozrie"
+          ],
+          "noteRu": "повелительное наклонение, vy"
+        }
+      },
+      {
+        "sk": "Buď ticho a počúvaj!",
+        "ru": "Помолчи и слушай!",
+        "ruAlternatives": [
+          "Тихо и слушай!",
+          "Замолчи и слушай!"
+        ],
+        "gap": {
+          "form": "Buď",
+          "baseForm": "byť",
+          "otherForms": [
+            "Budeš",
+            "Si"
+          ],
+          "noteRu": "повелительное наклонение от byť"
+        }
+      },
+      {
+        "sk": "Nebojte sa, pes nehryzie.",
+        "ru": "Не бойтесь, собака не кусается.",
+        "ruAlternatives": [
+          "Не бойтесь, пёс не кусается."
+        ],
+        "gap": {
+          "form": "Nebojte",
+          "baseForm": "báť sa",
+          "otherForms": [
+            "Nebojíte",
+            "Neboja"
+          ],
+          "noteRu": "повелительное наклонение с отрицанием, vy"
+        }
+      },
+      {
+        "sk": "Daj si pozor na zápalky!",
+        "ru": "Осторожно со спичками!",
+        "targetWords": [
+          "zápalka"
+        ],
+        "ruAlternatives": [
+          "Будь осторожен со спичками!",
+          "Будь осторожна со спичками!",
+          "Осторожнее со спичками!"
+        ],
+        "gap": {
+          "form": "Daj",
+          "baseForm": "dať",
+          "otherForms": [
+            "Dáš",
+            "Dá"
+          ],
+          "noteRu": "повелительное наклонение, ty"
+        }
+      },
+      {
+        "sk": "Prines mi, prosím, pohár vody.",
+        "ru": "Принеси мне, пожалуйста, стакан воды.",
+        "skAlternatives": [
+          "Prines mi pohár vody, prosím."
+        ],
+        "ruAlternatives": [
+          "Принеси мне стакан воды, пожалуйста.",
+          "Пожалуйста, принеси мне стакан воды."
+        ],
+        "gap": {
+          "form": "Prines",
+          "baseForm": "priniesť",
+          "otherForms": [
+            "Prinesieš",
+            "Prinesie"
+          ],
+          "noteRu": "повелительное наклонение, ty"
+        }
+      },
+      {
+        "sk": "Nechoďte von bez čiapky!",
+        "ru": "Не выходите на улицу без шапки!",
+        "ruAlternatives": [
+          "Не ходите на улицу без шапки!"
+        ],
+        "gap": {
+          "form": "Nechoďte",
+          "baseForm": "chodiť",
+          "otherForms": [
+            "Nechodíte",
+            "Nechodia"
+          ],
+          "noteRu": "повелительное наклонение с отрицанием, vy"
+        }
+      },
+      {
+        "sk": "Povedz babke dobrú noc.",
+        "ru": "Пожелай бабушке спокойной ночи.",
+        "ruAlternatives": [
+          "Скажи бабушке «спокойной ночи»."
+        ],
+        "gap": {
+          "form": "Povedz",
+          "baseForm": "povedať",
+          "otherForms": [
+            "Povieš",
+            "Povie"
+          ],
+          "noteRu": "повелительное наклонение, ty"
+        }
+      },
+      {
+        "sk": "Sadnite si za stôl, obed je hotový.",
+        "ru": "Садитесь за стол, обед готов.",
+        "gap": {
+          "form": "Sadnite",
+          "baseForm": "sadnúť si",
+          "otherForms": [
+            "Sadnete",
+            "Sadne"
+          ],
+          "noteRu": "повелительное наклонение, vy / мн. ч."
+        }
+      },
+      {
+        "sk": "Pomôž sestre s riadom.",
+        "ru": "Помоги сестре с посудой.",
+        "targetWords": [
+          "riad"
+        ],
+        "gap": {
+          "form": "Pomôž",
+          "baseForm": "pomôcť",
+          "otherForms": [
+            "Pomôžeš",
+            "Pomôže"
+          ],
+          "noteRu": "повелительное наклонение, ty"
+        }
+      },
+      {
+        "sk": "Hrajte sa pekne a nehádajte sa!",
+        "ru": "Играйте хорошо и не ссорьтесь!",
+        "ruAlternatives": [
+          "Играйте дружно и не ссорьтесь!"
+        ],
+        "gap": {
+          "form": "nehádajte",
+          "baseForm": "hádať sa",
+          "otherForms": [
+            "nehádate",
+            "nehádajú"
+          ],
+          "noteRu": "повелительное наклонение с отрицанием, мн. ч."
+        }
+      }
+    ],
+    "a2-3-8": [
+      {
+        "sk": "Dnes umývam riad ja.",
+        "ru": "Сегодня посуду мою я.",
+        "targetWords": [
+          "riad"
+        ],
+        "skAlternatives": [
+          "Dnes ja umývam riad."
+        ],
+        "ruAlternatives": [
+          "Сегодня я мою посуду."
+        ],
+        "gap": {
+          "form": "umývam",
+          "baseForm": "umývať",
+          "otherForms": [
+            "umýva",
+            "umývajú"
+          ],
+          "noteRu": "1 л. ед. ч."
+        }
+      },
+      {
+        "sk": "Otec vysáva obývačku.",
+        "ru": "Папа пылесосит гостиную.",
+        "ruAlternatives": [
+          "Отец пылесосит гостиную."
+        ],
+        "gap": {
+          "form": "obývačku",
+          "baseForm": "obývačka",
+          "otherForms": [
+            "obývačka",
+            "obývačke"
+          ],
+          "noteRu": "винительный падеж: что?"
+        }
+      },
+      {
+        "sk": "Kto vynesie smeti?",
+        "ru": "Кто вынесет мусор?",
+        "skAlternatives": [
+          "Kto vynesie odpadky?"
+        ],
+        "gap": {
+          "form": "vynesie",
+          "baseForm": "vyniesť",
+          "otherForms": [
+            "vynesiem",
+            "vynesú"
+          ],
+          "noteRu": "3 л. ед. ч., будущее время"
+        }
+      },
+      {
+        "sk": "Mama žehlí košele.",
+        "ru": "Мама гладит рубашки.",
+        "gap": {
+          "form": "košele",
+          "baseForm": "košeľa",
+          "otherForms": [
+            "košeľa",
+            "košieľ"
+          ],
+          "noteRu": "винительный падеж мн. ч."
+        }
+      },
+      {
+        "sk": "V kuchyni je neporiadok, treba upratať.",
+        "ru": "На кухне беспорядок, надо убраться.",
+        "targetWords": [
+          "neporiadok"
+        ],
+        "ruAlternatives": [
+          "На кухне беспорядок, нужно убраться.",
+          "На кухне беспорядок, надо убрать."
+        ],
+        "gap": {
+          "form": "kuchyni",
+          "baseForm": "kuchyňa",
+          "otherForms": [
+            "kuchyňa",
+            "kuchyňu"
+          ],
+          "noteRu": "местный падеж после v"
+        }
+      },
+      {
+        "sk": "Utri prach z poličky.",
+        "ru": "Вытри пыль с полки.",
+        "ruAlternatives": [
+          "Вытри пыль с полочки."
+        ],
+        "gap": {
+          "form": "poličky",
+          "baseForm": "polička",
+          "otherForms": [
+            "polička",
+            "poličke"
+          ],
+          "noteRu": "родительный падеж после z (с чего?)"
+        }
+      },
+      {
+        "sk": "V sobotu perieme a upratujeme.",
+        "ru": "В субботу мы стираем и убираемся.",
+        "ruAlternatives": [
+          "В субботу стираем и убираемся.",
+          "По субботам мы стираем и убираемся."
+        ],
+        "gap": {
+          "form": "upratujeme",
+          "baseForm": "upratovať",
+          "otherForms": [
+            "upratujem",
+            "upratujú"
+          ],
+          "noteRu": "1 л. мн. ч."
+        }
+      },
+      {
+        "sk": "Polievam kvety každý deň.",
+        "ru": "Я поливаю цветы каждый день.",
+        "skAlternatives": [
+          "Každý deň polievam kvety."
+        ],
+        "ruAlternatives": [
+          "Поливаю цветы каждый день.",
+          "Я каждый день поливаю цветы."
+        ],
+        "gap": {
+          "form": "Polievam",
+          "baseForm": "polievať",
+          "otherForms": [
+            "Polieva",
+            "Polievajú"
+          ],
+          "noteRu": "1 л. ед. ч."
+        }
+      },
+      {
+        "sk": "Riad je čistý, môžeš ho dať do skrinky.",
+        "ru": "Посуда чистая, можешь убрать её в шкафчик.",
+        "targetWords": [
+          "riad"
+        ],
+        "ruAlternatives": [
+          "Посуда чистая, можешь поставить её в шкафчик."
+        ],
+        "gap": {
+          "form": "čistý",
+          "baseForm": "čistý",
+          "otherForms": [
+            "čistá",
+            "čisté"
+          ],
+          "noteRu": "м. р. (riad), хотя «посуда» — ж. р."
+        }
+      },
+      {
+        "sk": "Pomáham mame variť obed.",
+        "ru": "Я помогаю маме готовить обед.",
+        "ruAlternatives": [
+          "Помогаю маме готовить обед."
+        ],
+        "gap": {
+          "form": "mame",
+          "baseForm": "mama",
+          "otherForms": [
+            "mamu",
+            "mamy"
+          ],
+          "noteRu": "дательный падеж после pomáhať"
+        }
+      },
+      {
+        "sk": "Vyvetraj izbu, je tu dusno.",
+        "ru": "Проветри комнату, здесь душно.",
+        "ruAlternatives": [
+          "Проветри комнату, тут душно."
+        ],
+        "gap": {
+          "form": "Vyvetraj",
+          "baseForm": "vyvetrať",
+          "otherForms": [
+            "Vyvetrám",
+            "Vyvetrá"
+          ],
+          "noteRu": "повелительное наклонение, ty"
+        }
+      },
+      {
+        "sk": "Kto dnes ide nakúpiť?",
+        "ru": "Кто сегодня идёт за покупками?",
+        "ruAlternatives": [
+          "Кто сегодня пойдёт в магазин?",
+          "Кто сегодня идёт в магазин?"
+        ],
+        "gap": {
+          "form": "ide",
+          "baseForm": "ísť",
+          "otherForms": [
+            "idem",
+            "idú"
+          ],
+          "noteRu": "3 л. ед. ч. (kto)"
+        }
+      },
+      {
+        "sk": "Podlaha je mokrá, nechoď tam!",
+        "ru": "Пол мокрый, не ходи туда!",
+        "gap": {
+          "form": "mokrá",
+          "baseForm": "mokrý",
+          "otherForms": [
+            "mokrý",
+            "mokré"
+          ],
+          "noteRu": "ж. р. (podlaha), хотя «пол» — м. р."
+        }
+      },
+      {
+        "sk": "Upratovanie mi zaberie hodinu.",
+        "ru": "На уборку у меня уйдёт час.",
+        "ruAlternatives": [
+          "Уборка займёт у меня час."
+        ],
+        "gap": {
+          "form": "hodinu",
+          "baseForm": "hodina",
+          "otherForms": [
+            "hodina",
+            "hodiny"
+          ],
+          "noteRu": "винительный падеж: сколько времени?"
+        }
+      },
+      {
+        "sk": "Brat nikdy neumýva riad.",
+        "ru": "Брат никогда не моет посуду.",
+        "targetWords": [
+          "riad"
+        ],
+        "gap": {
+          "form": "neumýva",
+          "baseForm": "umývať",
+          "otherForms": [
+            "neumývam",
+            "neumývajú"
+          ],
+          "noteRu": "3 л. ед. ч. с отрицанием"
+        }
+      }
+    ],
+    "a2-3-9": [
+      {
+        "sk": "Prečo plačeš? — Lebo ma bolí bruško.",
+        "ru": "Почему ты плачешь? — Потому что у меня болит животик.",
+        "skAlternatives": [
+          "Prečo plačeš? — Pretože ma bolí bruško."
+        ],
+        "ruAlternatives": [
+          "Почему ты плачешь? — Потому что болит животик.",
+          "Почему плачешь? — Потому что у меня болит животик."
+        ],
+        "gap": {
+          "form": "plačeš",
+          "baseForm": "plakať",
+          "otherForms": [
+            "plačem",
+            "plače"
+          ],
+          "noteRu": "2 л. ед. ч. (ty)"
+        }
+      },
+      {
+        "sk": "Nejdem von, pretože prší.",
+        "ru": "Я не иду на улицу, потому что идёт дождь.",
+        "skAlternatives": [
+          "Nejdem von, lebo prší."
+        ],
+        "ruAlternatives": [
+          "Не иду на улицу, потому что идёт дождь.",
+          "Я не иду гулять, потому что идёт дождь."
+        ],
+        "gap": {
+          "form": "prší",
+          "baseForm": "pršať",
+          "otherForms": [
+            "pršalo",
+            "pršať"
+          ],
+          "noteRu": "настоящее время, 3 л. ед. ч."
+        }
+      },
+      {
+        "sk": "Prečo nejdeš spať? — Lebo nie som unavený.",
+        "ru": "Почему ты не идёшь спать? — Потому что я не устал.",
+        "skAlternatives": [
+          "Prečo nejdeš spať? — Lebo nie som unavená.",
+          "Prečo nejdeš spať? — Pretože nie som unavený.",
+          "Prečo nejdeš spať? — Pretože nie som unavená."
+        ],
+        "ruAlternatives": [
+          "Почему ты не идёшь спать? — Потому что я не устала.",
+          "Почему не идёшь спать? — Потому что я не устал.",
+          "Почему не идёшь спать? — Потому что я не устала."
+        ],
+        "gap": {
+          "form": "nejdeš",
+          "baseForm": "ísť",
+          "otherForms": [
+            "nejdem",
+            "nejde"
+          ],
+          "noteRu": "2 л. ед. ч. с отрицанием"
+        }
+      },
+      {
+        "sk": "Bol chorý, preto neprišiel do školy.",
+        "ru": "Он был болен, поэтому не пришёл в школу.",
+        "ruAlternatives": [
+          "Он болел, поэтому не пришёл в школу."
+        ],
+        "gap": {
+          "form": "chorý",
+          "baseForm": "chorý",
+          "otherForms": [
+            "chorá",
+            "chorí"
+          ],
+          "noteRu": "м. р. ед. ч."
+        }
+      },
+      {
+        "sk": "Prečo je tu taký neporiadok?",
+        "ru": "Почему здесь такой беспорядок?",
+        "targetWords": [
+          "neporiadok"
+        ],
+        "ruAlternatives": [
+          "Почему тут такой беспорядок?"
+        ],
+        "gap": {
+          "form": "taký",
+          "baseForm": "taký",
+          "otherForms": [
+            "taká",
+            "také"
+          ],
+          "noteRu": "м. р., согласуется с neporiadok"
+        }
+      },
+      {
+        "sk": "Jem rýchlo, lebo sa ponáhľam.",
+        "ru": "Я ем быстро, потому что спешу.",
+        "skAlternatives": [
+          "Jem rýchlo, pretože sa ponáhľam."
+        ],
+        "ruAlternatives": [
+          "Ем быстро, потому что тороплюсь.",
+          "Я ем быстро, потому что тороплюсь.",
+          "Ем быстро, потому что спешу."
+        ],
+        "gap": {
+          "form": "ponáhľam",
+          "baseForm": "ponáhľať sa",
+          "otherForms": [
+            "ponáhľa",
+            "ponáhľajú"
+          ],
+          "noteRu": "1 л. ед. ч."
+        }
+      },
+      {
+        "sk": "Bábika je smutná, lebo nemá kamarátku.",
+        "ru": "Кукла грустная, потому что у неё нет подруги.",
+        "targetWords": [
+          "bábika"
+        ],
+        "skAlternatives": [
+          "Bábika je smutná, pretože nemá kamarátku."
+        ],
+        "ruAlternatives": [
+          "Кукла грустит, потому что у неё нет подружки.",
+          "Кукла грустная, потому что у неё нет подружки."
+        ],
+        "gap": {
+          "form": "kamarátku",
+          "baseForm": "kamarátka",
+          "otherForms": [
+            "kamarátka",
+            "kamarátky"
+          ],
+          "noteRu": "винительный падеж после nemať"
+        }
+      },
+      {
+        "sk": "Prečo sa nehráš s Petrom? — Lebo je zlý.",
+        "ru": "Почему ты не играешь с Петром? — Потому что он злой.",
+        "ruAlternatives": [
+          "Почему ты не играешь с Петером? — Потому что он злой.",
+          "Почему не играешь с Петром? — Потому что он злой."
+        ],
+        "gap": {
+          "form": "Petrom",
+          "baseForm": "Peter",
+          "otherForms": [
+            "Peter",
+            "Petra"
+          ],
+          "noteRu": "творительный падеж после s"
+        }
+      },
+      {
+        "sk": "Neotváraj okno, lebo je zima.",
+        "ru": "Не открывай окно, потому что холодно.",
+        "skAlternatives": [
+          "Neotváraj okno, pretože je zima."
+        ],
+        "ruAlternatives": [
+          "Не открывай окно, холодно."
+        ],
+        "gap": {
+          "form": "Neotváraj",
+          "baseForm": "otvárať",
+          "otherForms": [
+            "Neotváram",
+            "Neotvára"
+          ],
+          "noteRu": "повелительное наклонение с отрицанием"
+        }
+      },
+      {
+        "sk": "Prečo? — Pretože som to povedala!",
+        "ru": "Почему? — Потому что я так сказала!",
+        "skAlternatives": [
+          "Prečo? — Pretože som to povedal!",
+          "Prečo? — Lebo som to povedala!",
+          "Prečo? — Lebo som to povedal!"
+        ],
+        "ruAlternatives": [
+          "Почему? — Потому что я так сказал!"
+        ]
+      },
+      {
+        "sk": "Kúpili sme kočík, lebo čakáme bábätko.",
+        "ru": "Мы купили коляску, потому что ждём ребёнка.",
+        "targetWords": [
+          "kočík",
+          "bábätko"
+        ],
+        "skAlternatives": [
+          "Kúpili sme kočík, pretože čakáme bábätko."
+        ],
+        "ruAlternatives": [
+          "Купили коляску, потому что ждём малыша.",
+          "Мы купили коляску, так как ждём ребёнка.",
+          "Мы купили коляску, потому что ждём малыша."
+        ],
+        "gap": {
+          "form": "kočík",
+          "baseForm": "kočík",
+          "otherForms": [
+            "kočíka",
+            "kočíkom"
+          ],
+          "noteRu": "винительный падеж м. р. неодуш. = им. п."
+        }
+      },
+      {
+        "sk": "Prečo si včera neprišiel?",
+        "ru": "Почему ты вчера не пришёл?",
+        "skAlternatives": [
+          "Prečo si včera neprišla?",
+          "Prečo si neprišiel včera?"
+        ],
+        "ruAlternatives": [
+          "Почему ты вчера не пришла?",
+          "Почему ты не пришёл вчера?"
+        ]
+      },
+      {
+        "sk": "Ostaneme doma, lebo mama je chorá.",
+        "ru": "Мы останемся дома, потому что мама болеет.",
+        "skAlternatives": [
+          "Ostaneme doma, pretože mama je chorá.",
+          "Zostaneme doma, lebo mama je chorá."
+        ],
+        "ruAlternatives": [
+          "Останемся дома, потому что мама больна.",
+          "Мы останемся дома, потому что мама больна."
+        ],
+        "gap": {
+          "form": "chorá",
+          "baseForm": "chorý",
+          "otherForms": [
+            "chorý",
+            "choré"
+          ],
+          "noteRu": "ж. р., согласуется с mama"
+        }
+      },
+      {
+        "sk": "Prečo máš mokré topánky?",
+        "ru": "Почему у тебя мокрые ботинки?",
+        "ruAlternatives": [
+          "Почему у тебя мокрая обувь?",
+          "Почему у тебя мокрые туфли?"
+        ],
+        "gap": {
+          "form": "mokré",
+          "baseForm": "mokrý",
+          "otherForms": [
+            "mokrý",
+            "mokrá"
+          ],
+          "noteRu": "мн. ч. ж. р. (topánky)"
+        }
+      },
+      {
+        "sk": "Lebo som skákal do mláky.",
+        "ru": "Потому что я прыгал в лужу.",
+        "skAlternatives": [
+          "Lebo som skákala do mláky.",
+          "Pretože som skákal do mláky.",
+          "Pretože som skákala do mláky."
+        ],
+        "ruAlternatives": [
+          "Потому что я прыгала в лужу."
+        ],
+        "gap": {
+          "form": "mláky",
+          "baseForm": "mláka",
+          "otherForms": [
+            "mláka",
+            "mláke"
+          ],
+          "noteRu": "родительный падеж после do"
+        }
+      }
+    ],
+    "a2-3-10": [
+      {
+        "sk": "Koľko má rokov vaše dieťatko?",
+        "ru": "Сколько лет вашему малышу?",
+        "targetWords": [
+          "dieťatko"
+        ],
+        "skAlternatives": [
+          "Koľko rokov má vaše dieťatko?"
+        ],
+        "ruAlternatives": [
+          "Сколько лет вашему ребёночку?",
+          "Сколько лет вашему ребёнку?"
+        ],
+        "gap": {
+          "form": "vaše",
+          "baseForm": "váš",
+          "otherForms": [
+            "váš",
+            "vaša"
+          ],
+          "noteRu": "ср. р., согласуется с dieťatko"
+        }
+      },
+      {
+        "sk": "Môže sa váš syn hrať s nami?",
+        "ru": "Может ваш сын поиграть с нами?",
+        "skAlternatives": [
+          "Môže sa váš syn s nami hrať?"
+        ],
+        "ruAlternatives": [
+          "Можно вашему сыну поиграть с нами?",
+          "Ваш сын может поиграть с нами?"
+        ],
+        "gap": {
+          "form": "nami",
+          "baseForm": "my",
+          "otherForms": [
+            "nás",
+            "nám"
+          ],
+          "noteRu": "творительный падеж после s"
+        }
+      },
+      {
+        "sk": "Ako sa voláš? — Volám sa Lucka.",
+        "ru": "Как тебя зовут? — Меня зовут Луцка.",
+        "ruAlternatives": [
+          "Как тебя зовут? — Меня зовут Люцка.",
+          "Как тебя зовут? — Луцка."
+        ],
+        "gap": {
+          "form": "voláš",
+          "baseForm": "volať sa",
+          "otherForms": [
+            "volám",
+            "volá"
+          ],
+          "noteRu": "2 л. ед. ч. (ty)"
+        }
+      },
+      {
+        "sk": "Chceš sa hrať so mnou?",
+        "ru": "Хочешь поиграть со мной?",
+        "skAlternatives": [
+          "Chceš sa so mnou hrať?"
+        ],
+        "ruAlternatives": [
+          "Хочешь со мной поиграть?",
+          "Поиграешь со мной?"
+        ],
+        "gap": {
+          "form": "hrať",
+          "baseForm": "hrať sa",
+          "otherForms": [
+            "hrá",
+            "hráš"
+          ],
+          "noteRu": "инфинитив после chcieť"
+        }
+      },
+      {
+        "sk": "Pozor, nebehaj po ulici!",
+        "ru": "Осторожно, не бегай по улице!",
+        "gap": {
+          "form": "ulici",
+          "baseForm": "ulica",
+          "otherForms": [
+            "ulica",
+            "ulicu"
+          ],
+          "noteRu": "местный падеж после po"
+        }
+      },
+      {
+        "sk": "Je čas ísť domov, deti.",
+        "ru": "Пора идти домой, дети.",
+        "ruAlternatives": [
+          "Дети, пора домой.",
+          "Пора домой, дети.",
+          "Дети, пора идти домой."
+        ],
+        "gap": {
+          "form": "čas",
+          "baseForm": "čas",
+          "otherForms": [
+            "času",
+            "časom"
+          ],
+          "noteRu": "je čas — пора"
+        }
+      },
+      {
+        "sk": "Ešte päť minút, mamička, prosím!",
+        "ru": "Ещё пять минут, мамочка, пожалуйста!",
+        "targetWords": [
+          "mamička"
+        ],
+        "ruAlternatives": [
+          "Мамочка, ещё пять минут, пожалуйста!"
+        ],
+        "gap": {
+          "form": "minút",
+          "baseForm": "minúta",
+          "otherForms": [
+            "minúty",
+            "minútu"
+          ],
+          "noteRu": "родительный падеж мн. ч. после päť"
+        }
+      },
+      {
+        "sk": "Ten kočík je veľmi praktický.",
+        "ru": "Эта коляска очень практичная.",
+        "targetWords": [
+          "kočík"
+        ],
+        "ruAlternatives": [
+          "Та коляска очень практичная."
+        ],
+        "gap": {
+          "form": "praktický",
+          "baseForm": "praktický",
+          "otherForms": [
+            "praktická",
+            "praktické"
+          ],
+          "noteRu": "м. р. (kočík), хотя «коляска» — ж. р."
+        }
+      },
+      {
+        "sk": "Kde ste kúpili tú hračku?",
+        "ru": "Где вы купили эту игрушку?",
+        "targetWords": [
+          "hračka"
+        ],
+        "ruAlternatives": [
+          "Где вы купили ту игрушку?"
+        ],
+        "gap": {
+          "form": "tú",
+          "baseForm": "ten",
+          "otherForms": [
+            "ten",
+            "tá"
+          ],
+          "noteRu": "винительный падеж ж. р."
+        }
+      },
+      {
+        "sk": "Môžem ti požičať moje kocky.",
+        "ru": "Я могу одолжить тебе свои кубики.",
+        "targetWords": [
+          "kocky"
+        ],
+        "ruAlternatives": [
+          "Могу одолжить тебе свои кубики.",
+          "Я могу дать тебе свои кубики.",
+          "Я могу одолжить тебе мои кубики."
+        ],
+        "gap": {
+          "form": "moje",
+          "baseForm": "môj",
+          "otherForms": [
+            "môj",
+            "moja"
+          ],
+          "noteRu": "мн. ч. (kocky)"
+        }
+      },
+      {
+        "sk": "Bábätko konečne zaspalo.",
+        "ru": "Малыш наконец заснул.",
+        "targetWords": [
+          "bábätko"
+        ],
+        "ruAlternatives": [
+          "Младенец наконец уснул.",
+          "Малыш наконец уснул.",
+          "Ребёночек наконец заснул."
+        ],
+        "gap": {
+          "form": "zaspalo",
+          "baseForm": "zaspať",
+          "otherForms": [
+            "zaspal",
+            "zaspala"
+          ],
+          "noteRu": "прошедшее время ср. р. (bábätko)"
+        }
+      },
+      {
+        "sk": "Ďakujem, že ste ho postrážili.",
+        "ru": "Спасибо, что вы за ним присмотрели.",
+        "ruAlternatives": [
+          "Спасибо, что присмотрели за ним."
+        ],
+        "gap": {
+          "form": "ho",
+          "baseForm": "on",
+          "otherForms": [
+            "mu",
+            "ním"
+          ],
+          "noteRu": "винительный падеж: кого?"
+        }
+      },
+      {
+        "sk": "Nehádajte sa, hračiek je dosť pre všetkých.",
+        "ru": "Не ссорьтесь, игрушек хватит на всех.",
+        "targetWords": [
+          "hračka"
+        ],
+        "ruAlternatives": [
+          "Не ссорьтесь, игрушек хватит всем."
+        ],
+        "gap": {
+          "form": "hračiek",
+          "baseForm": "hračka",
+          "otherForms": [
+            "hračky",
+            "hračkám"
+          ],
+          "noteRu": "родительный падеж мн. ч. после dosť"
+        }
+      },
+      {
+        "sk": "Vráť mu to autíčko, je jeho.",
+        "ru": "Верни ему эту машинку, она его.",
+        "targetWords": [
+          "autíčko"
+        ],
+        "ruAlternatives": [
+          "Верни ему машинку, она его.",
+          "Верни ему машинку, это его."
+        ],
+        "gap": {
+          "form": "Vráť",
+          "baseForm": "vrátiť",
+          "otherForms": [
+            "Vrátiš",
+            "Vráti"
+          ],
+          "noteRu": "повелительное наклонение, ty"
+        }
+      },
+      {
+        "sk": "Uvidíme sa zajtra na ihrisku!",
+        "ru": "Увидимся завтра на площадке!",
+        "targetWords": [
+          "ihrisko"
+        ],
+        "skAlternatives": [
+          "Zajtra sa uvidíme na ihrisku!"
+        ],
+        "ruAlternatives": [
+          "Увидимся завтра на детской площадке!",
+          "Встретимся завтра на площадке!"
+        ],
+        "gap": {
+          "form": "ihrisku",
+          "baseForm": "ihrisko",
+          "otherForms": [
+            "ihrisko",
+            "ihriska"
+          ],
+          "noteRu": "местный падеж после na (где?)"
+        }
+      }
+    ],
+    "a2-3-11": [
+      {
+        "sk": "Dieťatko spí v kočíku.",
+        "ru": "Ребёночек спит в коляске.",
+        "targetWords": [
+          "dieťatko",
+          "kočík"
+        ],
+        "ruAlternatives": [
+          "Малыш спит в коляске."
+        ],
+        "gap": {
+          "form": "kočíku",
+          "baseForm": "kočík",
+          "otherForms": [
+            "kočík",
+            "kočíka"
+          ],
+          "noteRu": "местный падеж после v"
+        }
+      },
+      {
+        "sk": "Na konci uličky je ihrisko.",
+        "ru": "В конце улочки — игровая площадка.",
+        "targetWords": [
+          "ulička",
+          "ihrisko"
+        ],
+        "ruAlternatives": [
+          "В конце улочки есть площадка.",
+          "В конце улочки детская площадка."
+        ],
+        "gap": {
+          "form": "uličky",
+          "baseForm": "ulička",
+          "otherForms": [
+            "ulička",
+            "uličke"
+          ],
+          "noteRu": "родительный падеж: конец чего?"
+        }
+      },
+      {
+        "sk": "Mäkký medvedík leží v postieľke.",
+        "ru": "Мягкий медвежонок лежит в кроватке.",
+        "targetWords": [
+          "medvedík",
+          "postieľka"
+        ],
+        "ruAlternatives": [
+          "Мягкий мишка лежит в кроватке."
+        ],
+        "gap": {
+          "form": "Mäkký",
+          "baseForm": "mäkký",
+          "otherForms": [
+            "Mäkká",
+            "Mäkké"
+          ],
+          "noteRu": "м. р., согласуется с medvedík"
+        }
+      },
+      {
+        "sk": "Päť detí hrá pexeso.",
+        "ru": "Пятеро детей играют в «пары».",
+        "targetWords": [
+          "pexeso"
+        ],
+        "ruAlternatives": [
+          "Пять детей играют в «пары».",
+          "Пятеро детей играют в лото «пары»."
+        ],
+        "gap": {
+          "form": "detí",
+          "baseForm": "deti",
+          "otherForms": [
+            "deti",
+            "deťom"
+          ],
+          "noteRu": "родительный падеж мн. ч. после päť (detí, не deti)"
+        }
+      },
+      {
+        "sk": "Ľudka si ľahla do postele.",
+        "ru": "Людка легла в постель.",
+        "ruAlternatives": [
+          "Людка легла в кровать."
+        ],
+        "gap": {
+          "form": "ľahla",
+          "baseForm": "ľahnúť si",
+          "otherForms": [
+            "ľahol",
+            "ľahli"
+          ],
+          "noteRu": "прошедшее время, ж. р."
+        }
+      },
+      {
+        "sk": "Schovávačka je zábavná hra.",
+        "ru": "Прятки — весёлая игра.",
+        "targetWords": [
+          "schovávačka"
+        ],
+        "ruAlternatives": [
+          "Прятки — забавная игра."
+        ],
+        "gap": {
+          "form": "zábavná",
+          "baseForm": "zábavný",
+          "otherForms": [
+            "zábavný",
+            "zábavné"
+          ],
+          "noteRu": "ж. р., согласуется с hra"
+        }
+      },
+      {
+        "sk": "Nedotýkaj sa zápaliek!",
+        "ru": "Не трогай спички!",
+        "targetWords": [
+          "zápalka"
+        ],
+        "ruAlternatives": [
+          "Не прикасайся к спичкам!"
+        ],
+        "gap": {
+          "form": "zápaliek",
+          "baseForm": "zápalka",
+          "otherForms": [
+            "zápalky",
+            "zápalkám"
+          ],
+          "noteRu": "родительный падеж после dotýkať sa"
+        }
+      },
+      {
+        "sk": "Bábätko má štyri zúbky.",
+        "ru": "У малыша четыре зубика.",
+        "targetWords": [
+          "bábätko"
+        ],
+        "ruAlternatives": [
+          "У младенца четыре зубика."
+        ],
+        "gap": {
+          "form": "zúbky",
+          "baseForm": "zúbok",
+          "otherForms": [
+            "zúbkov",
+            "zúbok"
+          ],
+          "noteRu": "после štyri — им. п. мн. ч."
+        }
+      },
+      {
+        "sk": "Čo je to za názov?",
+        "ru": "Что это за название?",
+        "targetWords": [
+          "názov"
+        ],
+        "gap": {
+          "form": "názov",
+          "baseForm": "názov",
+          "otherForms": [
+            "názvu",
+            "názvom"
+          ],
+          "noteRu": "им. п. ед. ч."
+        }
+      },
+      {
+        "sk": "Dôležité je hrať sa spolu.",
+        "ru": "Важно играть вместе.",
+        "ruAlternatives": [
+          "Главное — играть вместе."
+        ],
+        "gap": {
+          "form": "Dôležité",
+          "baseForm": "dôležitý",
+          "otherForms": [
+            "Dôležitý",
+            "Dôležitá"
+          ],
+          "noteRu": "ср. р.: важно (что?)"
+        }
+      },
+      {
+        "sk": "Štvrtá kocka sa stratila.",
+        "ru": "Четвёртый кубик потерялся.",
+        "ruAlternatives": [
+          "Четвёртый кубик пропал."
+        ],
+        "gap": {
+          "form": "Štvrtá",
+          "baseForm": "štvrtý",
+          "otherForms": [
+            "Štvrtý",
+            "Štvrté"
+          ],
+          "noteRu": "ж. р. (kocka), хотя «кубик» — м. р."
+        }
+      },
+      {
+        "sk": "Vyskladaj puzzle až do konca.",
+        "ru": "Сложи пазл до конца.",
+        "targetWords": [
+          "puzzle"
+        ],
+        "ruAlternatives": [
+          "Собери пазл до конца."
+        ],
+        "gap": {
+          "form": "konca",
+          "baseForm": "koniec",
+          "otherForms": [
+            "koniec",
+            "konci"
+          ],
+          "noteRu": "родительный падеж после do"
+        }
+      },
+      {
+        "sk": "Žltá loptička sa kotúľa.",
+        "ru": "Жёлтый мячик катится.",
+        "ruAlternatives": [
+          "Желтый мячик катится."
+        ],
+        "gap": {
+          "form": "Žltá",
+          "baseForm": "žltý",
+          "otherForms": [
+            "Žltý",
+            "Žlté"
+          ],
+          "noteRu": "ж. р. (loptička), хотя «мячик» — м. р."
+        }
+      },
+      {
+        "sk": "Mamička uspáva bábätko.",
+        "ru": "Мамочка укладывает малыша спать.",
+        "targetWords": [
+          "mamička",
+          "bábätko"
+        ],
+        "ruAlternatives": [
+          "Мама укладывает малыша спать.",
+          "Мамочка убаюкивает младенца.",
+          "Мамочка укачивает малыша."
+        ],
+        "gap": {
+          "form": "bábätko",
+          "baseForm": "bábätko",
+          "otherForms": [
+            "bábätka",
+            "bábätku"
+          ],
+          "noteRu": "винительный падеж ср. р. = им. п."
+        }
+      },
+      {
+        "sk": "Hráš sa s nami na naháňačku?",
+        "ru": "Будешь играть с нами в салочки?",
+        "targetWords": [
+          "naháňačka"
+        ],
+        "ruAlternatives": [
+          "Играешь с нами в салочки?",
+          "Поиграешь с нами в салочки?",
+          "Будешь играть с нами в салки?"
+        ]
+      }
+    ],
+    "a2-3-12": [
+      {
+        "sk": "Lucka má krásny domček pre bábiky.",
+        "ru": "У Луцки красивый кукольный домик.",
+        "targetWords": [
+          "domček pre bábiky"
+        ],
+        "ruAlternatives": [
+          "У Люцки красивый кукольный домик."
+        ],
+        "gap": {
+          "form": "krásny",
+          "baseForm": "krásny",
+          "otherForms": [
+            "krásna",
+            "krásne"
+          ],
+          "noteRu": "м. р., согласуется с domček"
+        }
+      },
+      {
+        "sk": "Upratal si už svoje hračky?",
+        "ru": "Ты уже убрал свои игрушки?",
+        "targetWords": [
+          "hračka"
+        ],
+        "skAlternatives": [
+          "Upratala si už svoje hračky?"
+        ],
+        "ruAlternatives": [
+          "Ты уже убрала свои игрушки?",
+          "Ты уже убрал игрушки?",
+          "Ты уже убрала игрушки?"
+        ],
+        "gap": {
+          "form": "svoje",
+          "baseForm": "svoj",
+          "otherForms": [
+            "svoju",
+            "svojich"
+          ],
+          "noteRu": "винительный падеж мн. ч."
+        }
+      },
+      {
+        "sk": "Synček si postavil hrad z kociek.",
+        "ru": "Сыночек построил себе замок из кубиков.",
+        "targetWords": [
+          "kocky"
+        ],
+        "ruAlternatives": [
+          "Сынок построил замок из кубиков.",
+          "Сыночек построил замок из кубиков."
+        ],
+        "gap": {
+          "form": "kociek",
+          "baseForm": "kocky",
+          "otherForms": [
+            "kocky",
+            "kockami"
+          ],
+          "noteRu": "родительный падеж мн. ч. после z"
+        }
+      },
+      {
+        "sk": "Nehrajte sa so zápalkami!",
+        "ru": "Не играйте со спичками!",
+        "targetWords": [
+          "zápalka"
+        ],
+        "gap": {
+          "form": "zápalkami",
+          "baseForm": "zápalka",
+          "otherForms": [
+            "zápalky",
+            "zápaliek"
+          ],
+          "noteRu": "творительный падеж мн. ч. после s"
+        }
+      },
+      {
+        "sk": "Bábika leží v malom kočíku.",
+        "ru": "Кукла лежит в маленькой коляске.",
+        "targetWords": [
+          "bábika",
+          "kočík"
+        ],
+        "gap": {
+          "form": "malom",
+          "baseForm": "malý",
+          "otherForms": [
+            "malý",
+            "malej"
+          ],
+          "noteRu": "местный падеж м. р. (kočík)"
+        }
+      },
+      {
+        "sk": "Prečo sa nechceš hrať? — Lebo som unavená.",
+        "ru": "Почему ты не хочешь играть? — Потому что я устала.",
+        "skAlternatives": [
+          "Prečo sa nechceš hrať? — Lebo som unavený.",
+          "Prečo sa nechceš hrať? — Pretože som unavená.",
+          "Prečo sa nechceš hrať? — Pretože som unavený."
+        ],
+        "ruAlternatives": [
+          "Почему ты не хочешь играть? — Потому что я устал."
+        ],
+        "gap": {
+          "form": "nechceš",
+          "baseForm": "chcieť",
+          "otherForms": [
+            "nechcem",
+            "nechce"
+          ],
+          "noteRu": "2 л. ед. ч. с отрицанием"
+        }
+      },
+      {
+        "sk": "Kto narobil taký neporiadok?",
+        "ru": "Кто устроил такой беспорядок?",
+        "targetWords": [
+          "neporiadok"
+        ],
+        "ruAlternatives": [
+          "Кто наделал такой беспорядок?"
+        ],
+        "gap": {
+          "form": "narobil",
+          "baseForm": "narobiť",
+          "otherForms": [
+            "narobili",
+            "narobím"
+          ],
+          "noteRu": "прошедшее время: kto — м. р. ед. ч."
+        }
+      },
+      {
+        "sk": "Deti sa hrajú na ihrisku pri škole.",
+        "ru": "Дети играют на площадке у школы.",
+        "targetWords": [
+          "ihrisko"
+        ],
+        "ruAlternatives": [
+          "Дети играют на площадке возле школы.",
+          "Дети играют на игровой площадке у школы."
+        ],
+        "gap": {
+          "form": "škole",
+          "baseForm": "škola",
+          "otherForms": [
+            "škola",
+            "školu"
+          ],
+          "noteRu": "местный падеж после pri"
+        }
+      },
+      {
+        "sk": "Babka nás naučila novú stolovú hru.",
+        "ru": "Бабушка научила нас новой настольной игре.",
+        "targetWords": [
+          "stolová hra"
+        ],
+        "gap": {
+          "form": "novú",
+          "baseForm": "nový",
+          "otherForms": [
+            "nová",
+            "novej"
+          ],
+          "noteRu": "винительный падеж ж. р. (naučiť čo?)"
+        }
+      },
+      {
+        "sk": "Medvedík spadol pod posteľ.",
+        "ru": "Мишка упал под кровать.",
+        "targetWords": [
+          "medvedík"
+        ],
+        "ruAlternatives": [
+          "Медвежонок упал под кровать."
+        ],
+        "gap": {
+          "form": "posteľ",
+          "baseForm": "posteľ",
+          "otherForms": [
+            "posteli",
+            "posteľou"
+          ],
+          "noteRu": "винительный падеж после pod (куда?)"
+        }
+      },
+      {
+        "sk": "Ako sa volá tá rozprávka?",
+        "ru": "Как называется эта сказка?",
+        "ruAlternatives": [
+          "Как называется та сказка?"
+        ],
+        "gap": {
+          "form": "tá",
+          "baseForm": "ten",
+          "otherForms": [
+            "ten",
+            "tú"
+          ],
+          "noteRu": "ж. р., согласуется с rozprávka"
+        }
+      },
+      {
+        "sk": "Pomôž mi poskladať puzzle.",
+        "ru": "Помоги мне собрать пазл.",
+        "targetWords": [
+          "puzzle"
+        ],
+        "ruAlternatives": [
+          "Помоги мне сложить пазл."
+        ],
+        "gap": {
+          "form": "Pomôž",
+          "baseForm": "pomôcť",
+          "otherForms": [
+            "Pomôžeš",
+            "Pomôže"
+          ],
+          "noteRu": "повелительное наклонение, ty"
+        }
+      },
+      {
+        "sk": "Na ihrisku sme sa hrali na schovávačku.",
+        "ru": "На площадке мы играли в прятки.",
+        "targetWords": [
+          "ihrisko",
+          "schovávačka"
+        ],
+        "ruAlternatives": [
+          "Мы играли в прятки на площадке."
+        ],
+        "gap": {
+          "form": "hrali",
+          "baseForm": "hrať sa",
+          "otherForms": [
+            "hráme",
+            "hrajú"
+          ],
+          "noteRu": "прошедшее время мн. ч."
+        }
+      },
+      {
+        "sk": "Nedávaj bábätku malé hračky!",
+        "ru": "Не давай малышу маленькие игрушки!",
+        "targetWords": [
+          "bábätko",
+          "hračka"
+        ],
+        "ruAlternatives": [
+          "Не давай младенцу маленькие игрушки!",
+          "Не давай малышу мелкие игрушки!"
+        ],
+        "gap": {
+          "form": "bábätku",
+          "baseForm": "bábätko",
+          "otherForms": [
+            "bábätko",
+            "bábätka"
+          ],
+          "noteRu": "дательный падеж: кому?"
+        }
+      },
+      {
+        "sk": "Po hre treba odložiť hračky na miesto.",
+        "ru": "После игры нужно убрать игрушки на место.",
+        "targetWords": [
+          "hračka"
+        ],
+        "ruAlternatives": [
+          "После игры игрушки нужно убрать на место.",
+          "После игры надо убрать игрушки на место."
+        ],
+        "gap": {
+          "form": "hre",
+          "baseForm": "hra",
+          "otherForms": [
+            "hra",
+            "hru"
+          ],
+          "noteRu": "местный падеж после po"
+        }
+      }
+    ],
+    "a2-3-13": [
+      {
+        "sk": "Moja sestra má tri bábiky.",
+        "ru": "У моей сестры три куклы.",
+        "targetWords": [
+          "bábika"
+        ],
+        "gap": {
+          "form": "bábiky",
+          "baseForm": "bábika",
+          "otherForms": [
+            "bábika",
+            "bábik"
+          ],
+          "noteRu": "после tri — им. п. мн. ч."
+        }
+      },
+      {
+        "sk": "Zober si švihadlo, ideme von.",
+        "ru": "Возьми скакалку, мы идём на улицу.",
+        "targetWords": [
+          "švihadlo"
+        ],
+        "ruAlternatives": [
+          "Возьми скакалку, идём на улицу.",
+          "Бери скакалку, мы идём гулять.",
+          "Возьми скакалку, мы идём гулять."
+        ],
+        "gap": {
+          "form": "Zober",
+          "baseForm": "zobrať",
+          "otherForms": [
+            "Zoberieš",
+            "Zoberie"
+          ],
+          "noteRu": "повелительное наклонение, ty"
+        }
+      },
+      {
+        "sk": "Bábätko ešte nevie chodiť.",
+        "ru": "Малыш ещё не умеет ходить.",
+        "targetWords": [
+          "bábätko"
+        ],
+        "ruAlternatives": [
+          "Младенец ещё не умеет ходить."
+        ],
+        "gap": {
+          "form": "nevie",
+          "baseForm": "vedieť",
+          "otherForms": [
+            "neviem",
+            "nevedia"
+          ],
+          "noteRu": "3 л. ед. ч. с отрицанием"
+        }
+      },
+      {
+        "sk": "Synček sa bojí tmy.",
+        "ru": "Сыночек боится темноты.",
+        "ruAlternatives": [
+          "Сынок боится темноты."
+        ],
+        "gap": {
+          "form": "tmy",
+          "baseForm": "tma",
+          "otherForms": [
+            "tma",
+            "tme"
+          ],
+          "noteRu": "родительный падеж после báť sa"
+        }
+      },
+      {
+        "sk": "Kúpte mu radšej stavebnicu.",
+        "ru": "Купите ему лучше конструктор.",
+        "targetWords": [
+          "stavebnica"
+        ],
+        "skAlternatives": [
+          "Radšej mu kúpte stavebnicu."
+        ],
+        "ruAlternatives": [
+          "Лучше купите ему конструктор."
+        ],
+        "gap": {
+          "form": "Kúpte",
+          "baseForm": "kúpiť",
+          "otherForms": [
+            "Kúpite",
+            "Kúpi"
+          ],
+          "noteRu": "повелительное наклонение, vy"
+        }
+      },
+      {
+        "sk": "Riad je ešte špinavý.",
+        "ru": "Посуда ещё грязная.",
+        "targetWords": [
+          "riad"
+        ],
+        "ruAlternatives": [
+          "Посуда всё ещё грязная."
+        ],
+        "gap": {
+          "form": "špinavý",
+          "baseForm": "špinavý",
+          "otherForms": [
+            "špinavá",
+            "špinavé"
+          ],
+          "noteRu": "м. р. (riad)"
+        }
+      },
+      {
+        "sk": "Ocko s nami hral pexeso.",
+        "ru": "Папочка играл с нами в «пары».",
+        "targetWords": [
+          "pexeso"
+        ],
+        "ruAlternatives": [
+          "Папа играл с нами в «пары».",
+          "Папа играл с нами в лото «пары»."
+        ],
+        "gap": {
+          "form": "nami",
+          "baseForm": "my",
+          "otherForms": [
+            "nás",
+            "nám"
+          ],
+          "noteRu": "творительный падеж после s"
+        }
+      },
+      {
+        "sk": "Domček má malé okienka.",
+        "ru": "У домика маленькие окошки.",
+        "targetWords": [
+          "domček"
+        ],
+        "ruAlternatives": [
+          "В домике маленькие окошки."
+        ],
+        "gap": {
+          "form": "okienka",
+          "baseForm": "okno",
+          "otherForms": [
+            "okienko",
+            "okien"
+          ],
+          "noteRu": "уменьшительная форма мн. ч. от okno"
+        }
+      },
+      {
+        "sk": "Na tejto uličke sa nedá parkovať.",
+        "ru": "На этой улочке нельзя парковаться.",
+        "targetWords": [
+          "ulička"
+        ],
+        "ruAlternatives": [
+          "На этой улочке парковаться нельзя."
+        ],
+        "gap": {
+          "form": "tejto",
+          "baseForm": "tento",
+          "otherForms": [
+            "táto",
+            "túto"
+          ],
+          "noteRu": "местный падеж ж. р."
+        }
+      },
+      {
+        "sk": "Upracte si hračky a umyte sa.",
+        "ru": "Уберите игрушки и помойтесь.",
+        "targetWords": [
+          "hračka"
+        ],
+        "ruAlternatives": [
+          "Уберите свои игрушки и умойтесь.",
+          "Уберите игрушки и умойтесь."
+        ],
+        "gap": {
+          "form": "umyte",
+          "baseForm": "umyť sa",
+          "otherForms": [
+            "umyjete",
+            "umyje"
+          ],
+          "noteRu": "повелительное наклонение, мн. ч."
+        }
+      },
+      {
+        "sk": "Prečo plače? — Pretože stratila bábiku.",
+        "ru": "Почему она плачет? — Потому что потеряла куклу.",
+        "targetWords": [
+          "bábika"
+        ],
+        "skAlternatives": [
+          "Prečo plače? — Lebo stratila bábiku."
+        ],
+        "ruAlternatives": [
+          "Почему она плачет? — Потому что она потеряла куклу."
+        ],
+        "gap": {
+          "form": "stratila",
+          "baseForm": "stratiť",
+          "otherForms": [
+            "stratil",
+            "stratili"
+          ],
+          "noteRu": "прошедшее время, ж. р. (она)"
+        }
+      },
+      {
+        "sk": "Naháňačka je moja obľúbená hra.",
+        "ru": "Салочки — моя любимая игра.",
+        "targetWords": [
+          "naháňačka"
+        ],
+        "ruAlternatives": [
+          "Салки — моя любимая игра."
+        ],
+        "gap": {
+          "form": "obľúbená",
+          "baseForm": "obľúbený",
+          "otherForms": [
+            "obľúbený",
+            "obľúbené"
+          ],
+          "noteRu": "ж. р., согласуется с hra"
+        }
+      },
+      {
+        "sk": "Aký je názov tej hry?",
+        "ru": "Как называется эта игра?",
+        "targetWords": [
+          "názov"
+        ],
+        "ruAlternatives": [
+          "Какое название у этой игры?",
+          "Как называется та игра?"
+        ],
+        "gap": {
+          "form": "názov",
+          "baseForm": "názov",
+          "otherForms": [
+            "názvu",
+            "názvy"
+          ],
+          "noteRu": "им. п. ед. ч."
+        }
+      },
+      {
+        "sk": "Postav kočík do predsiene.",
+        "ru": "Поставь коляску в прихожую.",
+        "targetWords": [
+          "kočík"
+        ],
+        "gap": {
+          "form": "predsiene",
+          "baseForm": "predsieň",
+          "otherForms": [
+            "predsieň",
+            "predsieni"
+          ],
+          "noteRu": "родительный падеж после do"
+        }
+      },
+      {
+        "sk": "Malý Tomáš rád skáče na posteli.",
+        "ru": "Маленький Томаш любит прыгать на кровати.",
+        "gap": {
+          "form": "posteli",
+          "baseForm": "posteľ",
+          "otherForms": [
+            "posteľ",
+            "posteľou"
+          ],
+          "noteRu": "местный падеж после na (где?)"
+        }
+      }
+    ]
+  }
+}

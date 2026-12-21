@@ -1,0 +1,2695 @@
+{
+  "unitId": "a2-2",
+  "lessons": {
+    "a2-2-1": [
+      {
+        "sk": "Anna má dnes večer rande.",
+        "ru": "У Анны сегодня вечером свидание.",
+        "targetWords": [
+          "rande"
+        ],
+        "skAlternatives": [
+          "Dnes večer má Anna rande."
+        ],
+        "ruAlternatives": [
+          "Сегодня вечером у Анны свидание."
+        ],
+        "gap": {
+          "form": "má",
+          "baseForm": "mať",
+          "otherForms": [
+            "mám",
+            "majú"
+          ],
+          "noteRu": "3 л. ед. ч. (Anna — она)"
+        }
+      },
+      {
+        "sk": "Čakám ťa pred bránou.",
+        "ru": "Я жду тебя у ворот.",
+        "targetWords": [
+          "brána"
+        ],
+        "skAlternatives": [
+          "Ja ťa čakám pred bránou.",
+          "Pred bránou ťa čakám."
+        ],
+        "ruAlternatives": [
+          "Жду тебя у ворот.",
+          "Я жду тебя перед воротами.",
+          "Я жду тебя у подъезда.",
+          "Жду тебя у подъезда."
+        ],
+        "gap": {
+          "form": "bránou",
+          "baseForm": "brána",
+          "otherForms": [
+            "brána",
+            "bránu"
+          ],
+          "noteRu": "творительный падеж после pred"
+        }
+      },
+      {
+        "sk": "Dala mu bozk na líce.",
+        "ru": "Она поцеловала его в щёку.",
+        "targetWords": [
+          "bozk"
+        ],
+        "ruAlternatives": [
+          "Она поцеловала его в щеку.",
+          "Она дала ему поцелуй в щёку."
+        ],
+        "gap": {
+          "form": "bozk",
+          "baseForm": "bozk",
+          "otherForms": [
+            "bozku",
+            "bozky"
+          ],
+          "noteRu": "винительный падеж м. р. неодуш. = именительный"
+        }
+      },
+      {
+        "sk": "Včera sme videli dobrý film.",
+        "ru": "Вчера мы посмотрели хороший фильм.",
+        "targetWords": [
+          "film"
+        ],
+        "skAlternatives": [
+          "Včera sme pozerali dobrý film."
+        ],
+        "ruAlternatives": [
+          "Вчера мы смотрели хороший фильм.",
+          "Мы вчера посмотрели хороший фильм.",
+          "Вчера посмотрели хороший фильм."
+        ],
+        "gap": {
+          "form": "dobrý",
+          "baseForm": "dobrý",
+          "otherForms": [
+            "dobrého",
+            "dobrá"
+          ],
+          "noteRu": "винительный падеж м. р. неодуш. = именительный"
+        }
+      },
+      {
+        "sk": "Na zábave sme tancovali do rána.",
+        "ru": "На вечеринке мы танцевали до утра.",
+        "targetWords": [
+          "zábava"
+        ],
+        "skAlternatives": [
+          "Do rána sme tancovali na zábave."
+        ],
+        "ruAlternatives": [
+          "Мы танцевали на вечеринке до утра.",
+          "На вечеринке танцевали до утра."
+        ],
+        "gap": {
+          "form": "zábave",
+          "baseForm": "zábava",
+          "otherForms": [
+            "zábava",
+            "zábavu"
+          ],
+          "noteRu": "местный падеж после na (где?)"
+        }
+      },
+      {
+        "sk": "Povedz mi pravdu!",
+        "ru": "Скажи мне правду!",
+        "targetWords": [
+          "pravda"
+        ],
+        "ruAlternatives": [
+          "Скажи правду!"
+        ],
+        "gap": {
+          "form": "pravdu",
+          "baseForm": "pravda",
+          "otherForms": [
+            "pravda",
+            "pravde"
+          ],
+          "noteRu": "винительный падеж: что?"
+        }
+      },
+      {
+        "sk": "Objatie od mamy ma vždy upokojí.",
+        "ru": "Мамины объятия меня всегда успокаивают.",
+        "targetWords": [
+          "objatie"
+        ],
+        "ruAlternatives": [
+          "Объятия мамы меня всегда успокаивают.",
+          "Мамины объятия всегда меня успокаивают."
+        ],
+        "gap": {
+          "form": "mamy",
+          "baseForm": "mama",
+          "otherForms": [
+            "mame",
+            "mamu"
+          ],
+          "noteRu": "родительный падеж после od"
+        }
+      },
+      {
+        "sk": "Odpovedal kývaním hlavy.",
+        "ru": "Он ответил кивком головы.",
+        "targetWords": [
+          "kývanie"
+        ],
+        "skAlternatives": [
+          "Kývaním hlavy odpovedal."
+        ],
+        "ruAlternatives": [
+          "Ответил кивком головы."
+        ],
+        "gap": {
+          "form": "kývaním",
+          "baseForm": "kývanie",
+          "otherForms": [
+            "kývanie",
+            "kývania"
+          ],
+          "noteRu": "творительный падеж: чем?"
+        }
+      },
+      {
+        "sk": "To nie je pravda.",
+        "ru": "Это неправда.",
+        "targetWords": [
+          "pravda"
+        ],
+        "ruAlternatives": [
+          "Это не правда.",
+          "Это не так."
+        ]
+      },
+      {
+        "sk": "Aký film ideme pozerať?",
+        "ru": "Какой фильм мы будем смотреть?",
+        "targetWords": [
+          "film"
+        ],
+        "skAlternatives": [
+          "Aký film budeme pozerať?"
+        ],
+        "ruAlternatives": [
+          "Какой фильм будем смотреть?",
+          "Какой фильм пойдём смотреть?"
+        ],
+        "gap": {
+          "form": "Aký",
+          "baseForm": "aký",
+          "otherForms": [
+            "Aká",
+            "Aké"
+          ],
+          "noteRu": "м. р., согласуется с film"
+        }
+      },
+      {
+        "sk": "Jej objatie bolo veľmi teplé.",
+        "ru": "Её объятие было очень тёплым.",
+        "targetWords": [
+          "objatie"
+        ],
+        "ruAlternatives": [
+          "Её объятия были очень тёплыми.",
+          "Её объятие было очень тёплое."
+        ],
+        "gap": {
+          "form": "teplé",
+          "baseForm": "teplý",
+          "otherForms": [
+            "teplý",
+            "teplá"
+          ],
+          "noteRu": "ср. р., согласуется с objatie"
+        }
+      },
+      {
+        "sk": "Na prvom rande som bol veľmi nervózny.",
+        "ru": "На первом свидании я очень нервничал.",
+        "targetWords": [
+          "rande"
+        ],
+        "skAlternatives": [
+          "Na prvom rande som bola veľmi nervózna."
+        ],
+        "ruAlternatives": [
+          "На первом свидании я очень нервничала.",
+          "Я очень нервничал на первом свидании.",
+          "Я очень нервничала на первом свидании."
+        ],
+        "gap": {
+          "form": "prvom",
+          "baseForm": "prvý",
+          "otherForms": [
+            "prvé",
+            "prvého"
+          ],
+          "noteRu": "местный падеж ср. р. после na"
+        }
+      },
+      {
+        "sk": "Brána je zatvorená, máš kľúč?",
+        "ru": "Ворота закрыты, у тебя есть ключ?",
+        "targetWords": [
+          "brána"
+        ],
+        "ruAlternatives": [
+          "Ворота закрыты, у тебя ключ есть?",
+          "Подъезд закрыт, у тебя есть ключ?"
+        ],
+        "gap": {
+          "form": "zatvorená",
+          "baseForm": "zatvorený",
+          "otherForms": [
+            "zatvorený",
+            "zatvorené"
+          ],
+          "noteRu": "ж. р., согласуется с brána"
+        }
+      },
+      {
+        "sk": "Ten film bol nudný.",
+        "ru": "Этот фильм был скучный.",
+        "targetWords": [
+          "film"
+        ],
+        "ruAlternatives": [
+          "Этот фильм был скучным.",
+          "Тот фильм был скучный.",
+          "Тот фильм был скучным."
+        ],
+        "gap": {
+          "form": "nudný",
+          "baseForm": "nudný",
+          "otherForms": [
+            "nudná",
+            "nudné"
+          ],
+          "noteRu": "м. р., согласуется с film"
+        }
+      },
+      {
+        "sk": "Pozývame ťa na zábavu v sobotu.",
+        "ru": "Приглашаем тебя на вечеринку в субботу.",
+        "targetWords": [
+          "zábava"
+        ],
+        "skAlternatives": [
+          "V sobotu ťa pozývame na zábavu.",
+          "Pozývame ťa v sobotu na zábavu."
+        ],
+        "ruAlternatives": [
+          "Мы приглашаем тебя на вечеринку в субботу.",
+          "Приглашаем тебя в субботу на вечеринку."
+        ],
+        "gap": {
+          "form": "zábavu",
+          "baseForm": "zábava",
+          "otherForms": [
+            "zábava",
+            "zábave"
+          ],
+          "noteRu": "винительный падеж после na (куда?)"
+        }
+      }
+    ],
+    "a2-2-2": [
+      {
+        "sk": "Anna sa teší na rande.",
+        "ru": "Анна с нетерпением ждёт свидания.",
+        "ruAlternatives": [
+          "Анна ждёт свидания с нетерпением.",
+          "Анна радуется предстоящему свиданию."
+        ],
+        "gap": {
+          "form": "teší",
+          "baseForm": "tešiť sa",
+          "otherForms": [
+            "tešia",
+            "teším"
+          ],
+          "noteRu": "3 л. ед. ч. (Anna — она)"
+        }
+      },
+      {
+        "sk": "Anna sa stretne s Petrom pred kinom.",
+        "ru": "Анна встретится с Петром у кинотеатра.",
+        "skAlternatives": [
+          "Anna sa s Petrom stretne pred kinom.",
+          "Pred kinom sa Anna stretne s Petrom."
+        ],
+        "ruAlternatives": [
+          "Анна встретится с Петером у кинотеатра.",
+          "Анна встретится с Петром перед кинотеатром.",
+          "Анна встретится с Петером перед кинотеатром."
+        ],
+        "gap": {
+          "form": "Petrom",
+          "baseForm": "Peter",
+          "otherForms": [
+            "Peter",
+            "Petra"
+          ],
+          "noteRu": "творительный падеж после s"
+        }
+      },
+      {
+        "sk": "Anna si oblieka nové šaty.",
+        "ru": "Анна надевает новое платье.",
+        "gap": {
+          "form": "nové",
+          "baseForm": "nový",
+          "otherForms": [
+            "nový",
+            "novú",
+            "novými"
+          ],
+          "noteRu": "мн. ч. (šaty), винительный падеж"
+        }
+      },
+      {
+        "sk": "Peter jej kúpil kvety.",
+        "ru": "Петер купил ей цветы.",
+        "skAlternatives": [
+          "Peter jej kúpil kvetiny."
+        ],
+        "ruAlternatives": [
+          "Пётр купил ей цветы.",
+          "Петр купил ей цветы."
+        ],
+        "gap": {
+          "form": "jej",
+          "baseForm": "ona",
+          "otherForms": [
+            "ju",
+            "mu",
+            "ho"
+          ],
+          "noteRu": "дательный падеж: кому?"
+        }
+      },
+      {
+        "sk": "Išli spolu do kina.",
+        "ru": "Они пошли вместе в кино.",
+        "skAlternatives": [
+          "Spolu išli do kina."
+        ],
+        "ruAlternatives": [
+          "Они вместе пошли в кино.",
+          "Вместе пошли в кино."
+        ],
+        "gap": {
+          "form": "kina",
+          "baseForm": "kino",
+          "otherForms": [
+            "kino",
+            "kine"
+          ],
+          "noteRu": "родительный падеж после do (куда?)"
+        }
+      },
+      {
+        "sk": "Po filme sa prechádzali po meste.",
+        "ru": "После фильма они гуляли по городу.",
+        "skAlternatives": [
+          "Po filme sa prechádzali mestom."
+        ],
+        "ruAlternatives": [
+          "После фильма гуляли по городу."
+        ],
+        "gap": {
+          "form": "filme",
+          "baseForm": "film",
+          "otherForms": [
+            "film",
+            "filmu"
+          ],
+          "noteRu": "местный падеж после po (после чего?)"
+        }
+      },
+      {
+        "sk": "Na rozlúčku dostala bozk.",
+        "ru": "На прощание она получила поцелуй.",
+        "skAlternatives": [
+          "Dostala bozk na rozlúčku."
+        ],
+        "ruAlternatives": [
+          "Она получила поцелуй на прощание."
+        ],
+        "gap": {
+          "form": "dostala",
+          "baseForm": "dostať",
+          "otherForms": [
+            "dostal",
+            "dostali"
+          ],
+          "noteRu": "прошедшее время, ж. р. (Anna)"
+        }
+      },
+      {
+        "sk": "Peter je milý a vtipný.",
+        "ru": "Петер милый и остроумный.",
+        "ruAlternatives": [
+          "Пётр милый и остроумный.",
+          "Петр милый и остроумный.",
+          "Петер милый и смешной."
+        ],
+        "gap": {
+          "form": "milý",
+          "baseForm": "milý",
+          "otherForms": [
+            "milá",
+            "milé"
+          ],
+          "noteRu": "м. р., согласуется с Peter"
+        }
+      },
+      {
+        "sk": "Anna dlho rozmýšľala, čo si oblečie.",
+        "ru": "Анна долго думала, что надеть.",
+        "ruAlternatives": [
+          "Анна долго думала, что ей надеть.",
+          "Анна долго размышляла, что надеть."
+        ],
+        "gap": {
+          "form": "oblečie",
+          "baseForm": "obliecť si",
+          "otherForms": [
+            "oblieka",
+            "obliekla"
+          ],
+          "noteRu": "будущее время совершенного вида"
+        }
+      },
+      {
+        "sk": "Rande bolo krásne.",
+        "ru": "Свидание было прекрасным.",
+        "ruAlternatives": [
+          "Свидание было прекрасное.",
+          "Свидание было чудесным."
+        ],
+        "gap": {
+          "form": "krásne",
+          "baseForm": "krásny",
+          "otherForms": [
+            "krásny",
+            "krásna"
+          ],
+          "noteRu": "ср. р., согласуется с rande"
+        }
+      },
+      {
+        "sk": "Kedy sa znova uvidíte?",
+        "ru": "Когда вы снова увидитесь?",
+        "skAlternatives": [
+          "Kedy sa opäť uvidíte?"
+        ],
+        "ruAlternatives": [
+          "Когда вы увидитесь снова?",
+          "Когда вы опять увидитесь?"
+        ],
+        "gap": {
+          "form": "uvidíte",
+          "baseForm": "uvidieť sa",
+          "otherForms": [
+            "uvidíme",
+            "uvidia"
+          ],
+          "noteRu": "2 л. мн. ч. (vy)"
+        }
+      },
+      {
+        "sk": "Anna sa zamilovala.",
+        "ru": "Анна влюбилась.",
+        "gap": {
+          "form": "zamilovala",
+          "baseForm": "zamilovať sa",
+          "otherForms": [
+            "zamiloval",
+            "zamilovali"
+          ],
+          "noteRu": "прошедшее время, ж. р."
+        }
+      },
+      {
+        "sk": "Peter na ňu čakal pol hodiny.",
+        "ru": "Петер ждал её полчаса.",
+        "skAlternatives": [
+          "Peter čakal na ňu pol hodiny."
+        ],
+        "ruAlternatives": [
+          "Пётр ждал её полчаса.",
+          "Петр ждал её полчаса."
+        ],
+        "gap": {
+          "form": "ňu",
+          "baseForm": "ona",
+          "otherForms": [
+            "ju",
+            "nej",
+            "jej"
+          ],
+          "noteRu": "винительный падеж после предлога: na ňu"
+        }
+      },
+      {
+        "sk": "Večer ju odprevadil domov.",
+        "ru": "Вечером он проводил её домой.",
+        "skAlternatives": [
+          "Odprevadil ju večer domov."
+        ],
+        "ruAlternatives": [
+          "Вечером проводил её домой.",
+          "Он проводил её домой вечером."
+        ],
+        "gap": {
+          "form": "ju",
+          "baseForm": "ona",
+          "otherForms": [
+            "jej",
+            "ňu"
+          ],
+          "noteRu": "винительный падеж: кого?"
+        }
+      },
+      {
+        "sk": "Anna sa ponáhľa, mešká na rande.",
+        "ru": "Анна спешит, она опаздывает на свидание.",
+        "ruAlternatives": [
+          "Анна торопится, она опаздывает на свидание.",
+          "Анна спешит, опаздывает на свидание."
+        ],
+        "gap": {
+          "form": "mešká",
+          "baseForm": "meškať",
+          "otherForms": [
+            "meškám",
+            "meškajú"
+          ],
+          "noteRu": "3 л. ед. ч."
+        }
+      }
+    ],
+    "a2-2-3": [
+      {
+        "sk": "Dobrý deň, pani Nováková.",
+        "ru": "Здравствуйте, госпожа Новакова.",
+        "ruAlternatives": [
+          "Добрый день, госпожа Новакова.",
+          "Здравствуйте, пани Новакова."
+        ]
+      },
+      {
+        "sk": "Ahoj, rád ťa vidím!",
+        "ru": "Привет, рад тебя видеть!",
+        "skAlternatives": [
+          "Ahoj, rada ťa vidím!"
+        ],
+        "ruAlternatives": [
+          "Привет, рада тебя видеть!"
+        ],
+        "gap": {
+          "form": "ťa",
+          "baseForm": "ty",
+          "otherForms": [
+            "ti",
+            "tebe"
+          ],
+          "noteRu": "винительный падеж (краткая форма): кого?"
+        }
+      },
+      {
+        "sk": "Kamaráti sa pri stretnutí objímajú.",
+        "ru": "Друзья при встрече обнимаются.",
+        "skAlternatives": [
+          "Pri stretnutí sa kamaráti objímajú."
+        ],
+        "ruAlternatives": [
+          "При встрече друзья обнимаются."
+        ],
+        "gap": {
+          "form": "stretnutí",
+          "baseForm": "stretnutie",
+          "otherForms": [
+            "stretnutie",
+            "stretnutia"
+          ],
+          "noteRu": "местный падеж после pri"
+        }
+      },
+      {
+        "sk": "Na Slovensku si pri pozdrave podávame ruku.",
+        "ru": "В Словакии при приветствии мы пожимаем руку.",
+        "skAlternatives": [
+          "Pri pozdrave si na Slovensku podávame ruku."
+        ],
+        "ruAlternatives": [
+          "В Словакии при приветствии пожимают руку.",
+          "В Словакии при приветствии мы жмём руку."
+        ],
+        "gap": {
+          "form": "ruku",
+          "baseForm": "ruka",
+          "otherForms": [
+            "ruka",
+            "ruke"
+          ],
+          "noteRu": "винительный падеж: что?"
+        }
+      },
+      {
+        "sk": "Dobré ráno, ako ste sa vyspali?",
+        "ru": "Доброе утро, как вы спали?",
+        "ruAlternatives": [
+          "Доброе утро, как вы выспались?",
+          "Доброе утро, как спалось?"
+        ],
+        "gap": {
+          "form": "Dobré",
+          "baseForm": "dobrý",
+          "otherForms": [
+            "Dobrý",
+            "Dobrá"
+          ],
+          "noteRu": "ср. р., согласуется с ráno"
+        }
+      },
+      {
+        "sk": "Dobrý večer, vitajte u nás!",
+        "ru": "Добрый вечер, добро пожаловать к нам!",
+        "ruAlternatives": [
+          "Добрый вечер, добро пожаловать!"
+        ],
+        "gap": {
+          "form": "vitajte",
+          "baseForm": "vitať",
+          "otherForms": [
+            "vitaj",
+            "vitajú"
+          ],
+          "noteRu": "повелительное наклонение, вежливо / мн. ч."
+        }
+      },
+      {
+        "sk": "Babku pozdravíme bozkom na líce.",
+        "ru": "Бабушку мы поприветствуем поцелуем в щёку.",
+        "ruAlternatives": [
+          "Мы поприветствуем бабушку поцелуем в щёку.",
+          "Бабушку поприветствуем поцелуем в щёку.",
+          "Бабушку мы поприветствуем поцелуем в щеку."
+        ],
+        "gap": {
+          "form": "bozkom",
+          "baseForm": "bozk",
+          "otherForms": [
+            "bozk",
+            "bozku"
+          ],
+          "noteRu": "творительный падеж: чем?"
+        }
+      },
+      {
+        "sk": "Sused ma pozdravil kývaním hlavy.",
+        "ru": "Сосед поздоровался со мной кивком головы.",
+        "skAlternatives": [
+          "Sused ma kývaním hlavy pozdravil."
+        ],
+        "ruAlternatives": [
+          "Сосед поприветствовал меня кивком головы."
+        ],
+        "gap": {
+          "form": "pozdravil",
+          "baseForm": "pozdraviť",
+          "otherForms": [
+            "pozdravila",
+            "pozdravili"
+          ],
+          "noteRu": "прошедшее время, м. р. (sused)"
+        }
+      },
+      {
+        "sk": "Ako sa máš? — Ďakujem, dobre.",
+        "ru": "Как дела? — Спасибо, хорошо.",
+        "ruAlternatives": [
+          "Как ты? — Спасибо, хорошо.",
+          "Как у тебя дела? — Спасибо, хорошо."
+        ],
+        "gap": {
+          "form": "máš",
+          "baseForm": "mať sa",
+          "otherForms": [
+            "máte",
+            "mám"
+          ],
+          "noteRu": "неформально: ty"
+        }
+      },
+      {
+        "sk": "Teší ma, volám sa Eva.",
+        "ru": "Очень приятно, меня зовут Ева.",
+        "ruAlternatives": [
+          "Приятно познакомиться, меня зовут Ева.",
+          "Рада познакомиться, меня зовут Ева."
+        ],
+        "gap": {
+          "form": "volám",
+          "baseForm": "volať sa",
+          "otherForms": [
+            "voláš",
+            "volá"
+          ],
+          "noteRu": "1 л. ед. ч.: меня зовут"
+        }
+      },
+      {
+        "sk": "Dovidenia, pekný deň!",
+        "ru": "До свидания, хорошего дня!",
+        "ruAlternatives": [
+          "До свидания, хорошего вам дня!",
+          "До свидания, приятного дня!"
+        ],
+        "gap": {
+          "form": "pekný",
+          "baseForm": "pekný",
+          "otherForms": [
+            "pekná",
+            "pekné"
+          ],
+          "noteRu": "м. р., согласуется с deň"
+        }
+      },
+      {
+        "sk": "Pozdravuj odo mňa rodičov!",
+        "ru": "Передавай от меня привет родителям!",
+        "skAlternatives": [
+          "Pozdravuj rodičov odo mňa!"
+        ],
+        "ruAlternatives": [
+          "Передай от меня привет родителям!",
+          "Передавай привет родителям от меня!"
+        ],
+        "gap": {
+          "form": "rodičov",
+          "baseForm": "rodičia",
+          "otherForms": [
+            "rodičia",
+            "rodičom"
+          ],
+          "noteRu": "винительный падеж мн. ч. одуш."
+        }
+      },
+      {
+        "sk": "S pánom riaditeľom si vykáme.",
+        "ru": "С господином директором мы на вы.",
+        "ruAlternatives": [
+          "С господином директором мы общаемся на вы."
+        ],
+        "gap": {
+          "form": "riaditeľom",
+          "baseForm": "riaditeľ",
+          "otherForms": [
+            "riaditeľ",
+            "riaditeľa"
+          ],
+          "noteRu": "творительный падеж после s"
+        }
+      },
+      {
+        "sk": "Môžeme si tykať?",
+        "ru": "Можем перейти на ты?",
+        "ruAlternatives": [
+          "Давай перейдём на ты?",
+          "Можно на ты?",
+          "Можем на ты?"
+        ],
+        "gap": {
+          "form": "tykať",
+          "baseForm": "tykať",
+          "otherForms": [
+            "tykáme",
+            "tykajú"
+          ],
+          "noteRu": "инфинитив после môcť"
+        }
+      },
+      {
+        "sk": "Čau, uvidíme sa zajtra!",
+        "ru": "Пока, увидимся завтра!",
+        "skAlternatives": [
+          "Čau, zajtra sa uvidíme!"
+        ],
+        "ruAlternatives": [
+          "Пока, завтра увидимся!"
+        ],
+        "gap": {
+          "form": "uvidíme",
+          "baseForm": "uvidieť sa",
+          "otherForms": [
+            "uvidíte",
+            "uvidia"
+          ],
+          "noteRu": "1 л. мн. ч.: мы увидимся"
+        }
+      }
+    ],
+    "a2-2-4": [
+      {
+        "sk": "Peter číta noviny v kuchyni.",
+        "ru": "Петер читает газету на кухне.",
+        "skAlternatives": [
+          "V kuchyni Peter číta noviny."
+        ],
+        "ruAlternatives": [
+          "Пётр читает газету на кухне.",
+          "Петр читает газету на кухне."
+        ],
+        "gap": {
+          "form": "kuchyni",
+          "baseForm": "kuchyňa",
+          "otherForms": [
+            "kuchyňa",
+            "kuchyňu"
+          ],
+          "noteRu": "местный падеж после v (где?)"
+        }
+      },
+      {
+        "sk": "Mária sa cíti unavená.",
+        "ru": "Мария чувствует себя уставшей.",
+        "ruAlternatives": [
+          "Мария чувствует себя усталой.",
+          "Мария устала."
+        ],
+        "gap": {
+          "form": "unavená",
+          "baseForm": "unavený",
+          "otherForms": [
+            "unavený",
+            "unavené"
+          ],
+          "noteRu": "ж. р., согласуется с Mária"
+        }
+      },
+      {
+        "sk": "Prečo je Jana smutná?",
+        "ru": "Почему Яна грустная?",
+        "ruAlternatives": [
+          "Почему Яна грустит?",
+          "Отчего Яна грустная?"
+        ],
+        "gap": {
+          "form": "smutná",
+          "baseForm": "smutný",
+          "otherForms": [
+            "smutný",
+            "smutné"
+          ],
+          "noteRu": "ж. р., согласуется с Jana"
+        }
+      },
+      {
+        "sk": "Tomáš sa cíti dobre.",
+        "ru": "Томаш чувствует себя хорошо.",
+        "gap": {
+          "form": "cíti",
+          "baseForm": "cítiť sa",
+          "otherForms": [
+            "cítim",
+            "cítia"
+          ],
+          "noteRu": "3 л. ед. ч."
+        }
+      },
+      {
+        "sk": "Babka varí obed.",
+        "ru": "Бабушка готовит обед.",
+        "skAlternatives": [
+          "Stará mama varí obed."
+        ],
+        "ruAlternatives": [
+          "Бабушка варит обед."
+        ],
+        "gap": {
+          "form": "varí",
+          "baseForm": "variť",
+          "otherForms": [
+            "varím",
+            "varia"
+          ],
+          "noteRu": "3 л. ед. ч."
+        }
+      },
+      {
+        "sk": "Otec je nahnevaný, lebo mešká autobus.",
+        "ru": "Папа сердится, потому что опаздывает автобус.",
+        "skAlternatives": [
+          "Otec je nahnevaný, pretože mešká autobus.",
+          "Otec je nahnevaný, lebo autobus mešká."
+        ],
+        "ruAlternatives": [
+          "Отец сердится, потому что автобус опаздывает.",
+          "Папа злится, потому что опаздывает автобус.",
+          "Папа сердится, потому что автобус опаздывает."
+        ],
+        "gap": {
+          "form": "nahnevaný",
+          "baseForm": "nahnevaný",
+          "otherForms": [
+            "nahnevaná",
+            "nahnevaní"
+          ],
+          "noteRu": "м. р., согласуется с otec"
+        }
+      },
+      {
+        "sk": "Čo robí tvoj brat? — Pozerá film.",
+        "ru": "Что делает твой брат? — Смотрит фильм.",
+        "ruAlternatives": [
+          "Чем занимается твой брат? — Смотрит фильм."
+        ],
+        "gap": {
+          "form": "robí",
+          "baseForm": "robiť",
+          "otherForms": [
+            "robíš",
+            "robia"
+          ],
+          "noteRu": "3 л. ед. ч."
+        }
+      },
+      {
+        "sk": "Lucia je šťastná, má nového priateľa.",
+        "ru": "Люция счастлива, у неё новый парень.",
+        "ruAlternatives": [
+          "Люция счастлива, у неё новый друг.",
+          "Луция счастлива, у неё новый парень."
+        ],
+        "gap": {
+          "form": "nového",
+          "baseForm": "nový",
+          "otherForms": [
+            "nový",
+            "novým"
+          ],
+          "noteRu": "винительный падеж м. р. одуш."
+        }
+      },
+      {
+        "sk": "Deti sa hrajú na dvore.",
+        "ru": "Дети играют во дворе.",
+        "skAlternatives": [
+          "Na dvore sa hrajú deti."
+        ],
+        "ruAlternatives": [
+          "Во дворе играют дети."
+        ],
+        "gap": {
+          "form": "hrajú",
+          "baseForm": "hrať sa",
+          "otherForms": [
+            "hrá",
+            "hráme"
+          ],
+          "noteRu": "3 л. мн. ч."
+        }
+      },
+      {
+        "sk": "Starý otec je chorý, leží v posteli.",
+        "ru": "Дедушка болен, лежит в постели.",
+        "skAlternatives": [
+          "Dedko je chorý, leží v posteli."
+        ],
+        "ruAlternatives": [
+          "Дедушка болеет, лежит в постели.",
+          "Дедушка болен, он лежит в постели."
+        ],
+        "gap": {
+          "form": "chorý",
+          "baseForm": "chorý",
+          "otherForms": [
+            "chorá",
+            "choré"
+          ],
+          "noteRu": "м. р., согласуется со starý otec"
+        }
+      },
+      {
+        "sk": "Ako sa cíti tvoja mama?",
+        "ru": "Как себя чувствует твоя мама?",
+        "skAlternatives": [
+          "Ako sa tvoja mama cíti?"
+        ],
+        "ruAlternatives": [
+          "Как чувствует себя твоя мама?",
+          "Как твоя мама себя чувствует?"
+        ],
+        "gap": {
+          "form": "tvoja",
+          "baseForm": "tvoj",
+          "otherForms": [
+            "tvoj",
+            "tvoje"
+          ],
+          "noteRu": "ж. р., согласуется с mama"
+        }
+      },
+      {
+        "sk": "Zuzana sa bojí psov.",
+        "ru": "Зузана боится собак.",
+        "gap": {
+          "form": "psov",
+          "baseForm": "pes",
+          "otherForms": [
+            "psy",
+            "psom"
+          ],
+          "noteRu": "родительный падеж после báť sa"
+        }
+      },
+      {
+        "sk": "Martin práve telefonuje s kamarátom.",
+        "ru": "Мартин сейчас разговаривает по телефону с другом.",
+        "ruAlternatives": [
+          "Мартин как раз говорит по телефону с другом.",
+          "Мартин сейчас говорит по телефону с другом."
+        ],
+        "gap": {
+          "form": "kamarátom",
+          "baseForm": "kamarát",
+          "otherForms": [
+            "kamarát",
+            "kamaráta"
+          ],
+          "noteRu": "творительный падеж после s"
+        }
+      },
+      {
+        "sk": "Je nervózna, lebo má zajtra skúšku.",
+        "ru": "Она нервничает, потому что у неё завтра экзамен.",
+        "skAlternatives": [
+          "Je nervózna, pretože má zajtra skúšku."
+        ],
+        "ruAlternatives": [
+          "Она нервничает, потому что завтра у неё экзамен."
+        ],
+        "gap": {
+          "form": "nervózna",
+          "baseForm": "nervózny",
+          "otherForms": [
+            "nervózny",
+            "nervózne"
+          ],
+          "noteRu": "ж. р. (она)"
+        }
+      },
+      {
+        "sk": "Mama sa usmieva a spieva.",
+        "ru": "Мама улыбается и поёт.",
+        "ruAlternatives": [
+          "Мама улыбается и напевает."
+        ],
+        "gap": {
+          "form": "spieva",
+          "baseForm": "spievať",
+          "otherForms": [
+            "spievam",
+            "spievajú"
+          ],
+          "noteRu": "3 л. ед. ч."
+        }
+      }
+    ],
+    "a2-2-5": [
+      {
+        "sk": "Môj brat je veľmi priateľský.",
+        "ru": "Мой брат очень дружелюбный.",
+        "gap": {
+          "form": "priateľský",
+          "baseForm": "priateľský",
+          "otherForms": [
+            "priateľská",
+            "priateľské"
+          ],
+          "noteRu": "м. р., согласуется с brat"
+        }
+      },
+      {
+        "sk": "Moja kamarátka je múdra a skromná.",
+        "ru": "Моя подруга умная и скромная.",
+        "gap": {
+          "form": "skromná",
+          "baseForm": "skromný",
+          "otherForms": [
+            "skromný",
+            "skromné"
+          ],
+          "noteRu": "ж. р., согласуется с kamarátka"
+        }
+      },
+      {
+        "sk": "Náš sused je trochu lenivý.",
+        "ru": "Наш сосед немного ленивый.",
+        "ruAlternatives": [
+          "Наш сосед немного ленив.",
+          "Наш сосед немножко ленивый."
+        ],
+        "gap": {
+          "form": "Náš",
+          "baseForm": "náš",
+          "otherForms": [
+            "Naša",
+            "Naše"
+          ],
+          "noteRu": "м. р., согласуется с sused"
+        }
+      },
+      {
+        "sk": "Je to čestný muž.",
+        "ru": "Это честный мужчина.",
+        "skAlternatives": [
+          "To je čestný muž."
+        ],
+        "ruAlternatives": [
+          "Он честный мужчина.",
+          "Он честный человек."
+        ],
+        "gap": {
+          "form": "čestný",
+          "baseForm": "čestný",
+          "otherForms": [
+            "čestná",
+            "čestné"
+          ],
+          "noteRu": "м. р., согласуется с muž"
+        }
+      },
+      {
+        "sk": "Jej sestry sú veľmi zábavné.",
+        "ru": "Её сёстры очень весёлые.",
+        "ruAlternatives": [
+          "Её сестры очень весёлые.",
+          "Её сёстры очень забавные."
+        ],
+        "gap": {
+          "form": "zábavné",
+          "baseForm": "zábavný",
+          "otherForms": [
+            "zábavná",
+            "zábavní"
+          ],
+          "noteRu": "мн. ч. ж. р.: -é"
+        }
+      },
+      {
+        "sk": "Peter je pracovitý, ale netrpezlivý.",
+        "ru": "Петер трудолюбивый, но нетерпеливый.",
+        "ruAlternatives": [
+          "Пётр трудолюбивый, но нетерпеливый.",
+          "Петр трудолюбивый, но нетерпеливый."
+        ],
+        "gap": {
+          "form": "netrpezlivý",
+          "baseForm": "netrpezlivý",
+          "otherForms": [
+            "netrpezlivá",
+            "netrpezliví"
+          ],
+          "noteRu": "м. р. ед. ч."
+        }
+      },
+      {
+        "sk": "Aký je tvoj nový šéf?",
+        "ru": "Какой твой новый начальник?",
+        "ruAlternatives": [
+          "Какой у тебя новый начальник?",
+          "Каков твой новый начальник?"
+        ],
+        "gap": {
+          "form": "Aký",
+          "baseForm": "aký",
+          "otherForms": [
+            "Aká",
+            "Akí"
+          ],
+          "noteRu": "м. р., согласуется с šéf"
+        }
+      },
+      {
+        "sk": "Naši susedia sú milí ľudia.",
+        "ru": "Наши соседи — милые люди.",
+        "ruAlternatives": [
+          "Наши соседи милые люди.",
+          "Наши соседи — приятные люди."
+        ],
+        "gap": {
+          "form": "milí",
+          "baseForm": "milý",
+          "otherForms": [
+            "milé",
+            "milý"
+          ],
+          "noteRu": "мн. ч. м. р. одуш.: -í"
+        }
+      },
+      {
+        "sk": "Nemám rád sebeckých ľudí.",
+        "ru": "Я не люблю эгоистичных людей.",
+        "skAlternatives": [
+          "Nemám rada sebeckých ľudí."
+        ],
+        "ruAlternatives": [
+          "Не люблю эгоистичных людей."
+        ],
+        "gap": {
+          "form": "sebeckých",
+          "baseForm": "sebecký",
+          "otherForms": [
+            "sebeckí",
+            "sebeckým"
+          ],
+          "noteRu": "винительный падеж мн. ч. одуш."
+        }
+      },
+      {
+        "sk": "Moja babka je vždy veselá.",
+        "ru": "Моя бабушка всегда весёлая.",
+        "skAlternatives": [
+          "Moja stará mama je vždy veselá."
+        ],
+        "ruAlternatives": [
+          "Моя бабушка всегда весела."
+        ],
+        "gap": {
+          "form": "veselá",
+          "baseForm": "veselý",
+          "otherForms": [
+            "veselý",
+            "veselé"
+          ],
+          "noteRu": "ж. р., согласуется с babka"
+        }
+      },
+      {
+        "sk": "Učiteľka bola prísna, ale spravodlivá.",
+        "ru": "Учительница была строгая, но справедливая.",
+        "ruAlternatives": [
+          "Учительница была строгой, но справедливой."
+        ],
+        "gap": {
+          "form": "spravodlivá",
+          "baseForm": "spravodlivý",
+          "otherForms": [
+            "spravodlivý",
+            "spravodlivé"
+          ],
+          "noteRu": "ж. р., согласуется с učiteľka"
+        }
+      },
+      {
+        "sk": "Tvoj priateľ je veľmi zdvorilý.",
+        "ru": "Твой парень очень вежливый.",
+        "ruAlternatives": [
+          "Твой друг очень вежливый."
+        ],
+        "gap": {
+          "form": "zdvorilý",
+          "baseForm": "zdvorilý",
+          "otherForms": [
+            "zdvorilá",
+            "zdvorilí"
+          ],
+          "noteRu": "м. р. ед. ч."
+        }
+      },
+      {
+        "sk": "Deti sú dnes veľmi neposlušné.",
+        "ru": "Дети сегодня очень непослушные.",
+        "skAlternatives": [
+          "Dnes sú deti veľmi neposlušné."
+        ],
+        "ruAlternatives": [
+          "Сегодня дети очень непослушные."
+        ],
+        "gap": {
+          "form": "neposlušné",
+          "baseForm": "neposlušný",
+          "otherForms": [
+            "neposlušný",
+            "neposlušná"
+          ],
+          "noteRu": "мн. ч. (deti): -é"
+        }
+      },
+      {
+        "sk": "Hľadám spoľahlivého kolegu.",
+        "ru": "Я ищу надёжного коллегу.",
+        "skAlternatives": [
+          "Ja hľadám spoľahlivého kolegu."
+        ],
+        "ruAlternatives": [
+          "Ищу надёжного коллегу."
+        ],
+        "gap": {
+          "form": "spoľahlivého",
+          "baseForm": "spoľahlivý",
+          "otherForms": [
+            "spoľahlivý",
+            "spoľahlivému"
+          ],
+          "noteRu": "винительный падеж м. р. одуш."
+        }
+      },
+      {
+        "sk": "Je to sympatické dievča.",
+        "ru": "Это симпатичная девушка.",
+        "skAlternatives": [
+          "To je sympatické dievča."
+        ],
+        "ruAlternatives": [
+          "Она симпатичная девушка."
+        ],
+        "gap": {
+          "form": "sympatické",
+          "baseForm": "sympatický",
+          "otherForms": [
+            "sympatická",
+            "sympatický"
+          ],
+          "noteRu": "ср. р., согласуется с dievča"
+        }
+      }
+    ],
+    "a2-2-6": [
+      {
+        "sk": "Mladí ľudia chodia radi na zábavy.",
+        "ru": "Молодые люди любят ходить на вечеринки.",
+        "ruAlternatives": [
+          "Молодёжь любит ходить на вечеринки."
+        ],
+        "gap": {
+          "form": "Mladí",
+          "baseForm": "mladý",
+          "otherForms": [
+            "Mladý",
+            "Mladé"
+          ],
+          "noteRu": "мн. ч. м. р. одуш.: -í (не -ý)"
+        }
+      },
+      {
+        "sk": "Pekní chlapci stoja pred bránou.",
+        "ru": "Красивые парни стоят у ворот.",
+        "ruAlternatives": [
+          "Красивые ребята стоят у ворот.",
+          "Симпатичные парни стоят у ворот.",
+          "Красивые парни стоят перед воротами."
+        ],
+        "gap": {
+          "form": "Pekní",
+          "baseForm": "pekný",
+          "otherForms": [
+            "Pekný",
+            "Pekné"
+          ],
+          "noteRu": "мн. ч. м. р. одуш.: -í"
+        }
+      },
+      {
+        "sk": "Hostia sedeli za veľkým stolom.",
+        "ru": "Гости сидели за большим столом.",
+        "gap": {
+          "form": "veľkým",
+          "baseForm": "veľký",
+          "otherForms": [
+            "veľký",
+            "veľkom"
+          ],
+          "noteRu": "творительный падеж после za"
+        }
+      },
+      {
+        "sk": "Film bol o láske a priateľstve.",
+        "ru": "Фильм был о любви и дружбе.",
+        "gap": {
+          "form": "láske",
+          "baseForm": "láska",
+          "otherForms": [
+            "láska",
+            "lásku"
+          ],
+          "noteRu": "местный падеж после o"
+        }
+      },
+      {
+        "sk": "Dievčatá sa smiali celý večer.",
+        "ru": "Девочки смеялись весь вечер.",
+        "ruAlternatives": [
+          "Девушки смеялись весь вечер."
+        ],
+        "gap": {
+          "form": "Dievčatá",
+          "baseForm": "dievča",
+          "otherForms": [
+            "Dievča",
+            "Dievčat"
+          ],
+          "noteRu": "им. п. мн. ч."
+        }
+      },
+      {
+        "sk": "Bratia mi vždy hovoria pravdu.",
+        "ru": "Братья мне всегда говорят правду.",
+        "skAlternatives": [
+          "Bratia mi hovoria vždy pravdu."
+        ],
+        "ruAlternatives": [
+          "Братья всегда говорят мне правду."
+        ],
+        "gap": {
+          "form": "Bratia",
+          "baseForm": "brat",
+          "otherForms": [
+            "Brat",
+            "Bratov"
+          ],
+          "noteRu": "им. п. мн. ч. одуш."
+        }
+      },
+      {
+        "sk": "Na rande prišiel s ružami.",
+        "ru": "На свидание он пришёл с розами.",
+        "skAlternatives": [
+          "Prišiel na rande s ružami."
+        ],
+        "ruAlternatives": [
+          "Он пришёл на свидание с розами."
+        ],
+        "gap": {
+          "form": "ružami",
+          "baseForm": "ruža",
+          "otherForms": [
+            "ruže",
+            "ruží"
+          ],
+          "noteRu": "творительный падеж мн. ч. после s"
+        }
+      },
+      {
+        "sk": "Všetci hostia boli veselí.",
+        "ru": "Все гости были весёлые.",
+        "ruAlternatives": [
+          "Все гости были весёлыми."
+        ],
+        "gap": {
+          "form": "veselí",
+          "baseForm": "veselý",
+          "otherForms": [
+            "veselý",
+            "veselé"
+          ],
+          "noteRu": "мн. ч. м. р. одуш.: -í"
+        }
+      },
+      {
+        "sk": "Mám dvoch bratov a tri sestry.",
+        "ru": "У меня два брата и три сестры.",
+        "gap": {
+          "form": "bratov",
+          "baseForm": "brat",
+          "otherForms": [
+            "bratia",
+            "bratom"
+          ],
+          "noteRu": "винительный падеж мн. ч. одуш. после dvoch"
+        }
+      },
+      {
+        "sk": "Rozprávali sme sa o dovolenke.",
+        "ru": "Мы разговаривали об отпуске.",
+        "ruAlternatives": [
+          "Мы говорили об отпуске.",
+          "Мы поговорили об отпуске."
+        ],
+        "gap": {
+          "form": "dovolenke",
+          "baseForm": "dovolenka",
+          "otherForms": [
+            "dovolenka",
+            "dovolenku"
+          ],
+          "noteRu": "местный падеж после o"
+        }
+      },
+      {
+        "sk": "Objatie povie viac ako slová.",
+        "ru": "Объятие скажет больше, чем слова.",
+        "targetWords": [
+          "objatie"
+        ],
+        "ruAlternatives": [
+          "Объятия говорят больше, чем слова.",
+          "Объятие говорит больше, чем слова.",
+          "Объятие скажет больше слов."
+        ],
+        "gap": {
+          "form": "slová",
+          "baseForm": "slovo",
+          "otherForms": [
+            "slovo",
+            "slov"
+          ],
+          "noteRu": "им. п. мн. ч.: slová (с долгим á)"
+        }
+      },
+      {
+        "sk": "Dnes je pekný slnečný deň.",
+        "ru": "Сегодня хороший солнечный день.",
+        "ruAlternatives": [
+          "Сегодня прекрасный солнечный день."
+        ],
+        "gap": {
+          "form": "slnečný",
+          "baseForm": "slnečný",
+          "otherForms": [
+            "slnečná",
+            "slnečné"
+          ],
+          "noteRu": "м. р., согласуется с deň"
+        }
+      },
+      {
+        "sk": "Kúpila som si nové topánky.",
+        "ru": "Я купила себе новые туфли.",
+        "skAlternatives": [
+          "Kúpil som si nové topánky."
+        ],
+        "ruAlternatives": [
+          "Я купил себе новые туфли.",
+          "Я купила новые туфли.",
+          "Я купила себе новую обувь.",
+          "Я купил себе новую обувь."
+        ],
+        "gap": {
+          "form": "topánky",
+          "baseForm": "topánka",
+          "otherForms": [
+            "topánku",
+            "topánok"
+          ],
+          "noteRu": "винительный падеж мн. ч."
+        }
+      },
+      {
+        "sk": "Večer pôjdeme s priateľmi do kina.",
+        "ru": "Вечером мы пойдём с друзьями в кино.",
+        "skAlternatives": [
+          "Večer pôjdeme do kina s priateľmi."
+        ],
+        "ruAlternatives": [
+          "Вечером пойдём с друзьями в кино.",
+          "Вечером мы с друзьями пойдём в кино."
+        ],
+        "gap": {
+          "form": "priateľmi",
+          "baseForm": "priateľ",
+          "otherForms": [
+            "priatelia",
+            "priateľov"
+          ],
+          "noteRu": "творительный падеж мн. ч. после s"
+        }
+      },
+      {
+        "sk": "Ľúbim ťa, povedal jej potichu.",
+        "ru": "Я люблю тебя, — тихо сказал он ей.",
+        "ruAlternatives": [
+          "Люблю тебя, — тихо сказал он ей.",
+          "Я тебя люблю, — тихо сказал он ей."
+        ],
+        "gap": {
+          "form": "povedal",
+          "baseForm": "povedať",
+          "otherForms": [
+            "povedala",
+            "povedali"
+          ],
+          "noteRu": "прошедшее время, м. р. (он)"
+        }
+      }
+    ],
+    "a2-2-7": [
+      {
+        "sk": "Máš dnes večer čas?",
+        "ru": "У тебя есть время сегодня вечером?",
+        "ruAlternatives": [
+          "Ты сегодня вечером свободен?",
+          "Ты свободна сегодня вечером?",
+          "У тебя сегодня вечером есть время?",
+          "Ты свободен сегодня вечером?"
+        ],
+        "gap": {
+          "form": "čas",
+          "baseForm": "čas",
+          "otherForms": [
+            "času",
+            "časom"
+          ],
+          "noteRu": "винительный падеж: mať čo?"
+        }
+      },
+      {
+        "sk": "Nepôjdeme spolu do kina?",
+        "ru": "Может, сходим вместе в кино?",
+        "ruAlternatives": [
+          "Не пойдём вместе в кино?",
+          "Пойдём вместе в кино?",
+          "Может, пойдём вместе в кино?"
+        ],
+        "gap": {
+          "form": "kina",
+          "baseForm": "kino",
+          "otherForms": [
+            "kino",
+            "kine"
+          ],
+          "noteRu": "родительный падеж после do"
+        }
+      },
+      {
+        "sk": "Rád by som ťa pozval na večeru.",
+        "ru": "Я хотел бы пригласить тебя на ужин.",
+        "skAlternatives": [
+          "Rada by som ťa pozvala na večeru."
+        ],
+        "ruAlternatives": [
+          "Я хотела бы пригласить тебя на ужин.",
+          "Я бы хотел пригласить тебя на ужин.",
+          "Я бы хотела пригласить тебя на ужин."
+        ],
+        "gap": {
+          "form": "večeru",
+          "baseForm": "večera",
+          "otherForms": [
+            "večera",
+            "večeri"
+          ],
+          "noteRu": "винительный падеж после na (куда?)"
+        }
+      },
+      {
+        "sk": "Kde sa stretneme?",
+        "ru": "Где мы встретимся?",
+        "ruAlternatives": [
+          "Где встретимся?"
+        ],
+        "gap": {
+          "form": "stretneme",
+          "baseForm": "stretnúť sa",
+          "otherForms": [
+            "stretnem",
+            "stretnete"
+          ],
+          "noteRu": "1 л. мн. ч."
+        }
+      },
+      {
+        "sk": "Počkám ťa pri bráne o siedmej.",
+        "ru": "Я подожду тебя у ворот в семь.",
+        "targetWords": [
+          "brána"
+        ],
+        "skAlternatives": [
+          "O siedmej ťa počkám pri bráne."
+        ],
+        "ruAlternatives": [
+          "Подожду тебя у ворот в семь.",
+          "Я буду ждать тебя у ворот в семь.",
+          "Я подожду тебя у подъезда в семь."
+        ],
+        "gap": {
+          "form": "bráne",
+          "baseForm": "brána",
+          "otherForms": [
+            "bránu",
+            "brány"
+          ],
+          "noteRu": "местный падеж после pri"
+        }
+      },
+      {
+        "sk": "Prepáč, meškám desať minút.",
+        "ru": "Извини, я опаздываю на десять минут.",
+        "ruAlternatives": [
+          "Прости, я опаздываю на десять минут.",
+          "Извини, опаздываю на десять минут."
+        ],
+        "gap": {
+          "form": "minút",
+          "baseForm": "minúta",
+          "otherForms": [
+            "minúty",
+            "minútu"
+          ],
+          "noteRu": "родительный падеж мн. ч. после desať"
+        }
+      },
+      {
+        "sk": "Vyzeráš dnes nádherne!",
+        "ru": "Ты сегодня прекрасно выглядишь!",
+        "skAlternatives": [
+          "Dnes vyzeráš nádherne!"
+        ],
+        "ruAlternatives": [
+          "Ты прекрасно выглядишь сегодня!",
+          "Сегодня ты прекрасно выглядишь!"
+        ],
+        "gap": {
+          "form": "Vyzeráš",
+          "baseForm": "vyzerať",
+          "otherForms": [
+            "Vyzerám",
+            "Vyzeráte"
+          ],
+          "noteRu": "2 л. ед. ч. (ty)"
+        }
+      },
+      {
+        "sk": "Ďakujem, bol to krásny večer.",
+        "ru": "Спасибо, это был прекрасный вечер.",
+        "ruAlternatives": [
+          "Спасибо, вечер был прекрасный.",
+          "Спасибо, это был чудесный вечер."
+        ],
+        "gap": {
+          "form": "krásny",
+          "baseForm": "krásny",
+          "otherForms": [
+            "krásna",
+            "krásne"
+          ],
+          "noteRu": "м. р., согласуется с večer"
+        }
+      },
+      {
+        "sk": "Môžem ťa odprevadiť domov?",
+        "ru": "Можно тебя проводить домой?",
+        "ruAlternatives": [
+          "Могу я проводить тебя домой?",
+          "Можно проводить тебя домой?",
+          "Можно я провожу тебя домой?"
+        ],
+        "gap": {
+          "form": "odprevadiť",
+          "baseForm": "odprevadiť",
+          "otherForms": [
+            "odprevadím",
+            "odprevadil"
+          ],
+          "noteRu": "инфинитив после môcť"
+        }
+      },
+      {
+        "sk": "Zavolám ti zajtra, dobre?",
+        "ru": "Я позвоню тебе завтра, хорошо?",
+        "skAlternatives": [
+          "Zajtra ti zavolám, dobre?"
+        ],
+        "ruAlternatives": [
+          "Позвоню тебе завтра, хорошо?",
+          "Я тебе завтра позвоню, хорошо?",
+          "Я позвоню тебе завтра, ладно?"
+        ],
+        "gap": {
+          "form": "ti",
+          "baseForm": "ty",
+          "otherForms": [
+            "ťa",
+            "teba"
+          ],
+          "noteRu": "дательный падеж: кому?"
+        }
+      },
+      {
+        "sk": "Páčiš sa mi.",
+        "ru": "Ты мне нравишься.",
+        "gap": {
+          "form": "Páčiš",
+          "baseForm": "páčiť sa",
+          "otherForms": [
+            "Páči",
+            "Páčite"
+          ],
+          "noteRu": "2 л. ед. ч. (ty)"
+        }
+      },
+      {
+        "sk": "Chceš si so mnou zatancovať?",
+        "ru": "Хочешь потанцевать со мной?",
+        "ruAlternatives": [
+          "Хочешь со мной потанцевать?",
+          "Потанцуешь со мной?"
+        ],
+        "gap": {
+          "form": "mnou",
+          "baseForm": "ja",
+          "otherForms": [
+            "mňa",
+            "mne"
+          ],
+          "noteRu": "творительный падеж после s"
+        }
+      },
+      {
+        "sk": "Prepáč, ale už mám priateľa.",
+        "ru": "Извини, но у меня уже есть парень.",
+        "ruAlternatives": [
+          "Прости, но у меня уже есть парень.",
+          "Извини, но у меня уже есть друг."
+        ],
+        "gap": {
+          "form": "priateľa",
+          "baseForm": "priateľ",
+          "otherForms": [
+            "priateľ",
+            "priateľovi"
+          ],
+          "noteRu": "винительный падеж м. р. одуш."
+        }
+      },
+      {
+        "sk": "To je skvelý nápad!",
+        "ru": "Это отличная идея!",
+        "ruAlternatives": [
+          "Отличная идея!",
+          "Это прекрасная идея!"
+        ],
+        "gap": {
+          "form": "skvelý",
+          "baseForm": "skvelý",
+          "otherForms": [
+            "skvelá",
+            "skvelé"
+          ],
+          "noteRu": "м. р., согласуется с nápad"
+        }
+      },
+      {
+        "sk": "Teším sa na ďalšie stretnutie.",
+        "ru": "С нетерпением жду следующей встречи.",
+        "ruAlternatives": [
+          "Жду следующей встречи.",
+          "Я жду следующей встречи."
+        ],
+        "gap": {
+          "form": "ďalšie",
+          "baseForm": "ďalší",
+          "otherForms": [
+            "ďalšiu",
+            "ďalší"
+          ],
+          "noteRu": "ср. р., винительный падеж (stretnutie)"
+        }
+      }
+    ],
+    "a2-2-8": [
+      {
+        "sk": "Ľúbim ťa celým srdcom.",
+        "ru": "Я люблю тебя всем сердцем.",
+        "ruAlternatives": [
+          "Люблю тебя всем сердцем."
+        ],
+        "gap": {
+          "form": "celým",
+          "baseForm": "celý",
+          "otherForms": [
+            "celé",
+            "celom"
+          ],
+          "noteRu": "творительный падеж ср. р."
+        }
+      },
+      {
+        "sk": "Päť mladých ľudí čaká pred bránou.",
+        "ru": "Пятеро молодых людей ждут у ворот.",
+        "targetWords": [
+          "brána"
+        ],
+        "ruAlternatives": [
+          "Пять молодых людей ждут у ворот.",
+          "Пятеро молодых людей ждут перед воротами."
+        ],
+        "gap": {
+          "form": "mladých",
+          "baseForm": "mladý",
+          "otherForms": [
+            "mladí",
+            "mladým"
+          ],
+          "noteRu": "родительный падеж мн. ч. после päť"
+        }
+      },
+      {
+        "sk": "Dôležitá je len pravda.",
+        "ru": "Важна только правда.",
+        "targetWords": [
+          "pravda"
+        ],
+        "ruAlternatives": [
+          "Важна лишь правда.",
+          "Только правда важна."
+        ],
+        "gap": {
+          "form": "Dôležitá",
+          "baseForm": "dôležitý",
+          "otherForms": [
+            "Dôležitý",
+            "Dôležité"
+          ],
+          "noteRu": "ж. р., согласуется с pravda"
+        }
+      },
+      {
+        "sk": "Dostal od mamy bozk na dobrú noc.",
+        "ru": "Мама поцеловала его на ночь.",
+        "targetWords": [
+          "bozk"
+        ],
+        "ruAlternatives": [
+          "Он получил от мамы поцелуй на ночь.",
+          "Он получил от мамы поцелуй перед сном."
+        ],
+        "gap": {
+          "form": "dobrú",
+          "baseForm": "dobrý",
+          "otherForms": [
+            "dobrá",
+            "dobré"
+          ],
+          "noteRu": "винительный падеж ж. р. (noc)"
+        }
+      },
+      {
+        "sk": "Ďakujem ti za všetko.",
+        "ru": "Спасибо тебе за всё.",
+        "ruAlternatives": [
+          "Спасибо тебе за все.",
+          "Благодарю тебя за всё."
+        ],
+        "gap": {
+          "form": "všetko",
+          "baseForm": "všetok",
+          "otherForms": [
+            "všetky",
+            "všetci"
+          ],
+          "noteRu": "ср. р.: всё"
+        }
+      },
+      {
+        "sk": "Kývaním hlavy súhlasil.",
+        "ru": "Он согласился кивком головы.",
+        "targetWords": [
+          "kývanie"
+        ],
+        "skAlternatives": [
+          "Súhlasil kývaním hlavy."
+        ],
+        "ruAlternatives": [
+          "Кивком головы он согласился."
+        ],
+        "gap": {
+          "form": "súhlasil",
+          "baseForm": "súhlasiť",
+          "otherForms": [
+            "súhlasila",
+            "súhlasili"
+          ],
+          "noteRu": "прошедшее время, м. р."
+        }
+      },
+      {
+        "sk": "Kôň stojí pri bráne.",
+        "ru": "Лошадь стоит у ворот.",
+        "targetWords": [
+          "brána"
+        ],
+        "ruAlternatives": [
+          "Конь стоит у ворот."
+        ],
+        "gap": {
+          "form": "Kôň",
+          "baseForm": "kôň",
+          "otherForms": [
+            "Koňa",
+            "Kone"
+          ],
+          "noteRu": "им. п. ед. ч."
+        }
+      },
+      {
+        "sk": "Večer sa pôjdeme zabaviť.",
+        "ru": "Вечером мы пойдём развлечься.",
+        "ruAlternatives": [
+          "Вечером пойдём развлечься.",
+          "Вечером мы пойдём повеселиться."
+        ],
+        "gap": {
+          "form": "pôjdeme",
+          "baseForm": "ísť",
+          "otherForms": [
+            "pôjdem",
+            "pôjdu"
+          ],
+          "noteRu": "будущее время, 1 л. мн. ч."
+        }
+      },
+      {
+        "sk": "Džús je v chladničke.",
+        "ru": "Сок в холодильнике.",
+        "ruAlternatives": [
+          "Сок стоит в холодильнике."
+        ],
+        "gap": {
+          "form": "chladničke",
+          "baseForm": "chladnička",
+          "otherForms": [
+            "chladnička",
+            "chladničku"
+          ],
+          "noteRu": "местный падеж после v"
+        }
+      },
+      {
+        "sk": "Ďaleko od domu je mi smutno.",
+        "ru": "Вдали от дома мне грустно.",
+        "ruAlternatives": [
+          "Далеко от дома мне грустно."
+        ],
+        "gap": {
+          "form": "domu",
+          "baseForm": "dom",
+          "otherForms": [
+            "dom",
+            "dome"
+          ],
+          "noteRu": "родительный падеж после od"
+        }
+      },
+      {
+        "sk": "Čítala si tú knihu?",
+        "ru": "Ты читала эту книгу?",
+        "skAlternatives": [
+          "Čítal si tú knihu?"
+        ],
+        "ruAlternatives": [
+          "Ты читал эту книгу?",
+          "Ты читала ту книгу?",
+          "Ты читал ту книгу?"
+        ],
+        "gap": {
+          "form": "tú",
+          "baseForm": "ten",
+          "otherForms": [
+            "ten",
+            "tá"
+          ],
+          "noteRu": "винительный падеж ж. р."
+        }
+      },
+      {
+        "sk": "Vôňa kávy ma ráno zobudí.",
+        "ru": "Запах кофе будит меня утром.",
+        "ruAlternatives": [
+          "Утром меня будит запах кофе.",
+          "Запах кофе утром меня будит."
+        ],
+        "gap": {
+          "form": "kávy",
+          "baseForm": "káva",
+          "otherForms": [
+            "káva",
+            "kávu"
+          ],
+          "noteRu": "родительный падеж: запах чего?"
+        }
+      },
+      {
+        "sk": "Nemôžem nájsť kľúč od brány.",
+        "ru": "Я не могу найти ключ от ворот.",
+        "targetWords": [
+          "brána"
+        ],
+        "ruAlternatives": [
+          "Не могу найти ключ от ворот.",
+          "Не могу найти ключ от подъезда.",
+          "Я не могу найти ключ от подъезда."
+        ],
+        "gap": {
+          "form": "brány",
+          "baseForm": "brána",
+          "otherForms": [
+            "brána",
+            "bráne"
+          ],
+          "noteRu": "родительный падеж после od"
+        }
+      },
+      {
+        "sk": "Tá zábava bola úžasná.",
+        "ru": "Та вечеринка была потрясающей.",
+        "targetWords": [
+          "zábava"
+        ],
+        "ruAlternatives": [
+          "Эта вечеринка была потрясающей.",
+          "Та вечеринка была потрясающая.",
+          "Эта вечеринка была потрясающая."
+        ],
+        "gap": {
+          "form": "úžasná",
+          "baseForm": "úžasný",
+          "otherForms": [
+            "úžasný",
+            "úžasné"
+          ],
+          "noteRu": "ж. р., согласуется с zábava"
+        }
+      },
+      {
+        "sk": "Šťastie je byť spolu.",
+        "ru": "Счастье — быть вместе.",
+        "ruAlternatives": [
+          "Счастье — это быть вместе."
+        ]
+      }
+    ],
+    "a2-2-9": [
+      {
+        "sk": "Na zábave sa Eva zoznámila s Marekom.",
+        "ru": "На вечеринке Ева познакомилась с Мареком.",
+        "skAlternatives": [
+          "Eva sa zoznámila s Marekom na zábave.",
+          "Eva sa na zábave zoznámila s Marekom."
+        ],
+        "ruAlternatives": [
+          "Ева познакомилась с Мареком на вечеринке."
+        ],
+        "gap": {
+          "form": "Marekom",
+          "baseForm": "Marek",
+          "otherForms": [
+            "Marek",
+            "Mareka"
+          ],
+          "noteRu": "творительный падеж после s"
+        }
+      },
+      {
+        "sk": "Marek je vysoký a veľmi milý.",
+        "ru": "Марек высокий и очень милый.",
+        "ruAlternatives": [
+          "Марек высокий и очень приятный."
+        ],
+        "gap": {
+          "form": "vysoký",
+          "baseForm": "vysoký",
+          "otherForms": [
+            "vysoká",
+            "vysokí"
+          ],
+          "noteRu": "м. р. ед. ч."
+        }
+      },
+      {
+        "sk": "Pozval ju na rande do kaviarne.",
+        "ru": "Он пригласил её на свидание в кафе.",
+        "ruAlternatives": [
+          "Он позвал её на свидание в кафе.",
+          "Пригласил её на свидание в кафе."
+        ],
+        "gap": {
+          "form": "kaviarne",
+          "baseForm": "kaviareň",
+          "otherForms": [
+            "kaviareň",
+            "kaviarni"
+          ],
+          "noteRu": "родительный падеж после do"
+        }
+      },
+      {
+        "sk": "Pri stretnutí ju objal.",
+        "ru": "При встрече он её обнял.",
+        "ruAlternatives": [
+          "При встрече он обнял её.",
+          "Он обнял её при встрече."
+        ],
+        "gap": {
+          "form": "ju",
+          "baseForm": "ona",
+          "otherForms": [
+            "jej",
+            "ňu"
+          ],
+          "noteRu": "винительный падеж: кого?"
+        }
+      },
+      {
+        "sk": "Rozprávali sa o filmoch a hudbe.",
+        "ru": "Они разговаривали о фильмах и музыке.",
+        "ruAlternatives": [
+          "Они говорили о фильмах и музыке."
+        ],
+        "gap": {
+          "form": "filmoch",
+          "baseForm": "film",
+          "otherForms": [
+            "filmy",
+            "filmov"
+          ],
+          "noteRu": "местный падеж мн. ч. после o"
+        }
+      },
+      {
+        "sk": "Eva sa cítila veľmi šťastná.",
+        "ru": "Ева чувствовала себя очень счастливой.",
+        "ruAlternatives": [
+          "Ева была очень счастлива."
+        ],
+        "gap": {
+          "form": "šťastná",
+          "baseForm": "šťastný",
+          "otherForms": [
+            "šťastný",
+            "šťastné"
+          ],
+          "noteRu": "ж. р., согласуется с Eva"
+        }
+      },
+      {
+        "sk": "Nikdy mu neklame.",
+        "ru": "Она никогда ему не врёт.",
+        "ruAlternatives": [
+          "Она никогда не лжёт ему.",
+          "Она ему никогда не врёт.",
+          "Она никогда не врёт ему."
+        ],
+        "gap": {
+          "form": "mu",
+          "baseForm": "on",
+          "otherForms": [
+            "ho",
+            "ním"
+          ],
+          "noteRu": "дательный падеж: кому?"
+        }
+      },
+      {
+        "sk": "Pred bránou jej dal bozk.",
+        "ru": "У ворот он её поцеловал.",
+        "ruAlternatives": [
+          "У ворот он поцеловал её.",
+          "Перед воротами он её поцеловал."
+        ],
+        "gap": {
+          "form": "jej",
+          "baseForm": "ona",
+          "otherForms": [
+            "ju",
+            "ňu"
+          ],
+          "noteRu": "дательный падеж: кому?"
+        }
+      },
+      {
+        "sk": "Dobrý večer, pán Horváth, ako sa máte?",
+        "ru": "Добрый вечер, господин Хорват, как поживаете?",
+        "ruAlternatives": [
+          "Добрый вечер, господин Хорват, как у вас дела?",
+          "Добрый вечер, господин Хорват, как дела?"
+        ]
+      },
+      {
+        "sk": "Jeho sestra je tichá a hanblivá.",
+        "ru": "Его сестра тихая и стеснительная.",
+        "ruAlternatives": [
+          "Его сестра тихая и застенчивая."
+        ],
+        "gap": {
+          "form": "tichá",
+          "baseForm": "tichý",
+          "otherForms": [
+            "tichý",
+            "tiché"
+          ],
+          "noteRu": "ж. р., согласуется с sestra"
+        }
+      },
+      {
+        "sk": "Prečo sa smeješ?",
+        "ru": "Почему ты смеёшься?",
+        "ruAlternatives": [
+          "Чего ты смеёшься?",
+          "Почему смеёшься?"
+        ],
+        "gap": {
+          "form": "smeješ",
+          "baseForm": "smiať sa",
+          "otherForms": [
+            "smejem",
+            "smejú"
+          ],
+          "noteRu": "2 л. ед. ч. (ty)"
+        }
+      },
+      {
+        "sk": "Na rozlúčku si podali ruky.",
+        "ru": "На прощание они пожали друг другу руки.",
+        "ruAlternatives": [
+          "На прощание они пожали руки."
+        ],
+        "gap": {
+          "form": "ruky",
+          "baseForm": "ruka",
+          "otherForms": [
+            "ruku",
+            "rúk"
+          ],
+          "noteRu": "винительный падеж мн. ч."
+        }
+      },
+      {
+        "sk": "Ten film sa mi veľmi páčil.",
+        "ru": "Этот фильм мне очень понравился.",
+        "skAlternatives": [
+          "Veľmi sa mi páčil ten film."
+        ],
+        "ruAlternatives": [
+          "Мне очень понравился этот фильм."
+        ],
+        "gap": {
+          "form": "páčil",
+          "baseForm": "páčiť sa",
+          "otherForms": [
+            "páčila",
+            "páčilo"
+          ],
+          "noteRu": "прошедшее время м. р. (film)"
+        }
+      },
+      {
+        "sk": "Si nahnevaná? — Nie, len unavená.",
+        "ru": "Ты сердишься? — Нет, просто устала.",
+        "ruAlternatives": [
+          "Ты злишься? — Нет, просто устала.",
+          "Ты сердишься? — Нет, я просто устала."
+        ],
+        "gap": {
+          "form": "unavená",
+          "baseForm": "unavený",
+          "otherForms": [
+            "unavený",
+            "unavené"
+          ],
+          "noteRu": "ж. р. (она о себе)"
+        }
+      },
+      {
+        "sk": "Kývanie hlavy znamená áno.",
+        "ru": "Кивок головой означает «да».",
+        "ruAlternatives": [
+          "Кивок головы означает «да».",
+          "Кивок головой значит «да»."
+        ],
+        "gap": {
+          "form": "znamená",
+          "baseForm": "znamenať",
+          "otherForms": [
+            "znamenajú",
+            "znamenal"
+          ],
+          "noteRu": "3 л. ед. ч., настоящее время"
+        }
+      }
+    ],
+    "a2-2-10": [
+      {
+        "sk": "Moja kolegyňa je vždy usmiata a milá.",
+        "ru": "Моя коллега всегда улыбчивая и милая.",
+        "ruAlternatives": [
+          "Моя коллега всегда улыбается и очень мила."
+        ],
+        "gap": {
+          "form": "milá",
+          "baseForm": "milý",
+          "otherForms": [
+            "milý",
+            "milé"
+          ],
+          "noteRu": "ж. р., согласуется с kolegyňa"
+        }
+      },
+      {
+        "sk": "Rande sme mali v parku.",
+        "ru": "Свидание у нас было в парке.",
+        "skAlternatives": [
+          "Mali sme rande v parku."
+        ],
+        "ruAlternatives": [
+          "У нас было свидание в парке."
+        ],
+        "gap": {
+          "form": "parku",
+          "baseForm": "park",
+          "otherForms": [
+            "park",
+            "parkom"
+          ],
+          "noteRu": "местный падеж после v"
+        }
+      },
+      {
+        "sk": "Daj mi bozk!",
+        "ru": "Поцелуй меня!",
+        "ruAlternatives": [
+          "Дай мне поцелуй!"
+        ],
+        "gap": {
+          "form": "mi",
+          "baseForm": "ja",
+          "otherForms": [
+            "ma",
+            "mňa"
+          ],
+          "noteRu": "дательный падеж: кому?"
+        }
+      },
+      {
+        "sk": "Hostia prišli na zábavu neskoro.",
+        "ru": "Гости пришли на вечеринку поздно.",
+        "skAlternatives": [
+          "Hostia prišli neskoro na zábavu."
+        ],
+        "ruAlternatives": [
+          "Гости поздно пришли на вечеринку."
+        ],
+        "gap": {
+          "form": "zábavu",
+          "baseForm": "zábava",
+          "otherForms": [
+            "zábava",
+            "zábave"
+          ],
+          "noteRu": "винительный падеж после na (куда?)"
+        }
+      },
+      {
+        "sk": "Je to pravda, alebo žartuješ?",
+        "ru": "Это правда или ты шутишь?",
+        "skAlternatives": [
+          "To je pravda, alebo žartuješ?"
+        ],
+        "ruAlternatives": [
+          "Это правда или шутишь?"
+        ],
+        "gap": {
+          "form": "žartuješ",
+          "baseForm": "žartovať",
+          "otherForms": [
+            "žartujem",
+            "žartuje"
+          ],
+          "noteRu": "2 л. ед. ч. (ty)"
+        }
+      },
+      {
+        "sk": "Ten film trval tri hodiny.",
+        "ru": "Этот фильм длился три часа.",
+        "ruAlternatives": [
+          "Этот фильм шёл три часа.",
+          "Фильм длился три часа."
+        ],
+        "gap": {
+          "form": "hodiny",
+          "baseForm": "hodina",
+          "otherForms": [
+            "hodín",
+            "hodinu"
+          ],
+          "noteRu": "после tri — им. п. мн. ч."
+        }
+      },
+      {
+        "sk": "Eva sa cíti osamelá.",
+        "ru": "Ева чувствует себя одинокой.",
+        "gap": {
+          "form": "osamelá",
+          "baseForm": "osamelý",
+          "otherForms": [
+            "osamelý",
+            "osamelé"
+          ],
+          "noteRu": "ж. р., согласуется с Eva"
+        }
+      },
+      {
+        "sk": "Otvor bránu, prosím!",
+        "ru": "Открой ворота, пожалуйста!",
+        "skAlternatives": [
+          "Otvor, prosím, bránu!",
+          "Prosím, otvor bránu!"
+        ],
+        "ruAlternatives": [
+          "Открой, пожалуйста, ворота!",
+          "Пожалуйста, открой ворота!"
+        ],
+        "gap": {
+          "form": "bránu",
+          "baseForm": "brána",
+          "otherForms": [
+            "brána",
+            "bráne"
+          ],
+          "noteRu": "винительный падеж: что?"
+        }
+      },
+      {
+        "sk": "Zuzka je pracovitá a spoľahlivá.",
+        "ru": "Зузка трудолюбивая и надёжная.",
+        "gap": {
+          "form": "spoľahlivá",
+          "baseForm": "spoľahlivý",
+          "otherForms": [
+            "spoľahlivý",
+            "spoľahlivé"
+          ],
+          "noteRu": "ж. р., согласуется с Zuzka"
+        }
+      },
+      {
+        "sk": "Kedy sa vrátiš z rande?",
+        "ru": "Когда ты вернёшься со свидания?",
+        "ruAlternatives": [
+          "Когда вернёшься со свидания?"
+        ],
+        "gap": {
+          "form": "vrátiš",
+          "baseForm": "vrátiť sa",
+          "otherForms": [
+            "vrátim",
+            "vráti"
+          ],
+          "noteRu": "2 л. ед. ч. (ty)"
+        }
+      },
+      {
+        "sk": "Dobrú noc, sladké sny!",
+        "ru": "Спокойной ночи, сладких снов!",
+        "gap": {
+          "form": "sladké",
+          "baseForm": "sladký",
+          "otherForms": [
+            "sladký",
+            "sladká"
+          ],
+          "noteRu": "мн. ч. неодуш. (sny): -é"
+        }
+      },
+      {
+        "sk": "Na letisku sme sa dlho objímali.",
+        "ru": "В аэропорту мы долго обнимались.",
+        "ruAlternatives": [
+          "Мы долго обнимались в аэропорту."
+        ],
+        "gap": {
+          "form": "letisku",
+          "baseForm": "letisko",
+          "otherForms": [
+            "letisko",
+            "letiska"
+          ],
+          "noteRu": "местный падеж после na"
+        }
+      },
+      {
+        "sk": "Kto je ten vysoký chlapec?",
+        "ru": "Кто этот высокий парень?",
+        "ruAlternatives": [
+          "Кто тот высокий парень?",
+          "Кто этот высокий мальчик?"
+        ],
+        "gap": {
+          "form": "ten",
+          "baseForm": "ten",
+          "otherForms": [
+            "tá",
+            "to"
+          ],
+          "noteRu": "м. р., согласуется с chlapec"
+        }
+      },
+      {
+        "sk": "Pri smutnom filme vždy plače.",
+        "ru": "Над грустным фильмом она всегда плачет.",
+        "ruAlternatives": [
+          "На грустном фильме она всегда плачет.",
+          "Над грустным фильмом он всегда плачет."
+        ],
+        "gap": {
+          "form": "smutnom",
+          "baseForm": "smutný",
+          "otherForms": [
+            "smutný",
+            "smutnej"
+          ],
+          "noteRu": "местный падеж м. р. после pri"
+        }
+      },
+      {
+        "sk": "Ahoj, dlho sme sa nevideli!",
+        "ru": "Привет, давно не виделись!",
+        "ruAlternatives": [
+          "Привет, мы давно не виделись!"
+        ],
+        "gap": {
+          "form": "nevideli",
+          "baseForm": "vidieť",
+          "otherForms": [
+            "nevidel",
+            "nevidela"
+          ],
+          "noteRu": "прошедшее время мн. ч. (my)"
+        }
+      }
+    ]
+  }
+}
