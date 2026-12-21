@@ -1,3 +1,4 @@
+import { Mascot } from '../components/Mascot';
 import { useEffect, useState } from 'react';
 import type { Exercise } from '@sk/shared';
 import { navigate } from '../App';
@@ -55,7 +56,7 @@ function Result({ total, mistakes, xp }: SessionStats & { xp: number }) {
   const accuracy = Math.round(((total - mistakes) / total) * 100);
   return (
     <Centered>
-      <div className="text-7xl">{mistakes === 0 ? '🏆' : '🎉'}</div>
+      <Mascot size={140} mood="happy" />
       <h1 className="text-3xl font-extrabold text-amber-500">{mistakes === 0 ? 'Без ошибок!' : 'Урок пройден!'}</h1>
       <div className="grid w-full max-w-sm grid-cols-3 gap-3">
         <Stat label="Опыт" value={`+${xp}`} color="border-amber-400 text-amber-500" />

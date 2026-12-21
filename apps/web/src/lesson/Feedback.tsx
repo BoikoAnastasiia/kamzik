@@ -1,4 +1,5 @@
 import { stripAccents, type DiffPart } from '@sk/shared';
+import { Mascot } from '../components/Mascot';
 import type { Feedback as FB } from './evaluate';
 
 const TITLES = {
@@ -30,38 +31,63 @@ export function Feedback({
       : 'border-red-700 bg-red-500 text-white';
 
   return (
-    <div className={`animate-pop ${tone} px-4 pb-[max(1rem,env(safe-area-inset-bottom))] pt-4`}>
-      <div className="mx-auto max-w-xl space-y-3">
+    <div className={`animate-pop ${tone} px-4 pb-[max(1rem,env(safe-area-inset-bottom))] pt-4 sm:px-10 sm:py-8`}>
+      <div className="mx-auto flex max-w-5xl flex-col gap-3 sm:flex-row sm:items-center sm:gap-6">
+        <Mascot size={80} mood={ok ? 'happy' : 'sad'} className="hidden shrink-0 sm:block" />
+        <div className="min-w-0 flex-1 space-y-2">
         <p className="text-xl font-extrabold">
           {ok ? '✓ ' : fb.verdict === 'accents' ? '⚠ ' : '✗ '}
-          {TITLES[fb.verdict]}
+          {fb.lenient ? 'Засчитано! Но проверьте диакритику' : TITLES[fb.verdict]}
         </p>
-        {fb.diff && <Diff parts={fb.diff} />}
+        {fb.diff && <Diff parts={capitalized(fb.diff, fb.correctText)} />}
         {!ok && fb.correctText && (
           <p>
             <span className="font-bold">Правильный ответ: </span>
             <span lang="sk">{fb.correctText}</span>
           </p>
         )}
-        {ok && fb.correctText && (
+        {fb.lenient && fb.correctText && (
+          <p>
+            <span className="font-bold">Правильно пишется: </span>
+            <span lang="sk">{fb.correctText}</span>
+          </p>
+        )}
+        {ok && !fb.lenient && fb.correctText && (
           <p className="text-sm">
             Ещё вариант: <span lang="sk">{fb.correctText}</span>
           </p>
         )}
-        {fb.note && <p className="text-sm opacity-90">💡 {fb.note}</p>}
-        <div className="flex items-center gap-3">
+        {fb.note && <p className="whitespace-pre-line text-sm opacity-90">💡 {fb.note}</p>}
+        </div>
+        <div className="flex items-center gap-3 sm:flex-col-reverse sm:items-end">
           {!ok && onMineIsRight && (
             <button type="button" onClick={onMineIsRight} className="text-sm font-semibold underline underline-offset-2">
               Мой ответ тоже верный
             </button>
           )}
-          <button type="button" autoFocus onClick={onContinue} className={`btn ml-auto w-full sm:w-auto ${button}`}>
+          <button type="button" autoFocus onClick={onContinue} className={`btn ml-auto w-full sm:min-w-48 sm:w-auto ${button}`}>
             Продолжить
           </button>
         </div>
       </div>
     </div>
   );
+}
+
+/** The checker compares lowercase words; show the first one with a capital like the answer. */
+function capitalized(parts: DiffPart[], answer?: string): DiffPart[] {
+  if (!answer || !/^\p{Lu}/u.test(answer) || parts.length === 0) return parts;
+  const up = (w: string) => w.charAt(0).toUpperCase() + w.slice(1);
+  const [p, ...rest] = parts;
+  const first: DiffPart =
+    p.kind === 'ok'
+      ? { ...p, word: up(p.word) }
+      : p.kind === 'extra'
+        ? p
+        : p.kind === 'missing'
+          ? { ...p, expected: up(p.expected) }
+          : { ...p, got: up(p.got), expected: up(p.expected) };
+  return [first, ...rest];
 }
 
 function Diff({ parts }: { parts: DiffPart[] }) {

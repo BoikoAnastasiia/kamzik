@@ -7,7 +7,8 @@
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { z } from 'zod';
 import { type Exercise, LessonExercises, Sentence, type VocabItem } from '@sk/shared';
-import { fold, lessonContext, loadCurriculum, rng, shuffle } from './lib/lessons';
+import { allLessons, fold, lessonContext, loadCurriculum, rng, shuffle } from './lib/lessons';
+import { loadTraps } from './lib/traps';
 
 const SentenceFile = z.object({
   lessonId: z.string(),
@@ -21,7 +22,16 @@ if (!lessonId) {
   process.exit(1);
 }
 
-const ctx = lessonContext(loadCurriculum(), lessonId);
+const curriculum = loadCurriculum();
+const ctx = lessonContext(curriculum, lessonId);
+// The first lessons of A2 have no typing at all: every answer is tapped, and
+// tiles and options include look-alikes with wrong accents (see content/traps.json).
+const TAP_ONLY_LESSONS = 30;
+const a2Index = allLessons(curriculum)
+  .filter((l) => l.id.startsWith('a2-'))
+  .findIndex((l) => l.id === lessonId);
+const tapOnly = a2Index >= 0 && a2Index < TAP_ONLY_LESSONS;
+const traps = loadTraps();
 const rand = rng(lessonId);
 const sentencePath = `data/sentences/${lessonId}.json`;
 const sentenceFile = existsSync(sentencePath)
@@ -55,9 +65,9 @@ function choices(target: VocabItem, key: 'sk' | 'ru'): string[] {
   const picked = [...same, ...rest].slice(0, 3).map((w) => w[key]);
   return shuffle([target[key], ...picked], rand);
 }
-const mcWords = words.slice(10, 14).length === 4 ? words.slice(10, 14) : words.slice(0, 4);
+const mcWords = (words.slice(10, 14).length === 4 ? words.slice(10, 14) : words.slice(0, 4)).slice(0, tapOnly ? 2 : 4);
 mcWords.forEach((w, i) => {
-  const fromSk = i < 2;
+  const fromSk = tapOnly || i < 2;
   out.push({
     id: id('mc', i + 1),
     type: 'multiple_choice',
@@ -69,7 +79,28 @@ mcWords.forEach((w, i) => {
   });
 });
 
+// spell_choice: the right spelling of a lesson word among look-alikes.
+if (tapOnly) {
+  const spellable = shuffle(
+    ctx.lessonWords.filter((w) => traps.wrongFor(w.sk).length > 0),
+    rand,
+  ).slice(0, 2);
+  spellable.forEach((w, i) => {
+    const wrong = traps.wrongFor(w.sk).slice(0, 2);
+    out.push({
+      id: id('spell', i + 1),
+      type: 'spell_choice',
+      words: [w.sk],
+      prompt: w.ru,
+      options: shuffle([w.sk, ...wrong.map((t) => t.word)], rand),
+      answer: w.sk,
+      notes: Object.fromEntries(wrong.map((t) => [t.word.toLowerCase(), t.rule])),
+    });
+  });
+}
+
 // listen_type with one single word.
+if (!tapOnly) {
 const listenWord = words[14] ?? words[0];
 out.push({
   id: id('listen', 1),
@@ -79,8 +110,12 @@ out.push({
   ru: listenWord.ru,
   acceptedAnswers: [listenWord.sk],
 });
+}
 
-// ---- Sentence exercises (from Haiku's sentences) ----
+// ---- Sentence exercises (from the hand-written sentences) ----
+const tile = (w: string) => w.replace(/[.,!?;:"„“«»…]+/g, '');
+if (tapOnly) buildTapSentences();
+else {
 
 const withGap = shuffle(sentences.filter((s) => s.gap), rand);
 const gapSentences = withGap.slice(0, 3);
@@ -127,7 +162,6 @@ ruSk.forEach((s, i) =>
   }),
 );
 
-const tile = (w: string) => w.replace(/[.,!?;:"„“«»…]+/g, '');
 bank.forEach((s, i) => {
   const answer = s.sk.split(/\s+/).map(tile).filter(Boolean);
   const inAnswer = new Set(answer.map(fold));
@@ -144,6 +178,8 @@ bank.forEach((s, i) => {
   out.push({
     id: id('bank', i + 1),
     type: 'word_bank',
+    mode: 'ru_sk',
+    notes: {},
     words: s.targetWords,
     prompt: s.ru,
     answer,
@@ -169,13 +205,125 @@ gapSentences.forEach((s, i) => {
   });
 });
 
+}
+
 // ---- Order: warm-up word exercises first, then the rest mixed ----
-const warmUp: Exercise[] = out.filter((e) => e.type === 'match_pairs' || e.type === 'multiple_choice');
+const warmUp: Exercise[] = out.filter(
+  (e) => e.type === 'match_pairs' || e.type === 'multiple_choice' || e.type === 'spell_choice',
+);
 const main = shuffle(
   out.filter((e) => !warmUp.includes(e)),
   rand,
 );
 const exercises = [warmUp[0], ...shuffle(warmUp.slice(1), rand), ...main].filter(Boolean);
+
+function buildTapSentences() {
+  const gapSentences = shuffle(sentences.filter((s) => s.gap), rand).slice(0, 3);
+  const rest = shuffle(sentences.filter((s) => !gapSentences.includes(s)), rand);
+  const byLength = [...rest].sort((a, b) => a.sk.split(' ').length - b.sk.split(' ').length);
+  const listen = byLength.slice(0, 2);
+  const others = rest.filter((s) => !listen.includes(s));
+  const skRu = others.slice(0, 2);
+  const ruSk = others.slice(2, 8);
+
+  const tilesOf = (text: string) => text.split(/\s+/).map(tile).filter(Boolean);
+  const lower = (w: string) => w.toLowerCase();
+  const sameCase = (model: string, w: string) =>
+    model[0] === model[0].toUpperCase() ? w[0].toUpperCase() + w.slice(1) : w[0].toLowerCase() + w.slice(1);
+
+  /** Slovak tiles: up to 2 accent look-alikes, a wrong real form, then words from other sentences. */
+  function slovakTiles(s: Sentence) {
+    const answer = tilesOf(s.sk);
+    const taken = new Set(answer.map(lower));
+    const distractors: string[] = [];
+    const notes: Record<string, string> = {};
+    const add = (w: string, note?: string) => {
+      if (distractors.length >= 6 || taken.has(lower(w))) return false;
+      taken.add(lower(w));
+      distractors.push(w);
+      if (note) notes[lower(w)] = note;
+      return true;
+    };
+    // Accent look-alikes of two words of the sentence.
+    const withTraps = shuffle(answer.filter((w) => traps.wrongFor(w).length), rand).slice(0, 2);
+    for (const w of withTraps) {
+      const t = shuffle(traps.wrongFor(w), rand)[0];
+      add(sameCase(w, t.word), t.rule);
+    }
+    // A real form that is wrong here (case ending, gender, person).
+    if (s.gap && answer.includes(s.gap.form)) add(sameCase(s.gap.form, s.gap.otherForms[0]), s.gap.noteRu);
+    for (const w of shuffle(answer, rand)) {
+      const f = traps.formsFor(w)[0];
+      if (f && add(sameCase(w, f.word), f.rule)) break;
+    }
+    // Fill up with words of other sentences, so there are about as many wrong tiles as right ones.
+    const want = Math.min(6, Math.max(4, answer.length));
+    for (const w of shuffle(sentences.filter((o) => o !== s).flatMap((o) => tilesOf(o.sk)), rand)) {
+      if (distractors.length >= want) break;
+      if (!answer.some((a) => fold(a) === fold(w))) add(asDistractor(w));
+    }
+    return { answer, distractors, notes };
+  }
+
+  const russianTiles = (text: string) => text.replace(/[—–]/g, ' ').split(/\s+/).map(tile).filter(Boolean);
+  // Names stay capitalized; any other word taken from the start of another
+  // sentence is lowercased, so a capital letter never gives the first word away.
+  const names = new Set(
+    ctx.lessonWords.flatMap((w) => [w.sk, w.ru]).filter((w) => /^\p{Lu}/u.test(w)).map((w) => fold(w).slice(0, 4)),
+  );
+  const asDistractor = (w: string) => (names.has(fold(w).slice(0, 4)) ? w : w[0].toLowerCase() + w.slice(1));
+
+  ruSk.forEach((s, i) => {
+    const t = slovakTiles(s);
+    out.push({
+      id: id('bank', i + 1), type: 'word_bank', mode: 'ru_sk', words: s.targetWords,
+      prompt: s.ru, answer: t.answer, acceptedAnswers: [s.sk, ...s.skAlternatives],
+      distractors: t.distractors, notes: t.notes,
+    });
+  });
+
+  skRu.forEach((s, i) => {
+    const answer = russianTiles(s.ru);
+    const taken = new Set(answer.map(lower));
+    const distractors: string[] = [];
+    for (const w of shuffle(sentences.filter((o) => o !== s).flatMap((o) => russianTiles(o.ru).map(asDistractor)), rand)) {
+      if (distractors.length >= Math.min(5, Math.max(3, answer.length))) break;
+      if (!taken.has(lower(w))) {
+        taken.add(lower(w));
+        distractors.push(w);
+      }
+    }
+    out.push({
+      id: id('bank-ru', i + 1), type: 'word_bank', mode: 'sk_ru', words: s.targetWords,
+      prompt: s.sk, answer, acceptedAnswers: [s.ru, ...s.ruAlternatives], distractors, notes: {},
+    });
+  });
+
+  listen.forEach((s, i) => {
+    const t = slovakTiles(s);
+    out.push({
+      id: id('listen', i + 1), type: 'word_bank', mode: 'listen', words: s.targetWords,
+      prompt: s.sk, ru: s.ru, answer: t.answer, acceptedAnswers: [s.sk],
+      distractors: t.distractors, notes: t.notes,
+    });
+  });
+
+  gapSentences.forEach((s, i) => {
+    const g = s.gap!;
+    const at = s.sk.indexOf(g.form);
+    const look = shuffle(traps.wrongFor(g.form), rand)[0];
+    const wrong = [...g.otherForms.slice(0, look ? 1 : 2), ...(look ? [look.word] : [])];
+    out.push({
+      id: id('gap', i + 1), type: 'gap_choice', words: s.targetWords,
+      before: s.sk.slice(0, at), after: s.sk.slice(at + g.form.length), ru: s.ru,
+      options: shuffle([g.form, ...wrong], rand), answer: g.form, noteRu: g.noteRu,
+      notes: Object.fromEntries([
+        ...g.otherForms.map((f) => [f.toLowerCase(), g.noteRu]),
+        ...(look ? [[look.word.toLowerCase(), look.rule]] : []),
+      ]),
+    });
+  });
+}
 
 if (exercises.length < 15) {
   console.error(`${lessonId}: only ${exercises.length} exercises. Run "npm run sentences -- ${lessonId}" first.`);

@@ -23,3 +23,25 @@ body {
 @utility animate-shake { animation: shake 0.25s ease-in-out 2; }
 @keyframes pop { 0% { transform: scale(.8); opacity: 0 } 100% { transform: scale(1); opacity: 1 } }
 @utility animate-pop { animation: pop 0.2s ease-out; }
+
+/* Kamzík mascot: breathing, blinking, ear twitches; a hop when happy. */
+.mascot { overflow: visible; }
+.mascot-body { transform-origin: 60px 112px; animation: mascot-breathe 3.2s ease-in-out infinite; }
+.mascot-head { transform-origin: 60px 80px; animation: mascot-tilt 6s ease-in-out infinite; }
+.mascot-eyes { transform-origin: 60px 50px; animation: mascot-blink 4.5s infinite; }
+.mascot-ear-l { transform-origin: 36px 44px; animation: mascot-ear 5s ease-in-out infinite; }
+.mascot-ear-r { transform-origin: 84px 44px; animation: mascot-ear 5s ease-in-out 1.7s infinite reverse; }
+.mascot-happy .mascot-body { animation: mascot-hop 0.6s ease-out 2; }
+@keyframes mascot-breathe { 0%,100% { transform: scale(1) } 50% { transform: scale(1.025, 0.985) } }
+@keyframes mascot-tilt { 0%,70%,100% { transform: rotate(0) } 78% { transform: rotate(-5deg) } 88% { transform: rotate(3deg) } }
+@keyframes mascot-blink { 0%,92%,100% { transform: scaleY(1) } 95% { transform: scaleY(0.1) } }
+@keyframes mascot-ear { 0%,80%,100% { transform: rotate(0) } 85% { transform: rotate(-14deg) } 90% { transform: rotate(6deg) } }
+@keyframes mascot-hop { 0%,100% { transform: translateY(0) } 40% { transform: translateY(-10px) scale(1.03, 0.97) } }
+@media (prefers-reduced-motion: reduce) { .mascot * { animation: none !important; } }
+
+/* Desktop right edge: rows of small peaks in white, blue and red. */
+.decor-strip {
+  background-color: #f8fafc;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='96'%3E%3Cpath d='M0 30 L20 10 L40 30 L60 10 L80 30' fill='none' stroke='%23e2e8f0' stroke-width='4'/%3E%3Cpath d='M0 62 L20 42 L40 62 L60 42 L80 62' fill='none' stroke='%2393c5fd' stroke-width='4'/%3E%3Cpath d='M0 94 L20 74 L40 94 L60 74 L80 94' fill='none' stroke='%23fca5a5' stroke-width='4'/%3E%3C/svg%3E");
+  background-size: 80px 96px;
+}

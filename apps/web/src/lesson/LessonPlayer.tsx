@@ -7,6 +7,7 @@ import { MatchPairs } from './exercises/MatchPairs';
 import { MultipleChoice } from './exercises/MultipleChoice';
 import { FillGap, ListenType, TranslateRuSk, TranslateSkRu } from './exercises/Typing';
 import { WordBank, wordBankWords } from './exercises/WordBank';
+import { GapChoice, SpellChoice } from './exercises/Choice';
 
 export interface SessionStats {
   total: number;
@@ -44,6 +45,8 @@ export function LessonPlayer({
   const [fb, setFb] = useState<FB | null>(null);
   const [mistakes, setMistakes] = useState<Set<string>>(new Set());
   const [seen, setSeen] = useState<Set<string>>(new Set());
+  // Exercises already missed once only because of accents: the next accent slip counts.
+  const [accentSlips, setAccentSlips] = useState<Set<string>>(new Set());
   const extraAnswers = useProgress((s) => s.extraAnswers);
   const recordWords = useProgress((s) => s.recordWords);
   const addExtraAnswer = useProgress((s) => s.addExtraAnswer);
@@ -54,7 +57,11 @@ export function LessonPlayer({
   const check = useCallback(() => {
     if (!ex || answer === null || fb) return;
     const a = ex.type === 'word_bank' ? wordBankWords(ex, answer as string[]) : answer;
-    const result = evaluate(ex, a, extraAnswers[ex.id]);
+    let result = evaluate(ex, a, extraAnswers[ex.id]);
+    if (result.verdict === 'accents') {
+      if (accentSlips.has(ex.id)) result = { ...result, verdict: 'correct', lenient: true };
+      else setAccentSlips(new Set(accentSlips).add(ex.id));
+    }
     setFb(result);
     const right = result.verdict === 'correct';
     if (!seen.has(ex.id)) {
@@ -62,7 +69,7 @@ export function LessonPlayer({
       if (ex.words.length) recordWords(ex.words, lessonOf(ex), right);
     }
     if (!right) setMistakes(new Set(mistakes).add(ex.id));
-  }, [ex, answer, fb, extraAnswers, seen, mistakes, recordWords]);
+  }, [ex, answer, fb, extraAnswers, seen, mistakes, recordWords, accentSlips]);
 
   const next = useCallback(() => {
     if (!fb) return;
@@ -106,7 +113,7 @@ export function LessonPlayer({
 
   return (
     <div className="flex h-full flex-col">
-      <header className="mx-auto flex w-full max-w-xl items-center gap-4 px-4 pt-4">
+      <header className="mx-auto flex w-full max-w-5xl items-center gap-4 px-4 pt-5 sm:px-10 sm:pt-12">
         <button
           type="button"
           onClick={() => (done === 0 || confirm('Выйти из урока? Прогресс урока не сохранится.')) && onExit()}
@@ -120,7 +127,8 @@ export function LessonPlayer({
         </div>
       </header>
 
-      <main key={`${ex.id}-${queue.length}`} className="mx-auto w-full max-w-xl flex-1 overflow-y-auto px-4 py-6">
+      <main key={`${ex.id}-${queue.length}`} className="w-full flex-1 overflow-y-auto">
+        <div className="mx-auto flex min-h-full w-full max-w-2xl flex-col justify-center px-4 py-8 sm:px-6 sm:py-12">
         {mistakes.has(ex.id) && !fb && <p className="mb-3 text-sm font-bold uppercase text-amber-600">↻ Ещё раз</p>}
         {ex.type === 'multiple_choice' && <MultipleChoice ex={ex} {...props} />}
         {ex.type === 'match_pairs' && <MatchPairs ex={ex} {...props} />}
@@ -129,19 +137,22 @@ export function LessonPlayer({
         {ex.type === 'listen_type' && <ListenType ex={ex} {...props} />}
         {ex.type === 'fill_gap' && <FillGap ex={ex} {...props} />}
         {ex.type === 'word_bank' && <WordBank ex={ex} {...props} />}
+        {ex.type === 'gap_choice' && <GapChoice ex={ex} {...props} />}
+        {ex.type === 'spell_choice' && <SpellChoice ex={ex} {...props} />}
+        </div>
       </main>
 
       <footer className="border-t-2 border-slate-100">
         {fb ? (
           <Feedback fb={fb} onContinue={next} onMineIsRight={canClaim(ex, fb) ? mineIsRight : undefined} />
         ) : (
-          <div className="mx-auto flex max-w-xl px-4 pb-[max(1rem,env(safe-area-inset-bottom))] pt-4">
+          <div className="mx-auto flex max-w-5xl px-4 pb-[max(1rem,env(safe-area-inset-bottom))] pt-4 sm:px-10 sm:py-8">
             {ex.type !== 'match_pairs' && (
               <button
                 type="button"
                 disabled={answer === null}
                 onClick={check}
-                className="btn w-full border-brand-dark bg-brand text-white"
+                className="btn w-full border-brand-dark bg-brand text-white sm:ml-auto sm:w-auto sm:min-w-48"
               >
                 Проверить
               </button>

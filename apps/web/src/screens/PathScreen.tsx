@@ -4,6 +4,7 @@ import { navigate } from '../App';
 import { allLessons, loadCourse, type Course, type CourseLesson, type CourseUnit } from '../content';
 import { useProgress, useStreak, useTodayXp } from '../store';
 import { AccountButton } from '../components/Account';
+import { DecorStrip, Sidebar } from '../components/Sidebar';
 
 const KIND: Record<LessonKind, { icon: string; label: string }> = {
   vocabulary: { icon: '📖', label: 'Новые слова' },
@@ -40,9 +41,11 @@ export function PathScreen() {
   const current = allLessons(course).find((l) => !lessons[l.id])?.id;
 
   return (
-    <div className="min-h-full bg-white">
+    <div className="min-h-full bg-white lg:pl-80 lg:pr-20">
+      <Sidebar />
+      <DecorStrip />
       <TopBar />
-      <main className="mx-auto max-w-xl px-4 pb-24">
+      <main className="mx-auto max-w-xl px-4 pb-24 lg:pt-6">
         {course.levels.map((level) => (
           <section key={level.id}>
             <h2 className="mt-8 mb-2 text-center text-sm font-extrabold uppercase tracking-widest text-slate-400">
@@ -68,7 +71,7 @@ function TopBar() {
   const nextGoal = { 10: 20, 20: 30, 30: 50, 50: 10 }[goal] ?? 30;
 
   return (
-    <header className="sticky top-0 z-10 border-b-2 border-slate-100 bg-white/95 backdrop-blur">
+    <header className="sticky top-0 z-10 border-b-2 border-slate-100 bg-white/95 backdrop-blur lg:hidden">
       <div className="mx-auto flex max-w-xl items-center gap-4 px-4 py-3 font-bold">
         <span className="text-2xl" title="Slovenčina">
           🇸🇰

@@ -1,4 +1,5 @@
-import { useMemo } from 'react';
+import { useEffect, useMemo } from 'react';
+import { Speaker } from '../../components/Speaker';
 import { shuffleSeeded } from '../../components/util';
 import { speak } from '../../speech';
 import { Bubble } from './Typing';
@@ -11,8 +12,22 @@ export function WordBank({ ex, checked, answer, onChange }: ExerciseProps<'word_
   // The player gets the words; the tile indexes are kept in data attributes.
   const emit = (idx: number[]) => onChange(idx.length ? (idx.map(String) as string[]) : null);
 
+  const slovakTiles = ex.mode !== 'sk_ru';
+  // Tile indexes of the main answer (a repeated word takes the next free tile).
+  const right = useMemo(() => {
+    const out = new Set<number>();
+    for (const w of ex.answer) {
+      const i = tiles.findIndex((t, j) => t === w && !out.has(j));
+      if (i >= 0) out.add(i);
+    }
+    return out;
+  }, [ex, tiles]);
+  useEffect(() => {
+    if (ex.mode !== 'ru_sk') speak(ex.prompt);
+  }, [ex]);
+
   const add = (i: number) => {
-    speak(tiles[i]);
+    if (slovakTiles) speak(tiles[i]);
     emit([...chosen, i]);
   };
   const remove = (i: number) => emit(chosen.filter((c) => c !== i));
@@ -22,28 +37,48 @@ export function WordBank({ ex, checked, answer, onChange }: ExerciseProps<'word_
 
   return (
     <div>
-      <Title>Составьте перевод</Title>
-      <Bubble>{ex.prompt}</Bubble>
+      {ex.mode === 'listen' ? (
+        <>
+          <Title>Нажмите, что услышали</Title>
+          <div className="mb-8 flex items-center justify-center gap-4">
+            <Speaker text={ex.prompt} size="lg" />
+            <Speaker text={ex.prompt} slow />
+          </div>
+          {checked && ex.ru && <p className="-mt-4 mb-4 text-center text-slate-500">{ex.ru}</p>}
+        </>
+      ) : (
+        <>
+          <Title>{ex.mode === 'sk_ru' ? 'Переведите на русский' : 'Составьте перевод'}</Title>
+          <Bubble speak={ex.mode === 'sk_ru' ? ex.prompt : undefined}>{ex.prompt}</Bubble>
+        </>
+      )}
       <div className="mb-8 flex min-h-28 flex-wrap content-start gap-2 border-y-2 border-slate-200 py-3">
         {chosen.map((i) => (
-          <button key={i} type="button" disabled={checked} onClick={() => remove(i)} className={tileCls} lang="sk">
+          <button key={i} type="button" disabled={checked} onClick={() => remove(i)} className={tileCls} lang={slovakTiles ? 'sk' : 'ru'}>
             {tiles[i]}
           </button>
         ))}
       </div>
       <div className="flex flex-wrap justify-center gap-2">
-        {tiles.map((t, i) => (
-          <button
-            key={i}
-            type="button"
-            disabled={checked || chosen.includes(i)}
-            onClick={() => add(i)}
-            className={`${tileCls} disabled:border-slate-100 disabled:bg-slate-100 disabled:text-transparent`}
-            lang="sk"
-          >
-            {t}
-          </button>
-        ))}
+        {tiles.map((t, i) => {
+          // After checking every tile stays readable: the right words are
+          // outlined green, the ones you used are faded.
+          const after = checked
+            ? `${right.has(i) ? 'border-green-400 text-green-700' : 'border-slate-200 text-slate-400'} ${chosen.includes(i) ? 'opacity-50' : ''}`
+            : 'disabled:border-slate-100 disabled:bg-slate-100 disabled:text-transparent';
+          return (
+            <button
+              key={i}
+              type="button"
+              disabled={checked || chosen.includes(i)}
+              onClick={() => add(i)}
+              className={`${tileCls} ${after}`}
+              lang={slovakTiles ? 'sk' : 'ru'}
+            >
+              {t}
+            </button>
+          );
+        })}
       </div>
     </div>
   );

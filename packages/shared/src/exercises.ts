@@ -71,15 +71,48 @@ export const TranslateSkRu = Base.extend({
   acceptedAnswers: z.array(z.string()).min(1),
 });
 
+/** Why a wrong tile or option is wrong, keyed by the word in lowercase:
+ * an accent rule ("ia is a diphthong: no mark") or a grammar note. */
+const Notes = z.record(z.string(), z.string()).default({});
+
 export const WordBank = Base.extend({
   type: z.literal('word_bank'),
-  /** Russian sentence to build in Slovak. */
+  /** ru_sk: Russian prompt, Slovak tiles. sk_ru: Slovak prompt, Russian tiles.
+   * listen: the Slovak sentence is only voiced, Slovak tiles. */
+  mode: z.enum(['ru_sk', 'sk_ru', 'listen']).default('ru_sk'),
+  /** The sentence to translate (or, for listen, the sentence that is voiced). */
   prompt: z.string(),
+  /** Translation shown after checking a listen exercise. */
+  ru: z.string().optional(),
   /** Tiles of the main answer, in order. */
   answer: z.array(z.string()).min(1),
-  /** Other correct orders, as full sentences. */
+  /** Correct sentences, the main one first. */
   acceptedAnswers: z.array(z.string()).min(1),
-  distractors: z.array(z.string()).min(2).max(4),
+  distractors: z.array(z.string()).min(2).max(8),
+  notes: Notes,
+});
+
+/** A sentence with one blank and 2–4 forms to pick from. */
+export const GapChoice = Base.extend({
+  type: z.literal('gap_choice'),
+  before: z.string(),
+  after: z.string(),
+  ru: z.string(),
+  options: z.array(z.string()).min(2).max(4),
+  answer: z.string(),
+  /** Shown after checking: why this form. */
+  noteRu: z.string(),
+  notes: Notes,
+});
+
+/** "How is it spelled?": the right spelling among look-alikes with wrong accents. */
+export const SpellChoice = Base.extend({
+  type: z.literal('spell_choice'),
+  /** Russian meaning. */
+  prompt: z.string(),
+  options: z.array(z.string()).min(2).max(4),
+  answer: z.string(),
+  notes: Notes,
 });
 
 export const FillGap = Base.extend({
@@ -103,6 +136,8 @@ export const Exercise = z.discriminatedUnion('type', [
   TranslateSkRu,
   WordBank,
   FillGap,
+  GapChoice,
+  SpellChoice,
 ]);
 export type Exercise = z.infer<typeof Exercise>;
 export type ExerciseType = Exercise['type'];
