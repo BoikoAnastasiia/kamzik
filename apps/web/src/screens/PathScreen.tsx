@@ -15,7 +15,10 @@ const KIND: Record<LessonKind, { icon: string; label: string }> = {
   test: { icon: '🏁', label: 'Тест' },
 };
 
+const ICON = { lesson: '✓', listen: '🎧', trophy: '🏆' } as const;
+
 const LEVEL_COLORS: Record<string, { banner: string; node: string }> = {
+  s1: { banner: 'bg-green-500 border-green-600', node: 'bg-green-500 border-green-700' },
   a2: { banner: 'bg-green-500 border-green-600', node: 'bg-green-500 border-green-700' },
   b1: { banner: 'bg-sky-500 border-sky-600', node: 'bg-sky-500 border-sky-700' },
   b2: { banner: 'bg-violet-500 border-violet-600', node: 'bg-violet-500 border-violet-700' },
@@ -46,13 +49,23 @@ export function PathScreen() {
       <DecorStrip />
       <TopBar />
       <main className="mx-auto max-w-xl px-4 pb-24 lg:pt-6">
+        {(course.sections ?? []).map((section) => (
+          <section key={section.id}>
+            <h2 className="mt-8 mb-2 text-center text-sm font-extrabold uppercase tracking-widest text-slate-400">
+              Секция {section.order} · {section.title}
+            </h2>
+            {section.units.map((unit) => (
+              <UnitBlock key={unit.id} unit={unit} levelId={section.id} label={`Секция ${section.order}, раздел ${unit.order}`} current={current} />
+            ))}
+          </section>
+        ))}
         {course.levels.map((level) => (
           <section key={level.id}>
             <h2 className="mt-8 mb-2 text-center text-sm font-extrabold uppercase tracking-widest text-slate-400">
-              Уровень {level.id.toUpperCase()}
+              Уровень {level.id.toUpperCase()} · старый путь
             </h2>
             {level.units.map((unit) => (
-              <UnitBlock key={unit.id} unit={unit} levelId={level.id} current={current} />
+              <UnitBlock key={unit.id} unit={unit} levelId={level.id} label={`${level.id.toUpperCase()} · Раздел ${unit.order}`} current={current} />
             ))}
           </section>
         ))}
@@ -106,14 +119,14 @@ function TopBar() {
   );
 }
 
-function UnitBlock({ unit, levelId, current }: { unit: CourseUnit; levelId: string; current?: string }) {
+function UnitBlock({ unit, levelId, label, current }: { unit: CourseUnit; levelId: string; label: string; current?: string }) {
   const colors = LEVEL_COLORS[levelId] ?? LEVEL_COLORS.a2;
   const done = useProgress((s) => unit.lessons.filter((l) => s.lessons[l.id]).length);
   return (
     <div className="mb-6">
       <div className={`sticky top-[60px] z-[5] rounded-2xl border-b-4 ${colors.banner} p-4 text-white`}>
         <p className="text-xs font-bold uppercase opacity-80">
-          {levelId.toUpperCase()} · Раздел {unit.order} · {done}/{unit.lessons.length}
+          {label} · {done}/{unit.lessons.length}
         </p>
         <h3 className="text-xl font-extrabold">{unit.title}</h3>
       </div>
@@ -130,7 +143,8 @@ function LessonNode({ lesson, offset, isCurrent, color }: { lesson: CourseLesson
   const result = useProgress((s) => s.lessons[lesson.id]);
   const [open, setOpen] = useState(false);
   const ref = useRef<HTMLDivElement>(null);
-  const kind = KIND[lesson.kind];
+  const kind = lesson.icon === 'listen' ? { icon: '🎧', label: 'На слух' } : lesson.icon === 'trophy' ? { icon: '🏆', label: 'Закрепление' } : KIND[lesson.kind];
+  const icon = lesson.icon ? ICON[lesson.icon] : result ? '★' : kind.icon;
 
   useEffect(() => {
     if (isCurrent) ref.current?.scrollIntoView({ block: 'center' });
@@ -162,7 +176,7 @@ function LessonNode({ lesson, offset, isCurrent, color }: { lesson: CourseLesson
         className={`h-[72px] w-[72px] rounded-full border-b-[6px] text-3xl transition active:translate-y-1 active:border-b-2 ${nodeCls}`}
         aria-label={`${kind.label}: ${lesson.title}`}
       >
-        {result ? '★' : kind.icon}
+        <span className={lesson.icon === 'lesson' ? 'font-black text-white' : ''}>{icon}</span>
       </button>
       {open && (
         <div className="animate-pop absolute top-[84px] z-20 w-72 rounded-2xl bg-slate-800 p-4 text-white shadow-xl">

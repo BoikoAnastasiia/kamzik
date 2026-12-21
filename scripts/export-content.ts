@@ -3,9 +3,10 @@
 //   apps/web/public/content/lessons/<id>.json  built exercises
 // Until the backend exists, the app reads these. Run after build-exercises.
 //   npm run export-content
-import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
 import { LessonExercises } from '@sk/shared';
-import { loadCurriculum } from './lib/lessons';
+import { allLessons, loadCurriculum } from './lib/lessons';
+import type { UnitFile } from './build-units';
 
 const OUT = 'apps/web/public/content';
 const LEVELS = ['a2', 'b1', 'b2'];
@@ -13,25 +14,60 @@ mkdirSync(`${OUT}/lessons`, { recursive: true });
 
 const c = loadCurriculum();
 let lessons = 0;
+/** Copies a lesson's exercises; returns how many it has. */
+function exportLesson(id: string): number {
+  const file = `data/exercises/${id}.json`;
+  if (!existsSync(file)) throw new Error(`${file} missing: run build-exercises / build-units`);
+  const ex = LessonExercises.parse(JSON.parse(readFileSync(file, 'utf8')));
+  writeFileSync(`${OUT}/lessons/${id}.json`, JSON.stringify(ex));
+  lessons++;
+  return ex.exercises.length;
+}
+
+// New path: sections of hand-made units (content/units). Their lessons leave the old path.
+const byId = new Map(allLessons(c).map((l) => [l.id, l]));
+const units = readdirSync('content/units')
+  .filter((f) => f.endsWith('.json'))
+  .map((f) => JSON.parse(readFileSync(`content/units/${f}`, 'utf8')) as UnitFile)
+  .sort((a, b) => a.section.order - b.section.order || a.unit.order - b.unit.order);
+const placed = new Set(units.flatMap((u) => u.lessons.map((l) => l.id)));
+const sections: { id: string; order: number; title: string; units: unknown[] }[] = [];
+for (const u of units) {
+  let s = sections.find((x) => x.id === u.section.id);
+  if (!s) sections.push((s = { ...u.section, units: [] }));
+  s.units.push({
+    ...u.unit,
+    lessons: u.lessons.map((l, i) => {
+      const old = byId.get(l.id);
+      return {
+        id: l.id,
+        order: i + 1,
+        title: l.title ?? old?.title ?? l.id,
+        kind: old?.kind ?? (l.icon === 'trophy' ? 'review' : 'communication'),
+        icon: l.icon,
+        exercises: exportLesson(l.id),
+      };
+    }),
+  });
+}
+
 const course = {
+  sections,
   levels: c.levels
     .filter((l) => LEVELS.includes(l.id))
     .map((level) => ({
       id: level.id,
       title: level.title,
-      units: level.units.map((u) => ({
-        id: u.id,
-        order: u.order,
-        title: u.title,
-        lessons: u.lessons.map((l) => {
-          const file = `data/exercises/${l.id}.json`;
-          if (!existsSync(file)) throw new Error(`${file} missing: run build-exercises`);
-          const ex = LessonExercises.parse(JSON.parse(readFileSync(file, 'utf8')));
-          writeFileSync(`${OUT}/lessons/${l.id}.json`, JSON.stringify(ex));
-          lessons++;
-          return { id: l.id, order: l.order, title: l.title, kind: l.kind, exercises: ex.exercises.length };
-        }),
-      })),
+      units: level.units
+        .map((u) => ({
+          id: u.id,
+          order: u.order,
+          title: u.title,
+          lessons: u.lessons
+            .filter((l) => !placed.has(l.id))
+            .map((l) => ({ id: l.id, order: l.order, title: l.title, kind: l.kind, exercises: exportLesson(l.id) })),
+        }))
+        .filter((u) => u.lessons.length > 0),
     })),
 };
 writeFileSync(`${OUT}/course.json`, JSON.stringify(course));

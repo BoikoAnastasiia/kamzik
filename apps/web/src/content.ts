@@ -5,6 +5,8 @@ export interface CourseLesson {
   order: number;
   title: string;
   kind: LessonKind;
+  /** Node icon on the new path: regular lesson, listening, unit review. */
+  icon?: 'lesson' | 'listen' | 'trophy';
   exercises: number;
 }
 export interface CourseUnit {
@@ -18,7 +20,16 @@ export interface CourseLevel {
   title: string;
   units: CourseUnit[];
 }
+/** A section of the new path: units made by hand (content/units). */
+export interface CourseSection {
+  id: string;
+  order: number;
+  title: string;
+  units: CourseUnit[];
+}
 export interface Course {
+  sections: CourseSection[];
+  /** Lessons not yet moved into a section, as on slovake.eu. */
   levels: CourseLevel[];
 }
 
@@ -46,8 +57,9 @@ export function loadLesson(id: string): Promise<LessonExercises> {
   return p;
 }
 
-export function allLessons(course: Course): (CourseLesson & { unit: CourseUnit; level: CourseLevel })[] {
-  return course.levels.flatMap((level) =>
-    level.units.flatMap((unit) => unit.lessons.map((l) => ({ ...l, unit, level }))),
+/** Every lesson in path order: sections first, then the old levels. */
+export function allLessons(course: Course): (CourseLesson & { unit: CourseUnit })[] {
+  return [...(course.sections ?? []), ...course.levels].flatMap((group) =>
+    group.units.flatMap((unit) => unit.lessons.map((l) => ({ ...l, unit }))),
   );
 }

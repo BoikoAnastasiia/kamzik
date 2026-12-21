@@ -8,6 +8,7 @@ import { MultipleChoice } from './exercises/MultipleChoice';
 import { FillGap, ListenType, TranslateRuSk, TranslateSkRu } from './exercises/Typing';
 import { WordBank, wordBankWords } from './exercises/WordBank';
 import { GapChoice, SpellChoice } from './exercises/Choice';
+import { ListenQuestion } from './exercises/Dialog';
 
 export interface SessionStats {
   total: number;
@@ -139,6 +140,7 @@ export function LessonPlayer({
         {ex.type === 'word_bank' && <WordBank ex={ex} {...props} />}
         {ex.type === 'gap_choice' && <GapChoice ex={ex} {...props} />}
         {ex.type === 'spell_choice' && <SpellChoice ex={ex} {...props} />}
+        {ex.type === 'listen_question' && <ListenQuestion ex={ex} {...props} />}
         </div>
       </main>
 

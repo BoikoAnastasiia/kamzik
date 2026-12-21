@@ -22,3 +22,6 @@ apps/web/public/content/
 bin/
 obj/
 *.user
+
+# MP3s copied from the trainer voice cache (npm run build-units)
+apps/web/public/audio/

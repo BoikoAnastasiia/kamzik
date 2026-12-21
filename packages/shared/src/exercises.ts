@@ -37,6 +37,17 @@ export const Sentence = z.object({
 });
 export type Sentence = z.infer<typeof Sentence>;
 
+/** One line of a dialog, voiced from the scene audio (file name in /audio). */
+export const DialogLine = z.object({
+  /** Speaker's name, e.g. "Томаш". */
+  who: z.string(),
+  sk: z.string(),
+  ru: z.string(),
+  /** MP3 file in /audio; without it the browser voice reads `sk`. */
+  audio: z.string().optional(),
+});
+export type DialogLine = z.infer<typeof DialogLine>;
+
 export const MatchPairs = Base.extend({
   type: z.literal('match_pairs'),
   pairs: z.array(z.object({ sk: z.string(), ru: z.string() })).length(5),
@@ -49,6 +60,26 @@ export const MultipleChoice = Base.extend({
   prompt: z.string(),
   options: z.array(z.string()).min(3).max(4),
   answer: z.string(),
+  /** Dialog before the question: "what does Lenka answer?". */
+  context: z.array(DialogLine).optional(),
+  /** Translation of the right option, shown after checking. */
+  answerRu: z.string().optional(),
+  me: z.string().optional(),
+  audio: z.string().optional(),
+});
+
+/** Listen to part of a scene, then answer a question about it. */
+export const ListenQuestion = Base.extend({
+  type: z.literal('listen_question'),
+  /** 1-based part number and how many parts the scene has. */
+  part: z.number().int().positive(),
+  parts: z.number().int().positive(),
+  lines: z.array(DialogLine).min(1),
+  question: z.string(),
+  options: z.array(z.string()).min(2).max(4),
+  answer: z.string(),
+  /** Shown after checking: the line that holds the answer. */
+  noteRu: z.string().optional(),
 });
 
 export const ListenType = Base.extend({
@@ -79,7 +110,13 @@ export const WordBank = Base.extend({
   type: z.literal('word_bank'),
   /** ru_sk: Russian prompt, Slovak tiles. sk_ru: Slovak prompt, Russian tiles.
    * listen: the Slovak sentence is only voiced, Slovak tiles. */
-  mode: z.enum(['ru_sk', 'sk_ru', 'listen']).default('ru_sk'),
+  mode: z.enum(['ru_sk', 'sk_ru', 'listen', 'dialog']).default('ru_sk'),
+  /** dialog: what was said before the learner's reply. */
+  context: z.array(DialogLine).optional(),
+  /** Speaker the learner plays in a dialog. */
+  me: z.string().optional(),
+  /** Recorded voice of the answer, played after checking. */
+  audio: z.string().optional(),
   /** The sentence to translate (or, for listen, the sentence that is voiced). */
   prompt: z.string(),
   /** Translation shown after checking a listen exercise. */
@@ -138,6 +175,7 @@ export const Exercise = z.discriminatedUnion('type', [
   FillGap,
   GapChoice,
   SpellChoice,
+  ListenQuestion,
 ]);
 export type Exercise = z.infer<typeof Exercise>;
 export type ExerciseType = Exercise['type'];
@@ -147,6 +185,6 @@ export const LessonExercises = z.object({
   builtAt: z.string().datetime(),
   /** Model that wrote the sentences, or null if the lesson has none. */
   sentenceModel: z.string().nullable(),
-  exercises: z.array(Exercise).min(15).max(25),
+  exercises: z.array(Exercise).min(6).max(25),
 });
 export type LessonExercises = z.infer<typeof LessonExercises>;

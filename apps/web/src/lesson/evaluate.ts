@@ -25,8 +25,14 @@ export function evaluate(ex: Exercise, answer: Answer, extra: string[] = []): Fe
   switch (ex.type) {
     case 'match_pairs':
       return { verdict: 'correct' };
-    case 'multiple_choice':
-      return answer === ex.answer ? { verdict: 'correct' } : { verdict: 'wrong', correctText: ex.answer };
+    case 'multiple_choice': {
+      const note = ex.answerRu ? `${ex.answer} — ${ex.answerRu}` : undefined;
+      return answer === ex.answer ? { verdict: 'correct', note } : { verdict: 'wrong', correctText: ex.answer, note };
+    }
+    case 'listen_question':
+      return answer === ex.answer
+        ? { verdict: 'correct', note: ex.noteRu }
+        : { verdict: 'wrong', correctText: ex.answer, note: ex.noteRu };
     case 'word_bank': {
       const typed = (answer as string[]).join(' ');
       // Accepted sentences first, so the answer shown keeps its capital and full stop.

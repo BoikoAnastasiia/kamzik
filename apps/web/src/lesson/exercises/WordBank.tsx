@@ -1,8 +1,9 @@
 import { useEffect, useMemo } from 'react';
 import { Speaker } from '../../components/Speaker';
 import { shuffleSeeded } from '../../components/util';
-import { speak } from '../../speech';
+import { playLine, speak } from '../../speech';
 import { Bubble } from './Typing';
+import { DialogContext } from './Dialog';
 import { Title, type ExerciseProps } from './types';
 
 export function WordBank({ ex, checked, answer, onChange }: ExerciseProps<'word_bank'>) {
@@ -23,11 +24,15 @@ export function WordBank({ ex, checked, answer, onChange }: ExerciseProps<'word_
     return out;
   }, [ex, tiles]);
   useEffect(() => {
-    if (ex.mode !== 'ru_sk') speak(ex.prompt);
+    if (ex.mode === 'listen' || ex.mode === 'sk_ru') speak(ex.prompt);
   }, [ex]);
+  // A dialog reply is played in the speaker's own voice once checked.
+  useEffect(() => {
+    if (checked && ex.mode === 'dialog') playLine({ sk: ex.acceptedAnswers[0], audio: ex.audio });
+  }, [checked, ex]);
 
   const add = (i: number) => {
-    if (slovakTiles) speak(tiles[i]);
+    if (slovakTiles && ex.mode !== 'dialog') speak(tiles[i]);
     emit([...chosen, i]);
   };
   const remove = (i: number) => emit(chosen.filter((c) => c !== i));
@@ -45,6 +50,13 @@ export function WordBank({ ex, checked, answer, onChange }: ExerciseProps<'word_
             <Speaker text={ex.prompt} slow />
           </div>
           {checked && ex.ru && <p className="-mt-4 mb-4 text-center text-slate-500">{ex.ru}</p>}
+        </>
+      ) : ex.mode === 'dialog' ? (
+        <>
+          <Title>Помогите ответить</Title>
+          <DialogContext lines={ex.context ?? []} me={ex.me} checked={checked} />
+          <p className="mb-2 text-sm font-bold uppercase text-slate-400">Ваша реплика — {ex.me}:</p>
+          <p className="mb-4 text-lg text-slate-600">{ex.prompt}</p>
         </>
       ) : (
         <>

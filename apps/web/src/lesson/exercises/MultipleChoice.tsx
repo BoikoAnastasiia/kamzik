@@ -1,6 +1,8 @@
 import { useEffect } from 'react';
 import { Speaker } from '../../components/Speaker';
-import { speak } from '../../speech';
+import { playLine, speak } from '../../speech';
+import { DialogContext } from './Dialog';
+import { Options } from './Choice';
 import { Title, type ExerciseProps } from './types';
 
 export function MultipleChoice({ ex, checked, answer, onChange }: ExerciseProps<'multiple_choice'>) {
@@ -18,6 +20,21 @@ export function MultipleChoice({ ex, checked, answer, onChange }: ExerciseProps<
     onChange(o);
     if (ex.promptLang === 'ru') speak(o);
   };
+  // After checking a dialog reply, the right line is played in the speaker's voice.
+  useEffect(() => {
+    if (checked && ex.context) playLine({ sk: ex.answer, audio: ex.audio });
+  }, [checked, ex]);
+
+  if (ex.context) {
+    return (
+      <div>
+        <Title>Помогите ответить</Title>
+        <DialogContext lines={ex.context} me={ex.me} checked={checked} />
+        <p className="mb-3 text-lg font-bold text-slate-700">{ex.prompt}</p>
+        <Options options={ex.options} right={ex.answer} checked={checked} answer={answer} onChange={onChange} />
+      </div>
+    );
+  }
 
   return (
     <div>

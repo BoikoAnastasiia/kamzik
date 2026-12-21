@@ -4,13 +4,15 @@ import { Bubble } from './Typing';
 import { Title, type ExerciseProps } from './types';
 
 /** Big option buttons; keys 1–4 pick one. */
-function Options({
+export function Options({
   options,
   right,
   checked,
   answer,
   onChange,
+  lang = 'sk',
 }: {
+  lang?: string;
   options: string[];
   right: string;
   checked: boolean;
@@ -36,7 +38,7 @@ function Options({
             type="button"
             disabled={checked}
             onClick={() => onChange(o)}
-            lang="sk"
+            lang={lang}
             className={`btn relative text-lg font-semibold normal-case tracking-normal ${
               state === 'right'
                 ? 'border-green-500 bg-green-50 text-green-700'

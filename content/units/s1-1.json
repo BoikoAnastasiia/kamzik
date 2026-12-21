@@ -1,0 +1,175 @@
+{
+  "_about": "Unit 1 of section 1. Lessons: three regular ones from the A2 course, a dialog where the learner answers for one speaker, a scene with questions after each part, and a review. Scenes come from the YouTube trainer (scenes/scene_N); built by npm run build-units.",
+  "section": { "id": "s1", "order": 1, "title": "Разговорный словацкий" },
+  "unit": { "id": "s1-1", "order": 1, "title": "Как дела и выходные" },
+  "lessons": [
+    { "id": "a2-1-1", "icon": "lesson" },
+    { "id": "a2-1-2", "icon": "lesson" },
+    { "id": "a2-1-3", "icon": "lesson" },
+    { "id": "s1-1-dialog", "icon": "listen", "title": "Помогите ответить: как прошли выходные" },
+    { "id": "s1-1-scene", "icon": "listen", "title": "Сценка: no, čau и v pohode" },
+    { "id": "s1-1-review", "icon": "trophy", "title": "Закрепление раздела" }
+  ],
+  "dialog": {
+    "scene": 15,
+    "me": "L",
+    "turns": [
+      {
+        "tiles": ["Krátky", "ako", "vždy", "a", "tvoj"],
+        "distractors": ["Krátka", "tvoja", "Dlhý", "môj"],
+        "notes": {
+          "krátka": "víkend — мужской род: krátky víkend.",
+          "tvoja": "víkend — мужской род: tvoj víkend, tvoja sestra.",
+          "dlhý": "Томаш спросил, как прошли выходные, Ленка отвечает «коротко»: krátky.",
+          "môj": "Ленка спрашивает про выходные Томаша: a tvoj?"
+        }
+      },
+      {
+        "tiles": ["V", "takom", "počasí", "Nebola", "vám", "zima"],
+        "distractors": ["takej", "počasie", "Nebolo", "vás"],
+        "notes": {
+          "takej": "počasie — средний род: v takom počasí.",
+          "počasie": "После v на вопрос «где/в чём» — местный падеж: v počasí.",
+          "nebolo": "zima — женский род: bola zima, nebola zima.",
+          "vás": "Кому холодно? Дательный падеж: vám je zima."
+        }
+      },
+      {
+        "tiles": ["A", "kam", "ste", "išli"],
+        "distractors": ["kde", "sme", "boli"],
+        "notes": {
+          "kde": "kam — куда (направление), kde — где.",
+          "sme": "Ленка спрашивает Томаша с семьёй: vy ste išli. sme — это «мы».",
+          "boli": "boli — были; ísť — идти: kam ste išli?"
+        }
+      },
+      {
+        "tiles": ["Tri", "Stratili", "ste", "sa"],
+        "distractors": ["Traja", "si", "Stratil"],
+        "notes": {
+          "traja": "traja — только о мужчинах (traja bratia). О часах: tri hodiny.",
+          "si": "Вы (несколько человек) — ste; ty — si.",
+          "stratil": "Их было несколько: stratili ste sa."
+        }
+      },
+      {
+        "choice": [
+          "Svokra je chorá? To je mi ľúto.",
+          "Takže ste nefotili nič?"
+        ]
+      },
+      {
+        "choice": [
+          "Takže ty si bol hore prvý? Bravo!",
+          "Prečo ste nešli autom?"
+        ]
+      },
+      {
+        "tiles": ["V", "sobotu", "som", "upratovala", "a", "v", "nedeľu", "som", "ležala", "na", "gauči"],
+        "distractors": ["sobota", "nedelu", "ležal", "gauč"],
+        "notes": {
+          "sobota": "В какой день? Винительный падеж: v sobotu, v nedeľu.",
+          "nedelu": "ľ перед u пишется со значком: nedeľu, ľudia.",
+          "ležal": "Ленка — женщина: ležala, upratovala.",
+          "gauč": "na + «где» — местный падеж: na gauči."
+        }
+      },
+      {
+        "choice": [
+          "Áno, v Tatrách bolo krásne.",
+          "Nie, ja som pracovala celý víkend."
+        ]
+      },
+      {
+        "choice": [
+          "O piatej, v kaviarni.",
+          "Nikto neprišiel, bolo ticho."
+        ]
+      },
+      {
+        "choice": [
+          "Nie, mama dnes nevarí.",
+          "Mama nemá rada chladničky."
+        ]
+      },
+      {
+        "tiles": ["Dobre", "ale", "kávu", "varíš", "ty"],
+        "distractors": ["káva", "variš", "varí"],
+        "notes": {
+          "káva": "Что варишь? Винительный падеж: kávu.",
+          "variš": "Глагол на -iť: varíš, robíš — в окончании долгая í.",
+          "varí": "ty varíš, on/ona varí."
+        }
+      },
+      {
+        "tiles": ["Nič", "A", "telefón", "si", "vypnem"],
+        "distractors": ["telefon", "vypneš", "sa"],
+        "notes": {
+          "telefon": "telefón пишется с долгой ó.",
+          "vypneš": "Я выключу — vypnem; ty vypneš.",
+          "sa": "«Выключу себе телефон» — с si: vypnem si telefón."
+        }
+      }
+    ]
+  },
+  "scene": {
+    "scene": 17,
+    "parts": [
+      {
+        "lines": [1, 8],
+        "questions": [
+          {
+            "q": "Сосед ответил «No». Что это значит?",
+            "options": ["Да, едет", "Нет, не едет", "Ещё не знает"],
+            "answer": "Да, едет",
+            "note": "„No“ je u nás „áno“ — «но» у словаков значит «да»."
+          },
+          {
+            "q": "Когда словаки говорят «čau»?",
+            "options": ["И когда приходят, и когда уходят", "Только когда приходят", "Только по телефону"],
+            "answer": "И когда приходят, и когда уходят",
+            "note": "Keď prídeš, aj keď odchádzaš."
+          }
+        ]
+      },
+      {
+        "lines": [9, 14],
+        "questions": [
+          {
+            "q": "Что сказал сосед, когда Оксана его поблагодарила?",
+            "options": ["V pohode", "Bomba", "Teda"],
+            "answer": "V pohode"
+          },
+          {
+            "q": "«Ten koncert bol bomba!» — концерт был…",
+            "options": ["отличный", "опасный", "слишком громкий"],
+            "answer": "отличный",
+            "note": "Bomba, paráda — так хвалят: «классно, здорово»."
+          }
+        ]
+      },
+      {
+        "lines": [15, 23],
+        "questions": [
+          {
+            "q": "Почему коллега сказала «Teda!»?",
+            "options": ["Удивилась: туфли ей понравились", "Туфли ей не понравились", "Она торопилась"],
+            "answer": "Удивилась: туфли ей понравились"
+          },
+          {
+            "q": "Продавщица сказала «Ste zlatá». Это значит…",
+            "options": ["Спасибо, вы очень милая", "У вас красивое золото", "Заплатите, пожалуйста"],
+            "answer": "Спасибо, вы очень милая"
+          },
+          {
+            "q": "Что сказать, если вы не расслышали?",
+            "options": ["Prosím?", "Čo?", "Bomba?"],
+            "answer": "Prosím?",
+            "note": "Keď nerozumiem, nepoviem „Čo?“, ale „Prosím?“"
+          }
+        ]
+      }
+    ]
+  },
+  "review": { "from": ["a2-1-1", "a2-1-2", "a2-1-3"] }
+}
