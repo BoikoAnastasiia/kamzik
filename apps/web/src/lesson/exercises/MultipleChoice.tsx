@@ -1,0 +1,57 @@
+import { useEffect } from 'react';
+import { Speaker } from '../../components/Speaker';
+import { speak } from '../../speech';
+import { Title, type ExerciseProps } from './types';
+
+export function MultipleChoice({ ex, checked, answer, onChange }: ExerciseProps<'multiple_choice'>) {
+  // Keys 1–4 pick an option.
+  useEffect(() => {
+    const onKey = (e: KeyboardEvent) => {
+      const i = Number(e.key) - 1;
+      if (!checked && i >= 0 && i < ex.options.length) choose(ex.options[i]);
+    };
+    addEventListener('keydown', onKey);
+    return () => removeEventListener('keydown', onKey);
+  });
+
+  const choose = (o: string) => {
+    onChange(o);
+    if (ex.promptLang === 'ru') speak(o);
+  };
+
+  return (
+    <div>
+      <Title>{ex.promptLang === 'ru' ? 'Как это по-словацки?' : 'Что это значит?'}</Title>
+      <div className="mb-6 flex items-center gap-3">
+        {ex.promptLang === 'sk' && <Speaker text={ex.prompt} />}
+        <p className="text-2xl font-semibold">{ex.prompt}</p>
+      </div>
+      <div className="grid gap-3">
+        {ex.options.map((o, i) => {
+          const selected = answer === o;
+          const state = checked && o === ex.answer ? 'right' : checked && selected ? 'wrong' : selected ? 'sel' : '';
+          return (
+            <button
+              key={o}
+              type="button"
+              disabled={checked}
+              onClick={() => choose(o)}
+              className={`btn justify-start text-left normal-case tracking-normal text-lg font-semibold ${
+                state === 'right'
+                  ? 'border-green-500 bg-green-50 text-green-700'
+                  : state === 'wrong'
+                    ? 'border-red-400 bg-red-50 text-red-600'
+                    : state === 'sel'
+                      ? 'border-sky-400 bg-sky-50 text-sky-700'
+                      : 'border-slate-200 bg-white'
+              } disabled:opacity-100`}
+            >
+              <span className="mr-3 rounded-lg border-2 border-slate-200 px-2 text-sm text-slate-400">{i + 1}</span>
+              {o}
+            </button>
+          );
+        })}
+      </div>
+    </div>
+  );
+}

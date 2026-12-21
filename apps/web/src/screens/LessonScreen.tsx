@@ -1,0 +1,83 @@
+import { useEffect, useState } from 'react';
+import type { Exercise } from '@sk/shared';
+import { navigate } from '../App';
+import { loadLesson } from '../content';
+import { LessonPlayer, type SessionStats } from '../lesson/LessonPlayer';
+import { buildPractice } from '../lesson/practice';
+import { useProgress, useStreak } from '../store';
+
+type Mode = { kind: 'lesson'; lessonId: string } | { kind: 'practice' };
+
+export function LessonScreen({ mode }: { mode: Mode }) {
+  const [exercises, setExercises] = useState<Exercise[] | null>(null);
+  const [error, setError] = useState<string | null>(null);
+  const [result, setResult] = useState<(SessionStats & { xp: number }) | null>(null);
+  const finishSession = useProgress((s) => s.finishSession);
+
+  useEffect(() => {
+    const { words, lessons } = useProgress.getState();
+    (mode.kind === 'lesson' ? loadLesson(mode.lessonId).then((l) => l.exercises) : buildPractice(words, lessons))
+      .then((ex) => (ex.length ? setExercises(ex) : setError('Пока нечего повторять: сначала пройдите урок.')))
+      .catch((e: Error) => setError(e.message));
+  }, [mode]);
+
+  const finish = (s: SessionStats) => {
+    const xp = 10 + (s.mistakes === 0 ? 5 : 0);
+    finishSession({
+      lessonId: mode.kind === 'lesson' ? mode.lessonId : undefined,
+      xp,
+      accuracy: (s.total - s.mistakes) / s.total,
+    });
+    setResult({ ...s, xp });
+  };
+
+  if (error)
+    return (
+      <Centered>
+        <p className="text-lg">{error}</p>
+        <button type="button" onClick={() => navigate('')} className="btn border-brand-dark bg-brand text-white">
+          На главную
+        </button>
+      </Centered>
+    );
+  if (result) return <Result {...result} />;
+  if (!exercises)
+    return (
+      <Centered>
+        <p className="animate-pulse text-slate-400">Загрузка…</p>
+      </Centered>
+    );
+  return <LessonPlayer exercises={exercises} onFinish={finish} onExit={() => navigate('')} />;
+}
+
+function Result({ total, mistakes, xp }: SessionStats & { xp: number }) {
+  const streak = useStreak();
+  const accuracy = Math.round(((total - mistakes) / total) * 100);
+  return (
+    <Centered>
+      <div className="text-7xl">{mistakes === 0 ? '🏆' : '🎉'}</div>
+      <h1 className="text-3xl font-extrabold text-amber-500">{mistakes === 0 ? 'Без ошибок!' : 'Урок пройден!'}</h1>
+      <div className="grid w-full max-w-sm grid-cols-3 gap-3">
+        <Stat label="Опыт" value={`+${xp}`} color="border-amber-400 text-amber-500" />
+        <Stat label="Точность" value={`${accuracy}%`} color="border-green-500 text-green-600" />
+        <Stat label="Серия" value={`${streak.count} 🔥`} color="border-orange-400 text-orange-500" />
+      </div>
+      <button type="button" autoFocus onClick={() => navigate('')} className="btn w-full max-w-sm border-brand-dark bg-brand text-white">
+        Продолжить
+      </button>
+    </Centered>
+  );
+}
+
+function Stat({ label, value, color }: { label: string; value: string; color: string }) {
+  return (
+    <div className={`rounded-2xl border-2 ${color} p-3 text-center`}>
+      <div className="text-xs font-bold uppercase">{label}</div>
+      <div className="text-2xl font-extrabold">{value}</div>
+    </div>
+  );
+}
+
+function Centered({ children }: { children: React.ReactNode }) {
+  return <div className="flex h-full flex-col items-center justify-center gap-6 p-6 text-center">{children}</div>;
+}

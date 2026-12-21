@@ -71,6 +71,8 @@ function kindOf(title: string, unitTitle: string): LessonKind {
 // Translations on the site that give the wrong meaning.
 const RU_FIXES: Record<string, string> = {
   mena: 'валюта',
+  'e-mail': 'электронное письмо',
+  'e-mail, mail, mejl': 'электронная почта, имейл',
   porada: 'совещание',
   dôvera: 'доверие',
 };

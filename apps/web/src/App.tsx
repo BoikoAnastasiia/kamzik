@@ -1,0 +1,25 @@
+import { useEffect, useState } from 'react';
+import { PathScreen } from './screens/PathScreen';
+import { LessonScreen } from './screens/LessonScreen';
+
+/** Tiny hash router: #/ is the course path, #/lesson/<id> and #/practice play. */
+function useRoute() {
+  const [hash, setHash] = useState(location.hash);
+  useEffect(() => {
+    const onChange = () => setHash(location.hash);
+    addEventListener('hashchange', onChange);
+    return () => removeEventListener('hashchange', onChange);
+  }, []);
+  return hash.replace(/^#\/?/, '').split('/');
+}
+
+export function navigate(path: string) {
+  location.hash = `/${path}`;
+}
+
+export function App() {
+  const [page, id] = useRoute();
+  if (page === 'lesson' && id) return <LessonScreen key={id} mode={{ kind: 'lesson', lessonId: id }} />;
+  if (page === 'practice') return <LessonScreen key="practice" mode={{ kind: 'practice' }} />;
+  return <PathScreen />;
+}

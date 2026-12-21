@@ -1,6 +1,6 @@
 // Exercises the app plays. Word exercises are built by code from the
-// curriculum; sentence exercises are built by code from sentences that
-// scripts/generate.ts asks Claude Haiku to write.
+// curriculum; sentence exercises are built by code from the hand-written
+// sentences in content/sentences (see scripts/import-sentences.ts).
 import { z } from 'zod';
 
 const Base = z.object({

@@ -13,7 +13,9 @@
     "lesson-context": "tsx scripts/lesson-context.ts",
     "import-sentences": "tsx scripts/import-sentences.ts",
     "test": "vitest run",
-    "check-answers": "tsx scripts/check-answers.ts"
+    "check-answers": "tsx scripts/check-answers.ts",
+    "export-content": "tsx scripts/export-content.ts",
+    "dev": "npm run dev -w @sk/web"
   },
   "devDependencies": {
     "@types/node": "^26.6.12",
