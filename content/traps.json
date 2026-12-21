@@ -1,64 +1,358 @@
 {
-  "_about": "Hand-written look-alike words for tap exercises. 'words' maps a correct word (exactly as written in a sentence or the vocabulary) to wrong look-alikes: [wrong, rule]. A rule is a key of 'rules' or the explanation itself. 'forms' are real words that are wrong in the sentence (je instead of sú...).",
+  "_about": "Hand-written look-alike words for tap exercises. 'words' (and content/traps.generated.json, made by npm run gen-traps and reviewed) maps a correct word (exactly as written in a sentence or the vocabulary) to wrong look-alikes: [wrong, rule]. A rule is a key of 'rules' or the explanation itself. 'forms' are real words that are wrong in the sentence (je instead of sú...).",
   "rules": {
     "rhythm": "Ритмическое правило: два долгих слога подряд в словацком не бывает. Если в корне долгий слог, окончание короткое: krásna, krásny, krásne (но pekná, nový).",
-    "longEnd": "После короткого слога окончание прилагательного долгое: nový, drahé, dôležitá. Короткое оно только после долгого слога (ритмическое правило: krásna).",
+    "longEnd": "После короткого слога долгое окончание сохраняется: nový, drahé, dôležitá, hovorí. Короткое оно только после долгого слога (ритмическое правило: krásna, krásne).",
     "diphthong": "ia, ie, iu, ô — дифтонги, они и так «долгие». Знак над ними не ставится: Taliansko, Španielsko, konzultácia, komédiu.",
-    "softEI": "Перед e и i мягкость не пишется: de, te, ne, le, di, ti, ni, li и так читаются мягко. Поэтому zborovni, а не zborovňi.",
+    "softEI": "Перед e и i значок мягкости не пишется никогда: de, te, ne, le, di, ti, ni, li (в словацких словах они и так читаются мягко). Поэтому deti, ale, zborovni — без значка.",
     "oHat": "ô (читается «уо») — только в môj. В остальных формах обычное o: moja, moje, mojom.",
     "acia": "Слова на -ácia пишутся с долгим á: konzultácia, komunikácia, situácia (а -ia в конце — дифтонг, без знака).",
-    "stress": "Ударение в словацком всегда на первом слоге и знаком не обозначается. Знак над гласной — это долгота, а не ударение."
+    "stress": "Ударение в словацком всегда на первом слоге и знаком не обозначается. Знак над гласной — это долгота, а не ударение.",
+    "verbLong": "Глаголы на -ať, -iť: в окончании долгая гласная — mám, máš, máme, máte; robím, robíš, robíme. Короткая она только после долгого слога (ритмическое правило: píšem).",
+    "oDiph": "ô — дифтонг, читается «уо»: kôň, stôl, môžem, neskôr. Его нельзя заменить простым o.",
+    "soft": "Мягкие ľ, ť, ď, ň перед a, o, u и в конце слога пишутся со значком (mäkčeň): ľudia, ťava, deň, kôň. Без значка — твёрдый звук и другое слово.",
+    "rootLong": "Здесь долгая гласная, её нужно запомнить вместе со словом. Знак над гласной — это долгота, а не ударение (ударение всегда на первом слоге)."
   },
   "words": {
-    "lektorka": [["lektórka", "stress"]],
-    "lektorkou": [["lektórkou", "stress"]],
-    "Lektori": [["Lektóri", "stress"]],
-    "Ameriky": [["Amériky", "stress"]],
-    "Píšem": [["Pišem", "Глагол písať: долгое í в корне — píšem, píšeš, píše."]],
-    "kamarátke": [["kamaratke", "kamarát, kamarátka: долгое á в корне сохраняется во всех формах — kamarátke."]],
-    "býva": [["bíva", "bývať — из «vybrané slová»: после b здесь пишется y/ý (byť, bývať, obyvateľ)."]],
-    "Taliansko": [["Taliánsko", "diphthong"]],
-    "krásna": [["krásná", "rhythm"], ["krasna", "krása, krásny: долгое á в корне. А окончание короткое — по ритмическому правилу."]],
-    "krajina": [["krajína", "stress"]],
-    "pôjdeme": [["pojdeme", "pôjsť: в будущем времени ô — pôjdem, pôjdeš, pôjdeme."]],
-    "Španielska": [["Španiélska", "diphthong"], ["Spanielska", "Š пишется с гачеком: Španielsko (читается «Шп»)."]],
-    "Islande": [["Íslande", "По-словацки Island — без долгого í (не как по-исландски Ísland)."]],
-    "veľká": [["velká", "veľký — с мягким ľ (по-чешски velký, а по-словацки veľký)."], ["veľka", "longEnd"]],
-    "zborovni": [["zborovňi", "softEI"]],
-    "Môj": [["Moj", "môj — с ô (читается «муой»)."]],
-    "telefón": [["telefon", "telefón — с долгим ó, как mikrofón."]],
-    "nový": [["novy", "longEnd"]],
-    "Pozeráme": [["Pozerame", "pozerať → pozerám, pozeráš, pozeráme: в окончании долгое á."]],
-    "zábavné": [["zabavné", "zábava, zábavný: долгое á в корне."]],
-    "zľavu": [["zlavu", "zľava — с мягким ľ."]],
-    "lístok": [["listok", "lístok — с долгим í в корне."]],
-    "mojom": [["môjom", "oHat"]],
-    "počítači": [["počitači", "počítač — с долгим í."], ["počítáči", "rhythm"]],
-    "Telefonovanie": [["Telefónovanie", "telefón, но telefonovať, telefonovanie: здесь o короткое."]],
-    "zahraničia": [["zahranicia", "zahraničie — с č."]],
-    "drahé": [["drahe", "longEnd"]],
-    "konzultáciu": [["konzultaciu", "acia"], ["konzultáciú", "diphthong"]],
-    "veľa": [["vela", "veľa — с мягким ľ."]],
-    "ľudí": [["ludí", "ľudia, ľudí — с мягким ľ."]],
-    "Večer": [["Vecer", "večer — с č."]],
-    "komédiu": [["komediu", "komédia — с долгим é."], ["komédiú", "diphthong"]],
-    "Komunikácia": [["Komunikacia", "acia"], ["Komunikácía", "diphthong"]],
-    "tíme": [["time", "tím (команда) — с долгим í."]],
-    "dôležitá": [["dôležita", "longEnd"], ["doležitá", "dôležitý — с ô."]],
-
-    "konzultácia": [["konzultacia", "acia"], ["konzultácía", "diphthong"]],
-    "komunikácia": [["komunikacia", "acia"], ["komunikácía", "diphthong"]],
-    "komédia": [["komedia", "komédia — с долгим é."], ["komédía", "diphthong"]],
-    "zľava": [["zlava", "zľava — с мягким ľ."], ["zľáva", "zľava — все гласные короткие."]],
-    "zborovňa": [["zborovna", "zborovňa — мягкое ň. Перед a мягкость пишется (ňa), перед e, i — нет (v zborovni)."]],
-    "Španielsko": [["Španiélsko", "diphthong"], ["Spanielsko", "Š пишется с гачеком: Španielsko (читается «Шп»)."]]
+    "lektorka": [
+      [
+        "lektórka",
+        "stress"
+      ]
+    ],
+    "lektorkou": [
+      [
+        "lektórkou",
+        "stress"
+      ]
+    ],
+    "Lektori": [
+      [
+        "Lektóri",
+        "stress"
+      ]
+    ],
+    "Ameriky": [
+      [
+        "Amériky",
+        "stress"
+      ]
+    ],
+    "Píšem": [
+      [
+        "Pišem",
+        "Глагол písať: долгое í в корне — píšem, píšeš, píše."
+      ]
+    ],
+    "kamarátke": [
+      [
+        "kamaratke",
+        "kamarát, kamarátka: долгое á в корне сохраняется во всех формах — kamarátke."
+      ]
+    ],
+    "býva": [
+      [
+        "bíva",
+        "bývať — из «vybrané slová»: после b здесь пишется y/ý (byť, bývať, obyvateľ)."
+      ]
+    ],
+    "Taliansko": [
+      [
+        "Taliánsko",
+        "diphthong"
+      ]
+    ],
+    "krásna": [
+      [
+        "krásná",
+        "rhythm"
+      ],
+      [
+        "krasna",
+        "krása, krásny: долгое á в корне. А окончание короткое — по ритмическому правилу."
+      ]
+    ],
+    "krajina": [
+      [
+        "krajína",
+        "stress"
+      ]
+    ],
+    "pôjdeme": [
+      [
+        "pojdeme",
+        "pôjsť: в будущем времени ô — pôjdem, pôjdeš, pôjdeme."
+      ]
+    ],
+    "Španielska": [
+      [
+        "Španiélska",
+        "diphthong"
+      ],
+      [
+        "Spanielska",
+        "Š пишется с гачеком: Španielsko (читается «Шп»)."
+      ]
+    ],
+    "Islande": [
+      [
+        "Íslande",
+        "По-словацки Island — без долгого í (не как по-исландски Ísland)."
+      ]
+    ],
+    "veľká": [
+      [
+        "velká",
+        "veľký — с мягким ľ (по-чешски velký, а по-словацки veľký)."
+      ],
+      [
+        "veľka",
+        "longEnd"
+      ]
+    ],
+    "zborovni": [
+      [
+        "zborovňi",
+        "softEI"
+      ]
+    ],
+    "Môj": [
+      [
+        "Moj",
+        "môj — с ô (читается «муой»)."
+      ]
+    ],
+    "telefón": [
+      [
+        "telefon",
+        "telefón — с долгим ó, как mikrofón."
+      ]
+    ],
+    "nový": [
+      [
+        "novy",
+        "longEnd"
+      ]
+    ],
+    "Pozeráme": [
+      [
+        "Pozerame",
+        "pozerať → pozerám, pozeráš, pozeráme: в окончании долгое á."
+      ]
+    ],
+    "zábavné": [
+      [
+        "zabavné",
+        "zábava, zábavný: долгое á в корне."
+      ]
+    ],
+    "zľavu": [
+      [
+        "zlavu",
+        "zľava — с мягким ľ."
+      ]
+    ],
+    "lístok": [
+      [
+        "listok",
+        "lístok — с долгим í в корне."
+      ]
+    ],
+    "mojom": [
+      [
+        "môjom",
+        "oHat"
+      ]
+    ],
+    "počítači": [
+      [
+        "počitači",
+        "počítač — с долгим í."
+      ],
+      [
+        "počítáči",
+        "rhythm"
+      ]
+    ],
+    "Telefonovanie": [
+      [
+        "Telefónovanie",
+        "telefón, но telefonovať, telefonovanie: здесь o короткое."
+      ]
+    ],
+    "zahraničia": [
+      [
+        "zahranicia",
+        "zahraničie — с č."
+      ]
+    ],
+    "drahé": [
+      [
+        "drahe",
+        "longEnd"
+      ]
+    ],
+    "konzultáciu": [
+      [
+        "konzultaciu",
+        "acia"
+      ],
+      [
+        "konzultáciú",
+        "diphthong"
+      ]
+    ],
+    "veľa": [
+      [
+        "vela",
+        "veľa — с мягким ľ."
+      ]
+    ],
+    "ľudí": [
+      [
+        "ludí",
+        "ľudia, ľudí — с мягким ľ."
+      ]
+    ],
+    "Večer": [
+      [
+        "Vecer",
+        "večer — с č."
+      ]
+    ],
+    "komédiu": [
+      [
+        "komediu",
+        "komédia — с долгим é."
+      ],
+      [
+        "komédiú",
+        "diphthong"
+      ]
+    ],
+    "Komunikácia": [
+      [
+        "Komunikacia",
+        "acia"
+      ],
+      [
+        "Komunikácía",
+        "diphthong"
+      ]
+    ],
+    "tíme": [
+      [
+        "time",
+        "tím (команда) — с долгим í."
+      ]
+    ],
+    "dôležitá": [
+      [
+        "dôležita",
+        "longEnd"
+      ],
+      [
+        "doležitá",
+        "dôležitý — с ô."
+      ]
+    ],
+    "konzultácia": [
+      [
+        "konzultacia",
+        "acia"
+      ],
+      [
+        "konzultácía",
+        "diphthong"
+      ]
+    ],
+    "komunikácia": [
+      [
+        "komunikacia",
+        "acia"
+      ],
+      [
+        "komunikácía",
+        "diphthong"
+      ]
+    ],
+    "komédia": [
+      [
+        "komedia",
+        "komédia — с долгим é."
+      ],
+      [
+        "komédía",
+        "diphthong"
+      ]
+    ],
+    "zľava": [
+      [
+        "zlava",
+        "zľava — с мягким ľ."
+      ],
+      [
+        "zľáva",
+        "zľava — все гласные короткие."
+      ]
+    ],
+    "zborovňa": [
+      [
+        "zborovna",
+        "zborovňa — мягкое ň. Перед a мягкость пишется (ňa), перед e, i — нет (v zborovni)."
+      ]
+    ],
+    "Španielsko": [
+      [
+        "Španiélsko",
+        "diphthong"
+      ],
+      [
+        "Spanielsko",
+        "Š пишется с гачеком: Španielsko (читается «Шп»)."
+      ]
+    ]
   },
   "forms": {
-    "je": [["sú", "je — «есть» для он/она/оно; sú — для они."], ["som", "je — для он/она/оно; som — для я."]],
-    "Moja": [["Môj", "Слово женского рода (lektorka, sestra) — значит moja. môj — для мужского рода."]],
-    "Môj": [["Moja", "telefón — мужского рода, значит môj. moja — для женского рода."]],
-    "som": [["sa", "Dostal som — прошедшее время: «я получил». som — вспомогательный глагол для «я»."]],
-    "ideme": [["ide", "ideme — «мы идём»; ide — «он/она идёт»."]],
-    "sedia": [["sedí", "Lektori (они) sedia; sedí — «он/она сидит»."]]
+    "je": [
+      [
+        "sú",
+        "je — «есть» для он/она/оно; sú — для они."
+      ],
+      [
+        "som",
+        "je — для он/она/оно; som — для я."
+      ]
+    ],
+    "Moja": [
+      [
+        "Môj",
+        "Слово женского рода (lektorka, sestra) — значит moja. môj — для мужского рода."
+      ]
+    ],
+    "Môj": [
+      [
+        "Moja",
+        "telefón — мужского рода, значит môj. moja — для женского рода."
+      ]
+    ],
+    "som": [
+      [
+        "sa",
+        "Dostal som — прошедшее время: «я получил». som — вспомогательный глагол для «я»."
+      ]
+    ],
+    "ideme": [
+      [
+        "ide",
+        "ideme — «мы идём»; ide — «он/она идёт»."
+      ]
+    ],
+    "sedia": [
+      [
+        "sedí",
+        "Lektori (они) sedia; sedí — «он/она сидит»."
+      ]
+    ]
   }
 }

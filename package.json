@@ -15,6 +15,7 @@
     "test": "vitest run",
     "check-answers": "tsx scripts/check-answers.ts",
     "export-content": "tsx scripts/export-content.ts",
+    "gen-traps": "tsx scripts/gen-traps.ts",
     "dev": "npm run dev -w @sk/web",
     "api": "dotnet run --project apps/api/src/SlovakDuolingo.Api",
     "test:api": "dotnet test apps/api"

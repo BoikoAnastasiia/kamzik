@@ -1,5 +1,5 @@
 // Hand-written look-alike words from content/traps.json, for tap exercises.
-import { readFileSync } from 'node:fs';
+import { existsSync, readFileSync } from 'node:fs';
 import { z } from 'zod';
 
 const Pair = z.tuple([z.string(), z.string()]);
@@ -18,6 +18,11 @@ export interface Trap {
 
 export function loadTraps() {
   const f = TrapFile.parse(JSON.parse(readFileSync('content/traps.json', 'utf8')));
+  // Rule-made look-alikes (npm run gen-traps); hand-written ones win.
+  if (existsSync('content/traps.generated.json')) {
+    const g = JSON.parse(readFileSync('content/traps.generated.json', 'utf8')) as { words: Record<string, [string, string][]> };
+    f.words = { ...g.words, ...f.words };
+  }
   const resolve = (pairs: [string, string][] | undefined): Trap[] =>
     (pairs ?? []).map(([word, rule]) => ({ word, rule: f.rules[rule] ?? rule }));
   return {

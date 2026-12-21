@@ -1,0 +1,5026 @@
+{
+ "lessons": [
+  "a2-1-1",
+  "a2-1-2",
+  "a2-1-3",
+  "a2-1-4",
+  "a2-1-5",
+  "a2-1-6",
+  "a2-1-7",
+  "a2-1-8",
+  "a2-1-9",
+  "a2-1-10",
+  "a2-2-1",
+  "a2-2-2",
+  "a2-2-3",
+  "a2-2-4",
+  "a2-2-5",
+  "a2-2-6",
+  "a2-2-7",
+  "a2-2-8",
+  "a2-2-9",
+  "a2-2-10",
+  "a2-3-1",
+  "a2-3-2",
+  "a2-3-3",
+  "a2-3-4",
+  "a2-3-5",
+  "a2-3-6",
+  "a2-3-7",
+  "a2-3-8",
+  "a2-3-9",
+  "a2-3-10"
+ ],
+ "words": {
+  "Aké": [
+   [
+    "Ake",
+    "longEnd"
+   ]
+  ],
+  "aký": [
+   [
+    "aky",
+    "longEnd"
+   ]
+  ],
+  "Aký": [
+   [
+    "Aky",
+    "longEnd"
+   ]
+  ],
+  "ale": [
+   [
+    "aľe",
+    "softEI"
+   ]
+  ],
+  "alebo": [
+   [
+    "aľebo",
+    "softEI"
+   ]
+  ],
+  "Američania": [
+   [
+    "Američaňia",
+    "softEI"
+   ],
+   [
+    "Američaniá",
+    "diphthong"
+   ]
+  ],
+  "anglicky": [
+   [
+    "angľicky",
+    "softEI"
+   ]
+  ],
+  "áno": [
+   [
+    "ánó",
+    "rhythm"
+   ],
+   [
+    "ano",
+    "rootLong"
+   ]
+  ],
+  "autíčka": [
+   [
+    "autíčká",
+    "rhythm"
+   ],
+   [
+    "auťíčka",
+    "softEI"
+   ]
+  ],
+  "autíčko": [
+   [
+    "autíčkó",
+    "rhythm"
+   ],
+   [
+    "auťíčko",
+    "softEI"
+   ]
+  ],
+  "autíčkom": [
+   [
+    "autíčkóm",
+    "rhythm"
+   ],
+   [
+    "auťíčkom",
+    "softEI"
+   ]
+  ],
+  "Bábätká": [
+   [
+    "Babätká",
+    "rootLong"
+   ]
+  ],
+  "bábätko": [
+   [
+    "babätko",
+    "rootLong"
+   ]
+  ],
+  "Bábätko": [
+   [
+    "Babätko",
+    "rootLong"
+   ]
+  ],
+  "Bábika": [
+   [
+    "Babika",
+    "rootLong"
+   ]
+  ],
+  "bábikou": [
+   [
+    "babikou",
+    "rootLong"
+   ]
+  ],
+  "bábiku": [
+   [
+    "babiku",
+    "rootLong"
+   ]
+  ],
+  "bábiky": [
+   [
+    "babiky",
+    "rootLong"
+   ]
+  ],
+  "beží": [
+   [
+    "beži",
+    "longEnd"
+   ]
+  ],
+  "boli": [
+   [
+    "boľi",
+    "softEI"
+   ]
+  ],
+  "Boli": [
+   [
+    "Boľi",
+    "softEI"
+   ]
+  ],
+  "bolí": [
+   [
+    "boľí",
+    "softEI"
+   ]
+  ],
+  "Brána": [
+   [
+    "Bráná",
+    "rhythm"
+   ],
+   [
+    "Brana",
+    "rootLong"
+   ]
+  ],
+  "bráne": [
+   [
+    "bráné",
+    "rhythm"
+   ],
+   [
+    "bráňe",
+    "softEI"
+   ]
+  ],
+  "bránou": [
+   [
+    "branou",
+    "rootLong"
+   ]
+  ],
+  "bránu": [
+   [
+    "bránú",
+    "rhythm"
+   ],
+   [
+    "branu",
+    "rootLong"
+   ]
+  ],
+  "brány": [
+   [
+    "bráný",
+    "rhythm"
+   ],
+   [
+    "brany",
+    "rootLong"
+   ]
+  ],
+  "Bratia": [
+   [
+    "Braťia",
+    "softEI"
+   ],
+   [
+    "Bratiá",
+    "diphthong"
+   ]
+  ],
+  "Buď": [
+   [
+    "Bud",
+    "soft"
+   ]
+  ],
+  "bude": [
+   [
+    "buďe",
+    "softEI"
+   ]
+  ],
+  "budem": [
+   [
+    "buďem",
+    "softEI"
+   ]
+  ],
+  "bývam": [
+   [
+    "bývám",
+    "rhythm"
+   ],
+   [
+    "byvam",
+    "rootLong"
+   ]
+  ],
+  "Bývame": [
+   [
+    "Byvame",
+    "rootLong"
+   ]
+  ],
+  "celé": [
+   [
+    "cele",
+    "longEnd"
+   ]
+  ],
+  "celý": [
+   [
+    "cely",
+    "longEnd"
+   ]
+  ],
+  "Celý": [
+   [
+    "Cely",
+    "longEnd"
+   ]
+  ],
+  "celým": [
+   [
+    "celym",
+    "longEnd"
+   ]
+  ],
+  "cíti": [
+   [
+    "cítí",
+    "rhythm"
+   ],
+   [
+    "cíťi",
+    "softEI"
+   ]
+  ],
+  "cítila": [
+   [
+    "cíťila",
+    "softEI"
+   ],
+   [
+    "citila",
+    "rootLong"
+   ]
+  ],
+  "čaká": [
+   [
+    "čaka",
+    "longEnd"
+   ]
+  ],
+  "Čakám": [
+   [
+    "Čakam",
+    "verbLong"
+   ]
+  ],
+  "čakáme": [
+   [
+    "čakámé",
+    "rhythm"
+   ],
+   [
+    "čakame",
+    "rootLong"
+   ]
+  ],
+  "červené": [
+   [
+    "červene",
+    "longEnd"
+   ]
+  ],
+  "čestný": [
+   [
+    "čestny",
+    "longEnd"
+   ]
+  ],
+  "čiapky": [
+   [
+    "čiapký",
+    "rhythm"
+   ],
+   [
+    "čiápky",
+    "diphthong"
+   ]
+  ],
+  "čísle": [
+   [
+    "číslé",
+    "rhythm"
+   ],
+   [
+    "čísľe",
+    "softEI"
+   ]
+  ],
+  "čistý": [
+   [
+    "čisty",
+    "longEnd"
+   ]
+  ],
+  "číta": [
+   [
+    "čítá",
+    "rhythm"
+   ],
+   [
+    "čita",
+    "rootLong"
+   ]
+  ],
+  "Čítala": [
+   [
+    "Čitala",
+    "rootLong"
+   ]
+  ],
+  "Čítam": [
+   [
+    "Čítám",
+    "rhythm"
+   ],
+   [
+    "Čitam",
+    "rootLong"
+   ]
+  ],
+  "čokolády": [
+   [
+    "čokoládý",
+    "rhythm"
+   ],
+   [
+    "čokolady",
+    "rootLong"
+   ]
+  ],
+  "ďakujem": [
+   [
+    "dakujem",
+    "soft"
+   ]
+  ],
+  "Ďaleko": [
+   [
+    "Ďaľeko",
+    "softEI"
+   ],
+   [
+    "Daleko",
+    "soft"
+   ]
+  ],
+  "ďalšie": [
+   [
+    "ďalšié",
+    "diphthong"
+   ],
+   [
+    "dalšie",
+    "soft"
+   ]
+  ],
+  "Dáš": [
+   [
+    "Daš",
+    "verbLong"
+   ]
+  ],
+  "dať": [
+   [
+    "dat",
+    "soft"
+   ]
+  ],
+  "Dcéra": [
+   [
+    "Dcérá",
+    "rhythm"
+   ],
+   [
+    "Dcera",
+    "rootLong"
+   ]
+  ],
+  "dedko": [
+   [
+    "ďedko",
+    "softEI"
+   ]
+  ],
+  "deň": [
+   [
+    "ďeň",
+    "softEI"
+   ],
+   [
+    "den",
+    "soft"
+   ]
+  ],
+  "desať": [
+   [
+    "ďesať",
+    "softEI"
+   ],
+   [
+    "desat",
+    "soft"
+   ]
+  ],
+  "deti": [
+   [
+    "ďeti",
+    "softEI"
+   ]
+  ],
+  "Deti": [
+   [
+    "Ďeti",
+    "softEI"
+   ]
+  ],
+  "detí": [
+   [
+    "ďetí",
+    "softEI"
+   ]
+  ],
+  "deťom": [
+   [
+    "ďeťom",
+    "softEI"
+   ],
+   [
+    "detom",
+    "soft"
+   ]
+  ],
+  "Detská": [
+   [
+    "Detska",
+    "longEnd"
+   ],
+   [
+    "Ďetská",
+    "softEI"
+   ]
+  ],
+  "detskej": [
+   [
+    "ďetskej",
+    "softEI"
+   ]
+  ],
+  "deväťdesiat": [
+   [
+    "ďeväťdesiat",
+    "softEI"
+   ],
+   [
+    "deväťdesiát",
+    "diphthong"
+   ]
+  ],
+  "dielikov": [
+   [
+    "dieľikov",
+    "softEI"
+   ],
+   [
+    "diélikov",
+    "diphthong"
+   ]
+  ],
+  "Dieťa": [
+   [
+    "Dieťá",
+    "rhythm"
+   ],
+   [
+    "Diéťa",
+    "diphthong"
+   ]
+  ],
+  "dieťatko": [
+   [
+    "diéťatko",
+    "diphthong"
+   ],
+   [
+    "dietatko",
+    "soft"
+   ]
+  ],
+  "Dieťatko": [
+   [
+    "Diéťatko",
+    "diphthong"
+   ],
+   [
+    "Dietatko",
+    "soft"
+   ]
+  ],
+  "dievča": [
+   [
+    "dievčá",
+    "rhythm"
+   ],
+   [
+    "diévča",
+    "diphthong"
+   ]
+  ],
+  "Dievčatá": [
+   [
+    "Dievčata",
+    "longEnd"
+   ],
+   [
+    "Diévčatá",
+    "diphthong"
+   ]
+  ],
+  "dievčatko": [
+   [
+    "diévčatko",
+    "diphthong"
+   ]
+  ],
+  "dlhé": [
+   [
+    "dlhe",
+    "rootLong"
+   ]
+  ],
+  "dnes": [
+   [
+    "dňes",
+    "softEI"
+   ]
+  ],
+  "Dnes": [
+   [
+    "Dňes",
+    "softEI"
+   ]
+  ],
+  "dobrú": [
+   [
+    "dobru",
+    "longEnd"
+   ]
+  ],
+  "Dobrú": [
+   [
+    "Dobru",
+    "longEnd"
+   ]
+  ],
+  "dobrý": [
+   [
+    "dobry",
+    "longEnd"
+   ]
+  ],
+  "Dobrý": [
+   [
+    "Dobry",
+    "longEnd"
+   ]
+  ],
+  "dodržiavať": [
+   [
+    "dodržiaváť",
+    "rhythm"
+   ],
+   [
+    "dodržiávať",
+    "diphthong"
+   ]
+  ],
+  "dohodnúť": [
+   [
+    "dohodnuť",
+    "rootLong"
+   ],
+   [
+    "dohodnút",
+    "soft"
+   ]
+  ],
+  "dosť": [
+   [
+    "dost",
+    "soft"
+   ]
+  ],
+  "dostaneme": [
+   [
+    "dostaňeme",
+    "softEI"
+   ]
+  ],
+  "dovidenia": [
+   [
+    "doviďenia",
+    "softEI"
+   ],
+   [
+    "dovideniá",
+    "diphthong"
+   ]
+  ],
+  "Dovidenia": [
+   [
+    "Doviďenia",
+    "softEI"
+   ],
+   [
+    "Dovideniá",
+    "diphthong"
+   ]
+  ],
+  "dovolenke": [
+   [
+    "dovoľenke",
+    "softEI"
+   ]
+  ],
+  "Dôležitá": [
+   [
+    "Dôležita",
+    "longEnd"
+   ],
+   [
+    "Dôľežitá",
+    "softEI"
+   ]
+  ],
+  "drahý": [
+   [
+    "drahy",
+    "longEnd"
+   ]
+  ],
+  "dvadsať": [
+   [
+    "dvadsat",
+    "soft"
+   ]
+  ],
+  "Džús": [
+   [
+    "Džus",
+    "rootLong"
+   ]
+  ],
+  "ešte": [
+   [
+    "ešťe",
+    "softEI"
+   ]
+  ],
+  "Ešte": [
+   [
+    "Ešťe",
+    "softEI"
+   ]
+  ],
+  "figúrky": [
+   [
+    "figúrký",
+    "rhythm"
+   ],
+   [
+    "figurky",
+    "rootLong"
+   ]
+  ],
+  "Hádžeme": [
+   [
+    "Hadžeme",
+    "rootLong"
+   ]
+  ],
+  "Haló": [
+   [
+    "Halo",
+    "longEnd"
+   ]
+  ],
+  "hanblivá": [
+   [
+    "hanbliva",
+    "longEnd"
+   ],
+   [
+    "hanbľivá",
+    "softEI"
+   ]
+  ],
+  "Hľadám": [
+   [
+    "Hľadam",
+    "verbLong"
+   ],
+   [
+    "Hladám",
+    "soft"
+   ]
+  ],
+  "Hľadáme": [
+   [
+    "Hľadámé",
+    "rhythm"
+   ],
+   [
+    "Hladáme",
+    "soft"
+   ]
+  ],
+  "hľadať": [
+   [
+    "hladať",
+    "soft"
+   ]
+  ],
+  "hladné": [
+   [
+    "hladne",
+    "longEnd"
+   ]
+  ],
+  "hneď": [
+   [
+    "hňeď",
+    "softEI"
+   ],
+   [
+    "hned",
+    "soft"
+   ]
+  ],
+  "hnedý": [
+   [
+    "hnedy",
+    "longEnd"
+   ],
+   [
+    "hňedý",
+    "softEI"
+   ]
+  ],
+  "hodinu": [
+   [
+    "hoďinu",
+    "softEI"
+   ]
+  ],
+  "hodiny": [
+   [
+    "hoďiny",
+    "softEI"
+   ]
+  ],
+  "horách": [
+   [
+    "horach",
+    "longEnd"
+   ]
+  ],
+  "horúco": [
+   [
+    "horúcó",
+    "rhythm"
+   ],
+   [
+    "horuco",
+    "rootLong"
+   ]
+  ],
+  "hostia": [
+   [
+    "hosťia",
+    "softEI"
+   ],
+   [
+    "hostiá",
+    "diphthong"
+   ]
+  ],
+  "Hostia": [
+   [
+    "Hosťia",
+    "softEI"
+   ],
+   [
+    "Hostiá",
+    "diphthong"
+   ]
+  ],
+  "Hotel": [
+   [
+    "Hoťel",
+    "softEI"
+   ]
+  ],
+  "hotový": [
+   [
+    "hotovy",
+    "longEnd"
+   ]
+  ],
+  "hovorí": [
+   [
+    "hovori",
+    "longEnd"
+   ]
+  ],
+  "hovoria": [
+   [
+    "hovoriá",
+    "diphthong"
+   ]
+  ],
+  "hovorili": [
+   [
+    "hovoriľi",
+    "softEI"
+   ]
+  ],
+  "hovoríme": [
+   [
+    "hovorímé",
+    "rhythm"
+   ],
+   [
+    "hovorime",
+    "rootLong"
+   ]
+  ],
+  "Hovoríme": [
+   [
+    "Hovorímé",
+    "rhythm"
+   ],
+   [
+    "Hovorime",
+    "rootLong"
+   ]
+  ],
+  "Hovoríš": [
+   [
+    "Hovoriš",
+    "verbLong"
+   ]
+  ],
+  "hovoriť": [
+   [
+    "hovorit",
+    "soft"
+   ]
+  ],
+  "hračiek": [
+   [
+    "hračiék",
+    "diphthong"
+   ]
+  ],
+  "Hrajte": [
+   [
+    "Hrajťe",
+    "softEI"
+   ]
+  ],
+  "hrajú": [
+   [
+    "hraju",
+    "longEnd"
+   ]
+  ],
+  "hráme": [
+   [
+    "hrámé",
+    "rhythm"
+   ],
+   [
+    "hrame",
+    "rootLong"
+   ]
+  ],
+  "Hráme": [
+   [
+    "Hrámé",
+    "rhythm"
+   ],
+   [
+    "Hrame",
+    "rootLong"
+   ]
+  ],
+  "hrať": [
+   [
+    "hrat",
+    "soft"
+   ]
+  ],
+  "Chcete": [
+   [
+    "Chceťe",
+    "softEI"
+   ]
+  ],
+  "chladničke": [
+   [
+    "chladňičke",
+    "softEI"
+   ]
+  ],
+  "Choď": [
+   [
+    "Chod",
+    "soft"
+   ]
+  ],
+  "chodia": [
+   [
+    "choďia",
+    "softEI"
+   ],
+   [
+    "chodiá",
+    "diphthong"
+   ]
+  ],
+  "chodiť": [
+   [
+    "choďiť",
+    "softEI"
+   ],
+   [
+    "chodit",
+    "soft"
+   ]
+  ],
+  "chorá": [
+   [
+    "chora",
+    "longEnd"
+   ]
+  ],
+  "chorý": [
+   [
+    "chory",
+    "longEnd"
+   ]
+  ],
+  "chvíľu": [
+   [
+    "chvíľú",
+    "rhythm"
+   ],
+   [
+    "chvílu",
+    "soft"
+   ]
+  ],
+  "ide": [
+   [
+    "iďe",
+    "softEI"
+   ]
+  ],
+  "ideme": [
+   [
+    "iďeme",
+    "softEI"
+   ]
+  ],
+  "India": [
+   [
+    "Inďia",
+    "softEI"
+   ],
+   [
+    "Indiá",
+    "diphthong"
+   ]
+  ],
+  "internet": [
+   [
+    "inťernet",
+    "softEI"
+   ]
+  ],
+  "ísť": [
+   [
+    "isť",
+    "rootLong"
+   ],
+   [
+    "íst",
+    "soft"
+   ]
+  ],
+  "istý": [
+   [
+    "isty",
+    "longEnd"
+   ]
+  ],
+  "Išli": [
+   [
+    "Išľi",
+    "softEI"
+   ]
+  ],
+  "jedli": [
+   [
+    "jedľi",
+    "softEI"
+   ]
+  ],
+  "jednej": [
+   [
+    "jedňej",
+    "softEI"
+   ]
+  ],
+  "jednoduchá": [
+   [
+    "jednoducha",
+    "longEnd"
+   ]
+  ],
+  "Kamaráti": [
+   [
+    "Kamarátí",
+    "rhythm"
+   ],
+   [
+    "Kamaráťi",
+    "softEI"
+   ]
+  ],
+  "kamarátka": [
+   [
+    "kamarátká",
+    "rhythm"
+   ],
+   [
+    "kamaratka",
+    "rootLong"
+   ]
+  ],
+  "kamarátku": [
+   [
+    "kamarátkú",
+    "rhythm"
+   ],
+   [
+    "kamaratku",
+    "rootLong"
+   ]
+  ],
+  "kamarátom": [
+   [
+    "kamarátóm",
+    "rhythm"
+   ],
+   [
+    "kamaratom",
+    "rootLong"
+   ]
+  ],
+  "kaviarne": [
+   [
+    "kaviarné",
+    "rhythm"
+   ],
+   [
+    "kaviarňe",
+    "softEI"
+   ]
+  ],
+  "kávy": [
+   [
+    "kávý",
+    "rhythm"
+   ],
+   [
+    "kavy",
+    "rootLong"
+   ]
+  ],
+  "každú": [
+   [
+    "každu",
+    "longEnd"
+   ]
+  ],
+  "každý": [
+   [
+    "každy",
+    "longEnd"
+   ]
+  ],
+  "kde": [
+   [
+    "kďe",
+    "softEI"
+   ]
+  ],
+  "Kde": [
+   [
+    "Kďe",
+    "softEI"
+   ]
+  ],
+  "klientmi": [
+   [
+    "klientmí",
+    "rhythm"
+   ],
+   [
+    "kliéntmi",
+    "diphthong"
+   ]
+  ],
+  "kľúč": [
+   [
+    "kľuč",
+    "rootLong"
+   ],
+   [
+    "klúč",
+    "soft"
+   ]
+  ],
+  "knihu": [
+   [
+    "kňihu",
+    "softEI"
+   ]
+  ],
+  "kočík": [
+   [
+    "kočik",
+    "rootLong"
+   ]
+  ],
+  "Kočík": [
+   [
+    "Kočik",
+    "rootLong"
+   ]
+  ],
+  "koláčiky": [
+   [
+    "kolačiky",
+    "rootLong"
+   ]
+  ],
+  "kolegami": [
+   [
+    "koľegami",
+    "softEI"
+   ]
+  ],
+  "kolegu": [
+   [
+    "koľegu",
+    "softEI"
+   ]
+  ],
+  "kolegyňa": [
+   [
+    "koľegyňa",
+    "softEI"
+   ],
+   [
+    "kolegyna",
+    "soft"
+   ]
+  ],
+  "Koľko": [
+   [
+    "Kolko",
+    "soft"
+   ]
+  ],
+  "Komédia": [
+   [
+    "Koméďia",
+    "softEI"
+   ],
+   [
+    "Komédiá",
+    "diphthong"
+   ]
+  ],
+  "komédii": [
+   [
+    "komedii",
+    "rootLong"
+   ]
+  ],
+  "komunikujem": [
+   [
+    "komuňikujem",
+    "softEI"
+   ]
+  ],
+  "konečne": [
+   [
+    "koňečne",
+    "softEI"
+   ]
+  ],
+  "Konzultácia": [
+   [
+    "Konzultáciá",
+    "diphthong"
+   ],
+   [
+    "Konzultacia",
+    "rootLong"
+   ]
+  ],
+  "konzultácii": [
+   [
+    "konzultacii",
+    "rootLong"
+   ]
+  ],
+  "Konzultáciu": [
+   [
+    "Konzultáciú",
+    "diphthong"
+   ],
+   [
+    "Konzultaciu",
+    "rootLong"
+   ]
+  ],
+  "košele": [
+   [
+    "košeľe",
+    "softEI"
+   ]
+  ],
+  "Kôň": [
+   [
+    "Koň",
+    "oDiph"
+   ],
+   [
+    "Kôn",
+    "soft"
+   ]
+  ],
+  "krásne": [
+   [
+    "krásné",
+    "rhythm"
+   ],
+   [
+    "krásňe",
+    "softEI"
+   ]
+  ],
+  "krásny": [
+   [
+    "krásný",
+    "rhythm"
+   ],
+   [
+    "krasny",
+    "rootLong"
+   ]
+  ],
+  "kreslí": [
+   [
+    "kresli",
+    "longEnd"
+   ],
+   [
+    "kresľí",
+    "softEI"
+   ]
+  ],
+  "kreslia": [
+   [
+    "kresľia",
+    "softEI"
+   ],
+   [
+    "kresliá",
+    "diphthong"
+   ]
+  ],
+  "Ktorá": [
+   [
+    "Ktora",
+    "longEnd"
+   ]
+  ],
+  "Ktorú": [
+   [
+    "Ktoru",
+    "longEnd"
+   ]
+  ],
+  "kuchyňa": [
+   [
+    "kuchyna",
+    "soft"
+   ]
+  ],
+  "kuchyni": [
+   [
+    "kuchyňi",
+    "softEI"
+   ]
+  ],
+  "kúpali": [
+   [
+    "kúpaľi",
+    "softEI"
+   ],
+   [
+    "kupali",
+    "rootLong"
+   ]
+  ],
+  "kúpil": [
+   [
+    "kúpíl",
+    "rhythm"
+   ],
+   [
+    "kupil",
+    "rootLong"
+   ]
+  ],
+  "Kúpil": [
+   [
+    "Kúpíl",
+    "rhythm"
+   ],
+   [
+    "Kupil",
+    "rootLong"
+   ]
+  ],
+  "Kúpila": [
+   [
+    "Kupila",
+    "rootLong"
+   ]
+  ],
+  "kúpili": [
+   [
+    "kúpiľi",
+    "softEI"
+   ],
+   [
+    "kupili",
+    "rootLong"
+   ]
+  ],
+  "Kúpili": [
+   [
+    "Kúpiľi",
+    "softEI"
+   ],
+   [
+    "Kupili",
+    "rootLong"
+   ]
+  ],
+  "Kúpime": [
+   [
+    "Kupime",
+    "rootLong"
+   ]
+  ],
+  "kúsok": [
+   [
+    "kúsók",
+    "rhythm"
+   ],
+   [
+    "kusok",
+    "rootLong"
+   ]
+  ],
+  "kvôli": [
+   [
+    "kvôlí",
+    "rhythm"
+   ],
+   [
+    "kvôľi",
+    "softEI"
+   ]
+  ],
+  "Kývanie": [
+   [
+    "Kývanié",
+    "diphthong"
+   ],
+   [
+    "Kyvanie",
+    "rootLong"
+   ]
+  ],
+  "kývaním": [
+   [
+    "kývanim",
+    "longEnd"
+   ],
+   [
+    "kývaňím",
+    "softEI"
+   ]
+  ],
+  "Kývaním": [
+   [
+    "Kývanim",
+    "longEnd"
+   ],
+   [
+    "Kývaňím",
+    "softEI"
+   ]
+  ],
+  "ľahnúť": [
+   [
+    "ľahnuť",
+    "rootLong"
+   ],
+   [
+    "lahnúť",
+    "soft"
+   ]
+  ],
+  "láske": [
+   [
+    "láské",
+    "rhythm"
+   ],
+   [
+    "laske",
+    "rootLong"
+   ]
+  ],
+  "lebo": [
+   [
+    "ľebo",
+    "softEI"
+   ]
+  ],
+  "Lektorka": [
+   [
+    "Ľektorka",
+    "softEI"
+   ]
+  ],
+  "len": [
+   [
+    "ľen",
+    "softEI"
+   ]
+  ],
+  "lenivý": [
+   [
+    "lenivy",
+    "longEnd"
+   ],
+   [
+    "ľenivý",
+    "softEI"
+   ]
+  ],
+  "lese": [
+   [
+    "ľese",
+    "softEI"
+   ]
+  ],
+  "lete": [
+   [
+    "ľete",
+    "softEI"
+   ]
+  ],
+  "letisku": [
+   [
+    "ľetisku",
+    "softEI"
+   ]
+  ],
+  "leto": [
+   [
+    "ľeto",
+    "softEI"
+   ]
+  ],
+  "ležal": [
+   [
+    "ľežal",
+    "softEI"
+   ]
+  ],
+  "leží": [
+   [
+    "leži",
+    "longEnd"
+   ],
+   [
+    "ľeží",
+    "softEI"
+   ]
+  ],
+  "ležia": [
+   [
+    "ľežia",
+    "softEI"
+   ],
+   [
+    "ležiá",
+    "diphthong"
+   ]
+  ],
+  "líce": [
+   [
+    "lícé",
+    "rhythm"
+   ],
+   [
+    "ľíce",
+    "softEI"
+   ]
+  ],
+  "Listy": [
+   [
+    "Ľisty",
+    "softEI"
+   ]
+  ],
+  "loptičkou": [
+   [
+    "lopťičkou",
+    "softEI"
+   ]
+  ],
+  "Ľúbim": [
+   [
+    "Ľúbím",
+    "rhythm"
+   ],
+   [
+    "Lúbim",
+    "soft"
+   ]
+  ],
+  "ľudia": [
+   [
+    "ľuďia",
+    "softEI"
+   ],
+   [
+    "ľudiá",
+    "diphthong"
+   ]
+  ],
+  "Ľudia": [
+   [
+    "Ľuďia",
+    "softEI"
+   ],
+   [
+    "Ľudiá",
+    "diphthong"
+   ]
+  ],
+  "majú": [
+   [
+    "maju",
+    "longEnd"
+   ]
+  ],
+  "mali": [
+   [
+    "maľi",
+    "softEI"
+   ]
+  ],
+  "málokto": [
+   [
+    "malokto",
+    "rootLong"
+   ]
+  ],
+  "malý": [
+   [
+    "maly",
+    "longEnd"
+   ]
+  ],
+  "Malý": [
+   [
+    "Maly",
+    "longEnd"
+   ]
+  ],
+  "mám": [
+   [
+    "mam",
+    "verbLong"
+   ]
+  ],
+  "Mám": [
+   [
+    "Mam",
+    "verbLong"
+   ]
+  ],
+  "máme": [
+   [
+    "mámé",
+    "rhythm"
+   ]
+  ],
+  "Máme": [
+   [
+    "Mámé",
+    "rhythm"
+   ]
+  ],
+  "máš": [
+   [
+    "maš",
+    "verbLong"
+   ]
+  ],
+  "Máš": [
+   [
+    "Maš",
+    "verbLong"
+   ]
+  ],
+  "máte": [
+   [
+    "máté",
+    "rhythm"
+   ],
+   [
+    "máťe",
+    "softEI"
+   ]
+  ],
+  "Máte": [
+   [
+    "Máté",
+    "rhythm"
+   ],
+   [
+    "Máťe",
+    "softEI"
+   ]
+  ],
+  "mäkké": [
+   [
+    "mäkke",
+    "longEnd"
+   ]
+  ],
+  "mäkký": [
+   [
+    "mäkky",
+    "longEnd"
+   ]
+  ],
+  "medvedík": [
+   [
+    "medvedik",
+    "rootLong"
+   ],
+   [
+    "medveďík",
+    "softEI"
+   ]
+  ],
+  "Medvedík": [
+   [
+    "Medvedik",
+    "rootLong"
+   ],
+   [
+    "Medveďík",
+    "softEI"
+   ]
+  ],
+  "medvedíka": [
+   [
+    "medvedíká",
+    "rhythm"
+   ],
+   [
+    "medveďíka",
+    "softEI"
+   ]
+  ],
+  "meste": [
+   [
+    "mesťe",
+    "softEI"
+   ]
+  ],
+  "mešká": [
+   [
+    "meška",
+    "longEnd"
+   ]
+  ],
+  "meškám": [
+   [
+    "meškam",
+    "verbLong"
+   ]
+  ],
+  "milá": [
+   [
+    "mila",
+    "longEnd"
+   ]
+  ],
+  "milí": [
+   [
+    "mili",
+    "longEnd"
+   ],
+   [
+    "miľí",
+    "softEI"
+   ]
+  ],
+  "milý": [
+   [
+    "mily",
+    "longEnd"
+   ]
+  ],
+  "Minulý": [
+   [
+    "Minuly",
+    "longEnd"
+   ]
+  ],
+  "minút": [
+   [
+    "minut",
+    "rootLong"
+   ]
+  ],
+  "Mladí": [
+   [
+    "Mladi",
+    "longEnd"
+   ],
+   [
+    "Mlaďí",
+    "softEI"
+   ]
+  ],
+  "mladých": [
+   [
+    "mladych",
+    "longEnd"
+   ]
+  ],
+  "mláky": [
+   [
+    "mláký",
+    "rhythm"
+   ],
+   [
+    "mlaky",
+    "rootLong"
+   ]
+  ],
+  "mňa": [
+   [
+    "mna",
+    "soft"
+   ]
+  ],
+  "modré": [
+   [
+    "modre",
+    "longEnd"
+   ]
+  ],
+  "mokrá": [
+   [
+    "mokra",
+    "longEnd"
+   ]
+  ],
+  "mokré": [
+   [
+    "mokre",
+    "longEnd"
+   ]
+  ],
+  "momentálne": [
+   [
+    "momentálné",
+    "rhythm"
+   ],
+   [
+    "momentálňe",
+    "softEI"
+   ]
+  ],
+  "môj": [
+   [
+    "moj",
+    "oDiph"
+   ]
+  ],
+  "Môže": [
+   [
+    "Môžé",
+    "rhythm"
+   ],
+   [
+    "Može",
+    "oDiph"
+   ]
+  ],
+  "môžem": [
+   [
+    "môžém",
+    "rhythm"
+   ],
+   [
+    "možem",
+    "oDiph"
+   ]
+  ],
+  "Môžem": [
+   [
+    "Môžém",
+    "rhythm"
+   ],
+   [
+    "Možem",
+    "oDiph"
+   ]
+  ],
+  "Môžeme": [
+   [
+    "Možeme",
+    "oDiph"
+   ]
+  ],
+  "môžeš": [
+   [
+    "môžéš",
+    "rhythm"
+   ],
+   [
+    "možeš",
+    "oDiph"
+   ]
+  ],
+  "Môžeš": [
+   [
+    "Môžéš",
+    "rhythm"
+   ],
+   [
+    "Možeš",
+    "oDiph"
+   ]
+  ],
+  "Môžete": [
+   [
+    "Môžeťe",
+    "softEI"
+   ],
+   [
+    "Možete",
+    "oDiph"
+   ]
+  ],
+  "múdra": [
+   [
+    "múdrá",
+    "rhythm"
+   ],
+   [
+    "mudra",
+    "rootLong"
+   ]
+  ],
+  "musíš": [
+   [
+    "musiš",
+    "verbLong"
+   ]
+  ],
+  "Musíš": [
+   [
+    "Musiš",
+    "verbLong"
+   ]
+  ],
+  "múzeí": [
+   [
+    "múzei",
+    "longEnd"
+   ],
+   [
+    "muzeí",
+    "rootLong"
+   ]
+  ],
+  "Myslia": [
+   [
+    "Mysľia",
+    "softEI"
+   ],
+   [
+    "Mysliá",
+    "diphthong"
+   ]
+  ],
+  "Myslím": [
+   [
+    "Myslim",
+    "verbLong"
+   ],
+   [
+    "Mysľím",
+    "softEI"
+   ]
+  ],
+  "myslíš": [
+   [
+    "mysliš",
+    "verbLong"
+   ],
+   [
+    "mysľíš",
+    "softEI"
+   ]
+  ],
+  "Myslíš": [
+   [
+    "Mysliš",
+    "verbLong"
+   ],
+   [
+    "Mysľíš",
+    "softEI"
+   ]
+  ],
+  "myslíte": [
+   [
+    "myslíté",
+    "rhythm"
+   ],
+   [
+    "mysľíte",
+    "softEI"
+   ]
+  ],
+  "Myslíte": [
+   [
+    "Myslíté",
+    "rhythm"
+   ],
+   [
+    "Mysľíte",
+    "softEI"
+   ]
+  ],
+  "nádherne": [
+   [
+    "nádherňe",
+    "softEI"
+   ],
+   [
+    "nadherne",
+    "rootLong"
+   ]
+  ],
+  "naháňačku": [
+   [
+    "nahánačku",
+    "soft"
+   ],
+   [
+    "nahaňačku",
+    "rootLong"
+   ]
+  ],
+  "naháňajú": [
+   [
+    "naháňaju",
+    "longEnd"
+   ],
+   [
+    "nahánajú",
+    "soft"
+   ]
+  ],
+  "nahnevaná": [
+   [
+    "nahnevana",
+    "longEnd"
+   ],
+   [
+    "nahňevaná",
+    "softEI"
+   ]
+  ],
+  "nahnevaný": [
+   [
+    "nahnevany",
+    "longEnd"
+   ],
+   [
+    "nahňevaný",
+    "softEI"
+   ]
+  ],
+  "nájsť": [
+   [
+    "najsť",
+    "rootLong"
+   ],
+   [
+    "nájst",
+    "soft"
+   ]
+  ],
+  "nakúpiť": [
+   [
+    "nakúpíť",
+    "rhythm"
+   ],
+   [
+    "nakúpit",
+    "soft"
+   ]
+  ],
+  "nám": [
+   [
+    "nam",
+    "rootLong"
+   ]
+  ],
+  "nápad": [
+   [
+    "nápád",
+    "rhythm"
+   ],
+   [
+    "napad",
+    "rootLong"
+   ]
+  ],
+  "Napísala": [
+   [
+    "Napisala",
+    "rootLong"
+   ]
+  ],
+  "Napíš": [
+   [
+    "Napiš",
+    "verbLong"
+   ]
+  ],
+  "náš": [
+   [
+    "naš",
+    "rootLong"
+   ]
+  ],
+  "Náš": [
+   [
+    "Naš",
+    "rootLong"
+   ]
+  ],
+  "Navštívili": [
+   [
+    "Navšťívili",
+    "softEI"
+   ],
+   [
+    "Navštivili",
+    "rootLong"
+   ]
+  ],
+  "názov": [
+   [
+    "názóv",
+    "rhythm"
+   ],
+   [
+    "nazov",
+    "rootLong"
+   ]
+  ],
+  "nebehaj": [
+   [
+    "ňebehaj",
+    "softEI"
+   ]
+  ],
+  "Neber": [
+   [
+    "Ňeber",
+    "softEI"
+   ]
+  ],
+  "Nebojte": [
+   [
+    "Ňebojte",
+    "softEI"
+   ]
+  ],
+  "nedeľu": [
+   [
+    "ňedeľu",
+    "softEI"
+   ],
+   [
+    "nedelu",
+    "soft"
+   ]
+  ],
+  "nefunguje": [
+   [
+    "ňefunguje",
+    "softEI"
+   ]
+  ],
+  "nehádajte": [
+   [
+    "ňehádajte",
+    "softEI"
+   ],
+   [
+    "nehadajte",
+    "rootLong"
+   ]
+  ],
+  "Nehádajte": [
+   [
+    "Ňehádajte",
+    "softEI"
+   ],
+   [
+    "Nehadajte",
+    "rootLong"
+   ]
+  ],
+  "Nehraj": [
+   [
+    "Ňehraj",
+    "softEI"
+   ]
+  ],
+  "nehráš": [
+   [
+    "nehraš",
+    "verbLong"
+   ],
+   [
+    "ňehráš",
+    "softEI"
+   ]
+  ],
+  "nehryzie": [
+   [
+    "ňehryzie",
+    "softEI"
+   ],
+   [
+    "nehryzié",
+    "diphthong"
+   ]
+  ],
+  "nechať": [
+   [
+    "ňechať",
+    "softEI"
+   ],
+   [
+    "nechat",
+    "soft"
+   ]
+  ],
+  "nechoď": [
+   [
+    "ňechoď",
+    "softEI"
+   ],
+   [
+    "nechod",
+    "soft"
+   ]
+  ],
+  "Nechoďte": [
+   [
+    "Ňechoďte",
+    "softEI"
+   ],
+   [
+    "Nechodte",
+    "soft"
+   ]
+  ],
+  "Nejdem": [
+   [
+    "Ňejdem",
+    "softEI"
+   ]
+  ],
+  "nejdeš": [
+   [
+    "ňejdeš",
+    "softEI"
+   ]
+  ],
+  "neklame": [
+   [
+    "ňeklame",
+    "softEI"
+   ]
+  ],
+  "Nekrič": [
+   [
+    "Ňekrič",
+    "softEI"
+   ]
+  ],
+  "nemá": [
+   [
+    "nema",
+    "longEnd"
+   ],
+   [
+    "ňemá",
+    "softEI"
+   ]
+  ],
+  "Nemám": [
+   [
+    "Nemam",
+    "verbLong"
+   ],
+   [
+    "Ňemám",
+    "softEI"
+   ]
+  ],
+  "Nemôžem": [
+   [
+    "Nemôžém",
+    "rhythm"
+   ],
+   [
+    "Ňemôžem",
+    "softEI"
+   ]
+  ],
+  "Nemyslím": [
+   [
+    "Nemyslim",
+    "verbLong"
+   ],
+   [
+    "Ňemyslím",
+    "softEI"
+   ]
+  ],
+  "Neotváraj": [
+   [
+    "Neotváráj",
+    "rhythm"
+   ],
+   [
+    "Ňeotváraj",
+    "softEI"
+   ]
+  ],
+  "neporiadok": [
+   [
+    "neporiadók",
+    "rhythm"
+   ],
+   [
+    "ňeporiadok",
+    "softEI"
+   ]
+  ],
+  "neposlušné": [
+   [
+    "neposlušne",
+    "longEnd"
+   ],
+   [
+    "ňeposlušné",
+    "softEI"
+   ]
+  ],
+  "Nepôjdeme": [
+   [
+    "Ňepôjdeme",
+    "softEI"
+   ],
+   [
+    "Nepojdeme",
+    "oDiph"
+   ]
+  ],
+  "neprišiel": [
+   [
+    "ňeprišiel",
+    "softEI"
+   ],
+   [
+    "neprišiél",
+    "diphthong"
+   ]
+  ],
+  "nervózna": [
+   [
+    "nervózná",
+    "rhythm"
+   ],
+   [
+    "ňervózna",
+    "softEI"
+   ]
+  ],
+  "nervózny": [
+   [
+    "nervózný",
+    "rhythm"
+   ],
+   [
+    "ňervózny",
+    "softEI"
+   ]
+  ],
+  "neskoro": [
+   [
+    "ňeskoro",
+    "softEI"
+   ]
+  ],
+  "neskôr": [
+   [
+    "ňeskôr",
+    "softEI"
+   ],
+   [
+    "neskor",
+    "oDiph"
+   ]
+  ],
+  "netrpezlivý": [
+   [
+    "netrpezlivy",
+    "longEnd"
+   ],
+   [
+    "ňetrpezlivý",
+    "softEI"
+   ]
+  ],
+  "neumýva": [
+   [
+    "neumývá",
+    "rhythm"
+   ],
+   [
+    "ňeumýva",
+    "softEI"
+   ]
+  ],
+  "nevideli": [
+   [
+    "ňevideli",
+    "softEI"
+   ]
+  ],
+  "nezavolal": [
+   [
+    "ňezavolal",
+    "softEI"
+   ]
+  ],
+  "nie": [
+   [
+    "nié",
+    "diphthong"
+   ]
+  ],
+  "nikdy": [
+   [
+    "ňikdy",
+    "softEI"
+   ]
+  ],
+  "Nikdy": [
+   [
+    "Ňikdy",
+    "softEI"
+   ]
+  ],
+  "nové": [
+   [
+    "nove",
+    "longEnd"
+   ]
+  ],
+  "nového": [
+   [
+    "novéhó",
+    "rhythm"
+   ],
+   [
+    "noveho",
+    "rootLong"
+   ]
+  ],
+  "novú": [
+   [
+    "novu",
+    "longEnd"
+   ]
+  ],
+  "nudný": [
+   [
+    "nudny",
+    "longEnd"
+   ]
+  ],
+  "obede": [
+   [
+    "obeďe",
+    "softEI"
+   ]
+  ],
+  "objatie": [
+   [
+    "objatié",
+    "diphthong"
+   ]
+  ],
+  "Objatie": [
+   [
+    "Objatié",
+    "diphthong"
+   ]
+  ],
+  "objímajú": [
+   [
+    "objímaju",
+    "longEnd"
+   ],
+   [
+    "objimajú",
+    "rootLong"
+   ]
+  ],
+  "objímali": [
+   [
+    "objímaľi",
+    "softEI"
+   ],
+   [
+    "objimali",
+    "rootLong"
+   ]
+  ],
+  "Obleč": [
+   [
+    "Obľeč",
+    "softEI"
+   ]
+  ],
+  "oblečenia": [
+   [
+    "obľečenia",
+    "softEI"
+   ],
+   [
+    "oblečeniá",
+    "diphthong"
+   ]
+  ],
+  "oblečie": [
+   [
+    "obľečie",
+    "softEI"
+   ],
+   [
+    "oblečié",
+    "diphthong"
+   ]
+  ],
+  "oblieka": [
+   [
+    "oblieká",
+    "rhythm"
+   ],
+   [
+    "obliéka",
+    "diphthong"
+   ]
+  ],
+  "obľúbená": [
+   [
+    "obľúbena",
+    "longEnd"
+   ],
+   [
+    "oblúbená",
+    "soft"
+   ]
+  ],
+  "obľúbený": [
+   [
+    "obľúbeny",
+    "longEnd"
+   ],
+   [
+    "oblúbený",
+    "soft"
+   ]
+  ],
+  "obrázok": [
+   [
+    "obrázók",
+    "rhythm"
+   ],
+   [
+    "obrazok",
+    "rootLong"
+   ]
+  ],
+  "obývačku": [
+   [
+    "obyvačku",
+    "rootLong"
+   ]
+  ],
+  "odnes": [
+   [
+    "odňes",
+    "softEI"
+   ]
+  ],
+  "odprevadil": [
+   [
+    "odprevaďil",
+    "softEI"
+   ]
+  ],
+  "odprevadiť": [
+   [
+    "odprevaďiť",
+    "softEI"
+   ],
+   [
+    "odprevadit",
+    "soft"
+   ]
+  ],
+  "okne": [
+   [
+    "okňe",
+    "softEI"
+   ]
+  ],
+  "osamelá": [
+   [
+    "osamela",
+    "longEnd"
+   ]
+  ],
+  "Ostaneme": [
+   [
+    "Ostaňeme",
+    "softEI"
+   ]
+  ],
+  "otec": [
+   [
+    "oťec",
+    "softEI"
+   ]
+  ],
+  "Otec": [
+   [
+    "Oťec",
+    "softEI"
+   ]
+  ],
+  "páčil": [
+   [
+    "páčíl",
+    "rhythm"
+   ],
+   [
+    "pačil",
+    "rootLong"
+   ]
+  ],
+  "Páčiš": [
+   [
+    "Páčíš",
+    "rhythm"
+   ],
+   [
+    "Pačiš",
+    "rootLong"
+   ]
+  ],
+  "páčiť": [
+   [
+    "páčíť",
+    "rhythm"
+   ],
+   [
+    "páčit",
+    "soft"
+   ]
+  ],
+  "pamäť": [
+   [
+    "pamät",
+    "soft"
+   ]
+  ],
+  "pán": [
+   [
+    "pan",
+    "rootLong"
+   ]
+  ],
+  "Pán": [
+   [
+    "Pan",
+    "rootLong"
+   ]
+  ],
+  "pani": [
+   [
+    "paňi",
+    "softEI"
+   ]
+  ],
+  "Pani": [
+   [
+    "Paňi",
+    "softEI"
+   ]
+  ],
+  "pánom": [
+   [
+    "pánóm",
+    "rhythm"
+   ],
+   [
+    "panom",
+    "rootLong"
+   ]
+  ],
+  "patria": [
+   [
+    "patriá",
+    "diphthong"
+   ]
+  ],
+  "päť": [
+   [
+    "pät",
+    "soft"
+   ]
+  ],
+  "Päť": [
+   [
+    "Pät",
+    "soft"
+   ]
+  ],
+  "päťsto": [
+   [
+    "pätsto",
+    "soft"
+   ]
+  ],
+  "pekne": [
+   [
+    "pekňe",
+    "softEI"
+   ]
+  ],
+  "Pekní": [
+   [
+    "Pekni",
+    "longEnd"
+   ],
+   [
+    "Pekňí",
+    "softEI"
+   ]
+  ],
+  "pekný": [
+   [
+    "pekny",
+    "longEnd"
+   ]
+  ],
+  "perieme": [
+   [
+    "periemé",
+    "rhythm"
+   ],
+   [
+    "periéme",
+    "diphthong"
+   ]
+  ],
+  "pikantné": [
+   [
+    "pikantne",
+    "longEnd"
+   ]
+  ],
+  "písací": [
+   [
+    "písaci",
+    "longEnd"
+   ],
+   [
+    "pisací",
+    "rootLong"
+   ]
+  ],
+  "písanie": [
+   [
+    "písanié",
+    "diphthong"
+   ],
+   [
+    "pisanie",
+    "rootLong"
+   ]
+  ],
+  "píše": [
+   [
+    "píšé",
+    "rhythm"
+   ],
+   [
+    "piše",
+    "rootLong"
+   ]
+  ],
+  "pláži": [
+   [
+    "plaži",
+    "rootLong"
+   ]
+  ],
+  "plná": [
+   [
+    "plna",
+    "rootLong"
+   ]
+  ],
+  "počasie": [
+   [
+    "počasié",
+    "diphthong"
+   ]
+  ],
+  "Počasie": [
+   [
+    "Počasié",
+    "diphthong"
+   ]
+  ],
+  "Počkám": [
+   [
+    "Počkam",
+    "verbLong"
+   ]
+  ],
+  "počúvaj": [
+   [
+    "počúváj",
+    "rhythm"
+   ],
+   [
+    "počuvaj",
+    "rootLong"
+   ]
+  ],
+  "podali": [
+   [
+    "podaľi",
+    "softEI"
+   ]
+  ],
+  "podávame": [
+   [
+    "podavame",
+    "rootLong"
+   ]
+  ],
+  "Podľa": [
+   [
+    "Podla",
+    "soft"
+   ]
+  ],
+  "Poďme": [
+   [
+    "Podme",
+    "soft"
+   ]
+  ],
+  "pohár": [
+   [
+    "pohar",
+    "rootLong"
+   ]
+  ],
+  "pokazené": [
+   [
+    "pokazene",
+    "longEnd"
+   ]
+  ],
+  "poličke": [
+   [
+    "poľičke",
+    "softEI"
+   ]
+  ],
+  "poličky": [
+   [
+    "poľičky",
+    "softEI"
+   ]
+  ],
+  "Polievam": [
+   [
+    "Polievám",
+    "rhythm"
+   ],
+   [
+    "Poliévam",
+    "diphthong"
+   ]
+  ],
+  "pomáha": [
+   [
+    "pomáhá",
+    "rhythm"
+   ],
+   [
+    "pomaha",
+    "rootLong"
+   ]
+  ],
+  "Pomáham": [
+   [
+    "Pomáhám",
+    "rhythm"
+   ],
+   [
+    "Pomaham",
+    "rootLong"
+   ]
+  ],
+  "Pomôž": [
+   [
+    "Pomož",
+    "oDiph"
+   ]
+  ],
+  "Pomôžeš": [
+   [
+    "Pomôžéš",
+    "rhythm"
+   ],
+   [
+    "Pomožeš",
+    "oDiph"
+   ]
+  ],
+  "ponáhľa": [
+   [
+    "ponáhľá",
+    "rhythm"
+   ],
+   [
+    "ponáhla",
+    "soft"
+   ]
+  ],
+  "ponáhľam": [
+   [
+    "ponáhľám",
+    "rhythm"
+   ],
+   [
+    "ponáhlam",
+    "soft"
+   ]
+  ],
+  "Popoludní": [
+   [
+    "Popoludni",
+    "longEnd"
+   ],
+   [
+    "Popoludňí",
+    "softEI"
+   ]
+  ],
+  "posaďte": [
+   [
+    "posaďťe",
+    "softEI"
+   ],
+   [
+    "posadte",
+    "soft"
+   ]
+  ],
+  "poschodí": [
+   [
+    "poschodi",
+    "longEnd"
+   ],
+   [
+    "poschoďí",
+    "softEI"
+   ]
+  ],
+  "poslali": [
+   [
+    "poslaľi",
+    "softEI"
+   ]
+  ],
+  "poslať": [
+   [
+    "poslat",
+    "soft"
+   ]
+  ],
+  "posteli": [
+   [
+    "posťeli",
+    "softEI"
+   ]
+  ],
+  "posteľou": [
+   [
+    "posťeľou",
+    "softEI"
+   ],
+   [
+    "postelou",
+    "soft"
+   ]
+  ],
+  "postieľka": [
+   [
+    "postieľká",
+    "rhythm"
+   ],
+   [
+    "postiéľka",
+    "diphthong"
+   ]
+  ],
+  "Postieľka": [
+   [
+    "Postieľká",
+    "rhythm"
+   ],
+   [
+    "Postiéľka",
+    "diphthong"
+   ]
+  ],
+  "postieľke": [
+   [
+    "postieľké",
+    "rhythm"
+   ],
+   [
+    "postiéľke",
+    "diphthong"
+   ]
+  ],
+  "postieľky": [
+   [
+    "postieľký",
+    "rhythm"
+   ],
+   [
+    "postiéľky",
+    "diphthong"
+   ]
+  ],
+  "postrážili": [
+   [
+    "postrážiľi",
+    "softEI"
+   ],
+   [
+    "postražili",
+    "rootLong"
+   ]
+  ],
+  "posúvame": [
+   [
+    "posuvame",
+    "rootLong"
+   ]
+  ],
+  "Pošlem": [
+   [
+    "Pošľem",
+    "softEI"
+   ]
+  ],
+  "Pošli": [
+   [
+    "Pošľi",
+    "softEI"
+   ]
+  ],
+  "potichu": [
+   [
+    "poťichu",
+    "softEI"
+   ]
+  ],
+  "potrebujú": [
+   [
+    "potrebuju",
+    "longEnd"
+   ]
+  ],
+  "povie": [
+   [
+    "povié",
+    "diphthong"
+   ]
+  ],
+  "pozdravíme": [
+   [
+    "pozdravímé",
+    "rhythm"
+   ],
+   [
+    "pozdravime",
+    "rootLong"
+   ]
+  ],
+  "pozerať": [
+   [
+    "pozerat",
+    "soft"
+   ]
+  ],
+  "Pozrite": [
+   [
+    "Pozriťe",
+    "softEI"
+   ]
+  ],
+  "Pozývame": [
+   [
+    "Pozyvame",
+    "rootLong"
+   ]
+  ],
+  "požičať": [
+   [
+    "požičat",
+    "soft"
+   ]
+  ],
+  "Požičiaš": [
+   [
+    "Požičiáš",
+    "diphthong"
+   ]
+  ],
+  "práca": [
+   [
+    "prácá",
+    "rhythm"
+   ],
+   [
+    "praca",
+    "rootLong"
+   ]
+  ],
+  "práci": [
+   [
+    "prácí",
+    "rhythm"
+   ],
+   [
+    "praci",
+    "rootLong"
+   ]
+  ],
+  "pracovitá": [
+   [
+    "pracovita",
+    "longEnd"
+   ]
+  ],
+  "pracovitý": [
+   [
+    "pracovity",
+    "longEnd"
+   ]
+  ],
+  "praktický": [
+   [
+    "prakťický",
+    "softEI"
+   ]
+  ],
+  "práve": [
+   [
+    "právé",
+    "rhythm"
+   ],
+   [
+    "prave",
+    "rootLong"
+   ]
+  ],
+  "pravidlá": [
+   [
+    "pravidla",
+    "longEnd"
+   ]
+  ],
+  "prázdniny": [
+   [
+    "prázdňiny",
+    "softEI"
+   ],
+   [
+    "prazdniny",
+    "rootLong"
+   ]
+  ],
+  "Prázdniny": [
+   [
+    "Prázdňiny",
+    "softEI"
+   ],
+   [
+    "Prazdniny",
+    "rootLong"
+   ]
+  ],
+  "predsieni": [
+   [
+    "predsiení",
+    "rhythm"
+   ],
+   [
+    "predsieňi",
+    "softEI"
+   ]
+  ],
+  "prechádzali": [
+   [
+    "prechádzaľi",
+    "softEI"
+   ],
+   [
+    "prechadzali",
+    "rootLong"
+   ]
+  ],
+  "Prepáč": [
+   [
+    "Prepač",
+    "rootLong"
+   ]
+  ],
+  "Prepáčte": [
+   [
+    "Prepáčté",
+    "rhythm"
+   ],
+   [
+    "Prepáčťe",
+    "softEI"
+   ]
+  ],
+  "prepojím": [
+   [
+    "prepojim",
+    "verbLong"
+   ]
+  ],
+  "priateľ": [
+   [
+    "priatéľ",
+    "rhythm"
+   ],
+   [
+    "priaťeľ",
+    "softEI"
+   ]
+  ],
+  "priateľa": [
+   [
+    "priaťeľa",
+    "softEI"
+   ],
+   [
+    "priáteľa",
+    "diphthong"
+   ]
+  ],
+  "priateľmi": [
+   [
+    "priaťeľmi",
+    "softEI"
+   ],
+   [
+    "priáteľmi",
+    "diphthong"
+   ]
+  ],
+  "priateľský": [
+   [
+    "priaťeľský",
+    "softEI"
+   ],
+   [
+    "priáteľský",
+    "diphthong"
+   ]
+  ],
+  "priateľstve": [
+   [
+    "priaťeľstve",
+    "softEI"
+   ],
+   [
+    "priáteľstve",
+    "diphthong"
+   ]
+  ],
+  "príde": [
+   [
+    "prídé",
+    "rhythm"
+   ],
+   [
+    "príďe",
+    "softEI"
+   ]
+  ],
+  "príliš": [
+   [
+    "prílíš",
+    "rhythm"
+   ],
+   [
+    "príľiš",
+    "softEI"
+   ]
+  ],
+  "Prines": [
+   [
+    "Priňes",
+    "softEI"
+   ]
+  ],
+  "prísna": [
+   [
+    "prísná",
+    "rhythm"
+   ],
+   [
+    "prisna",
+    "rootLong"
+   ]
+  ],
+  "prišiel": [
+   [
+    "prišiél",
+    "diphthong"
+   ]
+  ],
+  "prišli": [
+   [
+    "prišľi",
+    "softEI"
+   ]
+  ],
+  "prosím": [
+   [
+    "prosim",
+    "verbLong"
+   ]
+  ],
+  "prší": [
+   [
+    "prši",
+    "rootLong"
+   ]
+  ],
+  "Psíček": [
+   [
+    "Psíčék",
+    "rhythm"
+   ],
+   [
+    "Psiček",
+    "rootLong"
+   ]
+  ],
+  "púšti": [
+   [
+    "púští",
+    "rhythm"
+   ],
+   [
+    "púšťi",
+    "softEI"
+   ]
+  ],
+  "rade": [
+   [
+    "raďe",
+    "softEI"
+   ]
+  ],
+  "radi": [
+   [
+    "raďi",
+    "softEI"
+   ]
+  ],
+  "rána": [
+   [
+    "ráná",
+    "rhythm"
+   ]
+  ],
+  "rande": [
+   [
+    "ranďe",
+    "softEI"
+   ]
+  ],
+  "Rande": [
+   [
+    "Ranďe",
+    "softEI"
+   ]
+  ],
+  "ráno": [
+   [
+    "ránó",
+    "rhythm"
+   ]
+  ],
+  "riad": [
+   [
+    "riád",
+    "diphthong"
+   ]
+  ],
+  "Riad": [
+   [
+    "Riád",
+    "diphthong"
+   ]
+  ],
+  "riaditeľ": [
+   [
+    "riaďiteľ",
+    "softEI"
+   ],
+   [
+    "riáditeľ",
+    "diphthong"
+   ]
+  ],
+  "riaditeľom": [
+   [
+    "riaďiteľom",
+    "softEI"
+   ],
+   [
+    "riáditeľom",
+    "diphthong"
+   ]
+  ],
+  "riadom": [
+   [
+    "riadóm",
+    "rhythm"
+   ],
+   [
+    "riádom",
+    "diphthong"
+   ]
+  ],
+  "robí": [
+   [
+    "robi",
+    "longEnd"
+   ]
+  ],
+  "rodičov": [
+   [
+    "roďičov",
+    "softEI"
+   ]
+  ],
+  "rozlúčku": [
+   [
+    "rozlúčkú",
+    "rhythm"
+   ],
+   [
+    "rozlučku",
+    "rootLong"
+   ]
+  ],
+  "rozmýšľala": [
+   [
+    "rozmýšlala",
+    "soft"
+   ],
+   [
+    "rozmyšľala",
+    "rootLong"
+   ]
+  ],
+  "Rozprávali": [
+   [
+    "Rozprávaľi",
+    "softEI"
+   ],
+   [
+    "Rozpravali",
+    "rootLong"
+   ]
+  ],
+  "Rozprávame": [
+   [
+    "Rozpravame",
+    "rootLong"
+   ]
+  ],
+  "rozprávku": [
+   [
+    "rozprávkú",
+    "rhythm"
+   ],
+   [
+    "rozpravku",
+    "rootLong"
+   ]
+  ],
+  "rúčky": [
+   [
+    "rúčký",
+    "rhythm"
+   ],
+   [
+    "ručky",
+    "rootLong"
+   ]
+  ],
+  "rýchlejšie": [
+   [
+    "rýchľejšie",
+    "softEI"
+   ],
+   [
+    "rýchlejšié",
+    "diphthong"
+   ]
+  ],
+  "rýchlo": [
+   [
+    "rýchló",
+    "rhythm"
+   ],
+   [
+    "rychlo",
+    "rootLong"
+   ]
+  ],
+  "Sadnite": [
+   [
+    "Sadňite",
+    "softEI"
+   ]
+  ],
+  "sadnúť": [
+   [
+    "sadnuť",
+    "rootLong"
+   ],
+   [
+    "sadnút",
+    "soft"
+   ]
+  ],
+  "sebeckých": [
+   [
+    "sebeckych",
+    "longEnd"
+   ]
+  ],
+  "sedeli": [
+   [
+    "seďeli",
+    "softEI"
+   ]
+  ],
+  "sedí": [
+   [
+    "sedi",
+    "longEnd"
+   ],
+   [
+    "seďí",
+    "softEI"
+   ]
+  ],
+  "sedia": [
+   [
+    "seďia",
+    "softEI"
+   ],
+   [
+    "sediá",
+    "diphthong"
+   ]
+  ],
+  "schovávačku": [
+   [
+    "schovavačku",
+    "rootLong"
+   ]
+  ],
+  "siedmej": [
+   [
+    "siedméj",
+    "rhythm"
+   ],
+   [
+    "siédmej",
+    "diphthong"
+   ]
+  ],
+  "skáču": [
+   [
+    "skáčú",
+    "rhythm"
+   ],
+   [
+    "skaču",
+    "rootLong"
+   ]
+  ],
+  "skákal": [
+   [
+    "skákál",
+    "rhythm"
+   ],
+   [
+    "skakal",
+    "rootLong"
+   ]
+  ],
+  "Skákanie": [
+   [
+    "Skákanié",
+    "diphthong"
+   ],
+   [
+    "Skakanie",
+    "rootLong"
+   ]
+  ],
+  "skladá": [
+   [
+    "sklada",
+    "longEnd"
+   ]
+  ],
+  "skriňa": [
+   [
+    "skrina",
+    "soft"
+   ]
+  ],
+  "Skriňa": [
+   [
+    "Skrina",
+    "soft"
+   ]
+  ],
+  "skrini": [
+   [
+    "skriňi",
+    "softEI"
+   ]
+  ],
+  "skromná": [
+   [
+    "skromna",
+    "longEnd"
+   ]
+  ],
+  "skúšku": [
+   [
+    "skúškú",
+    "rhythm"
+   ],
+   [
+    "skušku",
+    "rootLong"
+   ]
+  ],
+  "skvelý": [
+   [
+    "skvely",
+    "longEnd"
+   ]
+  ],
+  "sladké": [
+   [
+    "sladke",
+    "longEnd"
+   ]
+  ],
+  "slnečný": [
+   [
+    "slnečny",
+    "longEnd"
+   ],
+   [
+    "slňečný",
+    "softEI"
+   ]
+  ],
+  "slová": [
+   [
+    "slova",
+    "longEnd"
+   ]
+  ],
+  "smeti": [
+   [
+    "smeťi",
+    "softEI"
+   ]
+  ],
+  "smiali": [
+   [
+    "smialí",
+    "rhythm"
+   ],
+   [
+    "smiaľi",
+    "softEI"
+   ]
+  ],
+  "smutná": [
+   [
+    "smutna",
+    "longEnd"
+   ]
+  ],
+  "spať": [
+   [
+    "spat",
+    "soft"
+   ]
+  ],
+  "spieva": [
+   [
+    "spievá",
+    "rhythm"
+   ],
+   [
+    "spiéva",
+    "diphthong"
+   ]
+  ],
+  "spoľahlivá": [
+   [
+    "spoľahliva",
+    "longEnd"
+   ],
+   [
+    "spoľahľivá",
+    "softEI"
+   ]
+  ],
+  "spoľahlivého": [
+   [
+    "spoľahlivéhó",
+    "rhythm"
+   ],
+   [
+    "spoľahľivého",
+    "softEI"
+   ]
+  ],
+  "spoločnú": [
+   [
+    "spoločnu",
+    "longEnd"
+   ]
+  ],
+  "spravodlivá": [
+   [
+    "spravodliva",
+    "longEnd"
+   ],
+   [
+    "spravodľivá",
+    "softEI"
+   ]
+  ],
+  "správu": [
+   [
+    "správú",
+    "rhythm"
+   ],
+   [
+    "spravu",
+    "rootLong"
+   ]
+  ],
+  "Starý": [
+   [
+    "Stary",
+    "longEnd"
+   ]
+  ],
+  "stavebnice": [
+   [
+    "stavebňice",
+    "softEI"
+   ]
+  ],
+  "stavebnicu": [
+   [
+    "stavebňicu",
+    "softEI"
+   ]
+  ],
+  "stavia": [
+   [
+    "staviá",
+    "diphthong"
+   ]
+  ],
+  "ste": [
+   [
+    "sťe",
+    "softEI"
+   ]
+  ],
+  "Ste": [
+   [
+    "Sťe",
+    "softEI"
+   ]
+  ],
+  "stene": [
+   [
+    "sťene",
+    "softEI"
+   ]
+  ],
+  "steny": [
+   [
+    "sťeny",
+    "softEI"
+   ]
+  ],
+  "stojí": [
+   [
+    "stoji",
+    "longEnd"
+   ]
+  ],
+  "stole": [
+   [
+    "stoľe",
+    "softEI"
+   ]
+  ],
+  "stolové": [
+   [
+    "stolove",
+    "longEnd"
+   ]
+  ],
+  "stolovú": [
+   [
+    "stolovu",
+    "longEnd"
+   ]
+  ],
+  "stôl": [
+   [
+    "stol",
+    "oDiph"
+   ]
+  ],
+  "strašný": [
+   [
+    "strašny",
+    "longEnd"
+   ]
+  ],
+  "stretne": [
+   [
+    "stretňe",
+    "softEI"
+   ]
+  ],
+  "stretneme": [
+   [
+    "stretňeme",
+    "softEI"
+   ]
+  ],
+  "stretnutí": [
+   [
+    "stretnuti",
+    "longEnd"
+   ],
+   [
+    "stretnuťí",
+    "softEI"
+   ]
+  ],
+  "stretnutie": [
+   [
+    "stretnutié",
+    "diphthong"
+   ]
+  ],
+  "súhlasil": [
+   [
+    "suhlasil",
+    "rootLong"
+   ]
+  ],
+  "susedia": [
+   [
+    "suseďia",
+    "softEI"
+   ],
+   [
+    "susediá",
+    "diphthong"
+   ]
+  ],
+  "sympatické": [
+   [
+    "sympaticke",
+    "longEnd"
+   ],
+   [
+    "sympaťické",
+    "softEI"
+   ]
+  ],
+  "šéf": [
+   [
+    "šef",
+    "rootLong"
+   ]
+  ],
+  "španielsky": [
+   [
+    "španielský",
+    "rhythm"
+   ],
+   [
+    "španiélsky",
+    "diphthong"
+   ]
+  ],
+  "Šťastie": [
+   [
+    "Šťastié",
+    "diphthong"
+   ],
+   [
+    "Štastie",
+    "soft"
+   ]
+  ],
+  "šťastná": [
+   [
+    "šťastna",
+    "longEnd"
+   ],
+   [
+    "štastná",
+    "soft"
+   ]
+  ],
+  "študentov": [
+   [
+    "štuďentov",
+    "softEI"
+   ]
+  ],
+  "taký": [
+   [
+    "taky",
+    "longEnd"
+   ]
+  ],
+  "taliančinu": [
+   [
+    "taľiančinu",
+    "softEI"
+   ],
+   [
+    "taliánčinu",
+    "diphthong"
+   ]
+  ],
+  "Talianska": [
+   [
+    "Talianská",
+    "rhythm"
+   ],
+   [
+    "Taľianska",
+    "softEI"
+   ]
+  ],
+  "taliansky": [
+   [
+    "talianský",
+    "rhythm"
+   ],
+   [
+    "taľiansky",
+    "softEI"
+   ]
+  ],
+  "tancovali": [
+   [
+    "tancovaľi",
+    "softEI"
+   ]
+  ],
+  "Táto": [
+   [
+    "Tátó",
+    "rhythm"
+   ],
+   [
+    "Tato",
+    "rootLong"
+   ]
+  ],
+  "Ťava": [
+   [
+    "Tava",
+    "soft"
+   ]
+  ],
+  "ťažké": [
+   [
+    "ťažke",
+    "longEnd"
+   ],
+   [
+    "tažké",
+    "soft"
+   ]
+  ],
+  "ťažký": [
+   [
+    "ťažky",
+    "longEnd"
+   ],
+   [
+    "tažký",
+    "soft"
+   ]
+  ],
+  "tej": [
+   [
+    "ťej",
+    "softEI"
+   ]
+  ],
+  "telefonát": [
+   [
+    "telefonat",
+    "rootLong"
+   ],
+   [
+    "ťelefonát",
+    "softEI"
+   ]
+  ],
+  "telefonáty": [
+   [
+    "telefonátý",
+    "rhythm"
+   ],
+   [
+    "ťelefonáty",
+    "softEI"
+   ]
+  ],
+  "telefonuje": [
+   [
+    "ťelefonuje",
+    "softEI"
+   ]
+  ],
+  "telefonujem": [
+   [
+    "ťelefonujem",
+    "softEI"
+   ]
+  ],
+  "ten": [
+   [
+    "ťen",
+    "softEI"
+   ]
+  ],
+  "Ten": [
+   [
+    "Ťen",
+    "softEI"
+   ]
+  ],
+  "Tento": [
+   [
+    "Ťento",
+    "softEI"
+   ]
+  ],
+  "teplé": [
+   [
+    "teple",
+    "longEnd"
+   ],
+   [
+    "ťeplé",
+    "softEI"
+   ]
+  ],
+  "teraz": [
+   [
+    "ťeraz",
+    "softEI"
+   ]
+  ],
+  "Teraz": [
+   [
+    "Ťeraz",
+    "softEI"
+   ]
+  ],
+  "teší": [
+   [
+    "teši",
+    "longEnd"
+   ],
+   [
+    "ťeší",
+    "softEI"
+   ]
+  ],
+  "Teší": [
+   [
+    "Teši",
+    "longEnd"
+   ],
+   [
+    "Ťeší",
+    "softEI"
+   ]
+  ],
+  "Teším": [
+   [
+    "Tešim",
+    "verbLong"
+   ],
+   [
+    "Ťeším",
+    "softEI"
+   ]
+  ],
+  "tichá": [
+   [
+    "ťichá",
+    "softEI"
+   ]
+  ],
+  "tichej": [
+   [
+    "ťichej",
+    "softEI"
+   ]
+  ],
+  "ticho": [
+   [
+    "ťicho",
+    "softEI"
+   ]
+  ],
+  "tlačí": [
+   [
+    "tlači",
+    "longEnd"
+   ]
+  ],
+  "topánky": [
+   [
+    "topánký",
+    "rhythm"
+   ],
+   [
+    "topanky",
+    "rootLong"
+   ]
+  ],
+  "tráve": [
+   [
+    "trávé",
+    "rhythm"
+   ],
+   [
+    "trave",
+    "rootLong"
+   ]
+  ],
+  "trvá": [
+   [
+    "trva",
+    "rootLong"
+   ]
+  ],
+  "tykám": [
+   [
+    "tykam",
+    "verbLong"
+   ]
+  ],
+  "Tykáme": [
+   [
+    "Tykámé",
+    "rhythm"
+   ],
+   [
+    "Tykame",
+    "rootLong"
+   ]
+  ],
+  "tykať": [
+   [
+    "tykat",
+    "soft"
+   ]
+  ],
+  "týždeň": [
+   [
+    "týždéň",
+    "rhythm"
+   ],
+   [
+    "týžďeň",
+    "softEI"
+   ]
+  ],
+  "učí": [
+   [
+    "uči",
+    "longEnd"
+   ]
+  ],
+  "Učím": [
+   [
+    "Učim",
+    "verbLong"
+   ]
+  ],
+  "Učiteľka": [
+   [
+    "Učiťeľka",
+    "softEI"
+   ],
+   [
+    "Učitelka",
+    "soft"
+   ]
+  ],
+  "Učiteľky": [
+   [
+    "Učiťeľky",
+    "softEI"
+   ],
+   [
+    "Učitelky",
+    "soft"
+   ]
+  ],
+  "Ukáž": [
+   [
+    "Ukaž",
+    "rootLong"
+   ]
+  ],
+  "ulici": [
+   [
+    "uľici",
+    "softEI"
+   ]
+  ],
+  "uličke": [
+   [
+    "uľičke",
+    "softEI"
+   ]
+  ],
+  "úlohami": [
+   [
+    "ulohami",
+    "rootLong"
+   ]
+  ],
+  "umyť": [
+   [
+    "umyt",
+    "soft"
+   ]
+  ],
+  "umyte": [
+   [
+    "umyťe",
+    "softEI"
+   ]
+  ],
+  "umývam": [
+   [
+    "umývám",
+    "rhythm"
+   ],
+   [
+    "umyvam",
+    "rootLong"
+   ]
+  ],
+  "unavená": [
+   [
+    "unavena",
+    "longEnd"
+   ]
+  ],
+  "unavený": [
+   [
+    "unaveny",
+    "longEnd"
+   ]
+  ],
+  "upiekla": [
+   [
+    "upieklá",
+    "rhythm"
+   ],
+   [
+    "upiékla",
+    "diphthong"
+   ]
+  ],
+  "upokojí": [
+   [
+    "upokoji",
+    "longEnd"
+   ]
+  ],
+  "Upracte": [
+   [
+    "Upracťe",
+    "softEI"
+   ]
+  ],
+  "upratať": [
+   [
+    "upratat",
+    "soft"
+   ]
+  ],
+  "Upratovanie": [
+   [
+    "Upratovanié",
+    "diphthong"
+   ]
+  ],
+  "usmiata": [
+   [
+    "usmiatá",
+    "rhythm"
+   ],
+   [
+    "usmiáta",
+    "diphthong"
+   ]
+  ],
+  "usmieva": [
+   [
+    "usmievá",
+    "rhythm"
+   ],
+   [
+    "usmiéva",
+    "diphthong"
+   ]
+  ],
+  "útulná": [
+   [
+    "útulna",
+    "longEnd"
+   ],
+   [
+    "utulná",
+    "rootLong"
+   ]
+  ],
+  "uvidíme": [
+   [
+    "uvidímé",
+    "rhythm"
+   ],
+   [
+    "uviďíme",
+    "softEI"
+   ]
+  ],
+  "Uvidíme": [
+   [
+    "Uvidímé",
+    "rhythm"
+   ],
+   [
+    "Uviďíme",
+    "softEI"
+   ]
+  ],
+  "uvidíte": [
+   [
+    "uvidíté",
+    "rhythm"
+   ],
+   [
+    "uviďíte",
+    "softEI"
+   ]
+  ],
+  "úžasná": [
+   [
+    "úžasna",
+    "longEnd"
+   ],
+   [
+    "užasná",
+    "rootLong"
+   ]
+  ],
+  "vám": [
+   [
+    "vam",
+    "rootLong"
+   ]
+  ],
+  "variť": [
+   [
+    "varit",
+    "soft"
+   ]
+  ],
+  "váš": [
+   [
+    "vaš",
+    "rootLong"
+   ]
+  ],
+  "vedľa": [
+   [
+    "vedla",
+    "soft"
+   ]
+  ],
+  "veľký": [
+   [
+    "veľky",
+    "longEnd"
+   ],
+   [
+    "velký",
+    "soft"
+   ]
+  ],
+  "veľkým": [
+   [
+    "veľkym",
+    "longEnd"
+   ],
+   [
+    "velkým",
+    "soft"
+   ]
+  ],
+  "veľmi": [
+   [
+    "velmi",
+    "soft"
+   ]
+  ],
+  "Verím": [
+   [
+    "Verim",
+    "verbLong"
+   ]
+  ],
+  "veselá": [
+   [
+    "vesela",
+    "longEnd"
+   ]
+  ],
+  "veselí": [
+   [
+    "veseli",
+    "longEnd"
+   ],
+   [
+    "veseľí",
+    "softEI"
+   ]
+  ],
+  "vhodný": [
+   [
+    "vhodny",
+    "longEnd"
+   ]
+  ],
+  "viac": [
+   [
+    "viác",
+    "diphthong"
+   ]
+  ],
+  "Videl": [
+   [
+    "Viďel",
+    "softEI"
+   ]
+  ],
+  "videli": [
+   [
+    "viďeli",
+    "softEI"
+   ]
+  ],
+  "video": [
+   [
+    "viďeo",
+    "softEI"
+   ]
+  ],
+  "vidím": [
+   [
+    "vidim",
+    "verbLong"
+   ],
+   [
+    "viďím",
+    "softEI"
+   ]
+  ],
+  "visí": [
+   [
+    "visi",
+    "longEnd"
+   ]
+  ],
+  "vitajte": [
+   [
+    "vitajťe",
+    "softEI"
+   ]
+  ],
+  "vláčiky": [
+   [
+    "vlačiky",
+    "rootLong"
+   ]
+  ],
+  "volám": [
+   [
+    "volam",
+    "verbLong"
+   ]
+  ],
+  "voláš": [
+   [
+    "volaš",
+    "verbLong"
+   ]
+  ],
+  "Vôňa": [
+   [
+    "Vôňá",
+    "rhythm"
+   ],
+   [
+    "Voňa",
+    "oDiph"
+   ]
+  ],
+  "Vráť": [
+   [
+    "Vrať",
+    "rootLong"
+   ],
+   [
+    "Vrát",
+    "soft"
+   ]
+  ],
+  "vrátili": [
+   [
+    "vráťili",
+    "softEI"
+   ],
+   [
+    "vratili",
+    "rootLong"
+   ]
+  ],
+  "vrátiš": [
+   [
+    "vrátíš",
+    "rhythm"
+   ],
+   [
+    "vráťiš",
+    "softEI"
+   ]
+  ],
+  "všetkých": [
+   [
+    "všetkych",
+    "longEnd"
+   ]
+  ],
+  "Vtáčik": [
+   [
+    "Vtáčík",
+    "rhythm"
+   ],
+   [
+    "Vtačik",
+    "rootLong"
+   ]
+  ],
+  "vtipná": [
+   [
+    "vtipna",
+    "longEnd"
+   ],
+   [
+    "vťipná",
+    "softEI"
+   ]
+  ],
+  "vtipné": [
+   [
+    "vtipne",
+    "longEnd"
+   ],
+   [
+    "vťipné",
+    "softEI"
+   ]
+  ],
+  "vtipný": [
+   [
+    "vtipny",
+    "longEnd"
+   ],
+   [
+    "vťipný",
+    "softEI"
+   ]
+  ],
+  "výborná": [
+   [
+    "výborna",
+    "longEnd"
+   ],
+   [
+    "vyborná",
+    "rootLong"
+   ]
+  ],
+  "vykáme": [
+   [
+    "vykámé",
+    "rhythm"
+   ],
+   [
+    "vykame",
+    "rootLong"
+   ]
+  ],
+  "Vykáte": [
+   [
+    "Vykáté",
+    "rhythm"
+   ],
+   [
+    "Vykáťe",
+    "softEI"
+   ]
+  ],
+  "vynesie": [
+   [
+    "vyňesie",
+    "softEI"
+   ],
+   [
+    "vynesié",
+    "diphthong"
+   ]
+  ],
+  "vysáva": [
+   [
+    "vysává",
+    "rhythm"
+   ],
+   [
+    "vysava",
+    "rootLong"
+   ]
+  ],
+  "vysoký": [
+   [
+    "vysoky",
+    "longEnd"
+   ]
+  ],
+  "vyspali": [
+   [
+    "vyspaľi",
+    "softEI"
+   ]
+  ],
+  "Vyzeráš": [
+   [
+    "Vyzeraš",
+    "verbLong"
+   ]
+  ],
+  "zábava": [
+   [
+    "zabava",
+    "rootLong"
+   ]
+  ],
+  "zábave": [
+   [
+    "zabave",
+    "rootLong"
+   ]
+  ],
+  "zabaviť": [
+   [
+    "zabavit",
+    "soft"
+   ]
+  ],
+  "zábavu": [
+   [
+    "zabavu",
+    "rootLong"
+   ]
+  ],
+  "zábavy": [
+   [
+    "zabavy",
+    "rootLong"
+   ]
+  ],
+  "zaberie": [
+   [
+    "zaberié",
+    "diphthong"
+   ]
+  ],
+  "Zahráme": [
+   [
+    "Zahrámé",
+    "rhythm"
+   ],
+   [
+    "Zahrame",
+    "rootLong"
+   ]
+  ],
+  "zajtrajšiemu": [
+   [
+    "zajtrajšiemú",
+    "rhythm"
+   ],
+   [
+    "zajtrajšiému",
+    "diphthong"
+   ]
+  ],
+  "zápalky": [
+   [
+    "zapalky",
+    "rootLong"
+   ]
+  ],
+  "Zápalky": [
+   [
+    "Zapalky",
+    "rootLong"
+   ]
+  ],
+  "zastihnem": [
+   [
+    "zasťihnem",
+    "softEI"
+   ]
+  ],
+  "zatancovať": [
+   [
+    "zatancovat",
+    "soft"
+   ]
+  ],
+  "zatvorená": [
+   [
+    "zatvorena",
+    "longEnd"
+   ]
+  ],
+  "Zavolajte": [
+   [
+    "Zavolajťe",
+    "softEI"
+   ]
+  ],
+  "Zavolám": [
+   [
+    "Zavolam",
+    "verbLong"
+   ]
+  ],
+  "zavolať": [
+   [
+    "zavolat",
+    "soft"
+   ]
+  ],
+  "Zborovňa": [
+   [
+    "Zborovna",
+    "soft"
+   ]
+  ],
+  "Zdá": [
+   [
+    "Zda",
+    "rootLong"
+   ]
+  ],
+  "zdvorilí": [
+   [
+    "zdvorili",
+    "longEnd"
+   ],
+   [
+    "zdvoriľí",
+    "softEI"
+   ]
+  ],
+  "zdvorilý": [
+   [
+    "zdvorily",
+    "longEnd"
+   ]
+  ],
+  "Zľava": [
+   [
+    "Zlava",
+    "soft"
+   ]
+  ],
+  "zľavou": [
+   [
+    "zlavou",
+    "soft"
+   ]
+  ],
+  "zle": [
+   [
+    "zľe",
+    "softEI"
+   ]
+  ],
+  "zlý": [
+   [
+    "zly",
+    "rootLong"
+   ]
+  ],
+  "znamená": [
+   [
+    "znamena",
+    "longEnd"
+   ]
+  ],
+  "zobudí": [
+   [
+    "zobudi",
+    "longEnd"
+   ],
+   [
+    "zobuďí",
+    "softEI"
+   ]
+  ],
+  "zobudilo": [
+   [
+    "zobuďilo",
+    "softEI"
+   ]
+  ],
+  "zopakovať": [
+   [
+    "zopakovat",
+    "soft"
+   ]
+  ],
+  "zoznámila": [
+   [
+    "zoznamila",
+    "rootLong"
+   ]
+  ],
+  "zreteľne": [
+   [
+    "zreťeľne",
+    "softEI"
+   ],
+   [
+    "zretelne",
+    "soft"
+   ]
+  ],
+  "zvieratkami": [
+   [
+    "zviératkami",
+    "diphthong"
+   ]
+  ],
+  "zvládneš": [
+   [
+    "zvládnéš",
+    "rhythm"
+   ],
+   [
+    "zvládňeš",
+    "softEI"
+   ]
+  ],
+  "žehlí": [
+   [
+    "žehli",
+    "longEnd"
+   ],
+   [
+    "žehľí",
+    "softEI"
+   ]
+  ]
+ }
+}
