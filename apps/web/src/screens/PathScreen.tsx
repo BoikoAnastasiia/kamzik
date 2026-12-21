@@ -3,6 +3,7 @@ import type { LessonKind } from '@sk/shared';
 import { navigate } from '../App';
 import { allLessons, loadCourse, type Course, type CourseLesson, type CourseUnit } from '../content';
 import { useProgress, useStreak, useTodayXp } from '../store';
+import { AccountButton } from '../components/Account';
 
 const KIND: Record<LessonKind, { icon: string; label: string }> = {
   vocabulary: { icon: '📖', label: 'Новые слова' },
@@ -89,6 +90,7 @@ function TopBar() {
           </span>
           {todayXp}/{goal}
         </button>
+        <AccountButton />
       </div>
       {hasDone && (
         <div className="mx-auto max-w-xl px-4 pb-3">

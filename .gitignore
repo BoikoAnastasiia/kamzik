@@ -17,3 +17,8 @@ data/*.json
 data/sentences/
 data/exercises/
 apps/web/public/content/
+
+# .NET build output
+bin/
+obj/
+*.user

@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/SlovakDuolingo.Api/SlovakDuolingo.Api.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/SlovakDuolingo.Api.Tests/SlovakDuolingo.Api.Tests.csproj" />
+  </Folder>
+</Solution>

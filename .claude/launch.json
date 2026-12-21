@@ -4,8 +4,23 @@
     {
       "name": "web",
       "runtimeExecutable": "npm",
-      "runtimeArgs": ["run", "dev", "-w", "@sk/web"],
+      "runtimeArgs": [
+        "run",
+        "dev",
+        "-w",
+        "@sk/web"
+      ],
       "port": 5173
+    },
+    {
+      "name": "api",
+      "runtimeExecutable": "dotnet",
+      "runtimeArgs": [
+        "run",
+        "--project",
+        "apps/api/src/SlovakDuolingo.Api"
+      ],
+      "port": 5085
     }
   ]
 }

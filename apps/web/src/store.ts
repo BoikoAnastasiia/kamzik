@@ -1,5 +1,5 @@
-// Learner progress. Saved in localStorage for now; the C# backend will
-// store the same data in MongoDB later.
+// Learner progress. Always saved in localStorage; when signed in, also synced
+// to the C# API (see sync.ts). Same shape as UserProgress in apps/api.
 import { create } from 'zustand';
 import { persist } from 'zustand/middleware';
 
@@ -21,6 +21,8 @@ export interface WordStat {
   due: number;
   /** A lesson that has exercises for it. */
   lessonId: string;
+  /** When it was last practised (ms); the newer one wins when two devices merge. */
+  at: number;
 }
 
 export interface LessonResult {
@@ -29,7 +31,25 @@ export interface LessonResult {
   bestAccuracy: number;
 }
 
-interface ProgressState {
+/** The saved data, without the actions. */
+export interface ProgressData {
+  xp: number;
+  dailyGoal: number;
+  todayXp: { day: string; xp: number };
+  streak: { count: number; lastDay: string | null };
+  lessons: Record<string, LessonResult>;
+  words: Record<string, WordStat>;
+  extraAnswers: Record<string, string[]>;
+  /** Last local change (ms). */
+  updatedAt: number;
+}
+
+export function dataOf(s: ProgressData): ProgressData {
+  const { xp, dailyGoal, todayXp, streak, lessons, words, extraAnswers, updatedAt } = s;
+  return { xp, dailyGoal, todayXp, streak, lessons, words, extraAnswers, updatedAt };
+}
+
+interface ProgressState extends ProgressData {
   xp: number;
   dailyGoal: number;
   todayXp: { day: string; xp: number };
@@ -43,6 +63,8 @@ interface ProgressState {
   recordWords(words: string[], lessonId: string, firstTryCorrect: boolean): void;
   addExtraAnswer(exerciseId: string, answer: string): void;
   setDailyGoal(xp: number): void;
+  /** Replace everything (after merging with the server). */
+  replaceData(d: ProgressData): void;
 }
 
 export const useProgress = create<ProgressState>()(
@@ -55,6 +77,7 @@ export const useProgress = create<ProgressState>()(
       lessons: {},
       words: {},
       extraAnswers: {},
+      updatedAt: 0,
 
       finishSession: ({ lessonId, xp, accuracy }) =>
         set((s) => {
@@ -77,6 +100,7 @@ export const useProgress = create<ProgressState>()(
             todayXp: { day, xp: (s.todayXp.day === day ? s.todayXp.xp : 0) + xp },
             streak,
             lessons,
+            updatedAt: Date.now(),
           };
         }),
 
@@ -87,17 +111,34 @@ export const useProgress = create<ProgressState>()(
           for (const w of words) {
             const prev = next[w];
             const level = ok ? Math.min((prev?.level ?? -1) + 1, 8) : 0;
-            next[w] = { level, due: now + (ok ? 2 ** level * DAY : 0), lessonId };
+            next[w] = { level, due: now + (ok ? 2 ** level * DAY : 0), lessonId, at: now };
           }
-          return { words: next };
+          return { words: next, updatedAt: now };
         }),
 
       addExtraAnswer: (id, answer) =>
-        set((s) => ({ extraAnswers: { ...s.extraAnswers, [id]: [...(s.extraAnswers[id] ?? []), answer] } })),
+        set((s) => ({
+          extraAnswers: { ...s.extraAnswers, [id]: [...(s.extraAnswers[id] ?? []), answer] },
+          updatedAt: Date.now(),
+        })),
 
-      setDailyGoal: (dailyGoal) => set({ dailyGoal }),
+      setDailyGoal: (dailyGoal) => set({ dailyGoal, updatedAt: Date.now() }),
+
+      replaceData: (d) => set(d),
     }),
-    { name: 'sk-progress', version: 1 },
+    {
+      name: 'sk-progress',
+      version: 2,
+      // v1 had no timestamps: treat old data as "long ago".
+      migrate: (old, version) => {
+        const s = old as ProgressData;
+        if (version < 2) {
+          s.updatedAt ??= 0;
+          for (const w of Object.values(s.words ?? {})) w.at ??= 0;
+        }
+        return s as ProgressState;
+      },
+    },
   ),
 );
 
