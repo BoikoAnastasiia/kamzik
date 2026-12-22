@@ -41,7 +41,7 @@ export function AchievementsScreen() {
                 // Temporary: pick one of the three mäkčeň pictures.
                 <div className="mb-3 rounded-2xl border-2 border-dashed border-pink-200 p-3">
                   <p className="mb-2 text-sm font-bold text-pink-700">Варианты рисунка — выберите один:</p>
-                  <div className="grid grid-cols-3 gap-3">
+                  <div className="grid grid-cols-2 gap-3 sm:grid-cols-3">
                     {MAKCEN_VARIANTS.map((v) => (
                       <div key={v.id} className="badge-card flex flex-col items-center rounded-2xl bg-pink-50/50 p-3 text-center">
                         <Badge family="makcen" goal={10} variant={v.id} />

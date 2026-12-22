@@ -17,7 +17,7 @@ export function Badge({
   goal,
   locked = false,
   size = 112,
-  variant = 'key',
+  variant = 'chick',
 }: {
   family: Family;
   goal: number;
@@ -120,10 +120,9 @@ const ART: Record<Family, React.ReactNode> = {
       </g>
     </>
   ),
-  // Draft Kofola in a half-litre mug, the way it is poured in Slovak pubs,
-  // with a little piglet (a nod to the Christmas ads); the piglet hops, bubbles rise.
+  // Draft Kofola in a half-litre mug, the way it is poured in Slovak pubs; bubbles rise, foam wobbles.
   kofola: (
-    <>
+    <g transform="translate(-13.4 -8.8) scale(1.08)">
       <path d="M78 44 H85 Q92 44 92 51 V67 Q92 74 85 74 H78" fill="none" stroke="#cbd5e1" strokeWidth="5" />
       <path d="M44 34 H78 V83 Q78 88 73 88 H49 Q44 88 44 83 Z" fill="#e0f2fe" opacity="0.8" />
       <path d="M47 40 H75 V82 Q75 85 72 85 H50 Q47 85 47 82 Z" fill="#5b2412" />
@@ -145,20 +144,7 @@ const ART: Record<Family, React.ReactNode> = {
         <circle cx="74" cy="34" r="6" />
         <rect x="44" y="33" width="34" height="8" stroke="none" />
       </g>
-      <g className="badge-piggy">
-        <path d="M24 63 L22 54 L30 59 Z" fill="#f9a8d4" stroke="#ec4899" strokeWidth="1" />
-        <path d="M44 63 L46 54 L38 59 Z" fill="#f9a8d4" stroke="#ec4899" strokeWidth="1" />
-        <circle cx="34" cy="70" r="12" fill="#fbcfe8" stroke="#ec4899" strokeWidth="1.5" />
-        <circle cx="29.5" cy="66" r="1.6" fill="#1f2937" />
-        <circle cx="38.5" cy="66" r="1.6" fill="#1f2937" />
-        <circle cx="26" cy="72" r="2.2" fill="#f472b6" opacity="0.5" />
-        <circle cx="42" cy="72" r="2.2" fill="#f472b6" opacity="0.5" />
-        <ellipse cx="34" cy="73" rx="5.5" ry="4" fill="#f9a8d4" stroke="#ec4899" strokeWidth="1.2" />
-        <circle cx="32" cy="73" r="1" fill="#be185d" />
-        <circle cx="36" cy="73" r="1" fill="#be185d" />
-        <circle cx="46" cy="79" r="3" fill="#fbcfe8" stroke="#ec4899" strokeWidth="1.2" />
-      </g>
-    </>
+    </g>
   ),
   makcen: null, // drawn by MAKCEN below, one of three variants
   // A dark Čičmany log house with white patterns; the patterns draw themselves.
@@ -196,57 +182,50 @@ const ART: Record<Family, React.ReactNode> = {
   ),
 };
 
-// Mäkčeň: three variants to choose from (preview block on the achievements page).
-export type MakcenVariant = 'key' | 'check' | 'pencil';
+// Mäkčeň: variants to choose from (preview block on the achievements page).
+export type MakcenVariant = 'chick' | 'plush';
 export const MAKCEN_VARIANTS: { id: MakcenVariant; name: string }[] = [
-  { id: 'key', name: 'А. Клавиша Č' },
-  { id: 'check', name: 'Б. Галочка' },
-  { id: 'pencil', name: 'В. Карандаш' },
+  { id: 'chick', name: 'А. Птенец-Č' },
+  { id: 'plush', name: 'Б. Мягкая Č' },
 ];
 
-const LETTER_C = (
-  <text x="60" y="86" textAnchor="middle" fontSize="58" fontWeight="900" fill="#831843" fontFamily="inherit">
-    c
-  </text>
-);
+// The letter C as a thick round arc, open to the right.
+const C_ARC = 'M73 47 A20 20 0 1 0 73 73';
 
 const MAKCEN: Record<MakcenVariant, React.ReactNode> = {
-  // A keyboard key "č": the key goes down, the mäkčeň jumps off, flips and lands back.
-  key: (
-    <>
-      <rect x="30" y="34" width="60" height="54" rx="10" fill="#9d174d" />
-      <g className="badge-keycap">
-        <rect x="30" y="28" width="60" height="54" rx="10" fill="#fff" stroke="#9d174d" strokeWidth="2.5" />
-        <rect x="36" y="32" width="48" height="42" rx="7" fill="#fdf2f8" />
-        <text x="60" y="70" textAnchor="middle" fontSize="40" fontWeight="900" fill="#831843" fontFamily="inherit">
-          c
-        </text>
-        <path className="badge-hacek" d="M51 37 L60 45 L69 37" fill="none" stroke="#db2777" strokeWidth="5" strokeLinecap="round" strokeLinejoin="round" />
-      </g>
-    </>
+  // A chick whose round body is the letter C, its open beak is the gap of the C
+  // and its crest is the mäkčeň. On hover it chirps: the beak opens, the crest bounces.
+  chick: (
+    <g className="badge-chick">
+      <path d="M53 80 L51 87 M51 87 L47 88 M51 87 L53 89" stroke="#f59e0b" strokeWidth="2.5" strokeLinecap="round" fill="none" />
+      <path d="M63 80 L65 87 M65 87 L61 88 M65 87 L68 88" stroke="#f59e0b" strokeWidth="2.5" strokeLinecap="round" fill="none" />
+      <path d={C_ARC} fill="none" stroke="#db2777" strokeWidth="15" strokeLinecap="round" />
+      <path d="M48 66 Q44 58 50 54" fill="none" stroke="#f9a8d4" strokeWidth="4" strokeLinecap="round" />
+      <path className="badge-crest" d="M50 28 L58 36 L66 28" fill="none" stroke="#be185d" strokeWidth="5.5" strokeLinecap="round" strokeLinejoin="round" />
+      <circle cx="66" cy="45" r="4" fill="#fff" />
+      <circle cx="67" cy="45" r="2.2" fill="#1f2937" />
+      <circle cx="67.8" cy="44.2" r="0.7" fill="#fff" />
+      <path className="badge-beak-up" d="M73 54 L88 59 L73 60 Z" fill="#fbbf24" stroke="#d97706" strokeWidth="1" strokeLinejoin="round" />
+      <path d="M73 61 L85 62 L73 66 Z" fill="#f59e0b" stroke="#d97706" strokeWidth="1" strokeLinejoin="round" />
+      <text className="badge-note" x="88" y="46" fontSize="13" fill="#db2777" fontWeight="900">♪</text>
+    </g>
   ),
-  // The mäkčeň is a green tick of a right answer; it draws itself, sparkles flash.
-  check: (
-    <>
-      {LETTER_C}
-      <path className="badge-tick" d="M47 30 L57 40 L74 22" fill="none" stroke="#16a34a" strokeWidth="7" strokeLinecap="round" strokeLinejoin="round" />
-      <path className="badge-spark" d="M30 32 l2 5 l5 2 l-5 2 l-2 5 l-2 -5 l-5 -2 l5 -2 Z" fill="#facc15" />
-      <path className="badge-spark badge-spark-2" d="M88 46 l1.5 4 l4 1.5 l-4 1.5 l-1.5 4 l-1.5 -4 l-4 -1.5 l4 -1.5 Z" fill="#facc15" />
-    </>
-  ),
-  // A pencil writes the mäkčeň over the c again and again.
-  pencil: (
-    <>
-      {LETTER_C}
-      <path className="badge-write" d="M49 30 L60 40 L71 30" fill="none" stroke="#db2777" strokeWidth="5.5" strokeLinecap="round" strokeLinejoin="round" />
-      <g className="badge-pencil">
-        <g transform="rotate(35 71 30)">
-          <path d="M71 30 L67 22 H75 Z" fill="#fde68a" />
-          <path d="M71 30 L69.5 27 H72.5 Z" fill="#334155" />
-          <rect x="67" y="6" width="8" height="16" fill="#f59e0b" />
-          <rect x="67" y="2" width="8" height="4" rx="1" fill="#f9a8d4" />
-        </g>
+  // "Mäkčeň" means "softener": a soft plush Č with stitches; on hover it gets squished.
+  plush: (
+    <g className="badge-plush">
+      <path d={C_ARC} fill="none" stroke="#be185d" strokeWidth="19" strokeLinecap="round" transform="translate(-3 3)" />
+      <path d={C_ARC} fill="none" stroke="#f472b6" strokeWidth="18" strokeLinecap="round" transform="translate(-3 3)" />
+      <path d={C_ARC} fill="none" stroke="#fbcfe8" strokeWidth="7" strokeLinecap="round" transform="translate(-5 1)" opacity="0.8" />
+      <path d={C_ARC} fill="none" stroke="#fff" strokeWidth="1.3" strokeDasharray="2.5 3" transform="translate(-3 3)" />
+      <g className="badge-pillow">
+        <path d="M47 27 L58 37 L69 27" fill="none" stroke="#be185d" strokeWidth="10" strokeLinecap="round" strokeLinejoin="round" />
+        <path d="M47 27 L58 37 L69 27" fill="none" stroke="#f472b6" strokeWidth="8.5" strokeLinecap="round" strokeLinejoin="round" />
+        <path d="M47 27 L58 37 L69 27" fill="none" stroke="#fff" strokeWidth="1" strokeDasharray="2 2.5" strokeLinejoin="round" />
       </g>
-    </>
+      <circle cx="44" cy="56" r="2" fill="#1f2937" />
+      <circle cx="52" cy="52" r="2" fill="#1f2937" />
+      <path d="M45 62 Q49 65 52 60" fill="none" stroke="#1f2937" strokeWidth="1.6" strokeLinecap="round" />
+      <circle cx="41" cy="61" r="2.5" fill="#fb7185" opacity="0.5" />
+    </g>
   ),
 };
