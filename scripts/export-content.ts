@@ -6,6 +6,8 @@
 import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
 import { LessonExercises } from '@sk/shared';
 import { allLessons, loadCurriculum } from './lib/lessons';
+import { VIKTORIA, exportAudio, findAudio } from './lib/audio';
+import { lessonPhrases } from './lib/lesson-speech';
 import type { UnitFile } from './build-units';
 
 const OUT = 'apps/web/public/content';
@@ -86,3 +88,18 @@ const course = {
 };
 writeFileSync(`${OUT}/course.json`, JSON.stringify(course));
 console.log(`${lessons} lessons exported to ${OUT}`);
+
+// Recorded voice for the phrases lessons say aloud: rate -> text -> mp3 file.
+// The web app plays these instead of the browser voice (apps/web/src/speech.ts).
+const voice: Record<string, Record<string, string>> = {};
+let voiced = 0;
+for (const f of readdirSync(`${OUT}/lessons`)) {
+  for (const p of lessonPhrases(`${OUT}/lessons/${f}`)) {
+    const key = findAudio(p.text, VIKTORIA, p.rate);
+    if (!key || voice[p.rate]?.[p.text]) continue;
+    (voice[p.rate] ??= {})[p.text] = exportAudio(key);
+    voiced++;
+  }
+}
+writeFileSync(`${OUT}/voice.json`, JSON.stringify(voice));
+console.log(`${voiced} lesson phrases have a recorded voice (${OUT}/voice.json)`);

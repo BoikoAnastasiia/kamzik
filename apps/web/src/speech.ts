@@ -1,5 +1,6 @@
-// Slovak voice. For now the browser's own speech engine (macOS, iOS and
-// Android ship a Slovak voice); later this plays Azure MP3 files instead.
+// Slovak voice. Phrases recorded with Azure (content/voice.json maps a phrase
+// to its MP3 in /audio) play as recordings; anything else falls back to the
+// browser's own speech engine (macOS, iOS and Android ship a Slovak voice).
 let voice: SpeechSynthesisVoice | null | undefined;
 
 function slovakVoice(): SpeechSynthesisVoice | null {
@@ -22,12 +23,32 @@ export function canSpeak(): boolean {
 // development, a re-render can repeat one) is said only once.
 let last = { text: '', slow: false, at: 0 };
 
+type VoiceMap = Record<string, Record<string, string>>;
+let recorded: VoiceMap = {};
+fetch(`${import.meta.env.BASE_URL}content/voice.json`)
+  .then((r) => (r.ok ? r.json() : {}))
+  .then((m: VoiceMap) => (recorded = m))
+  .catch(() => {});
+
+/** MP3 file of a recorded phrase, if there is one. */
+export function recordingOf(text: string, slow = false): string | undefined {
+  return recorded[slow ? '-35%' : '+0%']?.[text];
+}
+
 export function speak(text: string, slow = false) {
-  if (!canSpeak()) return;
   const now = Date.now();
   if (text === last.text && slow === last.slow && now - last.at < 600) return;
   last = { text, slow, at: now };
-  speechSynthesis.cancel();
+  const file = recordingOf(text, slow);
+  if (file) {
+    halt();
+    const a = new Audio(`${import.meta.env.BASE_URL}audio/${file}`);
+    current = a;
+    a.play().catch(() => {});
+    return;
+  }
+  if (!canSpeak()) return;
+  halt();
   const u = new SpeechSynthesisUtterance(text);
   u.lang = 'sk-SK';
   const v = slovakVoice();
@@ -40,11 +61,16 @@ export function speak(text: string, slow = false) {
 let current: HTMLAudioElement | null = null;
 let queueId = 0;
 
-export function stopAudio() {
-  queueId++;
+/** Silences whatever is playing, without cancelling a queue of lines. */
+function halt() {
   current?.pause();
   current = null;
   if (canSpeak()) speechSynthesis.cancel();
+}
+
+export function stopAudio() {
+  queueId++;
+  halt();
 }
 
 /** Plays one recording; falls back to the browser voice if there is none. */
@@ -55,12 +81,13 @@ export function playLine(line: { sk: string; audio?: string }): Promise<void> {
 
 function playOne(line: { sk: string; audio?: string }, id: number): Promise<void> {
   if (id !== queueId) return Promise.resolve();
-  if (!line.audio) {
+  const audio = line.audio ?? recordingOf(line.sk);
+  if (!audio) {
     speak(line.sk);
     return new Promise((r) => setTimeout(r, 400 + line.sk.length * 70));
   }
   return new Promise((resolve) => {
-    const a = new Audio(`${import.meta.env.BASE_URL}audio/${line.audio}`);
+    const a = new Audio(`${import.meta.env.BASE_URL}audio/${audio}`);
     current = a;
     a.onended = () => resolve();
     a.onerror = () => resolve();
