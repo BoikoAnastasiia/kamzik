@@ -2,7 +2,7 @@
 import { useState } from 'react';
 import { navigate } from '../App';
 import { ACHIEVEMENTS, FAMILIES, goalText, useFamilyValues } from '../achievements';
-import { Badge, MAKCEN_VARIANTS } from '../components/Badge';
+import { Badge } from '../components/Badge';
 import { DecorStrip, Sidebar } from '../components/Sidebar';
 
 export function AchievementsScreen() {
@@ -37,20 +37,6 @@ export function AchievementsScreen() {
             <section key={f.id} className="mb-8">
               <h2 className="text-xl font-extrabold">{f.name}</h2>
               <p className="mb-3 max-w-2xl text-sm text-slate-500">{f.about}</p>
-              {f.id === 'makcen' && (
-                // Temporary: pick one of the three mäkčeň pictures.
-                <div className="mb-3 rounded-2xl border-2 border-dashed border-slate-200 p-3">
-                  <p className="mb-2 text-sm font-bold text-slate-600">Цвет птенца — выберите один:</p>
-                  <div className="grid grid-cols-2 gap-3 sm:grid-cols-3">
-                    {MAKCEN_VARIANTS.map((v) => (
-                      <div key={v.id} className="badge-card flex flex-col items-center rounded-2xl bg-slate-50 p-3 text-center">
-                        <Badge family="makcen" goal={10} variant={v.id} />
-                        <p className="mt-1 text-sm font-bold">{v.name}</p>
-                      </div>
-                    ))}
-                  </div>
-                </div>
-              )}
               <div className="grid grid-cols-2 gap-3 sm:grid-cols-4">
                 {list.map((a) => {
                   const value = values[a.family];

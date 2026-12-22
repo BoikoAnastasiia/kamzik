@@ -63,3 +63,14 @@ export function allLessons(course: Course): (CourseLesson & { unit: CourseUnit }
     group.units.flatMap((unit) => unit.lessons.map((l) => ({ ...l, unit }))),
   );
 }
+
+/** XP for finishing a lesson: listening lessons are easy, unit reviews and tests are big. */
+export function lessonXp(lesson: Pick<CourseLesson, 'kind' | 'icon'>): number {
+  if (lesson.icon === 'listen') return 10;
+  if (lesson.icon === 'trophy' || lesson.kind === 'review' || lesson.kind === 'test') return 50;
+  return 20;
+}
+/** Bonus XP for a lesson with no mistakes. */
+export const PERFECT_BONUS = 5;
+/** XP for a practice session (тренировка). */
+export const PRACTICE_XP = 10;

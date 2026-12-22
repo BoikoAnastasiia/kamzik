@@ -2,7 +2,7 @@ import { Mascot } from '../components/Mascot';
 import { useEffect, useState } from 'react';
 import type { Exercise } from '@sk/shared';
 import { navigate } from '../App';
-import { loadLesson } from '../content';
+import { allLessons, lessonXp, loadCourse, loadLesson, PERFECT_BONUS, PRACTICE_XP } from '../content';
 import { LessonPlayer, type SessionStats } from '../lesson/LessonPlayer';
 import { buildPractice } from '../lesson/practice';
 import { useProgress, useStreak } from '../store';
@@ -22,8 +22,13 @@ export function LessonScreen({ mode }: { mode: Mode }) {
       .catch((e: Error) => setError(e.message));
   }, [mode]);
 
-  const finish = (s: SessionStats) => {
-    const xp = 10 + (s.mistakes === 0 ? 5 : 0);
+  const finish = async (s: SessionStats) => {
+    let base = PRACTICE_XP;
+    if (mode.kind === 'lesson') {
+      const lesson = allLessons(await loadCourse()).find((l) => l.id === mode.lessonId);
+      base = lesson ? lessonXp(lesson) : 20;
+    }
+    const xp = base + (s.mistakes === 0 ? PERFECT_BONUS : 0);
     finishSession({
       lessonId: mode.kind === 'lesson' ? mode.lessonId : undefined,
       xp,

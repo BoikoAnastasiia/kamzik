@@ -16,15 +16,13 @@ export function Badge({
   goal,
   locked = false,
   size = 112,
-  variant = 'teal',
 }: {
   family: Family;
   goal: number;
   locked?: boolean;
   size?: number;
-  variant?: MakcenVariant;
 }) {
-  const c = family === 'makcen' ? CHICK[variant] : COLORS[family];
+  const c = family === 'makcen' ? CHICK_COLORS : COLORS[family];
   return (
     <svg
       viewBox="0 0 120 120"
@@ -36,7 +34,7 @@ export function Badge({
       <circle cx="60" cy="58" r="54" fill={c.ring} />
       <circle cx="60" cy="58" r="46" fill={c.bg} />
       <circle cx="60" cy="58" r="46" fill="none" stroke="#fff" strokeWidth="2" strokeDasharray="3 5" opacity="0.8" />
-      <g className="badge-art">{family === 'makcen' ? chick(CHICK[variant]) : ART[family]}</g>
+      <g className="badge-art">{family === 'makcen' ? chick(CHICK_COLORS) : ART[family]}</g>
       {/* the number: big, serif, in the badge colour with a white outline, over the picture */}
       <text
         className="badge-number"
@@ -180,20 +178,9 @@ const ART: Record<Exclude<Family, 'makcen'>, React.ReactNode> = {
   ),
 };
 
-// Mäkčeň: the chick in three colours to choose from (preview block on the achievements page).
-export type MakcenVariant = 'teal' | 'sky' | 'violet';
-export const MAKCEN_VARIANTS: { id: MakcenVariant; name: string }[] = [
-  { id: 'teal', name: 'А. Бирюзовый' },
-  { id: 'sky', name: 'Б. Голубой' },
-  { id: 'violet', name: 'В. Фиолетовый' },
-];
-
-type ChickColors = { ring: string; bg: string; body: string; light: string; crest: string };
-const CHICK: Record<MakcenVariant, ChickColors> = {
-  teal: { ring: '#0d9488', bg: '#ccfbf1', body: '#14b8a6', light: '#99f6e4', crest: '#0f766e' },
-  sky: { ring: '#0284c7', bg: '#e0f2fe', body: '#0ea5e9', light: '#bae6fd', crest: '#0369a1' },
-  violet: { ring: '#7c3aed', bg: '#ede9fe', body: '#8b5cf6', light: '#ddd6fe', crest: '#6d28d9' },
-};
+// Mäkčeň: a teal chick.
+const CHICK_COLORS = { ring: '#0d9488', bg: '#ccfbf1', body: '#14b8a6', light: '#99f6e4', crest: '#0f766e' };
+type ChickColors = typeof CHICK_COLORS;
 
 // The letter C as a thick round arc, open to the right.
 const C_ARC = 'M73 47 A20 20 0 1 0 73 73';

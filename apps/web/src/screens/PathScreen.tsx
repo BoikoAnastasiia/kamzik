@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import type { LessonKind } from '@sk/shared';
 import { navigate } from '../App';
-import { allLessons, loadCourse, type Course, type CourseLesson, type CourseUnit } from '../content';
+import { allLessons, lessonXp, loadCourse, type Course, type CourseLesson, type CourseUnit } from '../content';
 import { useProgress, useStreak, useTodayXp } from '../store';
 import { AccountButton } from '../components/Account';
 import { DecorStrip, Sidebar } from '../components/Sidebar';
@@ -189,7 +189,7 @@ function LessonNode({ lesson, offset, isCurrent, color }: { lesson: CourseLesson
             onClick={() => navigate(`lesson/${lesson.id}`)}
             className="btn w-full border-slate-300 bg-white text-slate-800"
           >
-            {result ? `Повторить · ${Math.round(result.bestAccuracy * 100)}%` : 'Начать +10 XP'}
+            {result ? `Повторить · ${Math.round(result.bestAccuracy * 100)}%` : `Начать +${lessonXp(lesson)} XP`}
           </button>
         </div>
       )}
