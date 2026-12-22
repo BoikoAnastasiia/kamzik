@@ -51,6 +51,16 @@ const NODE_ICON: Record<NonNullable<CourseLesson['icon']>, React.ReactNode> = {
   ),
 };
 
+// Old-path "Чему мы научились" (review before the final test): two circling arrows.
+const REPEAT_ICON = (
+  <>
+    <path d="M19 12 a7 7 0 0 1 -12.2 4.7" fill="none" stroke="currentColor" strokeWidth="2.8" strokeLinecap="round" />
+    <path d="M5 12 a7 7 0 0 1 12.2 -4.7" fill="none" stroke="currentColor" strokeWidth="2.8" strokeLinecap="round" />
+    <path d="M18.6 3.5 v4.6 h-4.6" fill="none" stroke="currentColor" strokeWidth="2.8" strokeLinecap="round" strokeLinejoin="round" />
+    <path d="M5.4 20.5 v-4.6 h4.6" fill="none" stroke="currentColor" strokeWidth="2.8" strokeLinecap="round" strokeLinejoin="round" />
+  </>
+);
+
 const NODE_LABEL: Partial<Record<NonNullable<CourseLesson['icon']>, string>> = {
   dialog: 'Диалог · ответьте за героя',
   scene: 'История по частям',
@@ -184,11 +194,17 @@ function LessonNode({ lesson, offset, isCurrent, color }: { lesson: CourseLesson
   const [open, setOpen] = useState(false);
   const ref = useRef<HTMLDivElement>(null);
   const label = (lesson.icon && NODE_LABEL[lesson.icon]) ?? KIND[lesson.kind].label;
-  // Old-path lessons have no icon of their own: same flat icons as the new path.
-  const kindIcon = lesson.icon ?? (lesson.kind === 'review' || lesson.kind === 'test' ? 'trophy' : 'lesson');
+  // Old-path lessons have no icon: a test is the unit's final (cup), its review before it gets arrows.
+  const art = lesson.icon
+    ? NODE_ICON[lesson.icon]
+    : lesson.kind === 'test'
+      ? NODE_ICON.trophy
+      : lesson.kind === 'review'
+        ? REPEAT_ICON
+        : NODE_ICON.lesson;
   const icon = (
     <svg viewBox="0 0 24 24" width="36" height="36" className={`mx-auto ${result || isCurrent ? 'text-white' : 'text-slate-400'}`} aria-hidden>
-      {NODE_ICON[kindIcon]}
+      {art}
     </svg>
   );
 

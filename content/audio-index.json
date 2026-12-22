@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21T19:15:14.177Z",
+ "generatedAt": "2026-12-22T15:10:34.829Z",
  "phrases": {
   "Mucha sedí na stene.": {
    "sk-SK-ViktoriaNeural|+0%": "7176cc3ec4eaee318268d000cde1cd6b"
@@ -5895,6 +5895,90 @@
   },
   "Pred tromi týždňami som poslala faktúru a ešte stále nič.": {
    "sk-SK-ViktoriaNeural|+0%": "a9475a800f1b37562253cca11311079a"
+  },
+  "záchranka": {
+   "sk-SK-ViktoriaNeural|+0%": "830bbe1bdbb5d26d3454c056be229b8c",
+   "sk-SK-ViktoriaNeural|-35%": "9be08fb3b15753a05f5a9459b39e1d3a"
+  },
+  "úraz": {
+   "sk-SK-ViktoriaNeural|+0%": "68053755b734fc9caee4bcdea56efc71",
+   "sk-SK-ViktoriaNeural|-35%": "75003b0554596cda048dfcd30944fe83"
+  },
+  "úrazovka": {
+   "sk-SK-ViktoriaNeural|+0%": "dbe791ec2ea85e519d6d3bf2107ad213",
+   "sk-SK-ViktoriaNeural|-35%": "54c3aeae1e279493cf6778f4eb16dfb4"
+  },
+  "zlomenina": {
+   "sk-SK-ViktoriaNeural|+0%": "692fe5a0150661a498a43b091da36541",
+   "sk-SK-ViktoriaNeural|-35%": "6fb44f4511103a3f9ccf1717b39efc16"
+  },
+  "sadra": {
+   "sk-SK-ViktoriaNeural|+0%": "70ed51464bf48714c57c25d6a906f9f2",
+   "sk-SK-ViktoriaNeural|-35%": "cdf44a8f7dd0e7a46bedd4b78526424a"
+  },
+  "obväz": {
+   "sk-SK-ViktoriaNeural|+0%": "6b70a765acc734e77e588dddb26752f9",
+   "sk-SK-ViktoriaNeural|-35%": "180a56fb98f52fef3389677d1a8955ab"
+  },
+  "berle": {
+   "sk-SK-ViktoriaNeural|+0%": "bfbae29fb51a3a548dc3108dcfc4e90a",
+   "sk-SK-ViktoriaNeural|-35%": "df66d78937f8b136577332100d3785f1"
+  },
+  "opuch": {
+   "sk-SK-ViktoriaNeural|+0%": "d3d2c0f659704fd68e3928fe35d6c832",
+   "sk-SK-ViktoriaNeural|-35%": "7a719b0b72a7efe0a3ff90a3712724eb"
+  },
+  "Haló, záchranka? Kolega spadol z rebríka a nemôže sa postaviť.": {
+   "sk-SK-ViktoriaNeural|+0%": "e3dcaecf6665236b56e1d5ce1e73e246",
+   "sk-SK-ViktoriaNeural|-35%": "177b4c774fb3a9aca326476a5cf0384e"
+  },
+  "Je pri vedomí? Dýcha? — Áno, ale veľmi ho bolí noha.": {
+   "sk-SK-ViktoriaNeural|+0%": "7231d8016d892e01f08febfde25c2256",
+   "sk-SK-ViktoriaNeural|-35%": "b6b2340c24d9ac634bcc0915dff404e3"
+  },
+  "Pošmykol som sa na ľade a udrel som si koleno.": {
+   "sk-SK-ViktoriaNeural|+0%": "05759625dcf7e93592130aa579c956d7",
+   "sk-SK-ViktoriaNeural|-35%": "e86d8efe4e47a5764f60ab92f1e245e9"
+  },
+  "Pošleme vás na röntgen.": {
+   "sk-SK-ViktoriaNeural|+0%": "9fae5d74d7eccdb1e3f718d4515fc880",
+   "sk-SK-ViktoriaNeural|-35%": "dd6323ae463120cb411595c675adeb1b"
+  },
+  "Ruka nie je zlomená, je to len vyvrtnuté.": {
+   "sk-SK-ViktoriaNeural|+0%": "37478da37a1ac516d5a465dd458513ad",
+   "sk-SK-ViktoriaNeural|-35%": "04de7ae7c90853a2268610b7b66aa039"
+  },
+  "Tri týždne budete mať sadru, potom na kontrolu.": {
+   "sk-SK-ViktoriaNeural|+0%": "4cea828df6ba62c4788e56abc8415df7",
+   "sk-SK-ViktoriaNeural|-35%": "4cde341a2e62cbf60ce183401bd73623"
+  },
+  "Porezal som sa, treba to zašiť?": {
+   "sk-SK-ViktoriaNeural|+0%": "eba782a870e4e97d1e854f5a93d5ecc3",
+   "sk-SK-ViktoriaNeural|-35%": "d60847cec7734973219cdc2101d701b0"
+  },
+  "zavolať záchranku": {
+   "sk-SK-ViktoriaNeural|+0%": "030d8254d4824dcecffc5a669123c99f"
+  },
+  "pracovný úraz": {
+   "sk-SK-ViktoriaNeural|+0%": "bebc288cd5fd6a84686b27443e344655"
+  },
+  "vyvrtnutý členok": {
+   "sk-SK-ViktoriaNeural|+0%": "a06d57ac7bf941da56503b68e0150405"
+  },
+  "dať ľad na koleno": {
+   "sk-SK-ViktoriaNeural|+0%": "187dfde758aee521e234d28197ed97e0"
+  },
+  "preväzovať ranu": {
+   "sk-SK-ViktoriaNeural|+0%": "32ad501febf08c9c8a3e8018c00bcd4b"
+  },
+  "chodiť o barlách": {
+   "sk-SK-ViktoriaNeural|+0%": "3b85bbedef23374da2cddd6f6ab4a63c"
+  },
+  "Kde presne ste? Ulica a číslo domu, prosím.": {
+   "sk-SK-ViktoriaNeural|+0%": "3aa83cc30299d0405ed881b22fa6a064"
+  },
+  "Mali ste injekciu proti tetanu? — Neviem, asi pred desiatimi rokmi.": {
+   "sk-SK-ViktoriaNeural|+0%": "9736c21d129f916ea6c64ec93c6306a6"
   },
   "Dobrý deň, vitajte. Máte u nás rezerváciu?": {
    "sk-SK-ViktoriaNeural|+0%": "4fc08bec11d6460ae883323ac3bde118"
