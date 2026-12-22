@@ -1,0 +1,953 @@
+{
+  "unitId": "s1-2",
+  "lessons": {
+    "s1-2-1": [
+      {
+        "sk": "Dobrý deň, máme rezerváciu na meno Kováč.",
+        "ru": "Добрый день, у нас бронь на фамилию Ковач.",
+        "ruAlternatives": [
+          "Добрый день, у нас заказан столик на фамилию Ковач."
+        ],
+        "targetWords": [
+          "rezervácia"
+        ],
+        "gap": {
+          "form": "rezerváciu",
+          "baseForm": "rezervácia",
+          "otherForms": [
+            "rezervácia",
+            "rezervácie"
+          ],
+          "noteRu": "Что у нас есть? → винительный: máme rezerváciu. rezervácia — само слово, rezervácie — родительный (bez rezervácie)."
+        }
+      },
+      {
+        "sk": "Je tento stôl voľný?",
+        "ru": "Этот столик свободен?",
+        "ruAlternatives": [
+          "Этот стол свободен?"
+        ],
+        "targetWords": [
+          "stôl"
+        ],
+        "gap": {
+          "form": "voľný",
+          "baseForm": "voľný",
+          "otherForms": [
+            "voľná",
+            "voľné"
+          ],
+          "noteRu": "stôl — мужской род → voľný. voľná — для женского рода (voľná stolička), voľné — для среднего (voľné miesto)."
+        }
+      },
+      {
+        "sk": "Sadneme si k stolu pri okne.",
+        "ru": "Сядем за столик у окна.",
+        "ruAlternatives": [
+          "Давай сядем за столик у окна.",
+          "Сядем за стол у окна."
+        ],
+        "targetWords": [
+          "stôl"
+        ],
+        "gap": {
+          "form": "stolu",
+          "baseForm": "stôl",
+          "otherForms": [
+            "stôl",
+            "stole"
+          ],
+          "noteRu": "k + дательный: k stolu. ô меняется на o: stôl → stolu. pri stole — где? (сидим за столом)."
+        }
+      },
+      {
+        "sk": "Čašníčka nám priniesla jedálny lístok.",
+        "ru": "Официантка принесла нам меню.",
+        "targetWords": [
+          "čašníčka"
+        ],
+        "gap": {
+          "form": "priniesla",
+          "baseForm": "priniesť",
+          "otherForms": [
+            "priniesol",
+            "priniesli"
+          ],
+          "noteRu": "čašníčka — женщина → priniesla. priniesol — он, priniesli — они."
+        }
+      },
+      {
+        "sk": "Čašník nám priniesol účet.",
+        "ru": "Официант принёс нам счёт.",
+        "targetWords": [
+          "čašník",
+          "účet"
+        ],
+        "gap": {
+          "form": "účet",
+          "baseForm": "účet",
+          "otherForms": [
+            "účtu",
+            "účte"
+          ],
+          "noteRu": "Принёс что? → винительный, у неодушевлённых мужского рода он как именительный: účet. účtu — родительный (bez účtu), v účte — местный."
+        }
+      },
+      {
+        "sk": "Čo si dáte na pitie?",
+        "ru": "Что будете пить?",
+        "ruAlternatives": [
+          "Что вы будете пить?",
+          "Что будете из напитков?"
+        ],
+        "targetWords": [
+          "dať si",
+          "na pitie"
+        ],
+        "gap": {
+          "form": "dáte",
+          "baseForm": "dať",
+          "otherForms": [
+            "dáš",
+            "dám"
+          ],
+          "noteRu": "Официант спрашивает на «вы»: dáte si. dáš si — на «ты», dám si — «я возьму»."
+        }
+      },
+      {
+        "sk": "Ja si dám malé pivo.",
+        "ru": "Мне маленькое пиво.",
+        "ruAlternatives": [
+          "Я возьму маленькое пиво.",
+          "Мне, пожалуйста, маленькое пиво."
+        ],
+        "targetWords": [
+          "dať si",
+          "pivo"
+        ],
+        "gap": {
+          "form": "malé",
+          "baseForm": "malý",
+          "otherForms": [
+            "malý",
+            "malá"
+          ],
+          "noteRu": "pivo — средний род (на -o) → malé. malý — мужской (malý čaj), malá — женский (malá káva)."
+        }
+      },
+      {
+        "sk": "Chceme si objednať dve porcie.",
+        "ru": "Мы хотим заказать две порции.",
+        "ruAlternatives": [
+          "Хотим заказать две порции."
+        ],
+        "targetWords": [
+          "objednať si",
+          "porcia"
+        ],
+        "gap": {
+          "form": "porcie",
+          "baseForm": "porcia",
+          "otherForms": [
+            "porcia",
+            "porcií"
+          ],
+          "noteRu": "dve, tri, štyri + именительный мн. ч.: dve porcie. С päť и больше — родительный: päť porcií."
+        }
+      },
+      {
+        "sk": "Už ste si objednali?",
+        "ru": "Вы уже заказали?",
+        "ruAlternatives": [
+          "Вы уже сделали заказ?"
+        ],
+        "targetWords": [
+          "objednať si"
+        ],
+        "gap": {
+          "form": "objednali",
+          "baseForm": "objednať",
+          "otherForms": [
+            "objednal",
+            "objednala"
+          ],
+          "noteRu": "С «вы» прошедшее время во мн. ч.: ste si objednali. objednal — он, objednala — она."
+        }
+      },
+      {
+        "sk": "Čo nám odporučíte?",
+        "ru": "Что вы нам посоветуете?",
+        "ruAlternatives": [
+          "Что посоветуете?",
+          "Что вы нам порекомендуете?"
+        ],
+        "targetWords": [
+          "odporučiť"
+        ],
+        "gap": {
+          "form": "odporučíte",
+          "baseForm": "odporučiť",
+          "otherForms": [
+            "odporučíš",
+            "odporučí"
+          ],
+          "noteRu": "К официанту на «вы»: odporučíte. odporučíš — на «ты», odporučí — он/она."
+        }
+      },
+      {
+        "sk": "Táto porcia je veľká pre dvoch.",
+        "ru": "Эта порция большая, на двоих.",
+        "ruAlternatives": [
+          "Эта порция большая, хватит на двоих."
+        ],
+        "targetWords": [
+          "porcia"
+        ],
+        "gap": {
+          "form": "Táto",
+          "baseForm": "tento",
+          "otherForms": [
+            "Tento",
+            "Toto"
+          ],
+          "noteRu": "porcia — женский род → táto. tento — мужской (tento stôl), toto — средний (toto pivo)."
+        }
+      },
+      {
+        "sk": "Tanier je prázdny, všetko som zjedol.",
+        "ru": "Тарелка пустая, я всё съел.",
+        "ruAlternatives": [
+          "Тарелка пустая, я всё съела."
+        ],
+        "skAlternatives": [
+          "Tanier je prázdny, všetko som zjedla."
+        ],
+        "targetWords": [
+          "tanier"
+        ],
+        "gap": {
+          "form": "prázdny",
+          "baseForm": "prázdny",
+          "otherForms": [
+            "prázdna",
+            "prázdne"
+          ],
+          "noteRu": "tanier — мужской род → prázdny. По-русски «тарелка» женского рода, будьте внимательны."
+        }
+      },
+      {
+        "sk": "Môžeme zaplatiť kartou?",
+        "ru": "Можно оплатить картой?",
+        "ruAlternatives": [
+          "Можно заплатить картой?",
+          "Мы можем заплатить картой?"
+        ],
+        "targetWords": [
+          "zaplatiť"
+        ],
+        "gap": {
+          "form": "kartou",
+          "baseForm": "karta",
+          "otherForms": [
+            "karta",
+            "kartu"
+          ],
+          "noteRu": "Чем? → творительный: kartou (картой). karta — само слово, kartu — винительный (mám kartu)."
+        }
+      },
+      {
+        "sk": "Platíte spolu alebo zvlášť?",
+        "ru": "Платите вместе или раздельно?",
+        "ruAlternatives": [
+          "Вы платите вместе или раздельно?"
+        ],
+        "targetWords": [
+          "spolu",
+          "zvlášť"
+        ],
+        "gap": {
+          "form": "Platíte",
+          "baseForm": "platiť",
+          "otherForms": [
+            "Platíš",
+            "Platím"
+          ],
+          "noteRu": "Официант спрашивает на «вы»: platíte. platíš — на «ты», platím — «я плачу́»."
+        }
+      },
+      {
+        "sk": "Zaplatím za všetkých spolu.",
+        "ru": "Я заплачу за всех вместе.",
+        "ruAlternatives": [
+          "Я заплачу за всех."
+        ],
+        "targetWords": [
+          "zaplatiť",
+          "spolu"
+        ],
+        "gap": {
+          "form": "Zaplatím",
+          "baseForm": "zaplatiť",
+          "otherForms": [
+            "Zaplatíš",
+            "Zaplatí"
+          ],
+          "noteRu": "Я → zaplatím. zaplatíš — ты, zaplatí — он/она."
+        }
+      },
+      {
+        "sk": "Dobrú chuť! — Ďakujem, aj vám.",
+        "ru": "Приятного аппетита! — Спасибо, и вам.",
+        "ruAlternatives": [
+          "Приятного аппетита! — Спасибо, вам тоже."
+        ],
+        "targetWords": [
+          "dobrú chuť"
+        ],
+        "gap": {
+          "form": "vám",
+          "baseForm": "vy",
+          "otherForms": [
+            "vás",
+            "vy"
+          ],
+          "noteRu": "Кому? → дательный: aj vám (и вам). vás — винительный (vidím vás), vy — именительный (vy ste)."
+        }
+      }
+    ],
+    "s1-2-2": [
+      {
+        "sk": "Bryndzové halušky sú slovenské národné jedlo.",
+        "ru": "Галушки с брынзой — словацкое национальное блюдо.",
+        "ruAlternatives": [
+          "Брынзовые галушки — национальное блюдо Словакии."
+        ],
+        "targetWords": [
+          "halušky",
+          "bryndza"
+        ],
+        "gap": {
+          "form": "sú",
+          "baseForm": "byť",
+          "otherForms": [
+            "je",
+            "som"
+          ],
+          "noteRu": "halušky — только мн. ч. → sú. je — он/она/оно, som — я."
+        }
+      },
+      {
+        "sk": "Halušky s bryndzou a slaninou sú výborné.",
+        "ru": "Галушки с брынзой и салом очень вкусные.",
+        "ruAlternatives": [
+          "Галушки с брынзой и салом — отличные.",
+          "Галушки с брынзой и беконом очень вкусные."
+        ],
+        "targetWords": [
+          "halušky",
+          "bryndza",
+          "slanina"
+        ],
+        "gap": {
+          "form": "slaninou",
+          "baseForm": "slanina",
+          "otherForms": [
+            "slanina",
+            "slaniny"
+          ],
+          "noteRu": "s + творительный: s bryndzou a slaninou. slanina — само слово, slaniny — родительный (bez slaniny)."
+        }
+      },
+      {
+        "sk": "Dám si halušky, ale bez slaniny.",
+        "ru": "Я возьму галушки, но без сала.",
+        "ruAlternatives": [
+          "Мне галушки, но без сала.",
+          "Я возьму галушки, но без бекона."
+        ],
+        "targetWords": [
+          "halušky",
+          "slanina"
+        ],
+        "gap": {
+          "form": "slaniny",
+          "baseForm": "slanina",
+          "otherForms": [
+            "slanina",
+            "slaninou"
+          ],
+          "noteRu": "bez + родительный: bez slaniny. so slaninou — с салом (творительный)."
+        }
+      },
+      {
+        "sk": "Ako polievku si dám cesnačku.",
+        "ru": "На первое я возьму чесночный суп.",
+        "ruAlternatives": [
+          "Из супов я возьму чесночный.",
+          "На суп я возьму чесночный."
+        ],
+        "targetWords": [
+          "polievka",
+          "cesnačka"
+        ],
+        "gap": {
+          "form": "cesnačku",
+          "baseForm": "cesnačka",
+          "otherForms": [
+            "cesnačka",
+            "cesnačky"
+          ],
+          "noteRu": "Возьму что? → винительный: cesnačku, как «каша → кашу». cesnačky — родительный (bez cesnačky)."
+        }
+      },
+      {
+        "sk": "Táto polievka je veľmi slaná.",
+        "ru": "Этот суп очень солёный.",
+        "targetWords": [
+          "polievka"
+        ],
+        "gap": {
+          "form": "slaná",
+          "baseForm": "slaný",
+          "otherForms": [
+            "slaný",
+            "slané"
+          ],
+          "noteRu": "polievka — женский род → slaná. По-русски «суп» мужского рода, будьте внимательны."
+        }
+      },
+      {
+        "sk": "Vyprážaný syr je slovenská klasika.",
+        "ru": "Жареный сыр — словацкая классика.",
+        "targetWords": [
+          "vyprážaný",
+          "syr"
+        ],
+        "gap": {
+          "form": "Vyprážaný",
+          "baseForm": "vyprážaný",
+          "otherForms": [
+            "Vyprážaná",
+            "Vyprážané"
+          ],
+          "noteRu": "syr — мужской род → vyprážaný. vyprážaná — для женского рода, vyprážané — для среднего (vyprážané mäso)."
+        }
+      },
+      {
+        "sk": "Syr je s hranolkami a omáčkou.",
+        "ru": "Сыр подают с картошкой фри и соусом.",
+        "ruAlternatives": [
+          "Сыр с картошкой фри и соусом."
+        ],
+        "targetWords": [
+          "syr",
+          "hranolky",
+          "omáčka"
+        ],
+        "gap": {
+          "form": "hranolkami",
+          "baseForm": "hranolky",
+          "otherForms": [
+            "hranolky",
+            "hranoliek"
+          ],
+          "noteRu": "s + творительный мн. ч.: s hranolkami. hranolky — само слово, hranoliek — родительный (bez hranoliek)."
+        }
+      },
+      {
+        "sk": "Bez omáčky je syr suchý.",
+        "ru": "Без соуса сыр сухой.",
+        "targetWords": [
+          "omáčka",
+          "syr"
+        ],
+        "gap": {
+          "form": "omáčky",
+          "baseForm": "omáčka",
+          "otherForms": [
+            "omáčka",
+            "omáčku"
+          ],
+          "noteRu": "bez + родительный: bez omáčky. omáčku — винительный (dám si omáčku)."
+        }
+      },
+      {
+        "sk": "Mama varí zemiaky s mäsom.",
+        "ru": "Мама варит картошку с мясом.",
+        "ruAlternatives": [
+          "Мама готовит картошку с мясом."
+        ],
+        "targetWords": [
+          "zemiaky"
+        ],
+        "gap": {
+          "form": "zemiaky",
+          "baseForm": "zemiaky",
+          "otherForms": [
+            "zemiakov",
+            "zemiakmi"
+          ],
+          "noteRu": "Варит что? → винительный мн. ч., у неодушевлённых как именительный: zemiaky. zemiakov — родительный (veľa zemiakov), zemiakmi — творительный."
+        }
+      },
+      {
+        "sk": "Halušky sa robia zo zemiakov.",
+        "ru": "Галушки делают из картошки.",
+        "ruAlternatives": [
+          "Галушки готовят из картошки."
+        ],
+        "targetWords": [
+          "halušky",
+          "zemiaky"
+        ],
+        "gap": {
+          "form": "zemiakov",
+          "baseForm": "zemiaky",
+          "otherForms": [
+            "zemiaky",
+            "zemiakmi"
+          ],
+          "noteRu": "z + родительный: zo zemiakov (из картошки). Перед z пишется zo."
+        }
+      },
+      {
+        "sk": "Musíš ochutnať slovenský syr.",
+        "ru": "Тебе надо попробовать словацкий сыр.",
+        "ruAlternatives": [
+          "Ты должен попробовать словацкий сыр.",
+          "Ты должна попробовать словацкий сыр."
+        ],
+        "targetWords": [
+          "ochutnať",
+          "syr"
+        ],
+        "gap": {
+          "form": "ochutnať",
+          "baseForm": "ochutnať",
+          "otherForms": [
+            "ochutnáš",
+            "ochutnám"
+          ],
+          "noteRu": "После musíš — неопределённая форма на -ť: musíš ochutnať. ochutnáš — «ты попробуешь», ochutnám — «я попробую»."
+        }
+      },
+      {
+        "sk": "Ochutnaj, je to dobré!",
+        "ru": "Попробуй, это вкусно!",
+        "ruAlternatives": [
+          "Попробуй, это хорошее!"
+        ],
+        "targetWords": [
+          "ochutnať"
+        ],
+        "gap": {
+          "form": "Ochutnaj",
+          "baseForm": "ochutnať",
+          "otherForms": [
+            "Ochutnám",
+            "Ochutnáš"
+          ],
+          "noteRu": "Просьба на «ты» (попробуй!): ochutnaj. ochutnám — «я попробую», ochutnáš — «ты попробуешь»."
+        }
+      },
+      {
+        "sk": "Vyprážaný syr je chutný, ale ťažký.",
+        "ru": "Жареный сыр вкусный, но тяжёлый.",
+        "targetWords": [
+          "vyprážaný",
+          "syr",
+          "ťažký"
+        ],
+        "gap": {
+          "form": "ťažký",
+          "baseForm": "ťažký",
+          "otherForms": [
+            "ťažká",
+            "ťažké"
+          ],
+          "noteRu": "syr — мужской род → ťažký. ťažká — для женского рода, ťažké — для среднего."
+        }
+      },
+      {
+        "sk": "To je pre mňa príliš ťažké jedlo.",
+        "ru": "Для меня это слишком тяжёлая еда.",
+        "ruAlternatives": [
+          "Это для меня слишком тяжёлая еда."
+        ],
+        "targetWords": [
+          "ťažký"
+        ],
+        "gap": {
+          "form": "ťažké",
+          "baseForm": "ťažký",
+          "otherForms": [
+            "ťažký",
+            "ťažká"
+          ],
+          "noteRu": "jedlo — средний род (на -o) → ťažké. По-русски «еда» женского рода."
+        }
+      },
+      {
+        "sk": "Kofola je menej sladká ako cola.",
+        "ru": "Кофола менее сладкая, чем кола.",
+        "ruAlternatives": [
+          "Кофола не такая сладкая, как кола."
+        ],
+        "targetWords": [
+          "sladký"
+        ],
+        "gap": {
+          "form": "sladká",
+          "baseForm": "sladký",
+          "otherForms": [
+            "sladký",
+            "sladké"
+          ],
+          "noteRu": "Kofola — женский род → sladká. sladký — мужской (sladký čaj), sladké — средний."
+        }
+      },
+      {
+        "sk": "Na sladké si dám koláč.",
+        "ru": "На сладкое я возьму пирог.",
+        "ruAlternatives": [
+          "На десерт я возьму пирог.",
+          "На сладкое возьму пирог."
+        ],
+        "targetWords": [
+          "sladký"
+        ]
+      }
+    ],
+    "s1-2-3": [
+      {
+        "sk": "Ideme spolu na obed?",
+        "ru": "Пойдём вместе на обед?",
+        "ruAlternatives": [
+          "Пойдём вместе обедать?",
+          "Идём вместе на обед?"
+        ],
+        "targetWords": [
+          "obed"
+        ],
+        "gap": {
+          "form": "obed",
+          "baseForm": "obed",
+          "otherForms": [
+            "obede",
+            "obedu"
+          ],
+          "noteRu": "Куда? → na + винительный: ísť na obed. na obede — где? (быть на обеде)."
+        }
+      },
+      {
+        "sk": "Kolega je práve na obede.",
+        "ru": "Коллега сейчас на обеде.",
+        "ruAlternatives": [
+          "Коллега как раз на обеде."
+        ],
+        "targetWords": [
+          "kolega",
+          "obed"
+        ],
+        "gap": {
+          "form": "obede",
+          "baseForm": "obed",
+          "otherForms": [
+            "obed",
+            "obedu"
+          ],
+          "noteRu": "Где? → na + местный падеж: na obede. na obed — куда? (ísť na obed)."
+        }
+      },
+      {
+        "sk": "Môj kolega vždy mešká.",
+        "ru": "Мой коллега всегда опаздывает.",
+        "targetWords": [
+          "kolega",
+          "meškať"
+        ],
+        "gap": {
+          "form": "mešká",
+          "baseForm": "meškať",
+          "otherForms": [
+            "meškám",
+            "meškajú"
+          ],
+          "noteRu": "kolega — он → mešká. meškám — я, meškajú — они."
+        }
+      },
+      {
+        "sk": "Prepáč, meškám, som v zápche.",
+        "ru": "Извини, я опаздываю, я в пробке.",
+        "ruAlternatives": [
+          "Прости, опаздываю, стою в пробке.",
+          "Извини, опаздываю, я в пробке."
+        ],
+        "targetWords": [
+          "meškať",
+          "zápcha"
+        ],
+        "gap": {
+          "form": "zápche",
+          "baseForm": "zápcha",
+          "otherForms": [
+            "zápcha",
+            "zápchy"
+          ],
+          "noteRu": "Где? → v + местный падеж: v zápche. zápcha — само слово, zápchy — родительный (bez zápchy)."
+        }
+      },
+      {
+        "sk": "Ráno bola v meste veľká zápcha.",
+        "ru": "Утром в городе была большая пробка.",
+        "ruAlternatives": [
+          "Утром в городе была огромная пробка."
+        ],
+        "targetWords": [
+          "zápcha"
+        ],
+        "gap": {
+          "form": "bola",
+          "baseForm": "byť",
+          "otherForms": [
+            "bol",
+            "bolo"
+          ],
+          "noteRu": "zápcha — женский род → bola. bol — мужской, bolo — средний."
+        }
+      },
+      {
+        "sk": "Čakáme na kolegov už pol hodiny.",
+        "ru": "Мы ждём коллег уже полчаса.",
+        "ruAlternatives": [
+          "Ждём коллег уже полчаса."
+        ],
+        "targetWords": [
+          "čakať",
+          "kolega"
+        ],
+        "gap": {
+          "form": "kolegov",
+          "baseForm": "kolega",
+          "otherForms": [
+            "kolegovia",
+            "kolegom"
+          ],
+          "noteRu": "čakať na + винительный: na kolegov (на коллег). kolegovia — они (именительный), kolegom — дательный."
+        }
+      },
+      {
+        "sk": "Čakám na teba pred reštauráciou.",
+        "ru": "Я жду тебя перед рестораном.",
+        "ruAlternatives": [
+          "Жду тебя перед рестораном.",
+          "Я жду тебя у ресторана."
+        ],
+        "targetWords": [
+          "čakať"
+        ],
+        "gap": {
+          "form": "reštauráciou",
+          "baseForm": "reštaurácia",
+          "otherForms": [
+            "reštaurácia",
+            "reštaurácii"
+          ],
+          "noteRu": "pred + творительный: pred reštauráciou. v reštaurácii — местный (где? в ресторане)."
+        }
+      },
+      {
+        "sk": "Dnes šoférujem, nepijem pivo.",
+        "ru": "Сегодня я за рулём, пиво не пью.",
+        "ruAlternatives": [
+          "Я сегодня за рулём, пиво не пью."
+        ],
+        "targetWords": [
+          "šoférovať"
+        ],
+        "gap": {
+          "form": "šoférujem",
+          "baseForm": "šoférovať",
+          "otherForms": [
+            "šoféruješ",
+            "šoféruje"
+          ],
+          "noteRu": "Я → šoférujem. Глаголы на -ovať меняют -ova- на -uj-: šoférovať → šoférujem."
+        }
+      },
+      {
+        "sk": "Kto dnes šoféruje?",
+        "ru": "Кто сегодня за рулём?",
+        "ruAlternatives": [
+          "Кто сегодня ведёт машину?"
+        ],
+        "targetWords": [
+          "šoférovať"
+        ],
+        "gap": {
+          "form": "šoféruje",
+          "baseForm": "šoférovať",
+          "otherForms": [
+            "šoférujem",
+            "šoférujú"
+          ],
+          "noteRu": "kto согласуется как «он»: kto šoféruje. šoférujem — я, šoférujú — они."
+        }
+      },
+      {
+        "sk": "Pozor, polievka je horúca!",
+        "ru": "Осторожно, суп горячий!",
+        "targetWords": [
+          "horúci"
+        ],
+        "gap": {
+          "form": "horúca",
+          "baseForm": "horúci",
+          "otherForms": [
+            "horúci",
+            "horúce"
+          ],
+          "noteRu": "polievka — женский род → horúca. По-русски «суп» мужского рода."
+        }
+      },
+      {
+        "sk": "Dám si horúci čaj.",
+        "ru": "Я возьму горячий чай.",
+        "ruAlternatives": [
+          "Мне горячий чай."
+        ],
+        "targetWords": [
+          "horúci"
+        ],
+        "gap": {
+          "form": "horúci",
+          "baseForm": "horúci",
+          "otherForms": [
+            "horúca",
+            "horúce"
+          ],
+          "noteRu": "čaj — мужской род → horúci. horúca — для женского рода (horúca káva), horúce — для среднего."
+        }
+      },
+      {
+        "sk": "Chutilo vám? — Áno, bolo to výborné.",
+        "ru": "Вам понравилось? — Да, было очень вкусно.",
+        "ruAlternatives": [
+          "Вкусно было? — Да, было отлично.",
+          "Понравилось? — Да, было очень вкусно."
+        ],
+        "targetWords": [
+          "chutiť"
+        ],
+        "gap": {
+          "form": "Chutilo",
+          "baseForm": "chutiť",
+          "otherForms": [
+            "Chutil",
+            "Chutila"
+          ],
+          "noteRu": "«Было вкусно» в общем → средний род: chutilo vám? chutil — про мужской род (chutil vám syr?), chutila — про женский."
+        }
+      },
+      {
+        "sk": "Polievka mi veľmi chutila.",
+        "ru": "Суп мне очень понравился.",
+        "ruAlternatives": [
+          "Суп был очень вкусный."
+        ],
+        "targetWords": [
+          "chutiť"
+        ],
+        "gap": {
+          "form": "chutila",
+          "baseForm": "chutiť",
+          "otherForms": [
+            "chutil",
+            "chutilo"
+          ],
+          "noteRu": "polievka — женский род → chutila. chutil — мужской род, chutilo — средний."
+        }
+      },
+      {
+        "sk": "Zvyšok nám, prosím, zabaľte.",
+        "ru": "Остальное упакуйте нам, пожалуйста.",
+        "ruAlternatives": [
+          "Остальное заверните нам, пожалуйста, с собой.",
+          "Остатки упакуйте нам, пожалуйста."
+        ],
+        "targetWords": [
+          "zvyšok",
+          "zabaliť"
+        ],
+        "gap": {
+          "form": "zabaľte",
+          "baseForm": "zabaliť",
+          "otherForms": [
+            "zabaľ",
+            "zabalím"
+          ],
+          "noteRu": "Просьба на «вы»: zabaľte. zabaľ — на «ты», zabalím — «я упакую»."
+        }
+      },
+      {
+        "sk": "Na dezert si dáme palacinky.",
+        "ru": "На десерт возьмём блинчики.",
+        "ruAlternatives": [
+          "На десерт мы возьмём блинчики."
+        ],
+        "targetWords": [
+          "dezert",
+          "palacinky"
+        ],
+        "gap": {
+          "form": "dezert",
+          "baseForm": "dezert",
+          "otherForms": [
+            "dezerte",
+            "dezertu"
+          ],
+          "noteRu": "na + винительный (для чего?): na dezert. dezertu — родительный (bez dezertu)."
+        }
+      },
+      {
+        "sk": "Palacinky s džemom sú výborné.",
+        "ru": "Блинчики с вареньем очень вкусные.",
+        "ruAlternatives": [
+          "Блинчики с джемом очень вкусные."
+        ],
+        "targetWords": [
+          "palacinky"
+        ],
+        "gap": {
+          "form": "džemom",
+          "baseForm": "džem",
+          "otherForms": [
+            "džem",
+            "džemu"
+          ],
+          "noteRu": "s + творительный: s džemom. džemu — родительный (bez džemu)."
+        }
+      },
+      {
+        "sk": "Po obede si dám kávu.",
+        "ru": "После обеда я выпью кофе.",
+        "ruAlternatives": [
+          "После обеда я возьму кофе."
+        ],
+        "targetWords": [
+          "obed",
+          "káva"
+        ],
+        "gap": {
+          "form": "obede",
+          "baseForm": "obed",
+          "otherForms": [
+            "obed",
+            "obedu"
+          ],
+          "noteRu": "po + местный падеж: po obede (после обеда). na obed — куда? (ísť na obed)."
+        }
+      }
+    ]
+  }
+}

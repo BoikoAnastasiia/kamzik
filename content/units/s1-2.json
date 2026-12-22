@@ -1,0 +1,307 @@
+{
+  "_about": "Unit 2 of section 1. Same order as s1-1: regular, dialog, regular, scene, regular, review. Dialog: scene 13 (restaurant), the learner answers for Peter. Scene: scene 16 (lunch with a colleague). Built by npm run build-units.",
+  "section": {
+    "id": "s1",
+    "order": 1,
+    "title": "Разговорный словацкий"
+  },
+  "unit": {
+    "id": "s1-2",
+    "order": 2,
+    "title": "Еда и ресторан"
+  },
+  "lessons": [
+    {
+      "id": "s1-2-1",
+      "icon": "lesson"
+    },
+    {
+      "id": "s1-2-dialog",
+      "icon": "dialog",
+      "title": "Помогите ответить: ужин в ресторане"
+    },
+    {
+      "id": "s1-2-2",
+      "icon": "lesson"
+    },
+    {
+      "id": "s1-2-scene",
+      "icon": "scene",
+      "title": "Сценка: что попробовать в Словакии"
+    },
+    {
+      "id": "s1-2-3",
+      "icon": "lesson"
+    },
+    {
+      "id": "s1-2-review",
+      "icon": "trophy",
+      "title": "Закрепление раздела"
+    }
+  ],
+  "dialog": {
+    "scene": 13,
+    "me": "P",
+    "turns": [
+      {
+        "choice": [
+          "Nie, nemáme. Je tu voľno?",
+          "Áno, na zajtra na obed."
+        ]
+      },
+      {
+        "choice": [
+          "Sadni si, Zuzka. Janka s Marekom už sedia pri okne.",
+          "Poď, Zuzka, ideme domov."
+        ]
+      },
+      {
+        "tiles": [
+          "Dobrý",
+          "nápad",
+          "Čašníčka",
+          "už",
+          "ide"
+        ],
+        "distractors": [
+          "Dobrá",
+          "Čašník",
+          "idú"
+        ],
+        "notes": {
+          "dobrá": "nápad — мужской род: dobrý nápad.",
+          "čašník": "Идёт официантка (женщина): čašníčka. čašník — официант-мужчина.",
+          "idú": "čašníčka одна → ide. idú — они идут."
+        }
+      },
+      {
+        "tiles": [
+          "Ja",
+          "si",
+          "dám",
+          "veľké",
+          "pivo",
+          "A",
+          "ty",
+          "Zuzka"
+        ],
+        "distractors": [
+          "sa",
+          "veľký",
+          "dáš"
+        ],
+        "notes": {
+          "sa": "«Возьму себе» — si dám, sa тут не нужно.",
+          "veľký": "pivo — средний род: veľké pivo.",
+          "dáš": "Про себя: ja si dám. ty si dáš."
+        }
+      },
+      {
+        "tiles": [
+          "Škoda",
+          "Tak",
+          "ja",
+          "vypijem",
+          "aj",
+          "za",
+          "teba"
+        ],
+        "distractors": [
+          "vypiješ",
+          "tebe"
+        ],
+        "notes": {
+          "vypiješ": "ja vypijem, ty vypiješ.",
+          "tebe": "za + винительный: za teba (за тебя)."
+        }
+      },
+      {
+        "tiles": [
+          "Čo",
+          "by",
+          "ste",
+          "nám",
+          "odporučili"
+        ],
+        "distractors": [
+          "sme",
+          "nás",
+          "odporučil"
+        ],
+        "notes": {
+          "sme": "Спрашиваем официантку на «вы»: by ste. sme — «мы».",
+          "nás": "Посоветовать кому? Дательный: nám.",
+          "odporučil": "С «вы» прошедшее время во мн. ч.: by ste odporučili."
+        }
+      },
+      {
+        "choice": [
+          "Počuješ? Halušky! Ja nechcem nič.",
+          "Rebierka? Tie nemám rád."
+        ]
+      },
+      {
+        "tiles": [
+          "Halušky",
+          "bez",
+          "slaniny",
+          "To",
+          "je",
+          "ako",
+          "pivo",
+          "bez",
+          "peny"
+        ],
+        "distractors": [
+          "slanina",
+          "pena"
+        ],
+        "notes": {
+          "slanina": "bez + родительный: bez slaniny.",
+          "pena": "bez + родительный: bez peny."
+        }
+      },
+      {
+        "choice": [
+          "Ďakujeme. Na zdravie! Janka s Marekom už jedia.",
+          "Prepáčte, toto sme si neobjednali."
+        ]
+      },
+      {
+        "choice": [
+          "To nie je možné! Povedz im, nech idú domov.",
+          "Výborne, aspoň zaplatia oni."
+        ]
+      },
+      {
+        "choice": [
+          "Nechutilo nám, tanier bol studený.",
+          "Bolo to výborné. Ale palacinky nechceme, ideme spať."
+        ]
+      },
+      {
+        "tiles": [
+          "Spolu",
+          "Zaplatí",
+          "ten",
+          "kto",
+          "meškal"
+        ],
+        "distractors": [
+          "Zvlášť",
+          "Zaplatím",
+          "meškali"
+        ],
+        "notes": {
+          "zvlášť": "Платит один за всех → spolu (вместе). zvlášť — каждый за себя.",
+          "zaplatím": "Заплатит он (тот, кто опоздал): zaplatí. zaplatím — я заплачу.",
+          "meškali": "ten, kto — «тот, кто», ед. ч.: kto meškal."
+        }
+      }
+    ]
+  },
+  "scene": {
+    "scene": 16,
+    "parts": [
+      {
+        "lines": [
+          1,
+          9
+        ],
+        "questions": [
+          {
+            "q": "Что Марек советует Оксане на обед?",
+            "options": [
+              "Жареный сыр",
+              "Галушки",
+              "Рёбрышки"
+            ],
+            "answer": "Жареный сыр",
+            "note": "Halušky som už jedla — галушки она уже ела."
+          },
+          {
+            "q": "Почему коллеги не почувствуют запах чеснока?",
+            "options": [
+              "Они тоже едят чесночный суп",
+              "Они обедают в другом месте",
+              "В супе нет чеснока"
+            ],
+            "answer": "Они тоже едят чесночный суп",
+            "note": "Kolegovia ju jedia tiež, takže nikto nič necíti."
+          }
+        ]
+      },
+      {
+        "lines": [
+          10,
+          17
+        ],
+        "questions": [
+          {
+            "q": "Какая Кофола, по словам Марека?",
+            "options": [
+              "Как кола, но менее сладкая",
+              "Слаще колы",
+              "Это пиво"
+            ],
+            "answer": "Как кола, но менее сладкая",
+            "note": "Je to taká naša kola, ale menej sladká."
+          },
+          {
+            "q": "Oštiepok — это…",
+            "options": [
+              "копчёный овечий сыр",
+              "сладкая лепёшка с маком",
+              "чесночный суп"
+            ],
+            "answer": "копчёный овечий сыр",
+            "note": "Údený ovčí syr, tvrdý, v tvare vajíčka."
+          }
+        ]
+      },
+      {
+        "lines": [
+          18,
+          23
+        ],
+        "questions": [
+          {
+            "q": "Без чего словак не пойдёт в поход?",
+            "options": [
+              "Без вафель Horalky и Tatranky",
+              "Без Кофолы",
+              "Без сыра"
+            ],
+            "answer": "Без вафель Horalky и Tatranky"
+          },
+          {
+            "q": "Чего боится Оксана после обеда?",
+            "options": [
+              "Уснуть за рабочим столом",
+              "Опоздать на работу",
+              "Заплатить за всех"
+            ],
+            "answer": "Уснуть за рабочим столом",
+            "note": "Hlavne, aby som potom nezaspala za stolom."
+          },
+          {
+            "q": "«Platím ja!» значит…",
+            "options": [
+              "Я угощаю",
+              "Заплати за меня",
+              "Платим пополам"
+            ],
+            "answer": "Я угощаю"
+          }
+        ]
+      }
+    ]
+  },
+  "review": {
+    "from": [
+      "s1-2-1",
+      "s1-2-2",
+      "s1-2-3"
+    ]
+  }
+}

@@ -16,21 +16,97 @@
           "kind": "vocabulary",
           "pageCount": 1,
           "vocabulary": [
-            { "sk": "ako sa máš", "ru": "как дела? (на «ты»)", "pos": "phrase", "group": "Как дела" },
-            { "sk": "ako sa máte", "ru": "как дела? (на «вы»)", "pos": "phrase", "group": "Как дела" },
-            { "sk": "v pohode", "ru": "нормально, без проблем", "pos": "phrase", "group": "Как дела" },
-            { "sk": "dobre", "ru": "хорошо", "pos": "adverb", "group": "Как дела" },
-            { "sk": "zle", "ru": "плохо", "pos": "adverb", "group": "Как дела" },
-            { "sk": "paráda", "ru": "здорово", "pos": "interjection", "group": "Как дела" },
-            { "sk": "bomba", "ru": "классно, бомба", "pos": "interjection", "group": "Как дела" },
-            { "sk": "čau", "ru": "привет; пока", "pos": "interjection", "group": "Приветствия" },
-            { "sk": "ahoj", "ru": "привет; пока", "pos": "interjection", "group": "Приветствия" },
-            { "sk": "dovidenia", "ru": "до свидания", "pos": "interjection", "group": "Приветствия" },
-            { "sk": "ďakujem", "ru": "спасибо", "pos": "interjection", "group": "Приветствия" },
-            { "sk": "prosím", "ru": "пожалуйста; слушаю", "pos": "interjection", "group": "Приветствия" },
-            { "sk": "no jasné", "ru": "ну конечно", "pos": "phrase", "group": "Реакции" },
-            { "sk": "teda", "ru": "ого", "pos": "interjection", "group": "Реакции" },
-            { "sk": "kamarát", "ru": "друг", "pos": "noun", "gender": "masc_animate", "group": "Люди" }
+            {
+              "sk": "ako sa máš",
+              "ru": "как дела? (на «ты»)",
+              "pos": "phrase",
+              "group": "Как дела"
+            },
+            {
+              "sk": "ako sa máte",
+              "ru": "как дела? (на «вы»)",
+              "pos": "phrase",
+              "group": "Как дела"
+            },
+            {
+              "sk": "v pohode",
+              "ru": "нормально, без проблем",
+              "pos": "phrase",
+              "group": "Как дела"
+            },
+            {
+              "sk": "dobre",
+              "ru": "хорошо",
+              "pos": "adverb",
+              "group": "Как дела"
+            },
+            {
+              "sk": "zle",
+              "ru": "плохо",
+              "pos": "adverb",
+              "group": "Как дела"
+            },
+            {
+              "sk": "paráda",
+              "ru": "здорово",
+              "pos": "interjection",
+              "group": "Как дела"
+            },
+            {
+              "sk": "bomba",
+              "ru": "классно, бомба",
+              "pos": "interjection",
+              "group": "Как дела"
+            },
+            {
+              "sk": "čau",
+              "ru": "привет; пока",
+              "pos": "interjection",
+              "group": "Приветствия"
+            },
+            {
+              "sk": "ahoj",
+              "ru": "привет; пока",
+              "pos": "interjection",
+              "group": "Приветствия"
+            },
+            {
+              "sk": "dovidenia",
+              "ru": "до свидания",
+              "pos": "interjection",
+              "group": "Приветствия"
+            },
+            {
+              "sk": "ďakujem",
+              "ru": "спасибо",
+              "pos": "interjection",
+              "group": "Приветствия"
+            },
+            {
+              "sk": "prosím",
+              "ru": "пожалуйста; слушаю",
+              "pos": "interjection",
+              "group": "Приветствия"
+            },
+            {
+              "sk": "no jasné",
+              "ru": "ну конечно",
+              "pos": "phrase",
+              "group": "Реакции"
+            },
+            {
+              "sk": "teda",
+              "ru": "ого",
+              "pos": "interjection",
+              "group": "Реакции"
+            },
+            {
+              "sk": "kamarát",
+              "ru": "друг",
+              "pos": "noun",
+              "gender": "masc_animate",
+              "group": "Люди"
+            }
           ]
         },
         {
@@ -42,20 +118,98 @@
           "kind": "vocabulary",
           "pageCount": 1,
           "vocabulary": [
-            { "sk": "víkend", "ru": "выходные", "pos": "noun", "gender": "masc_inanimate", "group": "Выходные" },
-            { "sk": "sobota", "ru": "суббота", "pos": "noun", "gender": "fem", "group": "Выходные" },
-            { "sk": "nedeľa", "ru": "воскресенье", "pos": "noun", "gender": "fem", "group": "Выходные" },
-            { "sk": "týždeň", "ru": "неделя", "pos": "noun", "gender": "masc_inanimate", "group": "Выходные" },
-            { "sk": "budúci", "ru": "следующий", "pos": "adjective", "group": "Выходные" },
-            { "sk": "upratovať", "ru": "убирать", "pos": "verb", "group": "Дома" },
-            { "sk": "ležať", "ru": "лежать", "pos": "verb", "group": "Дома" },
-            { "sk": "oddychovať", "ru": "отдыхать", "pos": "verb", "group": "Дома" },
-            { "sk": "obedovať", "ru": "обедать", "pos": "verb", "group": "Дома" },
-            { "sk": "plánovať", "ru": "планировать", "pos": "verb", "group": "Дома" },
-            { "sk": "gauč", "ru": "диван", "pos": "noun", "gender": "masc_inanimate", "group": "Дома" },
-            { "sk": "chladnička", "ru": "холодильник", "pos": "noun", "gender": "fem", "group": "Дома" },
-            { "sk": "návšteva", "ru": "гости, визит", "pos": "noun", "gender": "fem", "group": "Люди" },
-            { "sk": "rodičia", "ru": "родители", "pos": "noun", "gender": "masc_animate", "group": "Люди" }
+            {
+              "sk": "víkend",
+              "ru": "выходные",
+              "pos": "noun",
+              "gender": "masc_inanimate",
+              "group": "Выходные"
+            },
+            {
+              "sk": "sobota",
+              "ru": "суббота",
+              "pos": "noun",
+              "gender": "fem",
+              "group": "Выходные"
+            },
+            {
+              "sk": "nedeľa",
+              "ru": "воскресенье",
+              "pos": "noun",
+              "gender": "fem",
+              "group": "Выходные"
+            },
+            {
+              "sk": "týždeň",
+              "ru": "неделя",
+              "pos": "noun",
+              "gender": "masc_inanimate",
+              "group": "Выходные"
+            },
+            {
+              "sk": "budúci",
+              "ru": "следующий",
+              "pos": "adjective",
+              "group": "Выходные"
+            },
+            {
+              "sk": "upratovať",
+              "ru": "убирать",
+              "pos": "verb",
+              "group": "Дома"
+            },
+            {
+              "sk": "ležať",
+              "ru": "лежать",
+              "pos": "verb",
+              "group": "Дома"
+            },
+            {
+              "sk": "oddychovať",
+              "ru": "отдыхать",
+              "pos": "verb",
+              "group": "Дома"
+            },
+            {
+              "sk": "obedovať",
+              "ru": "обедать",
+              "pos": "verb",
+              "group": "Дома"
+            },
+            {
+              "sk": "plánovať",
+              "ru": "планировать",
+              "pos": "verb",
+              "group": "Дома"
+            },
+            {
+              "sk": "gauč",
+              "ru": "диван",
+              "pos": "noun",
+              "gender": "masc_inanimate",
+              "group": "Дома"
+            },
+            {
+              "sk": "chladnička",
+              "ru": "холодильник",
+              "pos": "noun",
+              "gender": "fem",
+              "group": "Дома"
+            },
+            {
+              "sk": "návšteva",
+              "ru": "гости, визит",
+              "pos": "noun",
+              "gender": "fem",
+              "group": "Люди"
+            },
+            {
+              "sk": "rodičia",
+              "ru": "родители",
+              "pos": "noun",
+              "gender": "masc_animate",
+              "group": "Люди"
+            }
           ]
         },
         {
@@ -67,20 +221,417 @@
           "kind": "vocabulary",
           "pageCount": 1,
           "vocabulary": [
-            { "sk": "Tatry", "ru": "Татры", "pos": "noun", "gender": "plural_only", "group": "Горы" },
-            { "sk": "hora", "ru": "гора", "pos": "noun", "gender": "fem", "group": "Горы" },
-            { "sk": "pleso", "ru": "горное озеро", "pos": "noun", "gender": "neut", "group": "Горы" },
-            { "sk": "chata", "ru": "домик в горах", "pos": "noun", "gender": "fem", "group": "Горы" },
-            { "sk": "výlet", "ru": "поход, поездка", "pos": "noun", "gender": "masc_inanimate", "group": "Горы" },
-            { "sk": "výhľad", "ru": "вид", "pos": "noun", "gender": "masc_inanimate", "group": "Горы" },
-            { "sk": "počasie", "ru": "погода", "pos": "noun", "gender": "neut", "group": "Погода" },
-            { "sk": "zima", "ru": "холод; зима", "pos": "noun", "gender": "fem", "group": "Погода" },
-            { "sk": "fotiť", "ru": "фотографировать", "pos": "verb", "group": "В походе" },
-            { "sk": "kapustnica", "ru": "капустняк (суп)", "pos": "noun", "gender": "fem", "group": "В походе" },
-            { "sk": "unavený", "ru": "уставший", "pos": "adjective", "group": "В походе" },
-            { "sk": "náročný", "ru": "тяжёлый, трудный", "pos": "adjective", "group": "В походе" },
-            { "sk": "úžasný", "ru": "потрясающий", "pos": "adjective", "group": "В походе" },
-            { "sk": "svokra", "ru": "тёща; свекровь", "pos": "noun", "gender": "fem", "group": "Люди" }
+            {
+              "sk": "Tatry",
+              "ru": "Татры",
+              "pos": "noun",
+              "gender": "plural_only",
+              "group": "Горы"
+            },
+            {
+              "sk": "hora",
+              "ru": "гора",
+              "pos": "noun",
+              "gender": "fem",
+              "group": "Горы"
+            },
+            {
+              "sk": "pleso",
+              "ru": "горное озеро",
+              "pos": "noun",
+              "gender": "neut",
+              "group": "Горы"
+            },
+            {
+              "sk": "chata",
+              "ru": "домик в горах",
+              "pos": "noun",
+              "gender": "fem",
+              "group": "Горы"
+            },
+            {
+              "sk": "výlet",
+              "ru": "поход, поездка",
+              "pos": "noun",
+              "gender": "masc_inanimate",
+              "group": "Горы"
+            },
+            {
+              "sk": "výhľad",
+              "ru": "вид",
+              "pos": "noun",
+              "gender": "masc_inanimate",
+              "group": "Горы"
+            },
+            {
+              "sk": "počasie",
+              "ru": "погода",
+              "pos": "noun",
+              "gender": "neut",
+              "group": "Погода"
+            },
+            {
+              "sk": "zima",
+              "ru": "холод; зима",
+              "pos": "noun",
+              "gender": "fem",
+              "group": "Погода"
+            },
+            {
+              "sk": "fotiť",
+              "ru": "фотографировать",
+              "pos": "verb",
+              "group": "В походе"
+            },
+            {
+              "sk": "kapustnica",
+              "ru": "капустняк (суп)",
+              "pos": "noun",
+              "gender": "fem",
+              "group": "В походе"
+            },
+            {
+              "sk": "unavený",
+              "ru": "уставший",
+              "pos": "adjective",
+              "group": "В походе"
+            },
+            {
+              "sk": "náročný",
+              "ru": "тяжёлый, трудный",
+              "pos": "adjective",
+              "group": "В походе"
+            },
+            {
+              "sk": "úžasný",
+              "ru": "потрясающий",
+              "pos": "adjective",
+              "group": "В походе"
+            },
+            {
+              "sk": "svokra",
+              "ru": "тёща; свекровь",
+              "pos": "noun",
+              "gender": "fem",
+              "group": "Люди"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s1-2",
+      "level": "a2",
+      "order": 2,
+      "title": "Еда и ресторан",
+      "lessons": [
+        {
+          "id": "s1-2-1",
+          "level": "a2",
+          "unitOrder": 2,
+          "order": 1,
+          "title": "В ресторане",
+          "kind": "vocabulary",
+          "pageCount": 1,
+          "vocabulary": [
+            {
+              "sk": "rezervácia",
+              "ru": "бронь (столика)",
+              "pos": "noun",
+              "group": "В ресторане",
+              "gender": "fem"
+            },
+            {
+              "sk": "stôl",
+              "ru": "стол, столик",
+              "pos": "noun",
+              "group": "В ресторане",
+              "gender": "masc_inanimate"
+            },
+            {
+              "sk": "čašník",
+              "ru": "официант",
+              "pos": "noun",
+              "group": "Люди",
+              "gender": "masc_animate"
+            },
+            {
+              "sk": "čašníčka",
+              "ru": "официантка",
+              "pos": "noun",
+              "group": "Люди",
+              "gender": "fem"
+            },
+            {
+              "sk": "objednať si",
+              "ru": "заказать (себе)",
+              "pos": "verb",
+              "group": "Заказ"
+            },
+            {
+              "sk": "dať si",
+              "ru": "взять (себе), заказать",
+              "pos": "verb",
+              "group": "Заказ"
+            },
+            {
+              "sk": "na pitie",
+              "ru": "попить, из напитков",
+              "pos": "phrase",
+              "group": "Заказ"
+            },
+            {
+              "sk": "pivo",
+              "ru": "пиво",
+              "pos": "noun",
+              "group": "Заказ",
+              "gender": "neut"
+            },
+            {
+              "sk": "odporučiť",
+              "ru": "посоветовать",
+              "pos": "verb",
+              "group": "Заказ"
+            },
+            {
+              "sk": "porcia",
+              "ru": "порция",
+              "pos": "noun",
+              "group": "Заказ",
+              "gender": "fem"
+            },
+            {
+              "sk": "tanier",
+              "ru": "тарелка",
+              "pos": "noun",
+              "group": "В ресторане",
+              "gender": "masc_inanimate"
+            },
+            {
+              "sk": "účet",
+              "ru": "счёт",
+              "pos": "noun",
+              "group": "Счёт",
+              "gender": "masc_inanimate"
+            },
+            {
+              "sk": "zaplatiť",
+              "ru": "заплатить",
+              "pos": "verb",
+              "group": "Счёт"
+            },
+            {
+              "sk": "spolu",
+              "ru": "вместе",
+              "pos": "adverb",
+              "group": "Счёт"
+            },
+            {
+              "sk": "zvlášť",
+              "ru": "раздельно",
+              "pos": "adverb",
+              "group": "Счёт"
+            },
+            {
+              "sk": "dobrú chuť",
+              "ru": "приятного аппетита",
+              "pos": "phrase",
+              "group": "В ресторане"
+            }
+          ]
+        },
+        {
+          "id": "s1-2-2",
+          "level": "a2",
+          "unitOrder": 2,
+          "order": 2,
+          "title": "Словацкая кухня",
+          "kind": "vocabulary",
+          "pageCount": 1,
+          "vocabulary": [
+            {
+              "sk": "halušky",
+              "ru": "галушки",
+              "pos": "noun",
+              "group": "Блюда",
+              "gender": "plural_only"
+            },
+            {
+              "sk": "bryndza",
+              "ru": "брынза",
+              "pos": "noun",
+              "group": "Блюда",
+              "gender": "fem"
+            },
+            {
+              "sk": "slanina",
+              "ru": "сало, бекон",
+              "pos": "noun",
+              "group": "Блюда",
+              "gender": "fem"
+            },
+            {
+              "sk": "polievka",
+              "ru": "суп",
+              "pos": "noun",
+              "group": "Блюда",
+              "gender": "fem"
+            },
+            {
+              "sk": "cesnačka",
+              "ru": "чесночный суп",
+              "pos": "noun",
+              "group": "Блюда",
+              "gender": "fem"
+            },
+            {
+              "sk": "syr",
+              "ru": "сыр",
+              "pos": "noun",
+              "group": "Блюда",
+              "gender": "masc_inanimate"
+            },
+            {
+              "sk": "vyprážaný",
+              "ru": "жареный (в панировке)",
+              "pos": "adjective",
+              "group": "Какое"
+            },
+            {
+              "sk": "hranolky",
+              "ru": "картошка фри",
+              "pos": "noun",
+              "group": "Блюда",
+              "gender": "plural_only"
+            },
+            {
+              "sk": "omáčka",
+              "ru": "соус",
+              "pos": "noun",
+              "group": "Блюда",
+              "gender": "fem"
+            },
+            {
+              "sk": "zemiaky",
+              "ru": "картошка",
+              "pos": "noun",
+              "group": "Блюда",
+              "gender": "plural_only"
+            },
+            {
+              "sk": "ochutnať",
+              "ru": "попробовать (на вкус)",
+              "pos": "verb",
+              "group": "Какое"
+            },
+            {
+              "sk": "ťažký",
+              "ru": "тяжёлый",
+              "pos": "adjective",
+              "group": "Какое"
+            },
+            {
+              "sk": "sladký",
+              "ru": "сладкий",
+              "pos": "adjective",
+              "group": "Какое"
+            }
+          ]
+        },
+        {
+          "id": "s1-2-3",
+          "level": "a2",
+          "unitOrder": 2,
+          "order": 3,
+          "title": "Обед с коллегой",
+          "kind": "vocabulary",
+          "pageCount": 1,
+          "vocabulary": [
+            {
+              "sk": "obed",
+              "ru": "обед",
+              "pos": "noun",
+              "group": "Обед",
+              "gender": "masc_inanimate"
+            },
+            {
+              "sk": "kolega",
+              "ru": "коллега",
+              "pos": "noun",
+              "group": "Люди",
+              "gender": "masc_animate"
+            },
+            {
+              "sk": "meškať",
+              "ru": "опаздывать",
+              "pos": "verb",
+              "group": "Время"
+            },
+            {
+              "sk": "zápcha",
+              "ru": "пробка (на дороге)",
+              "pos": "noun",
+              "group": "Время",
+              "gender": "fem"
+            },
+            {
+              "sk": "čakať",
+              "ru": "ждать",
+              "pos": "verb",
+              "group": "Время"
+            },
+            {
+              "sk": "šoférovať",
+              "ru": "быть за рулём, водить",
+              "pos": "verb",
+              "group": "Время"
+            },
+            {
+              "sk": "horúci",
+              "ru": "горячий",
+              "pos": "adjective",
+              "group": "Обед"
+            },
+            {
+              "sk": "chutiť",
+              "ru": "нравиться (на вкус)",
+              "pos": "verb",
+              "group": "Обед"
+            },
+            {
+              "sk": "zabaliť",
+              "ru": "упаковать, завернуть",
+              "pos": "verb",
+              "group": "Обед"
+            },
+            {
+              "sk": "zvyšok",
+              "ru": "остаток",
+              "pos": "noun",
+              "group": "Обед",
+              "gender": "masc_inanimate"
+            },
+            {
+              "sk": "dezert",
+              "ru": "десерт",
+              "pos": "noun",
+              "group": "Обед",
+              "gender": "masc_inanimate"
+            },
+            {
+              "sk": "palacinky",
+              "ru": "блинчики",
+              "pos": "noun",
+              "group": "Обед",
+              "gender": "fem"
+            },
+            {
+              "sk": "káva",
+              "ru": "кофе",
+              "pos": "noun",
+              "group": "Обед",
+              "gender": "fem"
+            }
           ]
         }
       ]

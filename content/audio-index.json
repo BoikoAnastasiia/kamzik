@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T15:10:34.829Z",
+ "generatedAt": "2026-12-22T15:27:00.144Z",
  "phrases": {
   "Mucha sedí na stene.": {
    "sk-SK-ViktoriaNeural|+0%": "7176cc3ec4eaee318268d000cde1cd6b"
@@ -5979,6 +5979,93 @@
   },
   "Mali ste injekciu proti tetanu? — Neviem, asi pred desiatimi rokmi.": {
    "sk-SK-ViktoriaNeural|+0%": "9736c21d129f916ea6c64ec93c6306a6"
+  },
+  "plavba": {
+   "sk-SK-ViktoriaNeural|+0%": "2da61f7d3bf4720e2fdd2da7f1cf5262",
+   "sk-SK-ViktoriaNeural|-35%": "c9fd9eccc1e77cbc5c030b53edf3b920"
+  },
+  "prístav": {
+   "sk-SK-ViktoriaNeural|+0%": "70671cee9a802cecdf2ceb9b5da98166",
+   "sk-SK-ViktoriaNeural|-35%": "a9c236f22d02113d39723d1e62f75c5f"
+  },
+  "udica": {
+   "sk-SK-ViktoriaNeural|+0%": "b264bcc8ee1516c8fcf0a8bbd1afb228",
+   "sk-SK-ViktoriaNeural|-35%": "ee9a72a4e5a610e9a38d28467bbd1292"
+  },
+  "návnada": {
+   "sk-SK-ViktoriaNeural|+0%": "cc52e55350ee3046d6a5c3f8ae16e530",
+   "sk-SK-ViktoriaNeural|-35%": "503ea4cbea9cc43ff12b770edcd71a8a"
+  },
+  "rybársky lístok": {
+   "sk-SK-ViktoriaNeural|+0%": "4e26349a83b48cfd840ec215fa0f87ec",
+   "sk-SK-ViktoriaNeural|-35%": "c14730f6029fb674d5f21a31987d78eb"
+  },
+  "povolenka": {
+   "sk-SK-ViktoriaNeural|+0%": "26431ac5d9e975c196b414b757ca47f9",
+   "sk-SK-ViktoriaNeural|-35%": "6840f7f620d61a597cabe2791f64dfe0"
+  },
+  "rybárske potreby": {
+   "sk-SK-ViktoriaNeural|+0%": "16a7445625552b715f0df65159fb9e99",
+   "sk-SK-ViktoriaNeural|-35%": "6d66c29d552db6481f85e9db5a1ff886"
+  },
+  "rybárska stráž": {
+   "sk-SK-ViktoriaNeural|+0%": "1dca071062abba99070c6c0b663bae34",
+   "sk-SK-ViktoriaNeural|-35%": "39f223ea23ce489992b848e4e89c64ec"
+  },
+  "Lístok si môžete kúpiť online alebo v pokladni v prístave.": {
+   "sk-SK-ViktoriaNeural|+0%": "b95e9f6f18de5526549d86bb7f0ff585",
+   "sk-SK-ViktoriaNeural|-35%": "312fbc16a27c4062dc3a17d4f4efd47d"
+  },
+  "Koľko trvá plavba na Devín? — Tam hodinu a pol, späť pol hodiny.": {
+   "sk-SK-ViktoriaNeural|+0%": "c88b562fb1db8f5738a241ef6b6c5646",
+   "sk-SK-ViktoriaNeural|-35%": "3c379ce604ca65d3822ff40b27cca381"
+  },
+  "V zime loď nepremáva, len od apríla do novembra.": {
+   "sk-SK-ViktoriaNeural|+0%": "ceccfeebab96c898bcdfa8a5821de542",
+   "sk-SK-ViktoriaNeural|-35%": "9d4bf4962cf26f2f973e3c99e2ba3392"
+  },
+  "Toto je reštaurácia na lodi, nikam nepláva.": {
+   "sk-SK-ViktoriaNeural|+0%": "8990e115ff2c2119bca979706dc1f319",
+   "sk-SK-ViktoriaNeural|-35%": "a8638137fd37d69aaee34f4fc655de7d"
+  },
+  "Rybársky lístok vybavíte na úrade, dá sa to aj elektronicky.": {
+   "sk-SK-ViktoriaNeural|+0%": "06ebebb9f807af0c20321b5531baf74c",
+   "sk-SK-ViktoriaNeural|-35%": "1e417df7542810ad8057ec1c1ab4ac56"
+  },
+  "Ročný lístok stojí desať eur, ale bez povolenky loviť nesmiete.": {
+   "sk-SK-ViktoriaNeural|+0%": "23704dfa02690bf1c693c7e04f9ee124",
+   "sk-SK-ViktoriaNeural|-35%": "b639753a40e103bbadc53548702e725c"
+  },
+  "Na čo dnes berie? — Kapor ide na kukuricu.": {
+   "sk-SK-ViktoriaNeural|+0%": "9b314626966f9f061b2750ea204fc65d",
+   "sk-SK-ViktoriaNeural|-35%": "87d062378c74565e174f4b9aa7461c40"
+  },
+  "ísť na ryby": {
+   "sk-SK-ViktoriaNeural|+0%": "39b12abb286744151bf326d03d89f7ba"
+  },
+  "chytiť šťuku": {
+   "sk-SK-ViktoriaNeural|+0%": "8edbeb49c48f0c5ccb7b021096edea5a"
+  },
+  "pustiť rybu späť do vody": {
+   "sk-SK-ViktoriaNeural|+0%": "fd3e8172a9c2314fcfd6b4a924fa5db0"
+  },
+  "vyhliadková plavba": {
+   "sk-SK-ViktoriaNeural|+0%": "86520f809ca9f43c5ac32f587644a163"
+  },
+  "denná povolenka": {
+   "sk-SK-ViktoriaNeural|+0%": "b7498bdce3e892f020a3c9d992d9f74c"
+  },
+  "na nábreží": {
+   "sk-SK-ViktoriaNeural|+0%": "be32e3057631c28676bbcbb5d4b50b2a"
+  },
+  "Denná povolenka pre nečlena zväzu stojí štyridsať eur, pre člena dvadsať.": {
+   "sk-SK-ViktoriaNeural|+0%": "b2951b25d64666f33c5ffb12562e9e95"
+  },
+  "Na deň je to drahé, preto sú rybári členmi zväzu: ročne to vyjde asi sto eur.": {
+   "sk-SK-ViktoriaNeural|+0%": "50da71d5ce8d2fa2264c35efb9dc20b6"
+  },
+  "Bez dokladov vám môžu dať pokutu od sto do tisíc eur.": {
+   "sk-SK-ViktoriaNeural|+0%": "a99985cddc4d5755b7c186119bdc515d"
   },
   "Dobrý deň, vitajte. Máte u nás rezerváciu?": {
    "sk-SK-ViktoriaNeural|+0%": "4fc08bec11d6460ae883323ac3bde118"

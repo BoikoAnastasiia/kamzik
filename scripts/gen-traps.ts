@@ -13,7 +13,7 @@ const SOFT: Record<string, string> = { ľ: 'l', ť: 't', ď: 'd', ň: 'n' };
 const HARD_TO_SOFT: Record<string, string> = { l: 'ľ', t: 'ť', d: 'ď', n: 'ň' };
 const VOWEL = /[aáäeéiíoóôuúyý]/;
 // Real Slovak words that a rule could produce by accident.
-const REAL = new Set(['ticha', 'prehra', 'vari', 'prakticky', 'pekne', 'krasne', 'rano', 'rad', 'rada', 'mat', 'pas', 'sud', 'kus', 'mala', 'male', 'dobre', 'cela', 'zle', 'vas', 'nas', 'pani', 'stal', 'sad']);
+const REAL = new Set(['ticha', 'prehra', 'vari', 'prakticky', 'pekne', 'krasne', 'rano', 'rad', 'rada', 'mat', 'pas', 'sud', 'kus', 'mala', 'male', 'dobre', 'cela', 'zle', 'vas', 'nas', 'pani', 'stal', 'sad', 'tato']);
 
 // Names at the start of a sentence are not caught by the capital-letter check.
 const NAMES = new Set(['Tomáš', 'Mária', 'Lucia', 'Horváth', 'Novák', 'Nováková', 'Novákom', 'Kováč', 'Peter', 'Jana', 'Eva', 'Ján']);
