@@ -5,8 +5,8 @@ export interface CourseLesson {
   order: number;
   title: string;
   kind: LessonKind;
-  /** Node icon on the new path: regular lesson, listening, unit review. */
-  icon?: 'lesson' | 'listen' | 'trophy';
+  /** Node icon on the new path: regular lesson, dialog, scene (story), unit review. */
+  icon?: 'lesson' | 'dialog' | 'scene' | 'trophy';
   exercises: number;
 }
 export interface CourseUnit {
@@ -66,7 +66,7 @@ export function allLessons(course: Course): (CourseLesson & { unit: CourseUnit }
 
 /** XP for finishing a lesson: listening lessons are easy, unit reviews and tests are big. */
 export function lessonXp(lesson: Pick<CourseLesson, 'kind' | 'icon'>): number {
-  if (lesson.icon === 'listen') return 10;
+  if (lesson.icon === 'dialog' || lesson.icon === 'scene') return 10;
   if (lesson.icon === 'trophy' || lesson.kind === 'review' || lesson.kind === 'test') return 50;
   return 20;
 }

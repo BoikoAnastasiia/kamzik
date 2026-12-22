@@ -15,7 +15,47 @@ const KIND: Record<LessonKind, { icon: string; label: string }> = {
   test: { icon: '🏁', label: 'Тест' },
 };
 
-const ICON = { lesson: '✓', listen: '🎧', trophy: '🏆' } as const;
+// Simple flat white icons for the path nodes.
+const NODE_ICON: Record<NonNullable<CourseLesson['icon']>, React.ReactNode> = {
+  lesson: (
+    <path d="M5 12.5 L10 17.5 L19 7" fill="none" stroke="currentColor" strokeWidth="3.2" strokeLinecap="round" strokeLinejoin="round" />
+  ),
+  // Dialog: two speech bubbles — you answer for one of the speakers.
+  dialog: (
+    <>
+      <path d="M2.5 4.5 h11 a2 2 0 0 1 2 2 v5 a2 2 0 0 1 -2 2 h-6 l-3.5 3 v-3 h-1.5 a2 2 0 0 1 -2 -2 v-5 a2 2 0 0 1 2 -2 Z" fill="currentColor" opacity="0.6" />
+      <path d="M10.5 9.5 h10 a2 2 0 0 1 2 2 v5 a2 2 0 0 1 -2 2 h-1 v3 l-3.5 -3 h-5.5 a2 2 0 0 1 -2 -2 v-5 a2 2 0 0 1 2 -2 Z" fill="currentColor" />
+      <circle cx="12.8" cy="14" r="1.1" fill="#000" opacity="0.3" />
+      <circle cx="15.5" cy="14" r="1.1" fill="#000" opacity="0.3" />
+      <circle cx="18.2" cy="14" r="1.1" fill="#000" opacity="0.3" />
+    </>
+  ),
+  // Scene: a scroll — a short story told in parts.
+  scene: (
+    <>
+      <path d="M6 4 h12 v15 a2 2 0 0 1 -2 2 h-12 a2 2 0 0 0 2 -2 Z" fill="currentColor" />
+      <rect x="4" y="3" width="16" height="3.4" rx="1.7" fill="currentColor" />
+      <circle cx="5.7" cy="4.7" r="1" fill="#000" opacity="0.25" />
+      <path d="M9 10 h6.5 M9 13 h6.5 M9 16 h4" stroke="#000" strokeWidth="1.5" strokeLinecap="round" opacity="0.3" />
+      <path d="M2 19 a2 2 0 0 0 4 0 v-1.5 h-4 Z" fill="currentColor" />
+    </>
+  ),
+  // Unit review: a simple cup.
+  trophy: (
+    <>
+      <path d="M7 3.5 h10 v6 a5 5 0 0 1 -10 0 Z" fill="currentColor" />
+      <path d="M7 5.5 h-2.5 v1.5 a3 3 0 0 0 3 3 M17 5.5 h2.5 v1.5 a3 3 0 0 1 -3 3" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" />
+      <rect x="10.8" y="14" width="2.4" height="3.5" fill="currentColor" />
+      <rect x="7.5" y="17.5" width="9" height="3" rx="1" fill="currentColor" />
+    </>
+  ),
+};
+
+const NODE_LABEL: Partial<Record<NonNullable<CourseLesson['icon']>, string>> = {
+  dialog: 'Диалог · ответьте за героя',
+  scene: 'История по частям',
+  trophy: 'Закрепление',
+};
 
 const LEVEL_COLORS: Record<string, { banner: string; node: string }> = {
   s1: { banner: 'bg-green-500 border-green-600', node: 'bg-green-500 border-green-700' },
@@ -143,8 +183,16 @@ function LessonNode({ lesson, offset, isCurrent, color }: { lesson: CourseLesson
   const result = useProgress((s) => s.lessons[lesson.id]);
   const [open, setOpen] = useState(false);
   const ref = useRef<HTMLDivElement>(null);
-  const kind = lesson.icon === 'listen' ? { icon: '🎧', label: 'На слух' } : lesson.icon === 'trophy' ? { icon: '🏆', label: 'Закрепление' } : KIND[lesson.kind];
-  const icon = lesson.icon ? ICON[lesson.icon] : result ? '★' : kind.icon;
+  const label = (lesson.icon && NODE_LABEL[lesson.icon]) ?? KIND[lesson.kind].label;
+  const icon = lesson.icon ? (
+    <svg viewBox="0 0 24 24" width="36" height="36" className={`mx-auto ${result || isCurrent ? 'text-white' : 'text-slate-400'}`} aria-hidden>
+      {NODE_ICON[lesson.icon]}
+    </svg>
+  ) : result ? (
+    '★'
+  ) : (
+    KIND[lesson.kind].icon
+  );
 
   useEffect(() => {
     if (isCurrent) ref.current?.scrollIntoView({ block: 'center' });
@@ -173,15 +221,15 @@ function LessonNode({ lesson, offset, isCurrent, color }: { lesson: CourseLesson
       <button
         type="button"
         onClick={() => setOpen(!open)}
-        className={`h-[72px] w-[72px] rounded-full border-b-[6px] text-3xl transition active:translate-y-1 active:border-b-2 ${nodeCls}`}
-        aria-label={`${kind.label}: ${lesson.title}`}
+        className={`h-[72px] w-[72px] cursor-pointer rounded-full border-b-[6px] text-3xl transition active:translate-y-1 active:border-b-2 ${nodeCls}`}
+        aria-label={`${label}: ${lesson.title}`}
       >
-        <span className={lesson.icon === 'lesson' ? 'font-black text-white' : ''}>{icon}</span>
+        {icon}
       </button>
       {open && (
         <div className="animate-pop absolute top-[84px] z-20 w-72 rounded-2xl bg-slate-800 p-4 text-white shadow-xl">
           <p className="text-xs font-bold uppercase text-slate-400">
-            {kind.icon} {kind.label} · {lesson.exercises} заданий
+            {label} · {lesson.exercises} заданий
           </p>
           <p className="mb-3 text-lg font-bold leading-snug">{lesson.title}</p>
           <button

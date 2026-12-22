@@ -46,6 +46,9 @@ body {
   background-size: 80px 96px;
 }
 
+/* Tailwind 4 gives buttons the default arrow; show a hand on anything clickable. */
+button:not(:disabled), [role="button"], label:has(input[type="checkbox"]) { cursor: pointer; }
+
 /* Achievement badges: a lift on hover, plus each family's own animation. */
 .badge { overflow: visible; transition: transform .25s cubic-bezier(.3,1.6,.5,1), filter .2s; }
 .badge-card:hover .badge { transform: translateY(-4px) rotate(-3deg) scale(1.06); }

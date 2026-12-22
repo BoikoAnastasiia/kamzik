@@ -6,8 +6,8 @@
     { "id": "a2-1-1", "icon": "lesson" },
     { "id": "a2-1-2", "icon": "lesson" },
     { "id": "a2-1-3", "icon": "lesson" },
-    { "id": "s1-1-dialog", "icon": "listen", "title": "Помогите ответить: как прошли выходные" },
-    { "id": "s1-1-scene", "icon": "listen", "title": "Сценка: no, čau и v pohode" },
+    { "id": "s1-1-dialog", "icon": "dialog", "title": "Помогите ответить: как прошли выходные" },
+    { "id": "s1-1-scene", "icon": "scene", "title": "Сценка: no, čau и v pohode" },
     { "id": "s1-1-review", "icon": "trophy", "title": "Закрепление раздела" }
   ],
   "dialog": {

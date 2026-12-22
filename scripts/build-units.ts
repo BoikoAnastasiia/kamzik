@@ -27,7 +27,7 @@ interface Question {
 export interface UnitFile {
   section: { id: string; order: number; title: string };
   unit: { id: string; order: number; title: string };
-  lessons: { id: string; icon: 'lesson' | 'listen' | 'trophy'; title?: string }[];
+  lessons: { id: string; icon: 'lesson' | 'dialog' | 'scene' | 'trophy'; title?: string }[];
   dialog?: { scene: number; me: string; turns: Turn[] };
   scene?: { scene: number; parts: { lines: [number, number]; questions: Question[] }[] };
   review?: { from: string[] };
