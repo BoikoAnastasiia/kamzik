@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <clipPath id="r"><rect width="64" height="64" rx="16"/></clipPath>
+  <g clip-path="url(#r)">
+    <rect width="64" height="64" fill="#16a34a"/>
+    <!-- Slovak tricolour at the bottom -->
+    <rect y="49" width="64" height="5" fill="#fff"/>
+    <rect y="54" width="64" height="5" fill="#0b4ea2"/>
+    <rect y="59" width="64" height="5" fill="#ee1c25"/>
+  </g>
+  <path d="M21 11 V39 M21 26 L39 11 M27 22 L41 39" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
