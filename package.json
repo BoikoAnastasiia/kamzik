@@ -20,9 +20,11 @@
     "build-units": "tsx scripts/build-units.ts",
     "dev": "npm run dev -w @sk/web",
     "api": "dotnet run --project apps/api/src/Kamzik.Api",
-    "test:api": "dotnet test apps/api"
+    "test:api": "dotnet test apps/api",
+    "audio-sync": "tsx scripts/audio-sync.ts"
   },
   "devDependencies": {
+    "@azure/storage-blob": "^12.34.0",
     "@types/node": "^26.6.12",
     "cheerio": "^1.2.0",
     "playwright": "^1.66.1",
