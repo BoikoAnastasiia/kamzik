@@ -49,9 +49,10 @@ body {
 /* Achievement badges: a lift on hover, plus each family's own animation. */
 .badge { overflow: visible; transition: transform .25s cubic-bezier(.3,1.6,.5,1), filter .2s; }
 .badge-card:hover .badge { transform: translateY(-4px) rotate(-3deg) scale(1.06); }
+.badge-number { font-family: 'Playfair Display', Georgia, serif; font-weight: 900; letter-spacing: -0.5px; font-variant-numeric: lining-nums; font-feature-settings: 'lnum' 1; }
 .badge-locked { filter: grayscale(1); opacity: .4; }
 .badge-card:hover .badge-locked { opacity: .6; }
-.badge-sun, .badge-flag, .badge-shine, .badge-spark, .badge-steam, .badge-pot, .badge-bubbles circle, .badge-bird, .badge-wing-l, .badge-wing-r, .badge-flower { transform-box: fill-box; }
+.badge-sun, .badge-flag, .badge-shine, .badge-spark, .badge-steam, .badge-pot, .badge-bubbles circle, .badge-flower { transform-box: fill-box; }
 /* Gerlach: the sun rises, the flag waves. */
 .badge-sun { transform-origin: center; transition: transform .6s ease-out; }
 .badge-card:hover .badge-sun { transform: translateY(-8px) scale(1.15); }
@@ -78,16 +79,31 @@ body {
 .badge-card:hover .badge-bubbles circle:nth-child(3) { animation-delay: .55s; }
 .badge-card:hover .badge-bubbles circle:nth-child(4) { animation-delay: .8s; }
 @keyframes badge-bubble { from { transform: translateY(0); opacity: 1 } to { transform: translateY(-36px); opacity: 0 } }
-/* Mäkčeň: the bird flaps and hovers. */
-.badge-wing-l { transform-origin: right bottom; }
-.badge-wing-r { transform-origin: left bottom; }
-.badge-card:hover .badge-bird { animation: badge-hover .5s ease-in-out infinite alternate; }
-.badge-card:hover .badge-wing-l { animation: badge-flap-l .18s ease-in-out infinite alternate; }
-.badge-card:hover .badge-wing-r { animation: badge-flap-r .18s ease-in-out infinite alternate; }
-@keyframes badge-hover { from { transform: translateY(0) } to { transform: translateY(-5px) } }
-@keyframes badge-flap-l { from { transform: rotate(0) } to { transform: rotate(-28deg) } }
-@keyframes badge-flap-r { from { transform: rotate(0) } to { transform: rotate(28deg) } }
-/* Čičmany: the white patterns draw themselves. */
+/* Kofola: the piglet hops, the foam wobbles. */
+.badge-piggy, .badge-foam { transform-box: fill-box; transform-origin: center bottom; }
+.badge-card:hover .badge-piggy { animation: badge-hop .45s ease-in-out infinite alternate; }
+@keyframes badge-hop { from { transform: translateY(0) rotate(0) } to { transform: translateY(-7px) rotate(-8deg) } }
+.badge-card:hover .badge-foam { animation: badge-wobble .5s ease-in-out infinite alternate; }
+
+/* Mäkčeň A, key: the key goes down, the mäkčeň jumps and flips. */
+.badge-hacek, .badge-tick { transform-box: fill-box; transform-origin: center; }
+.badge-card:hover .badge-keycap { animation: badge-press 1.2s ease-in-out infinite; }
+@keyframes badge-press { 0%, 25%, 100% { transform: translateY(0) } 8%, 18% { transform: translateY(5px) } }
+.badge-card:hover .badge-hacek { animation: badge-jump 1.2s ease-in-out infinite; }
+@keyframes badge-jump { 0%, 18% { transform: translateY(0) rotate(0) } 50% { transform: translateY(-22px) rotate(-180deg) } 75% { transform: translateY(0) rotate(-360deg) } 85% { transform: translateY(-3px) rotate(-360deg) } 100% { transform: translateY(0) rotate(-360deg) } }
+
+/* Mäkčeň B, check: the tick draws itself and pops. */
+.badge-tick { stroke-dasharray: 50; }
+.badge-card:hover .badge-tick { animation: badge-tick 1.3s ease-out infinite; }
+@keyframes badge-tick { 0% { stroke-dashoffset: 50; transform: scale(1) } 45% { stroke-dashoffset: 0; transform: scale(1) } 60% { stroke-dashoffset: 0; transform: scale(1.25) } 75%, 100% { stroke-dashoffset: 0; transform: scale(1) } }
+
+/* Mäkčeň C, pencil: the pencil writes the mäkčeň. */
+.badge-write { stroke-dasharray: 32; }
+.badge-card:hover .badge-write { animation: badge-write 1.4s linear infinite; }
+@keyframes badge-write { 0% { stroke-dashoffset: 32 } 60%, 100% { stroke-dashoffset: 0 } }
+.badge-card:hover .badge-pencil { animation: badge-pencil 1.4s linear infinite; }
+@keyframes badge-pencil { 0% { transform: translate(-22px, 0) } 30% { transform: translate(-11px, 10px) } 60%, 100% { transform: translate(0, 0) } }
+
 .badge-pattern path { stroke-dasharray: 120; stroke-dashoffset: 0; }
 .badge-card:hover .badge-pattern path { animation: badge-draw 1.4s ease-out; }
 @keyframes badge-draw { from { stroke-dashoffset: 120 } to { stroke-dashoffset: 0 } }
