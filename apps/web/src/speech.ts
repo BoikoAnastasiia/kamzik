@@ -18,8 +18,15 @@ export function canSpeak(): boolean {
   return typeof speechSynthesis !== 'undefined';
 }
 
+// The same phrase asked for twice in a moment (React runs effects twice in
+// development, a re-render can repeat one) is said only once.
+let last = { text: '', slow: false, at: 0 };
+
 export function speak(text: string, slow = false) {
   if (!canSpeak()) return;
+  const now = Date.now();
+  if (text === last.text && slow === last.slow && now - last.at < 600) return;
+  last = { text, slow, at: now };
   speechSynthesis.cancel();
   const u = new SpeechSynthesisUtterance(text);
   u.lang = 'sk-SK';

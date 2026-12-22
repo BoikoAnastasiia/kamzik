@@ -44,7 +44,7 @@ export function WordBank({ ex, checked, answer, onChange }: ExerciseProps<'word_
     <div>
       {ex.mode === 'listen' ? (
         <>
-          <Title>Нажмите, что услышали</Title>
+          <Title>Соберите фразу, которую услышали</Title>
           <div className="mb-8 flex items-center justify-center gap-4">
             <Speaker text={ex.prompt} size="lg" />
             <Speaker text={ex.prompt} slow />
