@@ -18,7 +18,7 @@
       "runtimeArgs": [
         "run",
         "--project",
-        "apps/api/src/SlovakDuolingo.Api"
+        "apps/api/src/Kamzik.Api"
       ],
       "port": 5085
     }

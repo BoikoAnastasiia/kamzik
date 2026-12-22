@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Kamzik.Api/Kamzik.Api.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Kamzik.Api.Tests/Kamzik.Api.Tests.csproj" />
+  </Folder>
+</Solution>

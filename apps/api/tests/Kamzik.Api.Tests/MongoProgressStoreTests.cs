@@ -1,8 +1,8 @@
 using MongoDB.Driver;
-using SlovakDuolingo.Api.Progress;
+using Kamzik.Api.Progress;
 using Testcontainers.MongoDb;
 
-namespace SlovakDuolingo.Api.Tests;
+namespace Kamzik.Api.Tests;
 
 /// <summary>Runs against a real MongoDB in Docker.</summary>
 public sealed class MongoProgressStoreTests : IAsyncLifetime

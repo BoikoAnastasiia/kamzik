@@ -3,7 +3,7 @@ using Microsoft.AspNetCore.Authentication;
 using Microsoft.AspNetCore.Authentication.Cookies;
 using Microsoft.Extensions.Options;
 
-namespace SlovakDuolingo.Api.Auth;
+namespace Kamzik.Api.Auth;
 
 public sealed record GoogleLoginRequest(string Credential);
 public sealed record MeResponse(string Email, string? Name, string? Picture);

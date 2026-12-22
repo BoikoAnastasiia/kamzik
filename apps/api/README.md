@@ -1,4 +1,4 @@
-# Slovak Duolingo API (C# / ASP.NET Core)
+# Kamzík API (C# / ASP.NET Core)
 
 Saves learning progress for signed-in users. Google sign-in, MongoDB Atlas.
 
@@ -48,12 +48,12 @@ Secrets never go in the repo. Locally they live in .NET user-secrets
 5. In your own terminal (so the password never passes through chat):
 
 ```bash
-dotnet user-secrets set "Mongo:ConnectionString" "mongodb+srv://..." --project apps/api/src/SlovakDuolingo.Api
+dotnet user-secrets set "Mongo:ConnectionString" "mongodb+srv://..." --project apps/api/src/Kamzik.Api
 ```
 
 ### 2. Google sign-in (free)
 
-1. https://console.cloud.google.com → create a project, e.g. "slovak-duolingo".
+1. https://console.cloud.google.com → create a project, e.g. "kamzik".
 2. **Google Auth Platform** → Get started: app name, your email; Audience
    **External**. While it is in "Testing", add your Gmail under **Test users**.
 3. **Clients** → Create client → **Web application**. Authorized JavaScript
@@ -61,11 +61,11 @@ dotnet user-secrets set "Mongo:ConnectionString" "mongodb+srv://..." --project a
 4. Copy the **Client ID**, then:
 
 ```bash
-dotnet user-secrets set "Auth:GoogleClientId" "1234-abc.apps.googleusercontent.com" --project apps/api/src/SlovakDuolingo.Api
+dotnet user-secrets set "Auth:GoogleClientId" "1234-abc.apps.googleusercontent.com" --project apps/api/src/Kamzik.Api
 ```
 
 ```bash
-dotnet user-secrets set "Auth:AllowedEmails:0" "you@gmail.com" --project apps/api/src/SlovakDuolingo.Api
+dotnet user-secrets set "Auth:AllowedEmails:0" "you@gmail.com" --project apps/api/src/Kamzik.Api
 ```
 
 Restart `npm run api`. The sign-in sheet now shows Google's button.

@@ -1,4 +1,4 @@
-namespace SlovakDuolingo.Api.Auth;
+namespace Kamzik.Api.Auth;
 
 public sealed class AuthOptions
 {

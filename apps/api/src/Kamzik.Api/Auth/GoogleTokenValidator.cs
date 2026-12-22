@@ -1,7 +1,7 @@
 using Google.Apis.Auth;
 using Microsoft.Extensions.Options;
 
-namespace SlovakDuolingo.Api.Auth;
+namespace Kamzik.Api.Auth;
 
 public sealed record GoogleUser(string Email, string? Name, string? Picture);
 

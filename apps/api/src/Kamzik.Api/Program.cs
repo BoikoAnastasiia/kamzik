@@ -1,7 +1,7 @@
 using Microsoft.AspNetCore.Authentication.Cookies;
 using MongoDB.Driver;
-using SlovakDuolingo.Api.Auth;
-using SlovakDuolingo.Api.Progress;
+using Kamzik.Api.Auth;
+using Kamzik.Api.Progress;
 
 var builder = WebApplication.CreateBuilder(args);
 

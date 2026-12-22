@@ -1,7 +1,7 @@
 using System.Security.Claims;
-using SlovakDuolingo.Api.Auth;
+using Kamzik.Api.Auth;
 
-namespace SlovakDuolingo.Api.Progress;
+namespace Kamzik.Api.Progress;
 
 public sealed record ProgressResponse(int Version, UserProgress? Progress);
 public sealed record SaveProgressRequest(int BaseVersion, UserProgress Progress);

@@ -2,9 +2,9 @@ using Microsoft.AspNetCore.Hosting;
 using Microsoft.AspNetCore.Mvc.Testing;
 using Microsoft.Extensions.DependencyInjection;
 using Microsoft.Extensions.DependencyInjection.Extensions;
-using SlovakDuolingo.Api.Auth;
+using Kamzik.Api.Auth;
 
-namespace SlovakDuolingo.Api.Tests;
+namespace Kamzik.Api.Tests;
 
 /// <summary>Runs the real API in memory, with a fake Google check and an in-memory store.</summary>
 public sealed class ApiFactory : WebApplicationFactory<Program>

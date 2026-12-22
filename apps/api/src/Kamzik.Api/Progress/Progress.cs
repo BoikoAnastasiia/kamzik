@@ -1,4 +1,4 @@
-namespace SlovakDuolingo.Api.Progress;
+namespace Kamzik.Api.Progress;
 
 // The learner's progress. Same shape as the store in apps/web/src/store.ts.
 

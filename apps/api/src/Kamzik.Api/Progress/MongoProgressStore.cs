@@ -4,7 +4,7 @@ using MongoDB.Bson.Serialization.Options;
 using MongoDB.Bson.Serialization.Serializers;
 using MongoDB.Driver;
 
-namespace SlovakDuolingo.Api.Progress;
+namespace Kamzik.Api.Progress;
 
 public sealed class MongoOptions
 {
@@ -21,7 +21,7 @@ public sealed class MongoProgressStore : IProgressStore
     {
         ConventionRegistry.Register("app",
             new ConventionPack { new CamelCaseElementNameConvention(), new IgnoreExtraElementsConvention(true) },
-            t => t.Namespace?.StartsWith("SlovakDuolingo") == true);
+            t => t.Namespace?.StartsWith("Kamzik") == true);
 
         // Words and exercise ids are used as keys. Store dictionaries as [{k, v}] arrays
         // so any key (with dots, $ or spaces) is safe in MongoDB.

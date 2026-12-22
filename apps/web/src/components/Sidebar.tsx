@@ -15,7 +15,7 @@ export function Sidebar() {
     <aside className="fixed inset-y-0 left-0 hidden w-80 flex-col gap-4 overflow-y-auto border-r-2 border-slate-100 bg-white px-5 py-6 lg:flex">
       <div className="flex items-center gap-2 px-1">
         <Mascot size={44} />
-        <span className="text-2xl font-extrabold tracking-tight text-brand">slovenčina</span>
+        <span className="text-2xl font-extrabold tracking-tight text-brand">kamzík</span>
       </div>
       <Profile />
       <Achievements />

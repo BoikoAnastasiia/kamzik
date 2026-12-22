@@ -1,6 +1,6 @@
 using System.Collections.Concurrent;
 
-namespace SlovakDuolingo.Api.Progress;
+namespace Kamzik.Api.Progress;
 
 public abstract record SaveResult
 {

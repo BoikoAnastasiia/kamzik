@@ -1,9 +1,9 @@
 using System.Net;
 using System.Net.Http.Json;
-using SlovakDuolingo.Api.Auth;
-using SlovakDuolingo.Api.Progress;
+using Kamzik.Api.Auth;
+using Kamzik.Api.Progress;
 
-namespace SlovakDuolingo.Api.Tests;
+namespace Kamzik.Api.Tests;
 
 public sealed class ApiTests(ApiFactory factory) : IClassFixture<ApiFactory>
 {

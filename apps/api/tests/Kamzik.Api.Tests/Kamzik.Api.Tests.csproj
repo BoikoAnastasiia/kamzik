@@ -21,7 +21,7 @@
   </ItemGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\..\src\SlovakDuolingo.Api\SlovakDuolingo.Api.csproj" />
+    <ProjectReference Include="..\..\src\Kamzik.Api\Kamzik.Api.csproj" />
   </ItemGroup>
 
 </Project>

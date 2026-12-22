@@ -1,5 +1,5 @@
 {
-  "name": "slovak-duolingo",
+  "name": "kamzik",
   "private": true,
   "version": "0.0.0",
   "type": "module",
@@ -19,7 +19,7 @@
     "audio-index": "tsx scripts/audio-index.ts",
     "build-units": "tsx scripts/build-units.ts",
     "dev": "npm run dev -w @sk/web",
-    "api": "dotnet run --project apps/api/src/SlovakDuolingo.Api",
+    "api": "dotnet run --project apps/api/src/Kamzik.Api",
     "test:api": "dotnet test apps/api"
   },
   "devDependencies": {
