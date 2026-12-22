@@ -5,6 +5,7 @@ import { allLessons, lessonXp, loadCourse, type Course, type CourseLesson, type 
 import { useProgress, useStreak, useTodayXp } from '../store';
 import { AccountButton } from '../components/Account';
 import { DecorStrip, Sidebar } from '../components/Sidebar';
+import { Icon } from '../components/Icon';
 
 const KIND: Record<LessonKind, { label: string }> = {
   vocabulary: { label: 'Новые слова' },
@@ -132,14 +133,12 @@ function TopBar() {
   return (
     <header className="sticky top-0 z-10 border-b-2 border-slate-100 bg-white/95 backdrop-blur lg:hidden">
       <div className="mx-auto flex max-w-xl items-center gap-4 px-4 py-3 font-bold">
-        <span className="text-2xl" title="Slovenčina">
-          🇸🇰
+        <Icon name="flagSk" size={30} title="Словацкий" />
+        <span className={`flex items-center gap-1 text-lg ${streak.activeToday ? 'text-orange-500' : 'text-slate-400'}`} title="Дней подряд">
+          <Icon name="flame" size={26} className={streak.activeToday ? '' : 'grayscale'} /> {streak.count}
         </span>
-        <span className={streak.activeToday ? 'text-orange-500' : 'text-slate-400'} title="Дней подряд">
-          🔥 {streak.count}
-        </span>
-        <span className="text-amber-500" title="Всего опыта">
-          ⚡ {xp}
+        <span className="flex items-center gap-1 text-lg text-amber-500" title="Всего опыта">
+          <Icon name="bolt" size={26} /> {xp}
         </span>
         <button
           type="button"
@@ -157,7 +156,7 @@ function TopBar() {
       {hasDone && (
         <div className="mx-auto max-w-xl px-4 pb-3">
           <button type="button" onClick={() => navigate('practice')} className="btn w-full border-amber-500 bg-amber-400 py-2 text-white">
-            🏋️ Тренировка
+            <Icon name="dumbbell" size={22} className="mr-2" /> Тренировка
           </button>
         </div>
       )}

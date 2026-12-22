@@ -1,6 +1,7 @@
 import { stripAccents, type DiffPart } from '@sk/shared';
 import { Mascot } from '../components/Mascot';
 import type { Feedback as FB } from './evaluate';
+import { Icon } from '../components/Icon';
 
 const TITLES = {
   correct: 'Отлично!',
@@ -35,8 +36,10 @@ export function Feedback({
       <div className="mx-auto flex max-w-5xl flex-col gap-3 sm:flex-row sm:items-center sm:gap-6">
         <Mascot size={80} mood={ok ? 'happy' : 'sad'} className="hidden shrink-0 sm:block" />
         <div className="min-w-0 flex-1 space-y-2">
-        <p className="text-xl font-extrabold">
-          {ok ? '✓ ' : fb.verdict === 'accents' ? '⚠ ' : '✗ '}
+        <p className="flex items-center gap-2 text-xl font-extrabold">
+          <span className="grid h-8 w-8 shrink-0 place-items-center rounded-full bg-white/25">
+            <Icon name={ok ? 'check' : fb.verdict === 'accents' ? 'warning' : 'cross'} size={20} />
+          </span>
           {fb.lenient ? 'Засчитано! Но проверьте диакритику' : TITLES[fb.verdict]}
         </p>
         {fb.diff && <Diff parts={capitalized(fb.diff, fb.correctText)} />}
@@ -57,7 +60,12 @@ export function Feedback({
             Ещё вариант: <span lang="sk">{fb.correctText}</span>
           </p>
         )}
-        {fb.note && <p className="whitespace-pre-line text-sm opacity-90">💡 {fb.note}</p>}
+        {fb.note && (
+          <p className="flex gap-2 whitespace-pre-line text-sm opacity-95">
+            <Icon name="bulb" size={20} className="mt-px" />
+            <span>{fb.note}</span>
+          </p>
+        )}
         </div>
         <div className="flex items-center gap-3 sm:flex-col-reverse sm:items-end">
           {!ok && onMineIsRight && (

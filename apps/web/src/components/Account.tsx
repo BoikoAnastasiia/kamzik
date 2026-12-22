@@ -54,7 +54,7 @@ function AccountSheet({ onClose }: { onClose: () => void }) {
             <p className="mb-4 font-bold">{me.email}</p>
             <p className="mb-6 text-sm text-slate-500">
               {sync === 'syncing' && 'Синхронизация…'}
-              {sync === 'synced' && lastSynced && `✓ Прогресс сохранён ${new Date(lastSynced).toLocaleTimeString('ru')}`}
+              {sync === 'synced' && lastSynced && `Прогресс сохранён ${new Date(lastSynced).toLocaleTimeString('ru')}`}
               {sync === 'error' && <span className="text-red-600">Не удалось сохранить. Попробуйте ещё раз.</span>}
             </p>
             <div className="flex gap-3">

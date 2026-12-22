@@ -6,6 +6,7 @@ import { allLessons, lessonXp, loadCourse, loadLesson, PERFECT_BONUS, PRACTICE_X
 import { LessonPlayer, type SessionStats } from '../lesson/LessonPlayer';
 import { buildPractice } from '../lesson/practice';
 import { useProgress, useStreak } from '../store';
+import { Icon } from '../components/Icon';
 
 type Mode = { kind: 'lesson'; lessonId: string } | { kind: 'practice' };
 
@@ -66,7 +67,7 @@ function Result({ total, mistakes, xp }: SessionStats & { xp: number }) {
       <div className="grid w-full max-w-sm grid-cols-3 gap-3">
         <Stat label="Опыт" value={`+${xp}`} color="border-amber-400 text-amber-500" />
         <Stat label="Точность" value={`${accuracy}%`} color="border-green-500 text-green-600" />
-        <Stat label="Серия" value={`${streak.count} 🔥`} color="border-orange-400 text-orange-500" />
+        <Stat label="Серия" value={<>{streak.count} <Icon name="flame" size={26} /></>} color="border-orange-400 text-orange-500" />
       </div>
       <button type="button" autoFocus onClick={() => navigate('')} className="btn w-full max-w-sm border-brand-dark bg-brand text-white">
         Продолжить
@@ -75,11 +76,11 @@ function Result({ total, mistakes, xp }: SessionStats & { xp: number }) {
   );
 }
 
-function Stat({ label, value, color }: { label: string; value: string; color: string }) {
+function Stat({ label, value, color }: { label: string; value: React.ReactNode; color: string }) {
   return (
     <div className={`rounded-2xl border-2 ${color} p-3 text-center`}>
       <div className="text-xs font-bold uppercase">{label}</div>
-      <div className="text-2xl font-extrabold">{value}</div>
+      <div className="flex items-center justify-center gap-1 text-2xl font-extrabold">{value}</div>
     </div>
   );
 }

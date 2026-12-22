@@ -9,6 +9,7 @@ import { FillGap, ListenType, TranslateRuSk, TranslateSkRu } from './exercises/T
 import { WordBank, wordBankWords } from './exercises/WordBank';
 import { GapChoice, SpellChoice } from './exercises/Choice';
 import { ListenQuestion } from './exercises/Dialog';
+import { Icon } from '../components/Icon';
 
 export interface SessionStats {
   total: number;
@@ -130,7 +131,7 @@ export function LessonPlayer({
 
       <main key={`${ex.id}-${queue.length}`} className="w-full flex-1 overflow-y-auto">
         <div className="mx-auto flex min-h-full w-full max-w-2xl flex-col justify-center px-4 py-8 sm:px-6 sm:py-12">
-        {mistakes.has(ex.id) && !fb && <p className="mb-3 text-sm font-bold uppercase text-amber-600">↻ Ещё раз</p>}
+        {mistakes.has(ex.id) && !fb && <p className="mb-3 flex items-center gap-1.5 text-sm font-bold uppercase text-amber-600"><Icon name="repeat" size={18} /> Ещё раз</p>}
         {ex.type === 'multiple_choice' && <MultipleChoice ex={ex} {...props} />}
         {ex.type === 'match_pairs' && <MatchPairs ex={ex} {...props} />}
         {ex.type === 'translate_ru_sk' && <TranslateRuSk ex={ex} {...props} />}

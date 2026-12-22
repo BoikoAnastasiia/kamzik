@@ -3,6 +3,7 @@ import type { DialogLine } from '@sk/shared';
 import { playLine, playLines, stopAudio } from '../../speech';
 import { Options } from './Choice';
 import { Title, type ExerciseProps } from './types';
+import { Icon } from '../../components/Icon';
 
 /** Chat bubbles of a dialog; the learner's own lines sit on the right. */
 export function DialogLines({
@@ -33,7 +34,7 @@ export function DialogLines({
               }`}
               title="Прослушать"
             >
-              <span className="mr-2">🔊</span>
+              <Icon name="speaker" size={20} className="mr-2 text-sky-500" />
               {showText ? <span lang="sk">{l.sk}</span> : <span className="text-slate-400">• • •</span>}
               {showRu && <span className="mt-1 block text-sm text-slate-500">{l.ru}</span>}
             </button>
@@ -89,7 +90,7 @@ export function ListenQuestion({ ex, checked, answer, onChange }: ExerciseProps<
           onClick={play}
           className="btn border-sky-600 bg-sky-500 text-white"
         >
-          🔊 {playing >= 0 ? `Реплика ${playing + 1} из ${ex.lines.length}` : 'Слушать'}
+          <Icon name="speaker" size={22} className="mr-2" /> {playing >= 0 ? `Реплика ${playing + 1} из ${ex.lines.length}` : 'Слушать'}
         </button>
         {!checked && (
           <button type="button" onClick={() => setShowText(!showText)} className="text-sm font-bold text-slate-400 underline">
