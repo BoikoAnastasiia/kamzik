@@ -59,7 +59,11 @@ async function synth(text: string, rate: string): Promise<Buffer> {
       },
       body: ssml,
     }).catch(() => null);
-    if (res?.ok) return Buffer.from(await res.arrayBuffer());
+    if (res?.ok) {
+      const wav = Buffer.from(await res.arrayBuffer());
+      if (wav.length > 1000) return wav; // a bare 44-byte header means nothing was said
+      throw new Error(`Azure returned no sound for "${text}"`);
+    }
     if (res?.status === 401) throw new Error('Azure did not accept the key (401): check AZURE_SPEECH_KEY and region.');
     if (attempt >= 5) throw new Error(`Azure failed: ${res?.status ?? 'network error'}`);
     await sleep(3000 + attempt * 4000);

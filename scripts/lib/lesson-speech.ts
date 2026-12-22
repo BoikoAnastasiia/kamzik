@@ -15,7 +15,7 @@ export function lessonPhrases(file: string): Phrase[] {
   const { exercises } = JSON.parse(readFileSync(file, 'utf8')) as { exercises: Ex[] };
   const out = new Map<string, Phrase>();
   const add = (text: string | undefined, rate = NORMAL) => {
-    if (text?.trim()) out.set(`${rate}|${text}`, { text, rate });
+    if (text && /\p{L}/u.test(text)) out.set(`${rate}|${text}`, { text, rate });
   };
   for (const e of exercises) {
     switch (e.type) {
@@ -23,6 +23,7 @@ export function lessonPhrases(file: string): Phrase[] {
         for (const p of e.pairs) add(p.sk);
         break;
       case 'multiple_choice':
+        if (e.context) break; // a dialog turn: its lines have recordings of their own
         if (e.promptLang === 'sk') add(e.prompt);
         else if (!e.context) for (const o of e.options) add(o);
         break;
