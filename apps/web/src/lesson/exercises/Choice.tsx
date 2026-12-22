@@ -87,7 +87,7 @@ export function GapChoice({ ex, checked, answer, onChange }: ExerciseProps<'gap_
 export function SpellChoice({ ex, checked, answer, onChange }: ExerciseProps<'spell_choice'>) {
   return (
     <div>
-      <Title>Как правильно пишется?</Title>
+      <Title>{ex.title ?? 'Как правильно пишется?'}</Title>
       <Bubble>{ex.prompt}</Bubble>
       <Options options={ex.options} right={ex.answer} checked={checked} answer={answer} onChange={onChange} />
     </div>

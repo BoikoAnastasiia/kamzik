@@ -9,6 +9,7 @@ import { z } from 'zod';
 import { type Exercise, LessonExercises, Sentence, type VocabItem } from '@sk/shared';
 import { allLessons, fold, lessonContext, loadCurriculum, rng, shuffle } from './lib/lessons';
 import { loadTraps } from './lib/traps';
+import { confusionsFor } from './lib/confusions';
 
 const SentenceFile = z.object({
   lessonId: z.string(),
@@ -115,6 +116,8 @@ out.push({
 // ---- Sentence exercises (from the hand-written sentences) ----
 const tile = (w: string) => w.replace(/[.,!?;:"„“«»…]+/g, '');
 if (tapOnly) buildTapSentences();
+// Numbers, men's numerals, plural adjectives: what Russian speakers mix up.
+if (tapOnly) out.push(...confusionsFor(a2Index, lessonId, rand));
 else {
 
 const withGap = shuffle(sentences.filter((s) => s.gap), rand);
@@ -209,7 +212,7 @@ gapSentences.forEach((s, i) => {
 
 // ---- Order: warm-up word exercises first, then the rest mixed ----
 const warmUp: Exercise[] = out.filter(
-  (e) => e.type === 'match_pairs' || e.type === 'multiple_choice' || e.type === 'spell_choice',
+  (e) => e.type === 'match_pairs' || e.type === 'multiple_choice' || (e.type === 'spell_choice' && !e.title),
 );
 const main = shuffle(
   out.filter((e) => !warmUp.includes(e)),

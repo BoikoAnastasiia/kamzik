@@ -145,6 +145,8 @@ export const GapChoice = Base.extend({
 /** "How is it spelled?": the right spelling among look-alikes with wrong accents. */
 export const SpellChoice = Base.extend({
   type: z.literal('spell_choice'),
+  /** Heading; default "Как правильно пишется?". */
+  title: z.string().optional(),
   /** Russian meaning. */
   prompt: z.string(),
   options: z.array(z.string()).min(2).max(4),

@@ -1,0 +1,50 @@
+{
+  "_about": "Hand-written drills on what Russian speakers mix up in Slovak. Each tap-only lesson gets 3, taken in turn from the topics (scripts/lib/confusions.ts). gap: a sentence with a blank; phrase: pick the right phrase. A wrong pick shows `note` if given, else the topic rule.",
+  "topics": {
+    "num24": "2, 3, 4 + обычное множественное число, как без числа: dva malé domy, tri nové knihy, štyri eurá. В русском тут родительный падеж (два маленьких дома), в словацком — нет.\ndva — для мужского рода (dva domy), dve — для женского и среднего (dve ženy, dve autá).",
+    "num5": "5 и больше (päť, šesť, desať…), а также veľa, málo, koľko — родительный падеж множественного числа, как в русском: päť malých domov, desať eur, veľa ľudí.",
+    "masc": "Мужчин считают особыми числительными: dvaja, traja, štyria muži (+ обычное мн. число). С пяти — piati muži или päť mužov. Женщин и вещи — dve/dva, tri, štyri.\nПосле mám, vidím (кого?) — dvoch, troch, štyroch: mám dvoch bratov.",
+    "adj": "Прилагательное во мн. числе: о мужчинах -í (mladí muži, noví kolegovia, milí ľudia), обо всём остальном -é (mladé ženy, nové domy, malé deti).\nТак же ten → tí muži, но tie ženy, tie domy; môj → moji kolegovia, но moje sestry."
+  },
+  "items": [
+    { "topic": "num24", "ru": "У меня две сестры.", "before": "Mám ", "after": " sestry.", "options": ["dve", "dva", "dvoch"], "answer": "dve", "note": "sestra — женский род: dve sestry." },
+    { "topic": "num24", "ru": "Там два маленьких дома.", "before": "Tam sú dva ", "after": " domy.", "options": ["malé", "malých", "malý"], "answer": "malé" },
+    { "topic": "num24", "ru": "У нас три новые машины.", "before": "Máme tri ", "after": " autá.", "options": ["nové", "nových", "novej"], "answer": "nové" },
+    { "topic": "num24", "ru": "Я купила четыре яблока.", "before": "Kúpila som štyri ", "after": ".", "options": ["jablká", "jabĺk", "jablka"], "answer": "jablká", "note": "jabĺk — родительный (päť jabĺk). После štyri — обычное мн. число: štyri jablká (с долгой á)." },
+    { "topic": "num24", "phrase": true, "ru": "две пачки семечек", "options": ["dve vrecúška semienok", "dva vrecúšok semienok", "dve vrecúšok semienok"], "answer": "dve vrecúška semienok", "note": "dve vrecúška — обычное мн. число (2–4). А semienok — родительный, как в русском: пачка чего?" },
+    { "topic": "num24", "ru": "Это стоит три евро.", "before": "Stojí to tri ", "after": ".", "options": ["eurá", "eur", "euro"], "answer": "eurá", "note": "2–4: dve, tri, štyri eurá. С пяти: päť eur." },
+    { "topic": "num24", "ru": "Мне нужны два билета.", "before": "Potrebujem dva ", "after": ".", "options": ["lístky", "lístkov", "lístka"], "answer": "lístky" },
+    { "topic": "num24", "ru": "У неё трое маленьких детей.", "before": "Má tri ", "after": " deti.", "options": ["malé", "malých", "malí"], "answer": "malé", "note": "2–4 — обычное мн. число: tri malé deti. deti — не «мужчины», поэтому -é." },
+    { "topic": "num24", "phrase": true, "ru": "две чашки кофе", "options": ["dve šálky kávy", "dve šálok kávy", "dva šálky kávy"], "answer": "dve šálky kávy", "note": "šálka — женский род: dve šálky. Кофе — чего? kávy, как в русском." },
+    { "topic": "num24", "phrase": true, "ru": "два больших окна", "options": ["dve veľké okná", "dva veľkých okien", "dve veľkých okná"], "answer": "dve veľké okná", "note": "okno — средний род: dve okná. 2–4 — обычное мн. число: veľké okná." },
+
+    { "topic": "num5", "ru": "Здесь пять маленьких домов.", "before": "Je tu päť ", "after": " domov.", "options": ["malých", "malé", "malí"], "answer": "malých" },
+    { "topic": "num5", "ru": "Это стоит десять евро.", "before": "Stojí to desať ", "after": ".", "options": ["eur", "eurá", "euro"], "answer": "eur", "note": "С пяти — родительный: päť eur, desať eur. А 2–4: tri eurá." },
+    { "topic": "num5", "ru": "У меня шесть новых книг.", "before": "Mám šesť nových ", "after": ".", "options": ["kníh", "knihy", "knihov"], "answer": "kníh", "note": "kniha → kníh (родительный мн. ч., с долгой í)." },
+    { "topic": "num5", "phrase": true, "ru": "пять больших окон", "options": ["päť veľkých okien", "päť veľké okná", "päť veľkých okná"], "answer": "päť veľkých okien" },
+    { "topic": "num5", "ru": "Сколько у тебя детей?", "before": "Koľko máš ", "after": "?", "options": ["detí", "deti", "dieťa"], "answer": "detí", "note": "koľko + родительный: koľko detí, koľko eur." },
+    { "topic": "num5", "ru": "В парке много людей.", "before": "V parku je veľa ", "after": ".", "options": ["ľudí", "ľudia", "človeka"], "answer": "ľudí", "note": "veľa + родительный: veľa ľudí. ľudia — это «люди» без числа." },
+    { "topic": "num5", "ru": "Мы ждали двадцать минут.", "before": "Čakali sme dvadsať ", "after": ".", "options": ["minút", "minúty", "minúta"], "answer": "minút", "note": "С пяти — родительный: dvadsať minút. А tri minúty." },
+    { "topic": "num5", "phrase": true, "ru": "пять пачек семечек", "options": ["päť vrecúšok semienok", "päť vrecúška semienok", "päť vrecúšky semienok"], "answer": "päť vrecúšok semienok" },
+
+    { "topic": "masc", "ru": "У меня два брата.", "before": "Mám ", "after": " bratov.", "options": ["dvoch", "dvaja", "dva"], "answer": "dvoch", "note": "Mám (кого?) — dvoch bratov. dvaja — когда братья сами что-то делают: dvaja bratia prišli." },
+    { "topic": "masc", "ru": "Пришли три студента.", "before": "Prišli ", "after": " študenti.", "options": ["traja", "tri", "troch"], "answer": "traja" },
+    { "topic": "masc", "ru": "Здесь работают четыре врача.", "before": "Pracujú tu ", "after": " lekári.", "options": ["štyria", "štyri", "štyroch"], "answer": "štyria" },
+    { "topic": "masc", "ru": "Два мальчика играют в футбол.", "before": "", "after": " chlapci hrajú futbal.", "options": ["Dvaja", "Dva", "Dve"], "answer": "Dvaja" },
+    { "topic": "masc", "ru": "Здесь две женщины и двое мужчин.", "before": "Sú tu dve ženy a ", "after": " muži.", "options": ["dvaja", "dva", "dve"], "answer": "dvaja", "note": "Женщины — dve ženy, мужчины — dvaja muži." },
+    { "topic": "masc", "phrase": true, "ru": "два новых коллеги (мужчины)", "options": ["dvaja noví kolegovia", "dva nové kolegovia", "dvaja nových kolegov"], "answer": "dvaja noví kolegovia", "note": "Мужчины: dvaja + noví (-í) + kolegovia." },
+    { "topic": "masc", "phrase": true, "ru": "пятеро мужчин", "options": ["piati muži", "päť muži", "piati mužov"], "answer": "piati muži", "note": "С пяти можно двумя способами: piati muži или päť mužov. Смешивать нельзя." },
+
+    { "topic": "adj", "ru": "Мои коллеги (мужчины) очень молодые.", "before": "Moji kolegovia sú veľmi ", "after": ".", "options": ["mladí", "mladé", "mladý"], "answer": "mladí" },
+    { "topic": "adj", "ru": "Мои подруги очень молодые.", "before": "Moje kamarátky sú veľmi ", "after": ".", "options": ["mladé", "mladí", "mladá"], "answer": "mladé" },
+    { "topic": "adj", "ru": "Эти дома новые.", "before": "Tie domy sú ", "after": ".", "options": ["nové", "noví", "nový"], "answer": "nové", "note": "dom — мужской род, но не человек: tie domy sú nové." },
+    { "topic": "adj", "ru": "Наши соседи — милые люди.", "before": "Naši susedia sú ", "after": " ľudia.", "options": ["milí", "milé", "milý"], "answer": "milí", "note": "ľudia считаются как мужчины: milí ľudia." },
+    { "topic": "adj", "ru": "Дети уставшие.", "before": "Deti sú ", "after": ".", "options": ["unavené", "unavení", "unavený"], "answer": "unavené", "note": "deti — не «мужчины» в грамматике: deti sú unavené, malé deti." },
+    { "topic": "adj", "ru": "Студенты новые.", "before": "Študenti sú ", "after": ".", "options": ["noví", "nové", "nový"], "answer": "noví" },
+    { "topic": "adj", "phrase": true, "ru": "эти мужчины", "options": ["tí muži", "tie muži", "ti muži"], "answer": "tí muži" },
+    { "topic": "adj", "phrase": true, "ru": "эти женщины", "options": ["tie ženy", "tí ženy", "tá ženy"], "answer": "tie ženy" },
+    { "topic": "adj", "ru": "Мои братья высокие.", "before": "Moji bratia sú ", "after": ".", "options": ["vysokí", "vysoké", "vysoký"], "answer": "vysokí" },
+    { "topic": "adj", "ru": "Мои сёстры высокие.", "before": "Moje sestry sú ", "after": ".", "options": ["vysoké", "vysokí", "vysoká"], "answer": "vysoké" },
+    { "topic": "adj", "ru": "Это хорошие друзья.", "before": "To sú ", "after": " priatelia.", "options": ["dobrí", "dobré", "dobrý"], "answer": "dobrí" }
+  ]
+}
