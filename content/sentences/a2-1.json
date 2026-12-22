@@ -46,7 +46,7 @@
         "skAlternatives": ["Zajtra mám s lektorkou konzultáciu."],
         "gap": { "form": "lektorkou", "baseForm": "lektorka", "otherForms": ["lektorka", "lektorku"], "noteRu": "творительный падеж после s (с кем?)" } },
       { "sk": "Na kongrese bolo veľa ľudí z Indie.", "ru": "На конгрессе было много людей из Индии.", "targetWords": ["kongres", "India"],
-        "gap": { "form": "Indie", "baseForm": "India", "otherForms": ["India", "Indii"], "noteRu": "родительный падеж после z (откуда?)" } },
+        "gap": { "form": "Indie", "baseForm": "India", "otherForms": ["India", "Indii"], "noteRu": "Откуда? z + родительный. Женские слова на -ia (India, Ázia, Mária) и на мягкую согласную + a (ulica, práca) в родительном кончаются на -e: z Indie, z Ázie, z práce. Твёрдые на -a — на -y: z Ameriky, z Afriky.\nIndii — это «в Индии»: v Indii (местный падеж)." } },
       { "sk": "Večer ideme do kina na komédiu.", "ru": "Вечером мы идём в кино на комедию.", "targetWords": ["komédia"],
         "skAlternatives": ["Večer ideme na komédiu do kina."],
         "ruAlternatives": ["Вечером идём в кино на комедию.", "Вечером мы идём на комедию в кино."],
