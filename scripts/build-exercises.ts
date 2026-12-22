@@ -31,7 +31,11 @@ const TAP_ONLY_LESSONS = 30;
 const a2Index = allLessons(curriculum)
   .filter((l) => l.id.startsWith('a2-'))
   .findIndex((l) => l.id === lessonId);
-const tapOnly = a2Index >= 0 && a2Index < TAP_ONLY_LESSONS;
+// Section 1 of the new path is for beginners of A2: tap-only as well.
+const s1Index = allLessons(curriculum)
+  .filter((l) => l.id.startsWith('s1-'))
+  .findIndex((l) => l.id === lessonId);
+const tapOnly = (a2Index >= 0 && a2Index < TAP_ONLY_LESSONS) || s1Index >= 0;
 // In the first A2 lessons a tile task has at most one vowel-length look-alike.
 const EASY_LENGTH_LESSONS = 10;
 const LENGTH: Record<string, string> = { á: 'a', é: 'e', í: 'i', ó: 'o', ú: 'u', ý: 'y', ĺ: 'l', ŕ: 'r', ô: 'o' };
@@ -123,7 +127,7 @@ out.push({
 const tile = (w: string) => w.replace(/[.,!?;:"„“«»…]+/g, '');
 if (tapOnly) buildTapSentences();
 // Numbers, men's numerals, plural adjectives: what Russian speakers mix up.
-if (tapOnly) out.push(...confusionsFor(a2Index, lessonId, rand));
+if (tapOnly) out.push(...confusionsFor(a2Index >= 0 ? a2Index : s1Index, lessonId, rand));
 else {
 
 const withGap = shuffle(sentences.filter((s) => s.gap), rand);
@@ -256,7 +260,7 @@ function buildTapSentences() {
     // Accent look-alikes of two words of the sentence. In the first lessons at
     // most one of them is about vowel length (krásná, lektórka): those are the
     // hard ones. Softness look-alikes (ďeti, nedelu) are not limited.
-    let lengthLeft = a2Index < EASY_LENGTH_LESSONS ? 1 : 2;
+    let lengthLeft = a2Index < EASY_LENGTH_LESSONS ? 1 : 2; // section 1 (a2Index -1) counts as easy
     let picked = 0;
     for (const w of shuffle(answer.filter((w) => traps.wrongFor(w).length), rand)) {
       if (picked >= 2) break;

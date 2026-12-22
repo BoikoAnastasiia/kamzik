@@ -1,9 +1,22 @@
 // Helpers shared by scripts/sentences.ts and scripts/build-exercises.ts.
-import { readFileSync } from 'node:fs';
-import { Curriculum, type Lesson, type VocabItem } from '@sk/shared';
+import { existsSync, readFileSync } from 'node:fs';
+import { z } from 'zod';
+import { Curriculum, Unit, type Lesson, type VocabItem } from '@sk/shared';
 
+/** Hand-made lessons of the new path's sections (words picked by hand, not from slovake.eu). */
+const SECTIONS_FILE = 'content/curriculum-sections.json';
+const SectionUnits = z.object({ units: z.array(Unit) });
+
+/**
+ * The course plan: data/curriculum.json (from slovake.eu) plus the hand-made
+ * section units, placed before the first unit of their level.
+ */
 export function loadCurriculum(): Curriculum {
-  return Curriculum.parse(JSON.parse(readFileSync('data/curriculum.json', 'utf8')));
+  const c = Curriculum.parse(JSON.parse(readFileSync('data/curriculum.json', 'utf8')));
+  if (!existsSync(SECTIONS_FILE)) return c;
+  const extra = SectionUnits.parse(JSON.parse(readFileSync(SECTIONS_FILE, 'utf8'))).units;
+  for (const level of c.levels) level.units.unshift(...extra.filter((u) => u.level === level.id));
+  return c;
 }
 
 /** All lessons in course order (A1 unit 1 lesson 1 … B2). */

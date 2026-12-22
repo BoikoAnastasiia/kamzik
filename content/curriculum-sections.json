@@ -1,0 +1,89 @@
+{
+  "_about": "Hand-made lessons of the new path's sections. Words are picked by hand to prepare for the unit's dialog and scene (content/units). Loaded by scripts/lib/lessons.ts together with data/curriculum.json; sentences live in content/sentences/<unitId>.json as usual.",
+  "units": [
+    {
+      "id": "s1-1",
+      "level": "a2",
+      "order": 1,
+      "title": "Как дела и выходные",
+      "lessons": [
+        {
+          "id": "s1-1-1",
+          "level": "a2",
+          "unitOrder": 1,
+          "order": 1,
+          "title": "Как дела?",
+          "kind": "vocabulary",
+          "pageCount": 1,
+          "vocabulary": [
+            { "sk": "ako sa máš", "ru": "как дела? (на «ты»)", "pos": "phrase", "group": "Как дела" },
+            { "sk": "ako sa máte", "ru": "как дела? (на «вы»)", "pos": "phrase", "group": "Как дела" },
+            { "sk": "v pohode", "ru": "нормально, без проблем", "pos": "phrase", "group": "Как дела" },
+            { "sk": "dobre", "ru": "хорошо", "pos": "adverb", "group": "Как дела" },
+            { "sk": "zle", "ru": "плохо", "pos": "adverb", "group": "Как дела" },
+            { "sk": "paráda", "ru": "здорово", "pos": "interjection", "group": "Как дела" },
+            { "sk": "bomba", "ru": "классно, бомба", "pos": "interjection", "group": "Как дела" },
+            { "sk": "čau", "ru": "привет; пока", "pos": "interjection", "group": "Приветствия" },
+            { "sk": "ahoj", "ru": "привет; пока", "pos": "interjection", "group": "Приветствия" },
+            { "sk": "dovidenia", "ru": "до свидания", "pos": "interjection", "group": "Приветствия" },
+            { "sk": "ďakujem", "ru": "спасибо", "pos": "interjection", "group": "Приветствия" },
+            { "sk": "prosím", "ru": "пожалуйста; слушаю", "pos": "interjection", "group": "Приветствия" },
+            { "sk": "no jasné", "ru": "ну конечно", "pos": "phrase", "group": "Реакции" },
+            { "sk": "teda", "ru": "ого", "pos": "interjection", "group": "Реакции" },
+            { "sk": "kamarát", "ru": "друг", "pos": "noun", "gender": "masc_animate", "group": "Люди" }
+          ]
+        },
+        {
+          "id": "s1-1-2",
+          "level": "a2",
+          "unitOrder": 1,
+          "order": 2,
+          "title": "Выходные дома",
+          "kind": "vocabulary",
+          "pageCount": 1,
+          "vocabulary": [
+            { "sk": "víkend", "ru": "выходные", "pos": "noun", "gender": "masc_inanimate", "group": "Выходные" },
+            { "sk": "sobota", "ru": "суббота", "pos": "noun", "gender": "fem", "group": "Выходные" },
+            { "sk": "nedeľa", "ru": "воскресенье", "pos": "noun", "gender": "fem", "group": "Выходные" },
+            { "sk": "týždeň", "ru": "неделя", "pos": "noun", "gender": "masc_inanimate", "group": "Выходные" },
+            { "sk": "budúci", "ru": "следующий", "pos": "adjective", "group": "Выходные" },
+            { "sk": "upratovať", "ru": "убирать", "pos": "verb", "group": "Дома" },
+            { "sk": "ležať", "ru": "лежать", "pos": "verb", "group": "Дома" },
+            { "sk": "oddychovať", "ru": "отдыхать", "pos": "verb", "group": "Дома" },
+            { "sk": "obedovať", "ru": "обедать", "pos": "verb", "group": "Дома" },
+            { "sk": "plánovať", "ru": "планировать", "pos": "verb", "group": "Дома" },
+            { "sk": "gauč", "ru": "диван", "pos": "noun", "gender": "masc_inanimate", "group": "Дома" },
+            { "sk": "chladnička", "ru": "холодильник", "pos": "noun", "gender": "fem", "group": "Дома" },
+            { "sk": "návšteva", "ru": "гости, визит", "pos": "noun", "gender": "fem", "group": "Люди" },
+            { "sk": "rodičia", "ru": "родители", "pos": "noun", "gender": "masc_animate", "group": "Люди" }
+          ]
+        },
+        {
+          "id": "s1-1-3",
+          "level": "a2",
+          "unitOrder": 1,
+          "order": 3,
+          "title": "Выходные в горах",
+          "kind": "vocabulary",
+          "pageCount": 1,
+          "vocabulary": [
+            { "sk": "Tatry", "ru": "Татры", "pos": "noun", "gender": "plural_only", "group": "Горы" },
+            { "sk": "hora", "ru": "гора", "pos": "noun", "gender": "fem", "group": "Горы" },
+            { "sk": "pleso", "ru": "горное озеро", "pos": "noun", "gender": "neut", "group": "Горы" },
+            { "sk": "chata", "ru": "домик в горах", "pos": "noun", "gender": "fem", "group": "Горы" },
+            { "sk": "výlet", "ru": "поход, поездка", "pos": "noun", "gender": "masc_inanimate", "group": "Горы" },
+            { "sk": "výhľad", "ru": "вид", "pos": "noun", "gender": "masc_inanimate", "group": "Горы" },
+            { "sk": "počasie", "ru": "погода", "pos": "noun", "gender": "neut", "group": "Погода" },
+            { "sk": "zima", "ru": "холод; зима", "pos": "noun", "gender": "fem", "group": "Погода" },
+            { "sk": "fotiť", "ru": "фотографировать", "pos": "verb", "group": "В походе" },
+            { "sk": "kapustnica", "ru": "капустняк (суп)", "pos": "noun", "gender": "fem", "group": "В походе" },
+            { "sk": "unavený", "ru": "уставший", "pos": "adjective", "group": "В походе" },
+            { "sk": "náročný", "ru": "тяжёлый, трудный", "pos": "adjective", "group": "В походе" },
+            { "sk": "úžasný", "ru": "потрясающий", "pos": "adjective", "group": "В походе" },
+            { "sk": "svokra", "ru": "тёща; свекровь", "pos": "noun", "gender": "fem", "group": "Люди" }
+          ]
+        }
+      ]
+    }
+  ]
+}

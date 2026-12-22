@@ -1,0 +1,945 @@
+{
+  "unitId": "s1-1",
+  "lessons": {
+    "s1-1-1": [
+      {
+        "sk": "Ahoj, Peter! Ako sa máš?",
+        "ru": "Привет, Петер! Как дела?",
+        "ruAlternatives": [
+          "Привет, Петер! Как ты?",
+          "Привет, Петер! Как у тебя дела?"
+        ],
+        "targetWords": [
+          "ahoj",
+          "ako sa máš"
+        ],
+        "gap": {
+          "form": "máš",
+          "baseForm": "mať",
+          "otherForms": [
+            "mám",
+            "máte"
+          ],
+          "noteRu": "Ako sa máš? — «как дела?» другу, на «ты»: máš (ты). máte — на «вы» или многим, mám — «у меня» (я)."
+        }
+      },
+      {
+        "sk": "Mám sa dobre, ďakujem.",
+        "ru": "У меня всё хорошо, спасибо.",
+        "ruAlternatives": [
+          "Хорошо, спасибо.",
+          "У меня всё в порядке, спасибо."
+        ],
+        "skAlternatives": [
+          "Ďakujem, mám sa dobre."
+        ],
+        "targetWords": [
+          "dobre",
+          "ďakujem"
+        ],
+        "gap": {
+          "form": "Mám",
+          "baseForm": "mať",
+          "otherForms": [
+            "Máš",
+            "Má"
+          ],
+          "noteRu": "Отвечаю про себя (я) → mám sa. máš sa — «у тебя», má sa — «у него / у неё»."
+        }
+      },
+      {
+        "sk": "Dobrý deň, pani Nováková. Ako sa máte?",
+        "ru": "Добрый день, пани Новакова. Как у вас дела?",
+        "ruAlternatives": [
+          "Здравствуйте, пани Новакова. Как у вас дела?",
+          "Добрый день, пани Новакова. Как вы поживаете?"
+        ],
+        "targetWords": [
+          "ako sa máte"
+        ],
+        "gap": {
+          "form": "máte",
+          "baseForm": "mať",
+          "otherForms": [
+            "máš",
+            "majú"
+          ],
+          "noteRu": "К пани — на «вы»: máte. máš — на «ты», так спрашивают друга; majú — «у них»."
+        }
+      },
+      {
+        "sk": "V pohode, a ty?",
+        "ru": "Нормально, а ты?",
+        "ruAlternatives": [
+          "Всё нормально, а ты?",
+          "Нормально, а у тебя?"
+        ],
+        "targetWords": [
+          "v pohode"
+        ]
+      },
+      {
+        "sk": "Mám sa zle, bolí ma hlava.",
+        "ru": "Мне плохо, у меня болит голова.",
+        "ruAlternatives": [
+          "У меня всё плохо, болит голова."
+        ],
+        "targetWords": [
+          "zle"
+        ],
+        "gap": {
+          "form": "zle",
+          "baseForm": "zle",
+          "otherForms": [
+            "zlý",
+            "zlá"
+          ],
+          "noteRu": "Mám sa как? → наречие zle (плохо), как dobre (хорошо). zlý, zlá — прилагательные «злой, плохой»: zlý pes, zlá správa."
+        }
+      },
+      {
+        "sk": "Ďakujem za kávu. — Prosím.",
+        "ru": "Спасибо за кофе. — Пожалуйста.",
+        "ruAlternatives": [
+          "Спасибо за кофе. — Не за что."
+        ],
+        "targetWords": [
+          "ďakujem",
+          "prosím"
+        ],
+        "gap": {
+          "form": "kávu",
+          "baseForm": "káva",
+          "otherForms": [
+            "káva",
+            "kávy"
+          ],
+          "noteRu": "za + винительный падеж: za kávu, как по-русски «за кофе, за воду». káva — именительный, kávy — родительный: bez kávy (без кофе)."
+        }
+      },
+      {
+        "sk": "Čau, vidíme sa zajtra!",
+        "ru": "Пока, увидимся завтра!",
+        "ruAlternatives": [
+          "Пока, до завтра!",
+          "Ну пока, увидимся завтра!"
+        ],
+        "targetWords": [
+          "čau"
+        ],
+        "gap": {
+          "form": "vidíme",
+          "baseForm": "vidieť",
+          "otherForms": [
+            "vidím",
+            "vidia"
+          ],
+          "noteRu": "«Увидимся» — это мы: vidíme sa. vidím — «я вижу», vidia — «они видят»."
+        }
+      },
+      {
+        "sk": "Dovidenia, pán doktor.",
+        "ru": "До свидания, пан доктор.",
+        "ruAlternatives": [
+          "До свидания, доктор."
+        ],
+        "targetWords": [
+          "dovidenia"
+        ]
+      },
+      {
+        "sk": "Ten koncert bol bomba!",
+        "ru": "Этот концерт был бомба!",
+        "ruAlternatives": [
+          "Концерт был бомба!",
+          "Концерт был классный!",
+          "Этот концерт был классный!"
+        ],
+        "targetWords": [
+          "bomba"
+        ],
+        "gap": {
+          "form": "bol",
+          "baseForm": "byť",
+          "otherForms": [
+            "bola",
+            "bolo"
+          ],
+          "noteRu": "koncert — мужской род → bol. bola — для женского рода (párty bola), bolo — для среднего (kino bolo)."
+        }
+      },
+      {
+        "sk": "Zajtra nemáme školu? Paráda!",
+        "ru": "Завтра нет уроков? Здорово!",
+        "ruAlternatives": [
+          "Завтра у нас нет школы? Здорово!",
+          "Завтра нет школы? Здорово!"
+        ],
+        "targetWords": [
+          "paráda"
+        ]
+      },
+      {
+        "sk": "Ideš s nami do kina? — No jasné!",
+        "ru": "Пойдёшь с нами в кино? — Ну конечно!",
+        "ruAlternatives": [
+          "Идёшь с нами в кино? — Ну конечно!"
+        ],
+        "targetWords": [
+          "no jasné"
+        ],
+        "gap": {
+          "form": "kina",
+          "baseForm": "kino",
+          "otherForms": [
+            "kino",
+            "kine"
+          ],
+          "noteRu": "Куда? → do + родительный: do kina. v kine — «в кино» где? (сидим в кино), kino — само слово."
+        }
+      },
+      {
+        "sk": "Teda, to je pekné auto!",
+        "ru": "Ого, какая красивая машина!",
+        "ruAlternatives": [
+          "Ого, это красивая машина!"
+        ],
+        "targetWords": [
+          "teda"
+        ],
+        "gap": {
+          "form": "pekné",
+          "baseForm": "pekný",
+          "otherForms": [
+            "pekný",
+            "pekná"
+          ],
+          "noteRu": "auto — средний род (на -o) → pekné. pekný — мужской (pekný dom), pekná — женский (pekná taška)."
+        }
+      },
+      {
+        "sk": "Môj kamarát sa má výborne.",
+        "ru": "У моего друга всё отлично.",
+        "ruAlternatives": [
+          "Мой друг поживает отлично.",
+          "У моего друга дела отлично."
+        ],
+        "targetWords": [
+          "kamarát"
+        ],
+        "gap": {
+          "form": "má",
+          "baseForm": "mať",
+          "otherForms": [
+            "mám",
+            "máš"
+          ],
+          "noteRu": "kamarát — он → má sa. mám — «у меня», máš — «у тебя»."
+        }
+      },
+      {
+        "sk": "Prosím? Nerozumiem vám.",
+        "ru": "Извините? Не понимаю вас.",
+        "ruAlternatives": [
+          "Простите? Я вас не понимаю.",
+          "Извините? Я вас не понимаю.",
+          "Что, простите? Не понимаю вас."
+        ],
+        "targetWords": [
+          "prosím"
+        ],
+        "gap": {
+          "form": "Nerozumiem",
+          "baseForm": "rozumieť",
+          "otherForms": [
+            "Nerozumieš",
+            "Nerozumie"
+          ],
+          "noteRu": "Не понимаю я → nerozumiem. nerozumieš — «ты не понимаешь», nerozumie — «он не понимает»."
+        }
+      },
+      {
+        "sk": "Ahoj, kamarát! Dlho sme sa nevideli.",
+        "ru": "Привет, друг! Давно не виделись.",
+        "ruAlternatives": [
+          "Привет, друг! Мы давно не виделись."
+        ],
+        "targetWords": [
+          "ahoj",
+          "kamarát"
+        ],
+        "gap": {
+          "form": "nevideli",
+          "baseForm": "vidieť",
+          "otherForms": [
+            "nevidel",
+            "nevidela"
+          ],
+          "noteRu": "Мы не виделись → мн. ч.: (my) sme sa nevideli. nevidel — он, nevidela — она."
+        }
+      },
+      {
+        "sk": "Ako sa máš? — Dobre, ale mám veľa práce.",
+        "ru": "Как дела? — Хорошо, но у меня много работы.",
+        "ruAlternatives": [
+          "Как ты? — Хорошо, но у меня много работы.",
+          "Как дела? — Нормально, но много работы."
+        ],
+        "targetWords": [
+          "ako sa máš",
+          "dobre"
+        ]
+      }
+    ],
+    "s1-1-2": [
+      {
+        "sk": "Aký bol tvoj víkend?",
+        "ru": "Как прошли твои выходные?",
+        "ruAlternatives": [
+          "Какими были твои выходные?",
+          "Как твои выходные?"
+        ],
+        "targetWords": [
+          "víkend"
+        ],
+        "gap": {
+          "form": "bol",
+          "baseForm": "byť",
+          "otherForms": [
+            "boli",
+            "bola"
+          ],
+          "noteRu": "По-русски «выходные» — мн. ч., а по-словацки víkend один, мужского рода → bol. boli — для мн. ч., bola — для женского рода."
+        }
+      },
+      {
+        "sk": "Víkend bol krátky, ako vždy.",
+        "ru": "Выходные были короткие, как всегда.",
+        "ruAlternatives": [
+          "Выходные прошли быстро, как всегда."
+        ],
+        "targetWords": [
+          "víkend"
+        ],
+        "gap": {
+          "form": "krátky",
+          "baseForm": "krátky",
+          "otherForms": [
+            "krátka",
+            "krátke"
+          ],
+          "noteRu": "víkend — мужской род → krátky. krátka — для женского рода (krátka sobota), krátke — для среднего рода или мн. ч."
+        }
+      },
+      {
+        "sk": "V sobotu som upratovala.",
+        "ru": "В субботу я убирала.",
+        "skAlternatives": [
+          "V sobotu som upratoval."
+        ],
+        "ruAlternatives": [
+          "В субботу я убирал.",
+          "В субботу я делала уборку.",
+          "В субботу я делал уборку."
+        ],
+        "targetWords": [
+          "sobota",
+          "upratovať"
+        ],
+        "gap": {
+          "form": "sobotu",
+          "baseForm": "sobota",
+          "otherForms": [
+            "sobota",
+            "sobote"
+          ],
+          "noteRu": "Когда? → v + винительный: v sobotu, как «в субботу». sobota — само слово, sobote — местный падеж (o sobote — о субботе)."
+        }
+      },
+      {
+        "sk": "V nedeľu som celý deň ležala na gauči.",
+        "ru": "В воскресенье я весь день лежала на диване.",
+        "skAlternatives": [
+          "V nedeľu som celý deň ležal na gauči."
+        ],
+        "ruAlternatives": [
+          "В воскресенье я весь день лежал на диване."
+        ],
+        "targetWords": [
+          "nedeľa",
+          "ležať",
+          "gauč"
+        ],
+        "gap": {
+          "form": "gauči",
+          "baseForm": "gauč",
+          "otherForms": [
+            "gauč",
+            "gauča"
+          ],
+          "noteRu": "Где? → na + местный падеж: na gauči. gauč — само слово, gauča — родительный (bez gauča — без дивана)."
+        }
+      },
+      {
+        "sk": "Cez víkend chcem len oddychovať.",
+        "ru": "На выходных я хочу только отдыхать.",
+        "ruAlternatives": [
+          "В выходные я хочу только отдыхать.",
+          "На выходных хочу просто отдыхать."
+        ],
+        "targetWords": [
+          "víkend",
+          "oddychovať"
+        ],
+        "gap": {
+          "form": "oddychovať",
+          "baseForm": "oddychovať",
+          "otherForms": [
+            "oddychujem",
+            "oddychuje"
+          ],
+          "noteRu": "После chcem (хочу) — неопределённая форма на -ť: chcem oddychovať. oddychujem — «я отдыхаю», oddychuje — «он отдыхает»."
+        }
+      },
+      {
+        "sk": "V sobotu k nám prišla návšteva.",
+        "ru": "В субботу к нам пришли гости.",
+        "ruAlternatives": [
+          "В субботу к нам приехали гости."
+        ],
+        "targetWords": [
+          "sobota",
+          "návšteva"
+        ],
+        "gap": {
+          "form": "prišla",
+          "baseForm": "prísť",
+          "otherForms": [
+            "prišli",
+            "prišiel"
+          ],
+          "noteRu": "По-русски «гости пришли», а по-словацки návšteva одна, женского рода → prišla. prišli — для мн. ч., prišiel — для мужского рода."
+        }
+      },
+      {
+        "sk": "Rodičia prišli bez ohlásenia.",
+        "ru": "Родители пришли без предупреждения.",
+        "ruAlternatives": [
+          "Родители приехали без предупреждения."
+        ],
+        "targetWords": [
+          "rodičia"
+        ],
+        "gap": {
+          "form": "prišli",
+          "baseForm": "prísť",
+          "otherForms": [
+            "prišla",
+            "prišiel"
+          ],
+          "noteRu": "rodičia — их много (мн. ч.) → prišli. prišla — она, prišiel — он."
+        }
+      },
+      {
+        "sk": "Mama mi hneď pozrela do chladničky.",
+        "ru": "Мама сразу заглянула ко мне в холодильник.",
+        "ruAlternatives": [
+          "Мама сразу заглянула в мой холодильник."
+        ],
+        "targetWords": [
+          "chladnička"
+        ],
+        "gap": {
+          "form": "chladničky",
+          "baseForm": "chladnička",
+          "otherForms": [
+            "chladnička",
+            "chladničke"
+          ],
+          "noteRu": "Куда? → do + родительный: do chladničky. v chladničke — где? (лежит в холодильнике)."
+        }
+      },
+      {
+        "sk": "V chladničke mám jedlo na celý týždeň.",
+        "ru": "В холодильнике у меня еда на всю неделю.",
+        "ruAlternatives": [
+          "У меня в холодильнике еда на всю неделю."
+        ],
+        "targetWords": [
+          "chladnička",
+          "týždeň"
+        ],
+        "gap": {
+          "form": "chladničke",
+          "baseForm": "chladnička",
+          "otherForms": [
+            "chladnička",
+            "chladničky"
+          ],
+          "noteRu": "Где? → v + местный падеж: v chladničke. do chladničky — куда? (положить в холодильник)."
+        }
+      },
+      {
+        "sk": "Dnes obedujeme spolu.",
+        "ru": "Сегодня обедаем вместе.",
+        "ruAlternatives": [
+          "Сегодня мы обедаем вместе."
+        ],
+        "targetWords": [
+          "obedovať"
+        ],
+        "gap": {
+          "form": "obedujeme",
+          "baseForm": "obedovať",
+          "otherForms": [
+            "obedujem",
+            "obedujú"
+          ],
+          "noteRu": "Мы → obedujeme. obedujem — «я обедаю», obedujú — «они обедают». Глаголы на -ovať меняют -ova- на -uj-: obedovať → obedujem."
+        }
+      },
+      {
+        "sk": "Čo plánuješ na budúci víkend?",
+        "ru": "Что планируешь на следующие выходные?",
+        "ruAlternatives": [
+          "Какие планы на следующие выходные?",
+          "Что ты планируешь на следующие выходные?"
+        ],
+        "targetWords": [
+          "plánovať",
+          "budúci",
+          "víkend"
+        ],
+        "gap": {
+          "form": "budúci",
+          "baseForm": "budúci",
+          "otherForms": [
+            "budúca",
+            "budúce"
+          ],
+          "noteRu": "víkend — мужской род → budúci. budúca — для женского рода (budúca sobota), budúce — для среднего (budúce leto)."
+        }
+      },
+      {
+        "sk": "Budúci týždeň nemám čas.",
+        "ru": "На следующей неделе у меня нет времени.",
+        "ruAlternatives": [
+          "На следующей неделе я занят.",
+          "На следующей неделе я занята."
+        ],
+        "targetWords": [
+          "budúci",
+          "týždeň"
+        ],
+        "gap": {
+          "form": "nemám",
+          "baseForm": "mať",
+          "otherForms": [
+            "nemáš",
+            "nemá"
+          ],
+          "noteRu": "Нет времени у меня → nemám. nemáš — «у тебя нет», nemá — «у него нет»."
+        }
+      },
+      {
+        "sk": "Celý víkend som oddychoval doma.",
+        "ru": "Все выходные я отдыхал дома.",
+        "skAlternatives": [
+          "Celý víkend som oddychovala doma."
+        ],
+        "ruAlternatives": [
+          "Все выходные я отдыхала дома."
+        ],
+        "targetWords": [
+          "víkend",
+          "oddychovať"
+        ],
+        "gap": {
+          "form": "doma",
+          "baseForm": "doma",
+          "otherForms": [
+            "domov",
+            "dom"
+          ],
+          "noteRu": "Где? → doma (дома). domov — куда? (idem domov — иду домой), dom — сам дом."
+        }
+      },
+      {
+        "sk": "V nedeľu ráno som upratoval byt.",
+        "ru": "В воскресенье утром я убирал квартиру.",
+        "skAlternatives": [
+          "V nedeľu ráno som upratovala byt."
+        ],
+        "ruAlternatives": [
+          "В воскресенье утром я убирала квартиру."
+        ],
+        "targetWords": [
+          "nedeľa",
+          "upratovať"
+        ],
+        "gap": {
+          "form": "byt",
+          "baseForm": "byt",
+          "otherForms": [
+            "byte",
+            "bytu"
+          ],
+          "noteRu": "Убирать что? → byt не меняется (мужской род, неодушевлённый). v byte — где? (в квартире), bytu — родительный (bez bytu)."
+        }
+      },
+      {
+        "sk": "Nedeľa je môj obľúbený deň.",
+        "ru": "Воскресенье — мой любимый день.",
+        "targetWords": [
+          "nedeľa"
+        ],
+        "gap": {
+          "form": "obľúbený",
+          "baseForm": "obľúbený",
+          "otherForms": [
+            "obľúbená",
+            "obľúbené"
+          ],
+          "noteRu": "deň — мужской род → obľúbený. obľúbená — для женского рода (obľúbená kniha), obľúbené — для среднего (obľúbené jedlo)."
+        }
+      },
+      {
+        "sk": "Rodičia u nás ležali na gauči.",
+        "ru": "Родители у нас лежали на диване.",
+        "targetWords": [
+          "rodičia",
+          "ležať",
+          "gauč"
+        ],
+        "gap": {
+          "form": "ležali",
+          "baseForm": "ležať",
+          "otherForms": [
+            "ležal",
+            "ležala"
+          ],
+          "noteRu": "rodičia — мн. ч. → ležali. ležal — он, ležala — она."
+        }
+      }
+    ],
+    "s1-1-3": [
+      {
+        "sk": "Cez víkend sme boli v Tatrách.",
+        "ru": "На выходных мы были в Татрах.",
+        "ruAlternatives": [
+          "В выходные мы были в Татрах."
+        ],
+        "targetWords": [
+          "Tatry"
+        ],
+        "gap": {
+          "form": "Tatrách",
+          "baseForm": "Tatry",
+          "otherForms": [
+            "Tatry",
+            "Tatier"
+          ],
+          "noteRu": "Где? → v + местный падеж мн. ч.: v Tatrách. Tatry — само слово, z Tatier — родительный (из Татр)."
+        }
+      },
+      {
+        "sk": "Išli sme na výlet k plesu.",
+        "ru": "Мы пошли в поход к горному озеру.",
+        "ruAlternatives": [
+          "Мы ходили в поход к горному озеру.",
+          "Мы пошли в поход к озеру."
+        ],
+        "targetWords": [
+          "výlet",
+          "pleso"
+        ],
+        "gap": {
+          "form": "výlet",
+          "baseForm": "výlet",
+          "otherForms": [
+            "výlete",
+            "výletu"
+          ],
+          "noteRu": "Куда? → na + винительный: ísť na výlet. na výlete — где? (быть в походе), výletu — родительный."
+        }
+      },
+      {
+        "sk": "Výlet bol náročný, ale pekný.",
+        "ru": "Поход был тяжёлый, но красивый.",
+        "ruAlternatives": [
+          "Поход был трудный, но красивый."
+        ],
+        "targetWords": [
+          "výlet",
+          "náročný"
+        ],
+        "gap": {
+          "form": "náročný",
+          "baseForm": "náročný",
+          "otherForms": [
+            "náročná",
+            "náročné"
+          ],
+          "noteRu": "výlet — мужской род → náročný. náročná — для женского рода (náročná cesta), náročné — для среднего."
+        }
+      },
+      {
+        "sk": "Výhľad z hory bol úžasný.",
+        "ru": "Вид с горы был потрясающий.",
+        "ruAlternatives": [
+          "С горы был потрясающий вид."
+        ],
+        "targetWords": [
+          "výhľad",
+          "hora",
+          "úžasný"
+        ],
+        "gap": {
+          "form": "hory",
+          "baseForm": "hora",
+          "otherForms": [
+            "hora",
+            "hore"
+          ],
+          "noteRu": "z + родительный: z hory (с горы). hora — само слово, na hore — где? (на горе)."
+        }
+      },
+      {
+        "sk": "Aké bolo počasie?",
+        "ru": "Какая была погода?",
+        "ruAlternatives": [
+          "Какой была погода?"
+        ],
+        "targetWords": [
+          "počasie"
+        ],
+        "gap": {
+          "form": "bolo",
+          "baseForm": "byť",
+          "otherForms": [
+            "bola",
+            "bol"
+          ],
+          "noteRu": "По-русски «погода» женского рода, а počasie — среднего (на -ie) → bolo. bola — женский род, bol — мужской."
+        }
+      },
+      {
+        "sk": "Na horách bola veľká zima.",
+        "ru": "В горах было очень холодно.",
+        "ruAlternatives": [
+          "В горах был сильный холод."
+        ],
+        "targetWords": [
+          "hora",
+          "zima"
+        ],
+        "gap": {
+          "form": "horách",
+          "baseForm": "hora",
+          "otherForms": [
+            "hory",
+            "hore"
+          ],
+          "noteRu": "Словаки говорят «на горах»: na + местный падеж мн. ч. → na horách. hory — само слово во мн. ч., na hore — на одной горе."
+        }
+      },
+      {
+        "sk": "Nebola vám zima?",
+        "ru": "Вам не было холодно?",
+        "targetWords": [
+          "zima"
+        ],
+        "gap": {
+          "form": "Nebola",
+          "baseForm": "byť",
+          "otherForms": [
+            "Nebolo",
+            "Nebol"
+          ],
+          "noteRu": "По-русски «не было холодно», а по-словацки холод — это zima, женский род → nebola. nebolo — средний род, nebol — мужской."
+        }
+      },
+      {
+        "sk": "Moja svokra chcela všetko fotiť.",
+        "ru": "Моя тёща хотела всё фотографировать.",
+        "ruAlternatives": [
+          "Моя свекровь хотела всё фотографировать."
+        ],
+        "targetWords": [
+          "svokra",
+          "fotiť"
+        ],
+        "gap": {
+          "form": "chcela",
+          "baseForm": "chcieť",
+          "otherForms": [
+            "chcel",
+            "chceli"
+          ],
+          "noteRu": "svokra — женщина → chcela. chcel — он, chceli — они."
+        }
+      },
+      {
+        "sk": "Rád fotím hory.",
+        "ru": "Я люблю фотографировать горы.",
+        "skAlternatives": [
+          "Rada fotím hory."
+        ],
+        "targetWords": [
+          "fotiť",
+          "hora"
+        ],
+        "gap": {
+          "form": "fotím",
+          "baseForm": "fotiť",
+          "otherForms": [
+            "fotíš",
+            "fotí"
+          ],
+          "noteRu": "Я → fotím. fotíš — «ты фотографируешь», fotí — «он фотографирует». «Люблю делать» = rád / rada + глагол: rád fotím."
+        }
+      },
+      {
+        "sk": "Na chate sme jedli kapustnicu.",
+        "ru": "В домике в горах мы ели капустняк.",
+        "ruAlternatives": [
+          "В горном домике мы ели капустняк."
+        ],
+        "targetWords": [
+          "chata",
+          "kapustnica"
+        ],
+        "gap": {
+          "form": "kapustnicu",
+          "baseForm": "kapustnica",
+          "otherForms": [
+            "kapustnica",
+            "kapustnice"
+          ],
+          "noteRu": "Ели что? → винительный: kapustnica → kapustnicu, как «каша → кашу». kapustnice — родительный (bez kapustnice)."
+        }
+      },
+      {
+        "sk": "Kapustnica na chate bola výborná.",
+        "ru": "Капустняк в горном домике был отличный.",
+        "ruAlternatives": [
+          "Капустняк в домике был отличный."
+        ],
+        "targetWords": [
+          "kapustnica",
+          "chata"
+        ],
+        "gap": {
+          "form": "chate",
+          "baseForm": "chata",
+          "otherForms": [
+            "chata",
+            "chatu"
+          ],
+          "noteRu": "Где? → na + местный падеж: na chate. na chatu — куда? (ideme na chatu — едем в домик)."
+        }
+      },
+      {
+        "sk": "Večer som bol veľmi unavený.",
+        "ru": "Вечером я очень устал.",
+        "skAlternatives": [
+          "Večer som bola veľmi unavená."
+        ],
+        "ruAlternatives": [
+          "Вечером я был очень уставший.",
+          "Вечером я очень устала."
+        ],
+        "targetWords": [
+          "unavený"
+        ],
+        "gap": {
+          "form": "unavený",
+          "baseForm": "unavený",
+          "otherForms": [
+            "unavená",
+            "unavení"
+          ],
+          "noteRu": "Говорит мужчина (som bol) → unavený. unavená — так скажет женщина, unavení — мы или они."
+        }
+      },
+      {
+        "sk": "Počasie na horách sa rýchlo mení.",
+        "ru": "Погода в горах быстро меняется.",
+        "targetWords": [
+          "počasie",
+          "hora"
+        ],
+        "gap": {
+          "form": "mení",
+          "baseForm": "meniť",
+          "otherForms": [
+            "menia",
+            "meníme"
+          ],
+          "noteRu": "počasie — оно, ед. ч. → mení sa. menia sa — они меняются, meníme — мы меняем."
+        }
+      },
+      {
+        "sk": "Chata stojí pri plese.",
+        "ru": "Домик стоит у горного озера.",
+        "ruAlternatives": [
+          "Домик стоит у озера."
+        ],
+        "targetWords": [
+          "chata",
+          "pleso"
+        ],
+        "gap": {
+          "form": "plese",
+          "baseForm": "pleso",
+          "otherForms": [
+            "pleso",
+            "plesa"
+          ],
+          "noteRu": "pri + местный падеж: pri plese (у озера). pleso — само слово, plesa — родительный (z plesa — из озера)."
+        }
+      },
+      {
+        "sk": "To je úžasný výhľad!",
+        "ru": "Это потрясающий вид!",
+        "ruAlternatives": [
+          "Какой потрясающий вид!"
+        ],
+        "targetWords": [
+          "úžasný",
+          "výhľad"
+        ],
+        "gap": {
+          "form": "úžasný",
+          "baseForm": "úžasný",
+          "otherForms": [
+            "úžasná",
+            "úžasné"
+          ],
+          "noteRu": "výhľad — мужской род → úžasný. úžasná — для женского рода (úžasná chata), úžasné — для среднего (úžasné pleso)."
+        }
+      },
+      {
+        "sk": "Svokra bola na hore prvá.",
+        "ru": "Тёща была на вершине первой.",
+        "ruAlternatives": [
+          "Свекровь была на вершине первой.",
+          "Тёща первой поднялась на гору."
+        ],
+        "targetWords": [
+          "svokra",
+          "hora"
+        ],
+        "gap": {
+          "form": "prvá",
+          "baseForm": "prvý",
+          "otherForms": [
+            "prvý",
+            "prvé"
+          ],
+          "noteRu": "svokra — женщина → prvá. prvý — для мужского рода, prvé — для среднего."
+        }
+      }
+    ]
+  }
+}

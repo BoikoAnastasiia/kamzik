@@ -61,7 +61,8 @@ export type LessonKind = z.infer<typeof LessonKind>;
 
 export const Lesson = z.object({
   /** e.g. "a1-2-1" */
-  id: z.string().regex(/^(a1|a2|b1|b2)-\d+-\d+$/),
+  /** e.g. "a1-2-1"; hand-made section lessons: "s1-1-1" */
+  id: z.string().regex(/^(a1|a2|b1|b2|s\d+)-\d+-\d+$/),
   level: LevelId,
   unitOrder: z.number().int().positive(),
   order: z.number().int().positive(),
@@ -73,13 +74,14 @@ export const Lesson = z.object({
   /** First heading of the lesson's explanation (grammar lessons). */
   grammarTopic: z.string().optional(),
   vocabulary: z.array(VocabItem),
-  sourceUrl: z.string().url(),
+  /** Page on slovake.eu; none for hand-made section lessons. */
+  sourceUrl: z.string().url().optional(),
 });
 export type Lesson = z.infer<typeof Lesson>;
 
 export const Unit = z.object({
   /** e.g. "a1-2" */
-  id: z.string().regex(/^(a1|a2|b1|b2)-\d+$/),
+  id: z.string().regex(/^(a1|a2|b1|b2|s\d+)-\d+$/),
   level: LevelId,
   order: z.number().int().positive(),
   title: z.string().min(1),

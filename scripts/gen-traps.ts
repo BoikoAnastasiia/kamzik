@@ -3,7 +3,7 @@
 // correct explanation. Writes content/traps.generated.json, which is reviewed
 // by hand and committed; hand-written entries in traps.json always win.
 //
-//   npm run gen-traps -- a2-1-1 a2-1-2 ...   (or --first-a2 30)
+//   npm run gen-traps -- a2-1-1 a2-1-2 ...   (or --first-a2 30 [s1-1-1 ...])
 import { readFileSync, readdirSync, writeFileSync } from 'node:fs';
 import { allLessons, loadCurriculum } from './lib/lessons';
 
@@ -22,7 +22,7 @@ const args = process.argv.slice(2);
 const c = loadCurriculum();
 const lessons =
   args[0] === '--first-a2'
-    ? allLessons(c).filter((l) => l.id.startsWith('a2-')).slice(0, Number(args[1] ?? 30)).map((l) => l.id)
+    ? [...allLessons(c).filter((l) => l.id.startsWith('a2-')).slice(0, Number(args[1] ?? 30)).map((l) => l.id), ...args.slice(2)]
     : args;
 
 // Every Slovak word of the course: a trap must not be one of them.
