@@ -32,6 +32,12 @@ const a2Index = allLessons(curriculum)
   .filter((l) => l.id.startsWith('a2-'))
   .findIndex((l) => l.id === lessonId);
 const tapOnly = a2Index >= 0 && a2Index < TAP_ONLY_LESSONS;
+// In the first A2 lessons a tile task has at most one vowel-length look-alike.
+const EASY_LENGTH_LESSONS = 10;
+const LENGTH: Record<string, string> = { á: 'a', é: 'e', í: 'i', ó: 'o', ú: 'u', ý: 'y', ĺ: 'l', ŕ: 'r', ô: 'o' };
+const noLength = (w: string) => [...w.toLowerCase()].map((c) => LENGTH[c] ?? c).join('');
+/** The look-alike differs only in vowel length (dĺžeň or ô), not in softness. */
+const isLengthTrap = (right: string, wrong: string) => noLength(right) === noLength(wrong);
 const traps = loadTraps();
 const rand = rng(lessonId);
 const sentencePath = `data/sentences/${lessonId}.json`;
@@ -247,11 +253,18 @@ function buildTapSentences() {
       if (note) notes[lower(w)] = note;
       return true;
     };
-    // Accent look-alikes of two words of the sentence.
-    const withTraps = shuffle(answer.filter((w) => traps.wrongFor(w).length), rand).slice(0, 2);
-    for (const w of withTraps) {
-      const t = shuffle(traps.wrongFor(w), rand)[0];
-      add(sameCase(w, t.word), t.rule);
+    // Accent look-alikes of two words of the sentence. In the first lessons at
+    // most one of them is about vowel length (krásná, lektórka): those are the
+    // hard ones. Softness look-alikes (ďeti, nedelu) are not limited.
+    let lengthLeft = a2Index < EASY_LENGTH_LESSONS ? 1 : 2;
+    let picked = 0;
+    for (const w of shuffle(answer.filter((w) => traps.wrongFor(w).length), rand)) {
+      if (picked >= 2) break;
+      const options = shuffle(traps.wrongFor(w), rand).filter((t) => lengthLeft > 0 || !isLengthTrap(w, t.word));
+      const t = options[0];
+      if (!t || !add(sameCase(w, t.word), t.rule)) continue;
+      picked++;
+      if (isLengthTrap(w, t.word)) lengthLeft--;
     }
     // A real form that is wrong here (case ending, gender, person).
     if (s.gap && answer.includes(s.gap.form)) add(sameCase(s.gap.form, s.gap.otherForms[0]), s.gap.noteRu);
