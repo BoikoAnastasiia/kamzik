@@ -1,7 +1,7 @@
 {
   "_about": "Hand-written look-alike words for tap exercises. 'words' (and content/traps.generated.json, made by npm run gen-traps and reviewed) maps a correct word (exactly as written in a sentence or the vocabulary) to wrong look-alikes: [wrong, rule]. A rule is a key of 'rules' or the explanation itself. 'forms' are real words that are wrong in the sentence (je instead of sú...).",
   "rules": {
-    "rhythm": "Ритмическое правило: два долгих слога подряд в словацком не бывает. Если в корне долгий слог, окончание короткое: krásna, krásny, krásne (но pekná, nový).",
+    "rhythm": "Ритмическое правило: два долгих слога ПОДРЯД, в соседних слогах, в словацком не бывает. Если в корне долгий слог, окончание короткое: krásna, krásny, krásne (но pekná, nový).\nЕсли между долгими есть короткий слог, обе долготы остаются: zá-bav-né, ná-dher-ný, po-ze-rá-me.",
     "longEnd": "После короткого слога долгое окончание сохраняется: nový, drahé, dôležitá, hovorí. Короткое оно только после долгого слога (ритмическое правило: krásna, krásne).",
     "diphthong": "ia, ie, iu, ô — дифтонги, они и так «долгие». Знак над ними не ставится: Taliansko, Španielsko, konzultácia, komédiu.",
     "softEI": "Перед e и i значок мягкости не пишется никогда: de, te, ne, le, di, ti, ni, li (в словацких словах они и так читаются мягко). Поэтому deti, ale, zborovni — без значка.",
@@ -143,7 +143,7 @@
     "zábavné": [
       [
         "zabavné",
-        "zábava, zábavný: долгое á в корне."
+        "zábava, zábavný, zábavné: долгое á в корне. Долгое é в окончании тоже остаётся: между zá- и -né есть короткий слог bav, а ритмическое правило запрещает только две долгие подряд."
       ]
     ],
     "zľavu": [
