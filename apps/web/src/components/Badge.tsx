@@ -1,13 +1,12 @@
-// Achievement badges: one SVG picture per family, the number on a ribbon.
+// Achievement badges: one SVG picture per family, a big number at the bottom.
 // Hover animations live in index.css (badge-*).
 import type { Family } from '../achievements';
 
-const COLORS: Record<Family, { ring: string; bg: string }> = {
+const COLORS: Record<Exclude<Family, 'makcen'>, { ring: string; bg: string }> = {
   gerlach: { ring: '#f97316', bg: '#e0f2fe' },
   slovak: { ring: '#eab308', bg: '#fef9c3' },
   halusky: { ring: '#65a30d', bg: '#ecfccb' },
   kofola: { ring: '#9a3412', bg: '#ffedd5' },
-  makcen: { ring: '#db2777', bg: '#fce7f3' },
   cicmany: { ring: '#57534e', bg: '#f5f5f4' },
   kroj: { ring: '#dc2626', bg: '#fef2f2' },
 };
@@ -17,7 +16,7 @@ export function Badge({
   goal,
   locked = false,
   size = 112,
-  variant = 'chick',
+  variant = 'teal',
 }: {
   family: Family;
   goal: number;
@@ -25,7 +24,7 @@ export function Badge({
   size?: number;
   variant?: MakcenVariant;
 }) {
-  const c = COLORS[family];
+  const c = family === 'makcen' ? CHICK[variant] : COLORS[family];
   return (
     <svg
       viewBox="0 0 120 120"
@@ -37,7 +36,7 @@ export function Badge({
       <circle cx="60" cy="58" r="54" fill={c.ring} />
       <circle cx="60" cy="58" r="46" fill={c.bg} />
       <circle cx="60" cy="58" r="46" fill="none" stroke="#fff" strokeWidth="2" strokeDasharray="3 5" opacity="0.8" />
-      <g className="badge-art">{family === 'makcen' ? MAKCEN[variant] : ART[family]}</g>
+      <g className="badge-art">{family === 'makcen' ? chick(CHICK[variant]) : ART[family]}</g>
       {/* the number: big, serif, in the badge colour with a white outline, over the picture */}
       <text
         className="badge-number"
@@ -57,7 +56,7 @@ export function Badge({
   );
 }
 
-const ART: Record<Family, React.ReactNode> = {
+const ART: Record<Exclude<Family, 'makcen'>, React.ReactNode> = {
   // A Tatra peak with the Slovak flag; the sun rises and the flag waves.
   gerlach: (
     <>
@@ -146,7 +145,6 @@ const ART: Record<Family, React.ReactNode> = {
       </g>
     </g>
   ),
-  makcen: null, // drawn by MAKCEN below, one of three variants
   // A dark Čičmany log house with white patterns; the patterns draw themselves.
   cicmany: (
     <>
@@ -182,50 +180,40 @@ const ART: Record<Family, React.ReactNode> = {
   ),
 };
 
-// Mäkčeň: variants to choose from (preview block on the achievements page).
-export type MakcenVariant = 'chick' | 'plush';
+// Mäkčeň: the chick in three colours to choose from (preview block on the achievements page).
+export type MakcenVariant = 'teal' | 'sky' | 'violet';
 export const MAKCEN_VARIANTS: { id: MakcenVariant; name: string }[] = [
-  { id: 'chick', name: 'А. Птенец-Č' },
-  { id: 'plush', name: 'Б. Мягкая Č' },
+  { id: 'teal', name: 'А. Бирюзовый' },
+  { id: 'sky', name: 'Б. Голубой' },
+  { id: 'violet', name: 'В. Фиолетовый' },
 ];
+
+type ChickColors = { ring: string; bg: string; body: string; light: string; crest: string };
+const CHICK: Record<MakcenVariant, ChickColors> = {
+  teal: { ring: '#0d9488', bg: '#ccfbf1', body: '#14b8a6', light: '#99f6e4', crest: '#0f766e' },
+  sky: { ring: '#0284c7', bg: '#e0f2fe', body: '#0ea5e9', light: '#bae6fd', crest: '#0369a1' },
+  violet: { ring: '#7c3aed', bg: '#ede9fe', body: '#8b5cf6', light: '#ddd6fe', crest: '#6d28d9' },
+};
 
 // The letter C as a thick round arc, open to the right.
 const C_ARC = 'M73 47 A20 20 0 1 0 73 73';
 
-const MAKCEN: Record<MakcenVariant, React.ReactNode> = {
-  // A chick whose round body is the letter C, its open beak is the gap of the C
-  // and its crest is the mäkčeň. On hover it chirps: the beak opens, the crest bounces.
-  chick: (
+// A chick whose round body is the letter C, its open beak is the gap of the C
+// and its crest is the mäkčeň. On hover it chirps: the beak opens, the crest bounces.
+function chick(k: ChickColors) {
+  return (
     <g className="badge-chick">
       <path d="M53 80 L51 87 M51 87 L47 88 M51 87 L53 89" stroke="#f59e0b" strokeWidth="2.5" strokeLinecap="round" fill="none" />
       <path d="M63 80 L65 87 M65 87 L61 88 M65 87 L68 88" stroke="#f59e0b" strokeWidth="2.5" strokeLinecap="round" fill="none" />
-      <path d={C_ARC} fill="none" stroke="#db2777" strokeWidth="15" strokeLinecap="round" />
-      <path d="M48 66 Q44 58 50 54" fill="none" stroke="#f9a8d4" strokeWidth="4" strokeLinecap="round" />
-      <path className="badge-crest" d="M50 28 L58 36 L66 28" fill="none" stroke="#be185d" strokeWidth="5.5" strokeLinecap="round" strokeLinejoin="round" />
+      <path d={C_ARC} fill="none" stroke={k.body} strokeWidth="15" strokeLinecap="round" />
+      <path d="M48 66 Q44 58 50 54" fill="none" stroke={k.light} strokeWidth="4" strokeLinecap="round" />
+      <path className="badge-crest" d="M50 28 L58 36 L66 28" fill="none" stroke={k.crest} strokeWidth="5.5" strokeLinecap="round" strokeLinejoin="round" />
       <circle cx="66" cy="45" r="4" fill="#fff" />
       <circle cx="67" cy="45" r="2.2" fill="#1f2937" />
       <circle cx="67.8" cy="44.2" r="0.7" fill="#fff" />
       <path className="badge-beak-up" d="M73 54 L88 59 L73 60 Z" fill="#fbbf24" stroke="#d97706" strokeWidth="1" strokeLinejoin="round" />
       <path d="M73 61 L85 62 L73 66 Z" fill="#f59e0b" stroke="#d97706" strokeWidth="1" strokeLinejoin="round" />
-      <text className="badge-note" x="88" y="46" fontSize="13" fill="#db2777" fontWeight="900">♪</text>
+      <text className="badge-note" x="88" y="46" fontSize="13" fill={k.crest} fontWeight="900">♪</text>
     </g>
-  ),
-  // "Mäkčeň" means "softener": a soft plush Č with stitches; on hover it gets squished.
-  plush: (
-    <g className="badge-plush">
-      <path d={C_ARC} fill="none" stroke="#be185d" strokeWidth="19" strokeLinecap="round" transform="translate(-3 3)" />
-      <path d={C_ARC} fill="none" stroke="#f472b6" strokeWidth="18" strokeLinecap="round" transform="translate(-3 3)" />
-      <path d={C_ARC} fill="none" stroke="#fbcfe8" strokeWidth="7" strokeLinecap="round" transform="translate(-5 1)" opacity="0.8" />
-      <path d={C_ARC} fill="none" stroke="#fff" strokeWidth="1.3" strokeDasharray="2.5 3" transform="translate(-3 3)" />
-      <g className="badge-pillow">
-        <path d="M47 27 L58 37 L69 27" fill="none" stroke="#be185d" strokeWidth="10" strokeLinecap="round" strokeLinejoin="round" />
-        <path d="M47 27 L58 37 L69 27" fill="none" stroke="#f472b6" strokeWidth="8.5" strokeLinecap="round" strokeLinejoin="round" />
-        <path d="M47 27 L58 37 L69 27" fill="none" stroke="#fff" strokeWidth="1" strokeDasharray="2 2.5" strokeLinejoin="round" />
-      </g>
-      <circle cx="44" cy="56" r="2" fill="#1f2937" />
-      <circle cx="52" cy="52" r="2" fill="#1f2937" />
-      <path d="M45 62 Q49 65 52 60" fill="none" stroke="#1f2937" strokeWidth="1.6" strokeLinecap="round" />
-      <circle cx="41" cy="61" r="2.5" fill="#fb7185" opacity="0.5" />
-    </g>
-  ),
-};
+  );
+}

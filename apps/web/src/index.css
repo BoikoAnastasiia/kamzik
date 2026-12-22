@@ -83,8 +83,8 @@ body {
 .badge-foam { transform-box: fill-box; transform-origin: center bottom; }
 .badge-card:hover .badge-foam { animation: badge-wobble .5s ease-in-out infinite alternate; }
 
-/* Mäkčeň A, chick: hops, opens the beak, the crest bounces, a note flies out. */
-.badge-chick, .badge-crest, .badge-beak-up, .badge-note, .badge-plush, .badge-pillow { transform-box: fill-box; }
+/* Mäkčeň, chick: hops, opens the beak, the crest bounces, a note flies out. */
+.badge-chick, .badge-crest, .badge-beak-up, .badge-note { transform-box: fill-box; }
 .badge-chick { transform-origin: center bottom; }
 .badge-card:hover .badge-chick { animation: badge-hop .5s ease-in-out infinite alternate; }
 @keyframes badge-hop { from { transform: translateY(0) } to { transform: translateY(-5px) } }
@@ -97,13 +97,6 @@ body {
 .badge-note { opacity: 0; }
 .badge-card:hover .badge-note { animation: badge-note 1s ease-out infinite; }
 @keyframes badge-note { from { opacity: 0; transform: translate(-6px, 8px) } 30% { opacity: 1 } to { opacity: 0; transform: translate(4px, -12px) } }
-
-/* Mäkčeň B, plush: squished like a soft toy. */
-.badge-plush { transform-origin: center bottom; }
-.badge-card:hover .badge-plush { animation: badge-squish .6s ease-in-out infinite alternate; }
-@keyframes badge-squish { from { transform: scale(1, 1) } to { transform: scale(1.1, .88) } }
-.badge-pillow { transform-origin: center; }
-.badge-card:hover .badge-pillow { animation: badge-crest .3s ease-in-out infinite alternate; }
 
 .badge-pattern path { stroke-dasharray: 120; stroke-dashoffset: 0; }
 .badge-card:hover .badge-pattern path { animation: badge-draw 1.4s ease-out; }

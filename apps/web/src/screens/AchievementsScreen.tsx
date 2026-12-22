@@ -39,11 +39,11 @@ export function AchievementsScreen() {
               <p className="mb-3 max-w-2xl text-sm text-slate-500">{f.about}</p>
               {f.id === 'makcen' && (
                 // Temporary: pick one of the three mäkčeň pictures.
-                <div className="mb-3 rounded-2xl border-2 border-dashed border-pink-200 p-3">
-                  <p className="mb-2 text-sm font-bold text-pink-700">Варианты рисунка — выберите один:</p>
+                <div className="mb-3 rounded-2xl border-2 border-dashed border-slate-200 p-3">
+                  <p className="mb-2 text-sm font-bold text-slate-600">Цвет птенца — выберите один:</p>
                   <div className="grid grid-cols-2 gap-3 sm:grid-cols-3">
                     {MAKCEN_VARIANTS.map((v) => (
-                      <div key={v.id} className="badge-card flex flex-col items-center rounded-2xl bg-pink-50/50 p-3 text-center">
+                      <div key={v.id} className="badge-card flex flex-col items-center rounded-2xl bg-slate-50 p-3 text-center">
                         <Badge family="makcen" goal={10} variant={v.id} />
                         <p className="mt-1 text-sm font-bold">{v.name}</p>
                       </div>
