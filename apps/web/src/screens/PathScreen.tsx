@@ -69,6 +69,7 @@ const NODE_LABEL: Partial<Record<NonNullable<CourseLesson['icon']>, string>> = {
 
 const LEVEL_COLORS: Record<string, { banner: string; node: string }> = {
   s1: { banner: 'bg-green-500 border-green-600', node: 'bg-green-500 border-green-700' },
+  s2: { banner: 'bg-sky-500 border-sky-600', node: 'bg-sky-500 border-sky-700' },
   a2: { banner: 'bg-green-500 border-green-600', node: 'bg-green-500 border-green-700' },
   b1: { banner: 'bg-sky-500 border-sky-600', node: 'bg-sky-500 border-sky-700' },
   b2: { banner: 'bg-violet-500 border-violet-600', node: 'bg-violet-500 border-violet-700' },
@@ -89,9 +90,10 @@ export function PathScreen() {
   if (error) return <p className="p-8 text-center text-red-600">{error}</p>;
   if (!course) return <p className="animate-pulse p-8 text-center text-slate-400">Загрузка…</p>;
 
-  // The current lesson is the first one not done yet. Every lesson stays
-  // playable: this is a personal app, skipping ahead is fine.
-  const current = allLessons(course).find((l) => !lessons[l.id])?.id;
+  // The current lesson is the first one of the path not done yet. Every
+  // lesson stays playable: skipping ahead is fine. The old path (levels) is
+  // not shown any more; its lessons are reused in new units later.
+  const current = allLessons({ ...course, levels: [] }).find((l) => !lessons[l.id])?.id;
 
   return (
     <div className="min-h-full bg-white lg:pl-80 lg:pr-20">
@@ -105,17 +107,11 @@ export function PathScreen() {
               Секция {section.order} · {section.title}
             </h2>
             {section.units.map((unit) => (
-              <UnitBlock key={unit.id} unit={unit} levelId={section.id} label={`Секция ${section.order}, раздел ${unit.order}`} current={current} />
-            ))}
-          </section>
-        ))}
-        {course.levels.map((level) => (
-          <section key={level.id}>
-            <h2 className="mt-8 mb-2 text-center text-sm font-extrabold uppercase tracking-widest text-slate-400">
-              Уровень {level.id.toUpperCase()} · старый путь
-            </h2>
-            {level.units.map((unit) => (
-              <UnitBlock key={unit.id} unit={unit} levelId={level.id} label={`${level.id.toUpperCase()} · Раздел ${unit.order}`} current={current} />
+              unit.planned ? (
+                <PlannedUnit key={unit.id} title={unit.title} label={`Секция ${section.order}, раздел ${unit.order}`} />
+              ) : (
+                <UnitBlock key={unit.id} unit={unit} levelId={section.id} label={`Секция ${section.order}, раздел ${unit.order}`} current={current} />
+              )
             ))}
           </section>
         ))}
@@ -166,6 +162,36 @@ function TopBar() {
         </div>
       )}
     </header>
+  );
+}
+
+// Every unit has the same six steps.
+const PLANNED_STEPS: NonNullable<CourseLesson['icon']>[] = ['lesson', 'dialog', 'lesson', 'scene', 'lesson', 'trophy'];
+
+/** A unit not built yet: grey banner and grey nodes that cannot be opened. */
+function PlannedUnit({ title, label }: { title: string; label: string }) {
+  return (
+    <div className="mb-6" aria-disabled>
+      <div className="rounded-2xl border-b-4 border-slate-300 bg-slate-200 p-4 text-slate-500">
+        <p className="text-xs font-bold uppercase opacity-80">
+          {label} · скоро · {PLANNED_STEPS.length} уроков
+        </p>
+        <h3 className="text-xl font-extrabold">{title}</h3>
+      </div>
+      <div className="flex flex-col items-center gap-5 pt-10 pb-8">
+        {PLANNED_STEPS.map((icon, i) => (
+          <div
+            key={i}
+            className="grid h-[72px] w-[72px] place-items-center rounded-full border-b-[6px] border-slate-200 bg-slate-100"
+            style={{ transform: `translateX(${SNAKE[i % SNAKE.length]}px)` }}
+          >
+            <svg viewBox="0 0 24 24" width="32" height="32" className="text-slate-300" aria-hidden>
+              {NODE_ICON[icon]}
+            </svg>
+          </div>
+        ))}
+      </div>
+    </div>
   );
 }
 

@@ -1,0 +1,30 @@
+{
+  "_about": "The whole new path, also the units not built yet. A unit with a file in content/units is playable; the others show on the path in grey with 'скоро'. Each unit: lesson, dialog, lesson, scene, lesson, review. scenes = trainer scenes (already voiced) for its two audio lessons; trainerLessons = trainer lessons whose voiced phrases fit the unit's words.",
+  "sections": [
+    {
+      "id": "s1",
+      "order": 1,
+      "title": "Разговорный словацкий",
+      "units": [
+        { "order": 1, "title": "Как дела и выходные", "scenes": [15, 17], "trainerLessons": [136, 165, 191] },
+        { "order": 2, "title": "Еда и ресторан", "scenes": [13, 16], "trainerLessons": [138, 150, 163] },
+        { "order": 3, "title": "Покупки и подарки", "scenes": [20, 19], "trainerLessons": [137, 146, 176, 179] },
+        { "order": 4, "title": "Здоровье: врач и аптека", "scenes": [2, 9], "trainerLessons": [152, 154, 167, 188, 194] },
+        { "order": 5, "title": "Дом и почта", "scenes": [5, 6], "trainerLessons": [148, 158, 177, 186, 187, 192] }
+      ]
+    },
+    {
+      "id": "s2",
+      "order": 2,
+      "title": "Жизнь в Словакии",
+      "units": [
+        { "order": 1, "title": "Документы и полиция", "scenes": [3, 4], "trainerLessons": [149, 189] },
+        { "order": 2, "title": "Работа", "scenes": [10], "trainerLessons": [140, 164, 180, 190, 193] },
+        { "order": 3, "title": "Машина и дорога", "scenes": [7], "trainerLessons": [157, 162] },
+        { "order": 4, "title": "Праздники и традиции", "scenes": [8, 18], "trainerLessons": [153, 175, 178] },
+        { "order": 5, "title": "Отдых и путешествия", "scenes": [1, 12], "trainerLessons": [144, 168, 195] },
+        { "order": 6, "title": "Свободное время и сказки", "scenes": [14, 11], "trainerLessons": [182, 183, 184] }
+      ]
+    }
+  ]
+}

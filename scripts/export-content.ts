@@ -51,6 +51,20 @@ for (const u of units) {
   });
 }
 
+// Units of the plan that are not built yet: shown in grey with their title.
+const plan = JSON.parse(readFileSync('content/path-plan.json', 'utf8')) as {
+  sections: { id: string; order: number; title: string; units: { order: number; title: string }[] }[];
+};
+for (const ps of plan.sections) {
+  let s = sections.find((x) => x.id === ps.id);
+  if (!s) sections.push((s = { id: ps.id, order: ps.order, title: ps.title, units: [] }));
+  const built = new Set((s.units as { order: number }[]).map((u) => u.order));
+  for (const pu of ps.units)
+    if (!built.has(pu.order)) s.units.push({ id: `${ps.id}-${pu.order}`, order: pu.order, title: pu.title, lessons: [], planned: true });
+  (s.units as { order: number }[]).sort((a, b) => a.order - b.order);
+}
+sections.sort((a, b) => a.order - b.order);
+
 const course = {
   sections,
   levels: c.levels

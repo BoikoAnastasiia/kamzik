@@ -14,6 +14,8 @@ export interface CourseUnit {
   order: number;
   title: string;
   lessons: CourseLesson[];
+  /** Not built yet: shown in grey on the path (content/path-plan.json). */
+  planned?: boolean;
 }
 export interface CourseLevel {
   id: string;
