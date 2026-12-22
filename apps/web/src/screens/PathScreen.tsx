@@ -6,13 +6,13 @@ import { useProgress, useStreak, useTodayXp } from '../store';
 import { AccountButton } from '../components/Account';
 import { DecorStrip, Sidebar } from '../components/Sidebar';
 
-const KIND: Record<LessonKind, { icon: string; label: string }> = {
-  vocabulary: { icon: '📖', label: 'Новые слова' },
-  grammar: { icon: '🧩', label: 'Грамматика' },
-  communication: { icon: '💬', label: 'Общение' },
-  pronunciation: { icon: '🗣️', label: 'Произношение' },
-  review: { icon: '🔁', label: 'Повторение' },
-  test: { icon: '🏁', label: 'Тест' },
+const KIND: Record<LessonKind, { label: string }> = {
+  vocabulary: { label: 'Новые слова' },
+  grammar: { label: 'Грамматика' },
+  communication: { label: 'Общение' },
+  pronunciation: { label: 'Произношение' },
+  review: { label: 'Повторение' },
+  test: { label: 'Тест' },
 };
 
 // Simple flat white icons for the path nodes.
@@ -184,14 +184,12 @@ function LessonNode({ lesson, offset, isCurrent, color }: { lesson: CourseLesson
   const [open, setOpen] = useState(false);
   const ref = useRef<HTMLDivElement>(null);
   const label = (lesson.icon && NODE_LABEL[lesson.icon]) ?? KIND[lesson.kind].label;
-  const icon = lesson.icon ? (
+  // Old-path lessons have no icon of their own: same flat icons as the new path.
+  const kindIcon = lesson.icon ?? (lesson.kind === 'review' || lesson.kind === 'test' ? 'trophy' : 'lesson');
+  const icon = (
     <svg viewBox="0 0 24 24" width="36" height="36" className={`mx-auto ${result || isCurrent ? 'text-white' : 'text-slate-400'}`} aria-hidden>
-      {NODE_ICON[lesson.icon]}
+      {NODE_ICON[kindIcon]}
     </svg>
-  ) : result ? (
-    '★'
-  ) : (
-    KIND[lesson.kind].icon
   );
 
   useEffect(() => {
