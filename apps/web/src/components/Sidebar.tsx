@@ -7,6 +7,8 @@ import { useProgress, useStreak, useTodayXp } from '../store';
 import { useAuth } from '../sync/sync';
 import { AccountButton } from './Account';
 import { Mascot } from './Mascot';
+import { Badge } from './Badge';
+import { ACHIEVEMENTS, FAMILIES, goalText, useFamilyValues } from '../achievements';
 
 export function Sidebar() {
   return (
@@ -88,19 +90,25 @@ function Profile() {
   );
 }
 
-const BADGES = ['🏔️', '🧀', '🏰', '🦌'];
-
+/** The next four badges to get (or the last ones, when all are open). */
 function Achievements() {
+  const values = useFamilyValues();
+  const open = ACHIEVEMENTS.filter((a) => values[a.family] >= a.goal).length;
+  const next = FAMILIES.map((f) => ACHIEVEMENTS.find((a) => a.family === f.id && values[a.family] < a.goal))
+    .filter((a) => a !== undefined)
+    .slice(0, 4);
   return (
     <Card title="Ачивки">
       <div className="flex justify-between">
-        {BADGES.map((b) => (
-          <span key={b} className="flex h-12 w-12 items-center justify-center rounded-full bg-slate-100 text-2xl opacity-40 grayscale">
-            {b}
+        {next.map((a) => (
+          <span key={a.id} className="badge-card" title={goalText(a.family, a.goal)}>
+            <Badge family={a.family} goal={a.goal} locked size={56} />
           </span>
         ))}
       </div>
-      <p className="mt-3 text-xs text-slate-400">Скоро здесь появятся награды.</p>
+      <button type="button" onClick={() => navigate('achievements')} className="mt-3 text-sm font-bold text-sky-500 hover:text-sky-600">
+        Все ачивки ({open}/{ACHIEVEMENTS.length}) →
+      </button>
     </Card>
   );
 }

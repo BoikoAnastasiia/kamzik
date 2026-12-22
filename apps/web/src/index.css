@@ -45,3 +45,53 @@ body {
   background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='96'%3E%3Cpath d='M0 30 L20 10 L40 30 L60 10 L80 30' fill='none' stroke='%23e2e8f0' stroke-width='4'/%3E%3Cpath d='M0 62 L20 42 L40 62 L60 42 L80 62' fill='none' stroke='%2393c5fd' stroke-width='4'/%3E%3Cpath d='M0 94 L20 74 L40 94 L60 74 L80 94' fill='none' stroke='%23fca5a5' stroke-width='4'/%3E%3C/svg%3E");
   background-size: 80px 96px;
 }
+
+/* Achievement badges: a lift on hover, plus each family's own animation. */
+.badge { overflow: visible; transition: transform .25s cubic-bezier(.3,1.6,.5,1), filter .2s; }
+.badge-card:hover .badge { transform: translateY(-4px) rotate(-3deg) scale(1.06); }
+.badge-locked { filter: grayscale(1); opacity: .4; }
+.badge-card:hover .badge-locked { opacity: .6; }
+.badge-sun, .badge-flag, .badge-shine, .badge-spark, .badge-steam, .badge-pot, .badge-bubbles circle, .badge-bird, .badge-wing-l, .badge-wing-r, .badge-flower { transform-box: fill-box; }
+/* Gerlach: the sun rises, the flag waves. */
+.badge-sun { transform-origin: center; transition: transform .6s ease-out; }
+.badge-card:hover .badge-sun { transform: translateY(-8px) scale(1.15); }
+.badge-flag { transform-origin: left center; }
+.badge-card:hover .badge-flag { animation: badge-wave .5s ease-in-out infinite alternate; }
+@keyframes badge-wave { from { transform: skewY(-8deg) scaleX(.9) } to { transform: skewY(8deg) scaleX(1.05) } }
+/* Pravý Slovák: a shine sweeps the shield, sparkles twinkle. */
+.badge-card:hover .badge-shine { animation: badge-shine 1.1s ease-in-out infinite; }
+@keyframes badge-shine { from { transform: skewX(-20deg) translateX(0) } to { transform: skewX(-20deg) translateX(90px) } }
+.badge-spark { transform-origin: center; animation: badge-twinkle 2.4s ease-in-out infinite; }
+.badge-spark-2 { animation-delay: 1.2s; }
+.badge-card:hover .badge-spark { animation-duration: .6s; }
+@keyframes badge-twinkle { 0%,100% { transform: scale(.6) rotate(0); opacity: .5 } 50% { transform: scale(1.2) rotate(45deg); opacity: 1 } }
+/* Halušky: steam rises, the pot bubbles. */
+.badge-steam { opacity: .35; }
+.badge-card:hover .badge-steam { animation: badge-steam 1.2s ease-out infinite; }
+@keyframes badge-steam { from { transform: translateY(6px); opacity: 0 } 40% { opacity: .9 } to { transform: translateY(-8px); opacity: 0 } }
+.badge-pot { transform-origin: center bottom; }
+.badge-card:hover .badge-pot { animation: badge-wobble .4s ease-in-out infinite alternate; }
+@keyframes badge-wobble { from { transform: rotate(-2deg) } to { transform: rotate(2deg) } }
+/* Kofola: bubbles go up. */
+.badge-card:hover .badge-bubbles circle { animation: badge-bubble 1s linear infinite; }
+.badge-card:hover .badge-bubbles circle:nth-child(2) { animation-delay: .3s; }
+.badge-card:hover .badge-bubbles circle:nth-child(3) { animation-delay: .55s; }
+.badge-card:hover .badge-bubbles circle:nth-child(4) { animation-delay: .8s; }
+@keyframes badge-bubble { from { transform: translateY(0); opacity: 1 } to { transform: translateY(-36px); opacity: 0 } }
+/* Mäkčeň: the bird flaps and hovers. */
+.badge-wing-l { transform-origin: right bottom; }
+.badge-wing-r { transform-origin: left bottom; }
+.badge-card:hover .badge-bird { animation: badge-hover .5s ease-in-out infinite alternate; }
+.badge-card:hover .badge-wing-l { animation: badge-flap-l .18s ease-in-out infinite alternate; }
+.badge-card:hover .badge-wing-r { animation: badge-flap-r .18s ease-in-out infinite alternate; }
+@keyframes badge-hover { from { transform: translateY(0) } to { transform: translateY(-5px) } }
+@keyframes badge-flap-l { from { transform: rotate(0) } to { transform: rotate(-28deg) } }
+@keyframes badge-flap-r { from { transform: rotate(0) } to { transform: rotate(28deg) } }
+/* Čičmany: the white patterns draw themselves. */
+.badge-pattern path { stroke-dasharray: 120; stroke-dashoffset: 0; }
+.badge-card:hover .badge-pattern path { animation: badge-draw 1.4s ease-out; }
+@keyframes badge-draw { from { stroke-dashoffset: 120 } to { stroke-dashoffset: 0 } }
+/* Kroj: the flower spins and opens. */
+.badge-flower { transform-origin: center; transition: transform .8s cubic-bezier(.3,1.5,.5,1); }
+.badge-card:hover .badge-flower { transform: rotate(120deg) scale(1.12); }
+@media (prefers-reduced-motion: reduce) { .badge, .badge * { animation: none !important; transition: none !important; } }

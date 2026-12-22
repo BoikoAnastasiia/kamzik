@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react';
 import { PathScreen } from './screens/PathScreen';
 import { LessonScreen } from './screens/LessonScreen';
+import { AchievementsScreen } from './screens/AchievementsScreen';
 
 /** Tiny hash router: #/ is the course path, #/lesson/<id> and #/practice play. */
 function useRoute() {
@@ -21,5 +22,6 @@ export function App() {
   const [page, id] = useRoute();
   if (page === 'lesson' && id) return <LessonScreen key={id} mode={{ kind: 'lesson', lessonId: id }} />;
   if (page === 'practice') return <LessonScreen key="practice" mode={{ kind: 'practice' }} />;
+  if (page === 'achievements') return <AchievementsScreen />;
   return <PathScreen />;
 }
