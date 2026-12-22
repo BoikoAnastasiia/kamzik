@@ -21,6 +21,38 @@ export interface Feedback {
 export const isTyping = (ex: Exercise) =>
   ex.type === 'translate_ru_sk' || ex.type === 'translate_sk_ru' || ex.type === 'listen_type' || ex.type === 'fill_gap';
 
+// Short rules for the small words learners drop or add: reflexive sa / si.
+const SMALL_WORD_RULES: Record<string, { missing: string; extra: string }> = {
+  sa: {
+    missing:
+      'sa — часть глагола, как «-ся»: kúpať sa — купаться, učiť sa — учиться. Без sa смысл другой: kúpať — купать кого-то. ' +
+      'Sa не приклеивается к глаголу, а обычно стоит вторым в предложении: Deti sa kúpali.',
+    extra: 'Здесь глагол без sa: действие направлено не на себя. Сравните: umývam auto — мою машину, umývam sa — моюсь.',
+  },
+  si: {
+    missing:
+      'si бывает двух видов. «Себе»: dať si kávu — взять себе кофе, kúpiť si — купить себе. ' +
+      'Или «ты есть»: ty si bol — ты был, kde si? — где ты? В обоих случаях si обычно стоит вторым в предложении.',
+    extra: 'Здесь si не нужно: действие не «себе», и это не «ты есть».',
+  },
+};
+
+/** Rules for sa / si that the learner left out or added. */
+function smallWordNotes(diff: DiffPart[] | undefined): string[] {
+  if (!diff) return [];
+  const out: string[] = [];
+  for (const p of diff) {
+    const missing = p.kind === 'missing' ? p.expected : p.kind === 'wrong' ? p.expected : undefined;
+    const extra = p.kind === 'extra' ? p.got : p.kind === 'wrong' ? p.got : undefined;
+    const m = missing && SMALL_WORD_RULES[missing.toLowerCase()];
+    const e = extra && SMALL_WORD_RULES[extra.toLowerCase()];
+    if (m) out.push(m.missing);
+    else if (e) out.push(e.extra);
+  }
+  return [...new Set(out)];
+}
+const joinNotes = (...notes: (string | undefined)[]) => [...new Set(notes.filter(Boolean))].join('\n') || undefined;
+
 export function evaluate(ex: Exercise, answer: Answer, extra: string[] = []): Feedback {
   switch (ex.type) {
     case 'match_pairs':
@@ -41,7 +73,7 @@ export function evaluate(ex: Exercise, answer: Answer, extra: string[] = []): Fe
       // Why each wrong tile is wrong (accent rule, case ending...).
       const right = new Set(words(r.matched));
       const notes = [...new Set(words(typed).filter((w) => !right.has(w)).map((w) => ex.notes[w]).filter(Boolean))];
-      return { verdict: r.verdict, correctText: r.matched, diff: r.diff, note: notes.join('\n') || undefined };
+      return { verdict: r.verdict, correctText: r.matched, diff: r.diff, note: joinNotes(...notes, ...smallWordNotes(r.diff)) };
     }
     case 'gap_choice':
     case 'spell_choice': {
@@ -57,7 +89,7 @@ export function evaluate(ex: Exercise, answer: Answer, extra: string[] = []): Fe
       const r = checkAnswer(typed, [...ex.acceptedAnswers, ...extra]);
       const note = ex.type === 'fill_gap' ? ex.noteRu : undefined;
       if (r.verdict === 'correct') return { verdict: 'correct', note, ...(r.reordered ? { correctText: r.matched } : {}) };
-      return { verdict: r.verdict, correctText: r.matched, diff: r.diff, note, typed };
+      return { verdict: r.verdict, correctText: r.matched, diff: r.diff, note: joinNotes(note, ...smallWordNotes(r.diff)), typed };
     }
   }
 }

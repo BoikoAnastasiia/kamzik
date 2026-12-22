@@ -1,13 +1,13 @@
 {
-  "_about": "Unit 1 of section 1. Lessons: three regular ones from the A2 course, a dialog where the learner answers for one speaker, a scene with questions after each part, and a review. Scenes come from the YouTube trainer (scenes/scene_N); built by npm run build-units.",
+  "_about": "Unit 1 of section 1. Lessons: regular, dialog (the learner answers for one speaker), regular, scene (questions after each part), regular, review — easy listening lessons never come two in a row. Scenes come from the YouTube trainer (scenes/scene_N); built by npm run build-units.",
   "section": { "id": "s1", "order": 1, "title": "Разговорный словацкий" },
   "unit": { "id": "s1-1", "order": 1, "title": "Как дела и выходные" },
   "lessons": [
     { "id": "a2-1-1", "icon": "lesson" },
-    { "id": "a2-1-2", "icon": "lesson" },
-    { "id": "a2-1-3", "icon": "lesson" },
     { "id": "s1-1-dialog", "icon": "dialog", "title": "Помогите ответить: как прошли выходные" },
+    { "id": "a2-1-2", "icon": "lesson" },
     { "id": "s1-1-scene", "icon": "scene", "title": "Сценка: no, čau и v pohode" },
+    { "id": "a2-1-3", "icon": "lesson" },
     { "id": "s1-1-review", "icon": "trophy", "title": "Закрепление раздела" }
   ],
   "dialog": {
