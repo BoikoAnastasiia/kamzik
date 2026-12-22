@@ -26,6 +26,15 @@ if (!conn) {
   console.error('AZURE_STORAGE_CONNECTION_STRING is missing in .env (see .env.example).');
   process.exit(1);
 }
+// A bare key (Access keys → Key) instead of the full connection string is an
+// easy mistake; say so without printing any of it.
+if (!/^DefaultEndpointsProtocol=https;AccountName=[^;]+;AccountKey=/.test(conn)) {
+  console.error(
+    'AZURE_STORAGE_CONNECTION_STRING is not a connection string. Copy the field "Connection string" ' +
+      '(starts with DefaultEndpointsProtocol=https;AccountName=…), not "Key".',
+  );
+  process.exit(1);
+}
 
 const container = BlobServiceClient.fromConnectionString(conn).getContainerClient(CONTAINER);
 if (!(await container.exists())) {
