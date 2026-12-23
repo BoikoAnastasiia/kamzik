@@ -13,7 +13,7 @@ const PLAYLISTS = [
   },
   {
     title: 'Словацкий на слух — живые диалоги',
-    note: 'Сценки из жизни, уровень A2–B1',
+    note: 'Сценки из жизни',
     url: 'https://www.youtube.com/playlist?list=PLYj9L9A_aaUo',
   },
 ];
@@ -58,8 +58,7 @@ export function AboutScreen() {
         </section>
 
         <section className="mb-8">
-          <h2 className="mb-2 text-xl font-extrabold">Видео на YouTube</h2>
-          <p className="mb-3 text-[17px] leading-relaxed text-slate-700">Для тех, у кого уже есть хотя бы A2:</p>
+          <h2 className="mb-3 text-xl font-extrabold">Тренажёр словацкого на YouTube</h2>
           <div className="flex flex-col gap-3">
             {PLAYLISTS.map((p) => (
               <a
