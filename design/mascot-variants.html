@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8" />
+<title>Камзик — варианты, раунд 2</title>
+<style>
+  body { font-family: system-ui, sans-serif; background: #f8fafc; color: #0f172a; margin: 32px; }
+  h1 { font-size: 22px; margin: 0 0 24px; }
+  .row { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 26px; background: #fff; border: 2px solid #e2e8f0; border-radius: 20px; padding: 20px 28px; margin-bottom: 20px; }
+  .row h2 { width: 100%; font-size: 18px; margin: 0; align-self: center; }
+  .row h2 small { display: block; font-weight: 400; color: #64748b; font-size: 13px; margin-top: 6px; line-height: 1.4; }
+  .cell { display: flex; flex-direction: column; align-items: center; gap: 6px; font-size: 11px; color: #94a3b8; }
+  .green { background: #22c55e; border-radius: 12px; padding: 6px; line-height: 0; }
+  svg { overflow: visible; }
+
+  /* idle life — every animated group uses its own box as the transform reference */
+  .body, .head, .eyes, .ear-l, .ear-r, .all { transform-box: fill-box; }
+  .body { transform-origin: bottom center; animation: breathe 3.2s ease-in-out infinite; }
+  .head { transform-origin: bottom center; animation: bob 3.2s ease-in-out .2s infinite; }
+  .eyes { transform-origin: center; animation: blink 4.6s infinite; }
+  .ear-l { transform-origin: right center; animation: flick 8s ease-in-out infinite; }
+  .ear-r { transform-origin: left center; animation: flick 8s ease-in-out 3s infinite reverse; }
+  .hop .all { transform-origin: bottom center; animation: hop .8s cubic-bezier(.34,1.56,.64,1) infinite; }
+  .sad .head { animation: sway 4s ease-in-out infinite; }
+  @keyframes breathe { 0%,100% { transform: scale(1,1) } 50% { transform: scale(1.015,1.03) } }
+  @keyframes bob { 0%,100% { transform: translateY(0) } 50% { transform: translateY(-1px) } }
+  @keyframes blink { 0%,93%,100% { transform: scaleY(1) } 95% { transform: scaleY(.1) } }
+  @keyframes flick { 0%,88%,100% { transform: rotate(0) } 91% { transform: rotate(-16deg) } 94% { transform: rotate(4deg) } }
+  @keyframes hop { 0% { transform: translateY(0) scale(1.08,.92) } 40% { transform: translateY(-14px) scale(.95,1.06) } 75% { transform: translateY(0) scale(1.06,.94) } 100% { transform: translateY(0) scale(1,1) } }
+  @keyframes sway { 0%,100% { transform: rotate(0) } 50% { transform: rotate(-2.5deg) } }
+  @media (prefers-reduced-motion: reduce) {
+    .body, .head, .eyes, .ear-l, .ear-r, .hop .all, .sad .head { animation: none; }
+  }
+</style>
+</head>
+<body>
+<h1>Камзик, раунд 2: голова утоплена в пушистое тело (200 · 88 · 44 · 32 на зелёном · только голова 32 · радость · грусть)</h1>
+<div id="rows"></div>
+
+<script>
+const C = {
+  coat: '#6B5141', ruff: '#7A5E4C', bib: '#A58670', leg: '#4E3C31', horn: '#3B2E28',
+  face: '#F8ECD8', band: '#B08A6C', eye: '#2A211C', blush: '#F4A9A0', earIn: '#F2C4B2', tongue: '#EE8E8E',
+};
+
+// Scalloped (fluffy) closed outline around an ellipse.
+function fluff(cx, cy, rx, ry, n, bump) {
+  let d = '';
+  for (let i = 0; i <= n; i++) {
+    const a = (i / n) * Math.PI * 2 - Math.PI / 2;
+    const x = cx + rx * Math.cos(a), y = cy + ry * Math.sin(a);
+    if (i === 0) { d += `M${x.toFixed(1)} ${y.toFixed(1)}`; continue; }
+    const m = a - Math.PI / n;
+    d += ` Q${(cx + (rx + bump) * Math.cos(m)).toFixed(1)} ${(cy + (ry + bump) * Math.sin(m)).toFixed(1)} ${x.toFixed(1)} ${y.toFixed(1)}`;
+  }
+  return d + 'Z';
+}
+
+// The head is drawn around (0,0): 40 wide, 36 tall. mood: 'idle' | 'happy' | 'sad'.
+// opts.hood  — coat-coloured head with a cream face patch (plush look)
+// opts.tuft  — fluffy forelock between the horns
+// opts.fur   — colour of the fur tufts that overlap the chin (must match what is behind the head)
+function head(cx, cy, s, mood, opts = {}) {
+  const sad = mood === 'sad', happy = mood === 'happy';
+  const earDroop = sad ? 38 : 0;
+  const horn = 'M2.5 -13 C2.5 -21 4 -27.5 11 -28 C17 -28.4 20.5 -23.5 18.6 -19.6 C17.6 -17.6 14.4 -18.2 14.6 -20.6 C14.8 -22.4 13.4 -23 12.4 -22.2 C11.2 -21.2 11.5 -17 11.5 -13 Z';
+  const ear = 'M14 -3 C17 -13 28 -16 35 -11 C33 -2 24 3 14 0 Z';
+  const earInner = 'M19 -4 C21 -10 27 -12 31.5 -9.8 C30 -4.6 25 -1.4 19 -2.6 Z';
+  const bt = opts.hood ? ['5.5 -11.5', '10.5 -11.5'] : ['5 -17.3', '10.5 -15.3'];
+  const band = `M${bt[0]} L${bt[1]} C14 -7 15 1 13.6 7 C11.6 11.4 5.6 11.8 4.2 9.4 C3.7 4 4.5 -8 ${bt[0]} Z`;
+
+  const eyes = happy
+    ? `<g class="eyes">
+        <path d="M-13.5 4.5 Q-9 -3.5 -4.5 4.5" stroke="${C.eye}" stroke-width="2.8" fill="none" stroke-linecap="round"/>
+        <path d="M4.5 4.5 Q9 -3.5 13.5 4.5" stroke="${C.eye}" stroke-width="2.8" fill="none" stroke-linecap="round"/>
+      </g>`
+    : `<g class="eyes">
+        <ellipse cx="-9" cy="${sad ? 3.6 : 3}" rx="4.5" ry="5.5" fill="${C.eye}"/>
+        <ellipse cx="9" cy="${sad ? 3.6 : 3}" rx="4.5" ry="5.5" fill="${C.eye}"/>
+        <circle cx="-10.4" cy="0.8" r="${sad ? 2.1 : 1.8}" fill="#fff"/>
+        <circle cx="7.6" cy="0.8" r="${sad ? 2.1 : 1.8}" fill="#fff"/>
+        <circle cx="-7.4" cy="5.6" r="${sad ? 1.1 : 0.8}" fill="#fff"/>
+        <circle cx="10.6" cy="5.6" r="${sad ? 1.1 : 0.8}" fill="#fff"/>
+      </g>`;
+  const brows = sad
+    ? `<path d="M-12.5 -5.2 Q-8.5 -7.6 -5 -8.6" stroke="${C.horn}" stroke-width="1.8" fill="none" stroke-linecap="round"/>
+       <path d="M12.5 -5.2 Q8.5 -7.6 5 -8.6" stroke="${C.horn}" stroke-width="1.8" fill="none" stroke-linecap="round"/>` : '';
+  const mouth = happy
+    ? `<path d="M-4.4 10.8 Q0 18 4.4 10.8 Z" fill="${C.horn}" stroke="${C.horn}" stroke-width="1" stroke-linejoin="round"/>
+       <ellipse cx="0" cy="13.6" rx="1.9" ry="1.3" fill="${C.tongue}"/>`
+    : sad
+      ? `<path d="M-2.4 13 Q0 11.2 2.4 13" stroke="${C.horn}" stroke-width="1.4" fill="none" stroke-linecap="round"/>`
+      : `<path d="M-3 11.2 Q-1.5 13.4 0 11.4 Q1.5 13.4 3 11.2" stroke="${C.horn}" stroke-width="1.3" fill="none" stroke-linecap="round"/>`;
+
+  return `<g transform="translate(${cx} ${cy}) scale(${s})${sad ? ' rotate(-9 0 14)' : ''}"><g class="head">
+    <g transform="translate(0 -13) scale(1 .86) translate(0 13)"><path d="${horn}" fill="${C.horn}" transform="scale(-1 1)"/><path d="${horn}" fill="${C.horn}"/></g>
+    <g class="ear-l"><g transform="scale(-1 1) rotate(${earDroop} 16 -3)"><path d="${ear}" fill="${C.coat}"/><path d="${earInner}" fill="${C.earIn}"/></g></g>
+    <g class="ear-r"><g transform="rotate(${earDroop} 16 -3)"><path d="${ear}" fill="${C.coat}"/><path d="${earInner}" fill="${C.earIn}"/></g></g>
+    ${opts.hood
+      ? `<ellipse cx="0" cy="0" rx="21" ry="19" fill="${C.coat}"/>
+         <path d="M0 -11.5 C5 -16.5 17.5 -14 17.5 -1 C17.5 11 9 17 0 17 C-9 17 -17.5 11 -17.5 -1 C-17.5 -14 -5 -16.5 0 -11.5 Z" fill="${C.face}"/>`
+      : `<ellipse cx="0" cy="0" rx="20" ry="18" fill="${C.face}"/>`}
+    <path d="${band}" fill="${C.band}" transform="scale(-1 1)"/>
+    <path d="${band}" fill="${C.band}"/>
+    ${opts.tuft ? `<path d="M-5.5 -15.5 C-8.5 -20 -3.5 -23.5 -1.2 -20.6 C0 -24.5 5.5 -23.4 4.4 -19.8 C8 -20 8 -15 5.2 -15 Z" fill="${C.coat}"/>` : ''}
+    ${eyes}${brows}
+    <ellipse cx="-15" cy="10" rx="3.4" ry="2.2" fill="${C.blush}" opacity=".75"/>
+    <ellipse cx="15" cy="10" rx="3.4" ry="2.2" fill="${C.blush}" opacity=".75"/>
+    <ellipse cx="0" cy="8.8" rx="2.5" ry="1.7" fill="${C.horn}"/>
+    ${mouth}
+  </g></g>
+  <path transform="translate(${cx} ${cy}) scale(${s})" fill="${opts.fur || C.ruff}"
+    d="M-18 9.5 Q-15.5 12.6 -12.4 13.8 Q-9.4 14.2 -8 16.2 Q-4.2 15.6 -3 17.6 Q0 16.6 3 17.6 Q4.2 15.6 8 16.2 Q9.4 14.2 12.4 13.8 Q15.5 12.6 18 9.5 L21 23 L-21 23 Z"/>`;
+}
+
+const variants = [
+  { name: 'А · Буханка с гривой', crop: '24 12 72 72',
+    note: 'Широкое низкое тело-буханка, голова утоплена в пушистый воротник зимней гривы. Две толстые ножки едва видны.',
+    svg: (m) => `
+    <ellipse cx="60" cy="112" rx="38" ry="3.5" fill="#0f172a" opacity=".08"/>
+    <g class="all"><g class="body">
+      <rect x="40" y="97" width="16" height="14" rx="6.5" fill="${C.leg}"/>
+      <rect x="64" y="97" width="16" height="14" rx="6.5" fill="${C.leg}"/>
+      <ellipse cx="60" cy="80" rx="42" ry="26" fill="${C.coat}"/>
+      <path d="${fluff(60, 60, 29, 25, 12, 4)}" fill="${C.ruff}"/>
+    </g>${head(60, 48, 1.12, m)}</g>` },
+  { name: 'Б · Сидящая груша', crop: '26 6 68 68',
+    note: 'Сидит, как плюшевая игрушка: тело-груша, животик, задние копытца подошвами к нам, хвостик.',
+    svg: (m) => `
+    <ellipse cx="60" cy="113" rx="36" ry="3.5" fill="#0f172a" opacity=".08"/>
+    <g class="all"><g class="body">
+      <ellipse cx="96" cy="98" rx="6" ry="5" fill="${C.leg}"/>
+      <path d="M60 40 C82 40 90 60 95 80 C99 100 86 110 60 110 C34 110 21 100 25 80 C30 60 38 40 60 40 Z" fill="${C.coat}"/>
+      <path d="${fluff(60, 57, 28, 23, 12, 3.5)}" fill="${C.ruff}"/>
+      <path d="${fluff(60, 91, 17, 13, 10, 2.5)}" fill="${C.bib}"/>
+      <ellipse cx="36" cy="104" rx="10.5" ry="7" fill="${C.leg}"/>
+      <ellipse cx="84" cy="104" rx="10.5" ry="7" fill="${C.leg}"/>
+    </g>${head(60, 45, 1.08, m)}</g>` },
+  { name: 'В · Круглый плюш с чубчиком', crop: '22 8 76 76',
+    note: 'Шар-плюш: голова в «капюшоне» цвета шубки сливается с телом в одно пятно, кремовая мордочка, чубчик между рожек.',
+    svg: (m) => `
+    <ellipse cx="60" cy="113" rx="32" ry="3.5" fill="#0f172a" opacity=".08"/>
+    <g class="all"><g class="body">
+      <rect x="42" y="100" width="15" height="12" rx="6" fill="${C.leg}"/>
+      <rect x="63" y="100" width="15" height="12" rx="6" fill="${C.leg}"/>
+      <path d="${fluff(60, 78, 37, 30, 16, 3.5)}" fill="${C.coat}"/>
+      <path d="${fluff(60, 92, 15, 11, 9, 2.5)}" fill="${C.bib}"/>
+    </g>${head(60, 47, 1.06, m, { hood: true, tuft: true, fur: C.coat })}</g>` },
+];
+
+const rows = document.getElementById('rows');
+for (const v of variants) {
+  const row = document.createElement('div');
+  row.className = 'row';
+  row.innerHTML = `<h2>${v.name}<small>${v.note}</small></h2>` +
+    [200, 88, 44].map((s) => `<div class="cell"><svg viewBox="0 0 120 120" width="${s}" height="${s}">${v.svg('idle')}</svg>${s}px</div>`).join('') +
+    `<div class="cell"><div class="green"><svg viewBox="0 0 120 120" width="32" height="32">${v.svg('idle')}</svg></div>32px</div>` +
+    `<div class="cell"><div class="green"><svg viewBox="${v.crop}" width="32" height="32" style="overflow:hidden">${v.svg('idle')}</svg></div>голова 32</div>` +
+    `<div class="cell hop"><svg viewBox="0 0 120 120" width="120" height="120">${v.svg('happy')}</svg>радость</div>` +
+    `<div class="cell sad"><svg viewBox="0 0 120 120" width="120" height="120">${v.svg('sad')}</svg>грусть / «попробуй ещё»</div>`;
+  rows.appendChild(row);
+}
+</script>
+</body>
+</html>

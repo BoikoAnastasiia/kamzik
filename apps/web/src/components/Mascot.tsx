@@ -1,81 +1,145 @@
-// Kamzík: a Tatra chamois, the app's mascot. Drawn in SVG, animated with CSS
-// (see index.css: mascot-*). Moods change the eyes and mouth.
+// Kamzík: a Tatra chamois, the app's mascot. A round plush with a small head sunk into the
+// winter coat and a forelock between short hooked horns. Flat SVG, animated with CSS
+// (see index.css: mascot-*). Moods change the eyes, brows, mouth and ears.
 export type Mood = 'idle' | 'happy' | 'sad';
 
-export function Mascot({ size = 64, mood = 'idle', className = '' }: { size?: number; mood?: Mood; className?: string }) {
+const C = {
+  coat: '#6B5141',
+  bib: '#A58670',
+  leg: '#4E3C31',
+  horn: '#3B2E28',
+  face: '#F8ECD8',
+  band: '#B08A6C',
+  eye: '#2A211C',
+  blush: '#F4A9A0',
+  earIn: '#F2C4B2',
+  tongue: '#EE8E8E',
+};
+
+// Scalloped (fluffy) closed outline around an ellipse.
+function fluff(cx: number, cy: number, rx: number, ry: number, n: number, bump: number) {
+  let d = '';
+  for (let i = 0; i <= n; i++) {
+    const a = (i / n) * Math.PI * 2 - Math.PI / 2;
+    const x = cx + rx * Math.cos(a);
+    const y = cy + ry * Math.sin(a);
+    if (i === 0) {
+      d += `M${x.toFixed(1)} ${y.toFixed(1)}`;
+      continue;
+    }
+    const m = a - Math.PI / n;
+    d += ` Q${(cx + (rx + bump) * Math.cos(m)).toFixed(1)} ${(cy + (ry + bump) * Math.sin(m)).toFixed(1)} ${x.toFixed(1)} ${y.toFixed(1)}`;
+  }
+  return d + 'Z';
+}
+
+const BODY = fluff(60, 78, 37, 30, 16, 3.5);
+const BELLY = fluff(60, 92, 15, 11, 9, 2.5);
+const HORN =
+  'M2.5 -13 C2.5 -21 4 -27.5 11 -28 C17 -28.4 20.5 -23.5 18.6 -19.6 C17.6 -17.6 14.4 -18.2 14.6 -20.6 C14.8 -22.4 13.4 -23 12.4 -22.2 C11.2 -21.2 11.5 -17 11.5 -13 Z';
+const EAR = 'M14 -3 C17 -13 28 -16 35 -11 C33 -2 24 3 14 0 Z';
+const EAR_INNER = 'M19 -4 C21 -10 27 -12 31.5 -9.8 C30 -4.6 25 -1.4 19 -2.6 Z';
+const BAND = 'M5.5 -11.5 L10.5 -11.5 C14 -7 15 1 13.6 7 C11.6 11.4 5.6 11.8 4.2 9.4 C3.7 4 4.5 -8 5.5 -11.5 Z';
+const FACE =
+  'M0 -11.5 C5 -16.5 17.5 -14 17.5 -1 C17.5 11 9 17 0 17 C-9 17 -17.5 11 -17.5 -1 C-17.5 -14 -5 -16.5 0 -11.5 Z';
+const TUFT = 'M-5.5 -15.5 C-8.5 -20 -3.5 -23.5 -1.2 -20.6 C0 -24.5 5.5 -23.4 4.4 -19.8 C8 -20 8 -15 5.2 -15 Z';
+const CHIN_FUR =
+  'M-18 9.5 Q-15.5 12.6 -12.4 13.8 Q-9.4 14.2 -8 16.2 Q-4.2 15.6 -3 17.6 Q0 16.6 3 17.6 Q4.2 15.6 8 16.2 Q9.4 14.2 12.4 13.8 Q15.5 12.6 18 9.5 L21 23 L-21 23 Z';
+const HEAD_AT = 'translate(60 47) scale(1.06)';
+
+function Ear({ side, droop }: { side: 'l' | 'r'; droop: number }) {
+  return (
+    <g className={`mascot-ear-${side}`}>
+      <g transform={`${side === 'l' ? 'scale(-1 1) ' : ''}rotate(${droop} 16 -3)`}>
+        <path d={EAR} fill={C.coat} />
+        <path d={EAR_INNER} fill={C.earIn} />
+      </g>
+    </g>
+  );
+}
+
+function Head({ mood }: { mood: Mood }) {
   const happy = mood === 'happy';
   const sad = mood === 'sad';
+  const eyeY = sad ? 3.6 : 3;
+  const glint = sad ? 2.1 : 1.8;
+  const glint2 = sad ? 1.1 : 0.8;
+  return (
+    <g transform={`${HEAD_AT}${sad ? ' rotate(-9 0 14)' : ''}`}>
+      <g className="mascot-head">
+        <g transform="translate(0 -13) scale(1 .86) translate(0 13)">
+          <path d={HORN} fill={C.horn} transform="scale(-1 1)" />
+          <path d={HORN} fill={C.horn} />
+        </g>
+        <Ear side="l" droop={sad ? 38 : 0} />
+        <Ear side="r" droop={sad ? 38 : 0} />
+        <ellipse cx="0" cy="0" rx="21" ry="19" fill={C.coat} />
+        <path d={FACE} fill={C.face} />
+        <path d={BAND} fill={C.band} transform="scale(-1 1)" />
+        <path d={BAND} fill={C.band} />
+        <path d={TUFT} fill={C.coat} />
+        <g className="mascot-eyes">
+          {happy ? (
+            <>
+              <path d="M-13.5 4.5 Q-9 -3.5 -4.5 4.5" stroke={C.eye} strokeWidth="2.8" fill="none" strokeLinecap="round" />
+              <path d="M4.5 4.5 Q9 -3.5 13.5 4.5" stroke={C.eye} strokeWidth="2.8" fill="none" strokeLinecap="round" />
+            </>
+          ) : (
+            <>
+              <ellipse cx="-9" cy={eyeY} rx="4.5" ry="5.5" fill={C.eye} />
+              <ellipse cx="9" cy={eyeY} rx="4.5" ry="5.5" fill={C.eye} />
+              <circle cx="-10.4" cy="0.8" r={glint} fill="#fff" />
+              <circle cx="7.6" cy="0.8" r={glint} fill="#fff" />
+              <circle cx="-7.4" cy="5.6" r={glint2} fill="#fff" />
+              <circle cx="10.6" cy="5.6" r={glint2} fill="#fff" />
+            </>
+          )}
+        </g>
+        {sad && (
+          <>
+            <path d="M-12.5 -5.2 Q-8.5 -7.6 -5 -8.6" stroke={C.horn} strokeWidth="1.8" fill="none" strokeLinecap="round" />
+            <path d="M12.5 -5.2 Q8.5 -7.6 5 -8.6" stroke={C.horn} strokeWidth="1.8" fill="none" strokeLinecap="round" />
+          </>
+        )}
+        <ellipse cx="-15" cy="10" rx="3.4" ry="2.2" fill={C.blush} opacity=".75" />
+        <ellipse cx="15" cy="10" rx="3.4" ry="2.2" fill={C.blush} opacity=".75" />
+        <ellipse cx="0" cy="8.8" rx="2.5" ry="1.7" fill={C.horn} />
+        {happy ? (
+          <>
+            <path d="M-4.4 10.8 Q0 18 4.4 10.8 Z" fill={C.horn} stroke={C.horn} strokeWidth="1" strokeLinejoin="round" />
+            <ellipse cx="0" cy="13.6" rx="1.9" ry="1.3" fill={C.tongue} />
+          </>
+        ) : sad ? (
+          <path d="M-2.4 13 Q0 11.2 2.4 13" stroke={C.horn} strokeWidth="1.4" fill="none" strokeLinecap="round" />
+        ) : (
+          <path d="M-3 11.2 Q-1.5 13.4 0 11.4 Q1.5 13.4 3 11.2" stroke={C.horn} strokeWidth="1.3" fill="none" strokeLinecap="round" />
+        )}
+      </g>
+    </g>
+  );
+}
+
+export function Mascot({ size = 64, mood = 'idle', className = '' }: { size?: number; mood?: Mood; className?: string }) {
   return (
     <svg
       viewBox="0 0 120 120"
       width={size}
       height={size}
-      className={`mascot ${happy ? 'mascot-happy' : ''} ${className}`}
+      className={`mascot mascot-${mood} ${className}`}
       role="img"
       aria-label="Камзик"
     >
-      {/* shadow */}
-      <ellipse cx="60" cy="114" rx="30" ry="4" fill="#0f172a" opacity="0.08" />
-      <g className="mascot-body">
-        {/* neck and chest */}
-        <path d="M38 96 Q36 78 48 72 L72 72 Q84 78 82 96 Q80 112 60 112 Q40 112 38 96 Z" fill="#a8693a" />
-        <path d="M50 84 Q60 80 70 84 Q70 104 60 106 Q50 104 50 84 Z" fill="#f3dfc1" />
-        <g className="mascot-head">
-          {/* horns: black, straight up, hooked back at the tips */}
-          <path d="M50 32 Q46 18 47 10 Q47.5 4 41 5" stroke="#1f2937" strokeWidth="6.5" fill="none" strokeLinecap="round" />
-          <path d="M70 32 Q74 18 73 10 Q72.5 4 79 5" stroke="#1f2937" strokeWidth="6.5" fill="none" strokeLinecap="round" />
-          {/* ears */}
-          <g className="mascot-ear-l">
-            <path d="M36 40 Q18 34 14 44 Q24 52 38 48 Z" fill="#a8693a" />
-            <path d="M33 42 Q22 40 19 44 Q26 48 34 46 Z" fill="#f2b8a0" />
-          </g>
-          <g className="mascot-ear-r">
-            <path d="M84 40 Q102 34 106 44 Q96 52 82 48 Z" fill="#a8693a" />
-            <path d="M87 42 Q98 40 101 44 Q94 48 86 46 Z" fill="#f2b8a0" />
-          </g>
-          {/* head */}
-          <path d="M34 50 Q34 26 60 26 Q86 26 86 50 Q86 70 74 80 Q66 86 60 86 Q54 86 46 80 Q34 70 34 50 Z" fill="#c4834f" />
-          {/* pale face */}
-          <path d="M42 50 Q42 34 60 34 Q78 34 78 50 Q78 68 70 78 Q64 84 60 84 Q56 84 50 78 Q42 68 42 50 Z" fill="#f6e7cf" />
-          {/* the chamois mask: dark stripes from the horns over the eyes */}
-          <path d="M46 32 Q44 46 50 60 Q53 64 54 58 Q52 46 52 32 Z" fill="#4a2c1a" />
-          <path d="M74 32 Q76 46 70 60 Q67 64 66 58 Q68 46 68 32 Z" fill="#4a2c1a" />
-          {/* eyes */}
-          {happy ? (
-            <>
-              <path d="M45 51 Q50 45 55 51" stroke="#111827" strokeWidth="3" fill="none" strokeLinecap="round" />
-              <path d="M65 51 Q70 45 75 51" stroke="#111827" strokeWidth="3" fill="none" strokeLinecap="round" />
-            </>
-          ) : (
-            <g className="mascot-eyes">
-              <circle cx="50" cy="50" r="6.5" fill="#111827" />
-              <circle cx="70" cy="50" r="6.5" fill="#111827" />
-              <circle cx="52.3" cy="47.6" r="2.4" fill="#fff" />
-              <circle cx="72.3" cy="47.6" r="2.4" fill="#fff" />
-              <circle cx="48" cy="53" r="1.1" fill="#fff" opacity="0.8" />
-              <circle cx="68" cy="53" r="1.1" fill="#fff" opacity="0.8" />
-            </g>
-          )}
-          {sad && (
-            <>
-              <path d="M43 41 L55 44" stroke="#4a2c1a" strokeWidth="2.5" strokeLinecap="round" />
-              <path d="M77 41 L65 44" stroke="#4a2c1a" strokeWidth="2.5" strokeLinecap="round" />
-            </>
-          )}
-          {/* cheeks */}
-          <ellipse cx="45" cy="63" rx="5" ry="3" fill="#f59e8b" opacity="0.55" />
-          <ellipse cx="75" cy="63" rx="5" ry="3" fill="#f59e8b" opacity="0.55" />
-          {/* nose and mouth */}
-          <ellipse cx="60" cy="68" rx="5" ry="3.4" fill="#3b2416" />
-          <ellipse cx="58.6" cy="67" rx="1.4" ry="0.9" fill="#fff" opacity="0.5" />
-          {sad ? (
-            <path d="M55 78 Q60 74 65 78" stroke="#3b2416" strokeWidth="2.2" fill="none" strokeLinecap="round" />
-          ) : happy ? (
-            <path d="M54 73 Q60 81 66 73 Q60 76 54 73 Z" fill="#3b2416" />
-          ) : (
-            <path d="M56 74 Q60 77 64 74" stroke="#3b2416" strokeWidth="2.2" fill="none" strokeLinecap="round" />
-          )}
+      <ellipse cx="60" cy="113" rx="32" ry="3.5" fill="#0f172a" opacity="0.08" />
+      <g className="mascot-all">
+        <g className="mascot-body">
+          <rect x="42" y="100" width="15" height="12" rx="6" fill={C.leg} />
+          <rect x="63" y="100" width="15" height="12" rx="6" fill={C.leg} />
+          <path d={BODY} fill={C.coat} />
+          <path d={BELLY} fill={C.bib} />
         </g>
+        <Head mood={mood} />
+        {/* fur over the chin, so head and body read as one plush */}
+        <path transform={HEAD_AT} fill={C.coat} d={CHIN_FUR} />
       </g>
     </svg>
   );

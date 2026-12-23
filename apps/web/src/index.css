@@ -24,19 +24,22 @@ body {
 @keyframes pop { 0% { transform: scale(.8); opacity: 0 } 100% { transform: scale(1); opacity: 1 } }
 @utility animate-pop { animation: pop 0.2s ease-out; }
 
-/* Kamzík mascot: breathing, blinking, ear twitches; a hop when happy. */
+/* Kamzík mascot: breathing, blinking, ear flicks; a squash-and-stretch hop when happy, a slow sway when sad. */
 .mascot { overflow: visible; }
-.mascot-body { transform-origin: 60px 112px; animation: mascot-breathe 3.2s ease-in-out infinite; }
-.mascot-head { transform-origin: 60px 80px; animation: mascot-tilt 6s ease-in-out infinite; }
-.mascot-eyes { transform-origin: 60px 50px; animation: mascot-blink 4.5s infinite; }
-.mascot-ear-l { transform-origin: 36px 44px; animation: mascot-ear 5s ease-in-out infinite; }
-.mascot-ear-r { transform-origin: 84px 44px; animation: mascot-ear 5s ease-in-out 1.7s infinite reverse; }
-.mascot-happy .mascot-body { animation: mascot-hop 0.6s ease-out 2; }
-@keyframes mascot-breathe { 0%,100% { transform: scale(1) } 50% { transform: scale(1.025, 0.985) } }
-@keyframes mascot-tilt { 0%,70%,100% { transform: rotate(0) } 78% { transform: rotate(-5deg) } 88% { transform: rotate(3deg) } }
-@keyframes mascot-blink { 0%,92%,100% { transform: scaleY(1) } 95% { transform: scaleY(0.1) } }
-@keyframes mascot-ear { 0%,80%,100% { transform: rotate(0) } 85% { transform: rotate(-14deg) } 90% { transform: rotate(6deg) } }
-@keyframes mascot-hop { 0%,100% { transform: translateY(0) } 40% { transform: translateY(-10px) scale(1.03, 0.97) } }
+.mascot-all, .mascot-body, .mascot-head, .mascot-eyes, .mascot-ear-l, .mascot-ear-r { transform-box: fill-box; }
+.mascot-body { transform-origin: bottom center; animation: mascot-breathe 3.2s ease-in-out infinite; }
+.mascot-head { transform-origin: bottom center; animation: mascot-bob 3.2s ease-in-out .2s infinite; }
+.mascot-eyes { transform-origin: center; animation: mascot-blink 4.6s infinite; }
+.mascot-ear-l { transform-origin: right center; animation: mascot-flick 8s ease-in-out infinite; }
+.mascot-ear-r { transform-origin: left center; animation: mascot-flick 8s ease-in-out 3s infinite reverse; }
+.mascot-happy .mascot-all { transform-origin: bottom center; animation: mascot-hop .8s cubic-bezier(.34,1.56,.64,1) 2; }
+.mascot-sad .mascot-head { animation: mascot-sway 4s ease-in-out infinite; }
+@keyframes mascot-breathe { 0%,100% { transform: scale(1,1) } 50% { transform: scale(1.015,1.03) } }
+@keyframes mascot-bob { 0%,100% { transform: translateY(0) } 50% { transform: translateY(-1px) } }
+@keyframes mascot-blink { 0%,93%,100% { transform: scaleY(1) } 95% { transform: scaleY(.1) } }
+@keyframes mascot-flick { 0%,88%,100% { transform: rotate(0) } 91% { transform: rotate(-16deg) } 94% { transform: rotate(4deg) } }
+@keyframes mascot-hop { 0% { transform: translateY(0) scale(1.08,.92) } 40% { transform: translateY(-14px) scale(.95,1.06) } 75% { transform: translateY(0) scale(1.06,.94) } 100% { transform: translateY(0) scale(1,1) } }
+@keyframes mascot-sway { 0%,100% { transform: rotate(0) } 50% { transform: rotate(-2.5deg) } }
 @media (prefers-reduced-motion: reduce) { .mascot * { animation: none !important; } }
 
 /* Desktop right edge: rows of small peaks in white, blue and red. */
