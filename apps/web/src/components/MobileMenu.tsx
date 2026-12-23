@@ -1,4 +1,4 @@
-// Phones only: the burger in the top bar opens a panel with what the desktop sidebar
+// Phones only: the profile button in the top bar opens a panel with what the desktop sidebar
 // shows (account, achievements, facts, theme, about, sign out).
 import { useEffect, useState } from 'react';
 import { createPortal } from 'react-dom';
@@ -8,23 +8,37 @@ import { AccountButton } from './Account';
 import { Achievements, Facts, LogoutButton } from './Sidebar';
 import { ThemeSwitch } from './ThemeSwitch';
 
+/** Top-bar button on phones: the user's Google photo when signed in, a faceless figure for a guest. */
 export function MenuButton() {
   const [open, setOpen] = useState(false);
+  const { me, sync } = useAuth();
   return (
-    <>
+    <span className="relative">
       <button
         type="button"
         onClick={() => setOpen(true)}
-        className="grid h-9 w-9 place-items-center rounded-xl border-2 border-slate-200 text-slate-500"
-        aria-label="Меню"
+        className="grid h-9 w-9 place-items-center overflow-hidden rounded-full border-2 border-slate-200 bg-slate-100 text-slate-400"
+        aria-label={me ? `Профиль: ${me.email}` : 'Профиль: гость'}
         aria-expanded={open}
       >
-        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" aria-hidden>
-          <path d="M4 7h16M4 12h16M4 17h16" />
-        </svg>
+        {me?.picture ? (
+          <img src={me.picture} alt="" referrerPolicy="no-referrer" className="h-full w-full object-cover" />
+        ) : me ? (
+          <span className="grid h-full w-full place-items-center bg-brand text-sm font-bold text-white">
+            {(me.name ?? me.email)[0].toUpperCase()}
+          </span>
+        ) : (
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden className="mt-1.5">
+            <circle cx="12" cy="8" r="4.2" />
+            <path d="M3.5 22c.6-4.9 4.1-8 8.5-8s7.9 3.1 8.5 8z" />
+          </svg>
+        )}
       </button>
+      {me && sync === 'error' && (
+        <span className="pointer-events-none absolute -top-0.5 -right-0.5 h-3 w-3 rounded-full border-2 border-surface bg-red-500" />
+      )}
       {open && createPortal(<Panel onClose={() => setOpen(false)} />, document.body)}
-    </>
+    </span>
   );
 }
 
