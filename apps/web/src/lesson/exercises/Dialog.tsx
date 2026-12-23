@@ -148,6 +148,7 @@ function useScenePlayer(lines: DialogLine[]) {
 export function ListenQuestion({ ex, checked, answer, onChange }: ExerciseProps<'listen_question'>) {
   const key = `${ex.id.split(':')[0]}:${ex.part}`;
   const [showText, setShowText] = useState(false);
+  const [sameAsBefore] = useState(() => heard.has(key));
   const p = useScenePlayer(ex.lines);
 
   // Plays the part once on opening. A timer, so a mount that is undone at once
@@ -173,9 +174,9 @@ export function ListenQuestion({ ex, checked, answer, onChange }: ExerciseProps<
 
   return (
     <div>
-      <p className="mb-1 text-sm font-bold uppercase text-slate-400">
-        Часть {ex.part} из {ex.parts}
-      </p>
+      {/* No "part N of M": parts hold several questions, so the counts confused learners.
+          Instead: is this a new piece of the scene, or the one just heard? */}
+      <p className="mb-1 text-sm font-bold uppercase text-slate-400">{sameAsBefore ? 'Тот же отрывок' : 'Новый отрывок'}</p>
       <Title>{ex.question}</Title>
 
       <div className="mb-6 rounded-2xl border-2 border-slate-200 p-4">
