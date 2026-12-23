@@ -77,11 +77,15 @@ function useScenePlayer(lines: DialogLine[]) {
   const [state, setState] = useState<PlayerState>('idle');
   const audio = useRef<HTMLAudioElement | null>(null);
   const run = useRef(0);
+  // Resolves the line that is waiting to end, so a stopped run never hangs.
+  const release = useRef<(() => void) | null>(null);
 
   const stop = useCallback(() => {
     run.current++;
     audio.current?.pause();
     audio.current = null;
+    release.current?.();
+    release.current = null;
     if (typeof speechSynthesis !== 'undefined') speechSynthesis.cancel();
   }, []);
 
@@ -96,13 +100,22 @@ function useScenePlayer(lines: DialogLine[]) {
         setLine(i);
         const url = lineAudioUrl(lines[i]);
         if (url) {
-          await new Promise<void>((resolve) => {
+          const ok = await new Promise<boolean>((resolve) => {
             const a = new Audio(url);
             audio.current = a;
-            a.onended = () => resolve();
-            a.onerror = () => resolve();
-            a.play().catch(() => resolve());
+            release.current = () => resolve(true);
+            a.onended = () => resolve(true);
+            a.onerror = () => resolve(true);
+            // The browser may refuse to play before the user has tapped anything.
+            a.play().catch(() => resolve(false));
           });
+          if (!ok) {
+            if (id === run.current) {
+              setLine(-1);
+              setState('idle');
+            }
+            return;
+          }
         } else {
           speak(lines[i].sk);
           await new Promise((r) => setTimeout(r, 400 + lines[i].sk.length * 70));
@@ -137,11 +150,15 @@ export function ListenQuestion({ ex, checked, answer, onChange }: ExerciseProps<
   const [showText, setShowText] = useState(false);
   const p = useScenePlayer(ex.lines);
 
+  // Plays the part once on opening. A timer, so a mount that is undone at once
+  // (React's development double run) does not use up the autoplay.
   useEffect(() => {
-    if (!heard.has(key)) {
+    if (heard.has(key)) return;
+    const t = setTimeout(() => {
       heard.add(key);
       void p.playFrom(0);
-    }
+    }, 0);
+    return () => clearTimeout(t);
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [key]);
 
