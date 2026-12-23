@@ -8,7 +8,7 @@ const EMAIL = 'nastasyah86@gmail.com';
 const PLAYLISTS = [
   {
     title: 'Тренажёр словацкого языка — уроки 136+',
-    note: 'Продолжаю тренажёр, который начал другой автор, — с 136-го урока',
+    note: 'Учим словацкий на слух',
     url: 'https://www.youtube.com/playlist?list=PLTGj_Gtnsr5U',
   },
   {
@@ -53,7 +53,7 @@ export function AboutScreen() {
           </p>
           <p className="text-[17px] leading-relaxed text-slate-700">
             Поэтому здесь короткие уроки и живые диалоги идут вместе с грамматикой, а задания построены вокруг того, на
-            чём чаще всего спотыкаются русскоговорящие и украинцы.
+            чём чаще всего спотыкаются русскоговорящие.
           </p>
         </section>
 
