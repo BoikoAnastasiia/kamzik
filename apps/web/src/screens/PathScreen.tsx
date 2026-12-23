@@ -259,8 +259,11 @@ function LessonNode({ lesson, offset, isCurrent, color }: { lesson: CourseLesson
     return () => removeEventListener('click', close);
   }, [open]);
 
+  // Gold only for a lesson once passed without mistakes; passed with mistakes keeps the unit colour.
   const nodeCls = result
-    ? 'bg-amber-400 border-amber-600'
+    ? result.bestAccuracy >= 1
+      ? 'bg-amber-400 border-amber-600'
+      : color
     : isCurrent
       ? `${color} ring-8 ring-offset-0 ring-slate-100`
       : 'bg-slate-200 border-slate-300 grayscale';
