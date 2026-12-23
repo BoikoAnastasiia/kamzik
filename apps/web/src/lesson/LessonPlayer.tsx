@@ -10,6 +10,7 @@ import { WordBank, wordBankWords } from './exercises/WordBank';
 import { GapChoice, SpellChoice } from './exercises/Choice';
 import { ListenQuestion } from './exercises/Dialog';
 import { Icon } from '../components/Icon';
+import { needsListening, pauseListening, withoutListening } from './listening';
 
 export interface SessionStats {
   total: number;
@@ -42,7 +43,8 @@ export function LessonPlayer({
   onFinish: (s: SessionStats) => void;
   onExit: () => void;
 }) {
-  const [queue, setQueue] = useState(exercises);
+  const [total] = useState(() => withoutListening(exercises).length);
+  const [queue, setQueue] = useState(() => withoutListening(exercises));
   const [answer, setAnswer] = useState<Answer | null>(null);
   const [fb, setFb] = useState<FB | null>(null);
   const [mistakes, setMistakes] = useState<Set<string>>(new Set());
@@ -54,7 +56,7 @@ export function LessonPlayer({
   const addExtraAnswer = useProgress((s) => s.addExtraAnswer);
 
   const ex = queue[0];
-  const done = exercises.length - queue.length;
+  const done = total - queue.length;
 
   const check = useCallback(() => {
     if (!ex || answer === null || fb) return;
@@ -79,9 +81,18 @@ export function LessonPlayer({
     const q = fb.verdict === 'correct' ? rest : [...rest, ex];
     setFb(null);
     setAnswer(null);
-    if (q.length === 0) onFinish({ total: exercises.length, mistakes: mistakes.size });
+    if (q.length === 0) onFinish({ total, mistakes: mistakes.size });
     else setQueue(q);
-  }, [fb, queue, ex, exercises.length, mistakes, onFinish]);
+  }, [fb, queue, ex, total, mistakes, onFinish]);
+
+  // "Не могу слушать": skip this and every other listening exercise, and keep them away for 15 minutes.
+  const cantListen = () => {
+    pauseListening();
+    const q = queue.filter((e) => !needsListening(e));
+    setAnswer(null);
+    if (q.length === 0) onFinish({ total, mistakes: mistakes.size });
+    else setQueue(q);
+  };
 
   const mineIsRight = () => {
     if (!fb?.typed) return;
@@ -125,7 +136,7 @@ export function LessonPlayer({
           ×
         </button>
         <div className="h-4 flex-1 overflow-hidden rounded-full bg-slate-200">
-          <div className="h-full rounded-full bg-brand transition-all duration-500" style={{ width: `${(done / exercises.length) * 100}%` }} />
+          <div className="h-full rounded-full bg-brand transition-all duration-500" style={{ width: `${(done / total) * 100}%` }} />
         </div>
       </header>
 
@@ -149,7 +160,12 @@ export function LessonPlayer({
         {fb ? (
           <Feedback fb={fb} onContinue={next} onMineIsRight={canClaim(ex, fb) ? mineIsRight : undefined} />
         ) : (
-          <div className="mx-auto flex max-w-5xl px-4 pb-[max(1rem,env(safe-area-inset-bottom))] pt-4 sm:px-10 sm:py-8">
+          <div className="mx-auto flex max-w-5xl flex-col-reverse gap-3 px-4 pb-[max(1rem,env(safe-area-inset-bottom))] pt-4 sm:flex-row sm:items-center sm:px-10 sm:py-8">
+            {needsListening(ex) && (
+              <button type="button" onClick={cantListen} className="btn w-full border-slate-200 bg-white text-slate-500 sm:w-auto">
+                Не могу слушать
+              </button>
+            )}
             {ex.type !== 'match_pairs' && (
               <button
                 type="button"
