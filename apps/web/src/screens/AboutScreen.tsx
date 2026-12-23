@@ -5,6 +5,19 @@ import { DecorStrip, Sidebar } from '../components/Sidebar';
 
 const EMAIL = 'nastasyah86@gmail.com';
 
+const PLAYLISTS = [
+  {
+    title: 'Тренажёр словацкого языка — уроки 136+',
+    note: 'Продолжаю тренажёр, который начал другой автор, — с 136-го урока',
+    url: 'https://www.youtube.com/playlist?list=PLTGj_Gtnsr5U',
+  },
+  {
+    title: 'Словацкий на слух — живые диалоги',
+    note: 'Сценки из жизни, уровень A2–B1',
+    url: 'https://www.youtube.com/playlist?list=PLYj9L9A_aaUo',
+  },
+];
+
 export function AboutScreen() {
   return (
     <div className="min-h-full bg-white lg:pl-80 lg:pr-20">
@@ -42,6 +55,32 @@ export function AboutScreen() {
             Поэтому здесь короткие уроки и живые диалоги идут вместе с грамматикой, а задания построены вокруг того, на
             чём чаще всего спотыкаются русскоговорящие и украинцы.
           </p>
+        </section>
+
+        <section className="mb-8">
+          <h2 className="mb-2 text-xl font-extrabold">Видео на YouTube</h2>
+          <p className="mb-3 text-[17px] leading-relaxed text-slate-700">Для тех, у кого уже есть хотя бы A2:</p>
+          <div className="flex flex-col gap-3">
+            {PLAYLISTS.map((p) => (
+              <a
+                key={p.url}
+                href={p.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-center gap-4 rounded-2xl border-2 border-b-4 border-slate-200 p-4 hover:bg-slate-50"
+              >
+                <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-red-500 text-white" aria-hidden>
+                  <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor">
+                    <path d="M8 5v14l11-7z" />
+                  </svg>
+                </span>
+                <span>
+                  <span className="block text-[17px] font-bold">{p.title}</span>
+                  <span className="block text-sm text-slate-500">{p.note}</span>
+                </span>
+              </a>
+            ))}
+          </div>
         </section>
 
         <section className="rounded-2xl border-2 border-slate-200 p-5">
