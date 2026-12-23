@@ -14,7 +14,10 @@ export type IconName =
   | 'cross'
   | 'bulb'
   | 'repeat'
-  | 'book';
+  | 'book'
+  | 'play'
+  | 'pause'
+  | 'restart';
 
 const ICONS: Record<IconName, ReactNode> = {
   // Streak: orange flame with a yellow core.
@@ -88,6 +91,19 @@ const ICONS: Record<IconName, ReactNode> = {
     <>
       <path d="M19 12a7 7 0 0 1-12.2 4.7M5 12a7 7 0 0 1 12.2-4.7" fill="none" stroke="currentColor" strokeWidth="2.6" strokeLinecap="round" />
       <path d="M18.6 3.5v4.6h-4.6M5.4 20.5v-4.6H10" fill="none" stroke="currentColor" strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round" />
+    </>
+  ),
+  play: <path d="M8 5.5v13a1 1 0 0 0 1.5.9l10.4-6.5a1 1 0 0 0 0-1.8L9.5 4.6A1 1 0 0 0 8 5.5Z" fill="currentColor" />,
+  pause: (
+    <>
+      <rect x="6" y="5" width="4.2" height="14" rx="1.4" fill="currentColor" />
+      <rect x="13.8" y="5" width="4.2" height="14" rx="1.4" fill="currentColor" />
+    </>
+  ),
+  restart: (
+    <>
+      <path d="M5.5 12a6.5 6.5 0 1 0 2-4.7" fill="none" stroke="currentColor" strokeWidth="2.6" strokeLinecap="round" />
+      <path d="M7 3.5v4.4h4.4" fill="none" stroke="currentColor" strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round" />
     </>
   ),
   book: (

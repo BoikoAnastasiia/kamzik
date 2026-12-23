@@ -1,6 +1,6 @@
-import { useEffect, useState } from 'react';
+import { useCallback, useEffect, useRef, useState } from 'react';
 import type { DialogLine } from '@sk/shared';
-import { playLine, playLines, stopAudio } from '../../speech';
+import { lineAudioUrl, playLine, playLines, speak, stopAudio } from '../../speech';
 import { Options } from './Choice';
 import { Title, type ExerciseProps } from './types';
 import { Icon } from '../../components/Icon';
@@ -12,12 +12,15 @@ export function DialogLines({
   playing = -1,
   showText = true,
   showRu = false,
+  onLine,
 }: {
   lines: DialogLine[];
   me?: string;
   playing?: number;
   showText?: boolean;
   showRu?: boolean;
+  /** Tap on a line; by default it just plays that line. */
+  onLine?: (i: number) => void;
 }) {
   return (
     <div className="mb-6 grid gap-3">
@@ -28,7 +31,7 @@ export function DialogLines({
             <span className="mb-1 px-1 text-xs font-bold uppercase text-slate-400">{l.who}</span>
             <button
               type="button"
-              onClick={() => playLine(l)}
+              onClick={() => (onLine ? onLine(i) : playLine(l))}
               className={`max-w-[85%] rounded-2xl border-2 px-4 py-2 text-left text-lg transition ${
                 playing === i ? 'border-sky-400 bg-sky-50' : mine ? 'border-green-200 bg-green-50' : 'border-slate-200 bg-white'
               }`}
@@ -63,20 +66,93 @@ export function DialogContext({ lines, me, checked }: { lines: DialogLine[]; me?
 // Parts already heard in this session: the next question of the same part does not replay it.
 const heard = new Set<string>();
 
+type PlayerState = 'idle' | 'playing' | 'paused' | 'done';
+
+/**
+ * Plays a scene part line by line, with pause and resume. Tapping a line plays from it.
+ * Uses its own audio element, so pausing keeps the place inside the line.
+ */
+function useScenePlayer(lines: DialogLine[]) {
+  const [line, setLine] = useState(-1);
+  const [state, setState] = useState<PlayerState>('idle');
+  const audio = useRef<HTMLAudioElement | null>(null);
+  const run = useRef(0);
+
+  const stop = useCallback(() => {
+    run.current++;
+    audio.current?.pause();
+    audio.current = null;
+    if (typeof speechSynthesis !== 'undefined') speechSynthesis.cancel();
+  }, []);
+
+  const playFrom = useCallback(
+    async (from: number) => {
+      stopAudio();
+      stop();
+      const id = run.current;
+      setState('playing');
+      for (let i = from; i < lines.length; i++) {
+        if (id !== run.current) return;
+        setLine(i);
+        const url = lineAudioUrl(lines[i]);
+        if (url) {
+          await new Promise<void>((resolve) => {
+            const a = new Audio(url);
+            audio.current = a;
+            a.onended = () => resolve();
+            a.onerror = () => resolve();
+            a.play().catch(() => resolve());
+          });
+        } else {
+          speak(lines[i].sk);
+          await new Promise((r) => setTimeout(r, 400 + lines[i].sk.length * 70));
+        }
+        await new Promise((r) => setTimeout(r, 350));
+      }
+      if (id === run.current) {
+        setLine(-1);
+        setState('done');
+      }
+    },
+    [lines, stop],
+  );
+
+  const pause = () => {
+    audio.current?.pause();
+    if (typeof speechSynthesis !== 'undefined') speechSynthesis.pause();
+    setState('paused');
+  };
+  const resume = () => {
+    setState('playing');
+    if (typeof speechSynthesis !== 'undefined') speechSynthesis.resume();
+    if (audio.current) void audio.current.play();
+  };
+
+  useEffect(() => stop, [stop]);
+  return { line, state, playFrom, pause, resume };
+}
+
 export function ListenQuestion({ ex, checked, answer, onChange }: ExerciseProps<'listen_question'>) {
   const key = `${ex.id.split(':')[0]}:${ex.part}`;
-  const [playing, setPlaying] = useState(-1);
   const [showText, setShowText] = useState(false);
-  const play = () => void playLines(ex.lines, setPlaying);
+  const p = useScenePlayer(ex.lines);
 
   useEffect(() => {
     if (!heard.has(key)) {
       heard.add(key);
-      play();
+      void p.playFrom(0);
     }
-    return stopAudio;
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [key]);
+
+  const main =
+    p.state === 'playing'
+      ? { icon: 'pause' as const, label: 'Пауза', act: p.pause }
+      : p.state === 'paused'
+        ? { icon: 'play' as const, label: 'Продолжить', act: p.resume }
+        : { icon: 'play' as const, label: p.state === 'done' ? 'Слушать ещё раз' : 'Слушать', act: () => void p.playFrom(0) };
+  // How far the part has played: finished lines, plus the current one while it plays.
+  const filled = p.state === 'done' ? ex.lines.length : p.line;
 
   return (
     <div>
@@ -84,26 +160,45 @@ export function ListenQuestion({ ex, checked, answer, onChange }: ExerciseProps<
         Часть {ex.part} из {ex.parts}
       </p>
       <Title>{ex.question}</Title>
-      <div className="mb-6 flex flex-wrap items-center gap-3">
-        <button
-          type="button"
-          onClick={play}
-          className="btn border-sky-600 bg-sky-500 text-white"
-        >
-          <Icon name="speaker" size={22} className="mr-2" /> {playing >= 0 ? `Реплика ${playing + 1} из ${ex.lines.length}` : 'Слушать'}
-        </button>
-        {!checked && (
-          <button type="button" onClick={() => setShowText(!showText)} className="text-sm font-bold text-slate-400 underline">
-            {showText ? 'Скрыть текст' : 'Показать текст'}
+
+      <div className="mb-6 rounded-2xl border-2 border-slate-200 p-4">
+        <div className="flex items-center gap-3">
+          <button type="button" onClick={main.act} className="btn min-w-44 border-sky-600 bg-sky-500 text-white">
+            <Icon name={main.icon} size={22} className="mr-2" /> {main.label}
           </button>
-        )}
-      </div>
-      <Options options={ex.options} right={ex.answer} checked={checked} answer={answer} onChange={onChange} lang="ru" />
-      {(showText || checked) && (
-        <div className="mt-8">
-          <DialogLines lines={ex.lines} playing={playing} showRu={checked} />
+          {(p.state === 'playing' || p.state === 'paused') && (
+            <button
+              type="button"
+              onClick={() => void p.playFrom(0)}
+              className="grid h-12 w-12 place-items-center rounded-2xl border-2 border-slate-200 text-slate-500 hover:bg-slate-50"
+              aria-label="Сначала"
+              title="Сначала"
+            >
+              <Icon name="restart" size={22} />
+            </button>
+          )}
+          {!checked && (
+            <button type="button" onClick={() => setShowText(!showText)} className="ml-auto text-sm font-bold text-slate-400 underline">
+              {showText ? 'Скрыть текст' : 'Показать текст'}
+            </button>
+          )}
         </div>
+        <div className="mt-4 flex gap-1" aria-hidden>
+          {ex.lines.map((_, i) => (
+            <span
+              key={i}
+              className={`h-2 flex-1 rounded-full transition-colors ${
+                i < filled ? 'bg-sky-500' : i === p.line ? (p.state === 'paused' ? 'bg-sky-300' : 'animate-pulse bg-sky-400') : 'bg-slate-200'
+              }`}
+            />
+          ))}
+        </div>
+      </div>
+
+      {(showText || checked) && (
+        <DialogLines lines={ex.lines} playing={p.line} showRu={checked} onLine={(i) => void p.playFrom(i)} />
       )}
+      <Options options={ex.options} right={ex.answer} checked={checked} answer={answer} onChange={onChange} lang="ru" />
     </div>
   );
 }

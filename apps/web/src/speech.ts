@@ -73,6 +73,12 @@ export function stopAudio() {
   halt();
 }
 
+/** URL of a line's recording, if it has one. */
+export function lineAudioUrl(line: { sk: string; audio?: string }): string | undefined {
+  const f = line.audio ?? recordingOf(line.sk);
+  return f ? `${import.meta.env.BASE_URL}audio/${f}` : undefined;
+}
+
 /** Plays one recording; falls back to the browser voice if there is none. */
 export function playLine(line: { sk: string; audio?: string }): Promise<void> {
   stopAudio();
