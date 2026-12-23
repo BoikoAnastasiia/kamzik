@@ -20,7 +20,7 @@ const PLAYLISTS = [
 
 export function AboutScreen() {
   return (
-    <div className="min-h-full bg-white lg:pl-80 lg:pr-20">
+    <div className="min-h-full bg-surface lg:pl-80 lg:pr-20">
       <Sidebar />
       <DecorStrip />
       <main className="mx-auto max-w-2xl px-4 pb-24 pt-6">

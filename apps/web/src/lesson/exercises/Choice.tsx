@@ -46,7 +46,7 @@ export function Options({
                   ? 'border-red-400 bg-red-50 text-red-600'
                   : state === 'sel'
                     ? 'border-sky-400 bg-sky-50 text-sky-700'
-                    : 'border-slate-200 bg-white'
+                    : 'border-slate-200 bg-surface'
             } disabled:opacity-100`}
           >
             <span className="absolute left-4 rounded-lg border-2 border-slate-200 px-2 text-sm text-slate-400">{i + 1}</span>

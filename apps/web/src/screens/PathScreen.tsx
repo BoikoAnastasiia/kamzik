@@ -3,7 +3,7 @@ import type { LessonKind } from '@sk/shared';
 import { navigate } from '../App';
 import { allLessons, lessonXp, loadCourse, type Course, type CourseLesson, type CourseUnit } from '../content';
 import { useProgress, useStreak, useTodayXp } from '../store';
-import { AccountButton } from '../components/Account';
+import { MenuButton } from '../components/MobileMenu';
 import { DecorStrip, Sidebar } from '../components/Sidebar';
 import { Icon } from '../components/Icon';
 
@@ -97,7 +97,7 @@ export function PathScreen() {
   const current = allLessons({ ...course, levels: [] }).find((l) => !lessons[l.id])?.id;
 
   return (
-    <div className="min-h-full bg-white lg:pl-80 lg:pr-20">
+    <div className="min-h-full bg-surface lg:pl-80 lg:pr-20">
       <Sidebar />
       <DecorStrip />
       <TopBar />
@@ -116,9 +116,6 @@ export function PathScreen() {
             ))}
           </section>
         ))}
-        <button type="button" onClick={() => navigate('about')} className="mx-auto mt-12 block text-sm font-bold text-slate-400 hover:text-slate-600 lg:hidden">
-          О проекте
-        </button>
       </main>
     </div>
   );
@@ -134,7 +131,7 @@ function TopBar() {
   const nextGoal = { 10: 20, 20: 30, 30: 50, 50: 10 }[goal] ?? 30;
 
   return (
-    <header className="sticky top-0 z-10 border-b-2 border-slate-100 bg-white/95 backdrop-blur lg:hidden">
+    <header className="sticky top-0 z-10 border-b-2 border-slate-100 bg-surface/95 backdrop-blur lg:hidden">
       <div className="mx-auto flex max-w-xl items-center gap-4 px-4 py-3 font-bold">
         <Icon name="flagSk" size={30} title="Словацкий" />
         <span className={`flex items-center gap-1 text-lg ${streak.activeToday ? 'text-orange-500' : 'text-slate-400'}`} title="Дней подряд">
@@ -154,7 +151,7 @@ function TopBar() {
           </span>
           {todayXp}/{goal}
         </button>
-        <AccountButton />
+        <MenuButton />
       </div>
       {hasDone && (
         <div className="mx-auto max-w-xl px-4 pb-3">
@@ -271,7 +268,7 @@ function LessonNode({ lesson, offset, isCurrent, color }: { lesson: CourseLesson
   return (
     <div ref={ref} className={`relative flex flex-col items-center ${open ? 'z-30' : ''}`} style={{ transform: `translateX(${offset}px)` }}>
       {isCurrent && !open && (
-        <span className="animate-bounce absolute -top-10 z-[1] whitespace-nowrap rounded-xl border-2 border-slate-200 bg-white px-3 py-1 text-sm font-extrabold uppercase text-brand">
+        <span className="animate-bounce absolute -top-10 z-[1] whitespace-nowrap rounded-xl border-2 border-slate-200 bg-surface px-3 py-1 text-sm font-extrabold uppercase text-brand">
           Начать
         </span>
       )}
@@ -284,7 +281,7 @@ function LessonNode({ lesson, offset, isCurrent, color }: { lesson: CourseLesson
         {icon}
       </button>
       {open && (
-        <div className="animate-pop absolute top-[84px] z-20 w-72 rounded-2xl bg-slate-800 p-4 text-white shadow-xl">
+        <div className="animate-pop absolute top-[84px] z-20 w-72 rounded-2xl bg-[#1e293b] p-4 text-white shadow-xl">
           <p className="text-xs font-bold uppercase text-slate-400">
             {label} · {lesson.exercises} заданий
           </p>
@@ -292,7 +289,7 @@ function LessonNode({ lesson, offset, isCurrent, color }: { lesson: CourseLesson
           <button
             type="button"
             onClick={() => navigate(`lesson/${lesson.id}`)}
-            className="btn w-full border-slate-300 bg-white text-slate-800"
+            className="btn w-full border-slate-300 bg-surface text-slate-800"
           >
             {result ? `Повторить · ${Math.round(result.bestAccuracy * 100)}%` : `Начать +${lessonXp(lesson)} XP`}
           </button>

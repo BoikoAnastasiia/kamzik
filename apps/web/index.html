@@ -10,6 +10,13 @@
     <meta property="og:type" content="website" />
     <title>Kamzík</title>
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <script>
+      // Dark theme before the first paint, so the page does not flash white.
+      try {
+        var t = localStorage.getItem('sk-theme');
+        if (t === 'dark' || (t !== 'light' && matchMedia('(prefers-color-scheme: dark)').matches)) document.documentElement.classList.add('dark');
+      } catch (e) {}
+    </script>
   </head>
   <body>
     <div id="root"></div>

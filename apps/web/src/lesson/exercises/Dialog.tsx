@@ -33,7 +33,7 @@ export function DialogLines({
               type="button"
               onClick={() => (onLine ? onLine(i) : playLine(l))}
               className={`max-w-[85%] rounded-2xl border-2 px-4 py-2 text-left text-lg transition ${
-                playing === i ? 'border-sky-400 bg-sky-50' : mine ? 'border-green-200 bg-green-50' : 'border-slate-200 bg-white'
+                playing === i ? 'border-sky-400 bg-sky-50' : mine ? 'border-green-200 bg-green-50' : 'border-slate-200 bg-surface'
               }`}
               title="Прослушать"
             >

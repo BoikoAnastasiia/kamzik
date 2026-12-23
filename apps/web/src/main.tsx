@@ -4,6 +4,7 @@ import { App } from './App';
 import '@fontsource/playfair-display/latin-900.css';
 import './index.css';
 import { initAuth } from './sync/sync';
+import './theme';
 
 void initAuth();
 

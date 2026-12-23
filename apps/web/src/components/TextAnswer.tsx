@@ -62,7 +62,7 @@ export function TextAnswer({
               type="button"
               onMouseDown={(e) => e.preventDefault()}
               onClick={() => insert(l)}
-              className="h-10 min-w-10 rounded-xl border-2 border-b-4 border-slate-200 bg-white px-2 text-lg font-semibold active:translate-y-0.5 active:border-b-2"
+              className="h-10 min-w-10 rounded-xl border-2 border-b-4 border-slate-200 bg-surface px-2 text-lg font-semibold active:translate-y-0.5 active:border-b-2"
             >
               {l}
             </button>

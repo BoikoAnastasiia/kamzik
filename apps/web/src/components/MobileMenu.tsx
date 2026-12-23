@@ -1,0 +1,82 @@
+// Phones only: the burger in the top bar opens a panel with what the desktop sidebar
+// shows (account, achievements, facts, theme, about, sign out).
+import { useEffect, useState } from 'react';
+import { createPortal } from 'react-dom';
+import { navigate } from '../App';
+import { useAuth } from '../sync/sync';
+import { AccountButton } from './Account';
+import { Achievements, Facts, LogoutButton } from './Sidebar';
+import { ThemeSwitch } from './ThemeSwitch';
+
+export function MenuButton() {
+  const [open, setOpen] = useState(false);
+  return (
+    <>
+      <button
+        type="button"
+        onClick={() => setOpen(true)}
+        className="grid h-9 w-9 place-items-center rounded-xl border-2 border-slate-200 text-slate-500"
+        aria-label="Меню"
+        aria-expanded={open}
+      >
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" aria-hidden>
+          <path d="M4 7h16M4 12h16M4 17h16" />
+        </svg>
+      </button>
+      {open && createPortal(<Panel onClose={() => setOpen(false)} />, document.body)}
+    </>
+  );
+}
+
+function Panel({ onClose }: { onClose: () => void }) {
+  const me = useAuth((s) => s.me);
+  useEffect(() => {
+    const onKey = (e: KeyboardEvent) => e.key === 'Escape' && onClose();
+    addEventListener('keydown', onKey);
+    // Any link inside (e.g. "Все ачивки") changes the route: close the menu then.
+    addEventListener('hashchange', onClose);
+    document.body.style.overflow = 'hidden';
+    return () => {
+      removeEventListener('keydown', onKey);
+      removeEventListener('hashchange', onClose);
+      document.body.style.overflow = '';
+    };
+  }, [onClose]);
+
+  return (
+    <div className="fixed inset-0 z-40 bg-black/40" onClick={onClose}>
+      <nav
+        className="animate-slide-in absolute inset-y-0 right-0 flex w-[86%] max-w-sm flex-col gap-4 overflow-y-auto bg-surface px-5 py-5"
+        onClick={(e) => e.stopPropagation()}
+        aria-label="Меню"
+      >
+        <div className="flex items-center justify-between">
+          <span className="text-xl font-extrabold">Меню</span>
+          <button type="button" onClick={onClose} className="text-3xl leading-none text-slate-400" aria-label="Закрыть">
+            ×
+          </button>
+        </div>
+
+        <section className="flex items-center gap-3 rounded-2xl border-2 border-slate-200 p-4">
+          <AccountButton />
+          <div className="min-w-0 flex-1">
+            <p className="truncate font-bold">{me?.name ?? 'Гость'}</p>
+            <p className="truncate text-xs text-slate-400">{me?.email ?? 'Войдите, чтобы сохранять прогресс'}</p>
+          </div>
+        </section>
+
+        <Achievements />
+        <Facts />
+
+        <section className="rounded-2xl border-2 border-slate-200 p-4">
+          <ThemeSwitch />
+        </section>
+
+        <button type="button" onClick={() => navigate('about')} className="px-1 text-left font-bold text-slate-600">
+          О проекте
+        </button>
+        {me && <LogoutButton className="px-1 text-left" />}
+      </nav>
+    </div>
+  );
+}

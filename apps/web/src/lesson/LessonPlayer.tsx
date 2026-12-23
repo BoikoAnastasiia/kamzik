@@ -171,7 +171,7 @@ export function LessonPlayer({
         ) : (
           <div className="mx-auto flex max-w-5xl flex-col-reverse gap-3 px-4 pb-[max(1rem,env(safe-area-inset-bottom))] pt-4 sm:flex-row sm:items-center sm:px-10 sm:py-8">
             {needsListening(ex) && (
-              <button type="button" onClick={cantListen} className="btn w-full border-slate-200 bg-white text-slate-500 sm:w-auto">
+              <button type="button" onClick={cantListen} className="btn w-full border-slate-200 bg-surface text-slate-500 sm:w-auto">
                 Не могу слушать
               </button>
             )}

@@ -48,7 +48,7 @@ export function WordBank({ ex, checked, answer, onChange }: ExerciseProps<'word_
   };
 
   const tileCls =
-    'rounded-xl border-2 border-b-4 border-slate-200 bg-white px-3 py-2 text-lg font-semibold active:translate-y-0.5 active:border-b-2';
+    'rounded-xl border-2 border-b-4 border-slate-200 bg-surface px-3 py-2 text-lg font-semibold active:translate-y-0.5 active:border-b-2';
 
   return (
     <div>

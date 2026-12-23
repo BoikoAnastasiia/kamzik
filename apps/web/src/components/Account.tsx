@@ -43,7 +43,7 @@ function AccountSheet({ onClose }: { onClose: () => void }) {
   return (
     <div className="fixed inset-0 z-50 flex items-end justify-center bg-black/40 sm:items-center" onClick={onClose}>
       <div
-        className="w-full max-w-sm rounded-t-3xl bg-white p-6 sm:rounded-3xl"
+        className="w-full max-w-sm rounded-t-3xl bg-surface p-6 sm:rounded-3xl"
         onClick={(e) => e.stopPropagation()}
         role="dialog"
         aria-label="Аккаунт"
@@ -58,13 +58,13 @@ function AccountSheet({ onClose }: { onClose: () => void }) {
               {sync === 'error' && <span className="text-red-600">Не удалось сохранить. Попробуйте ещё раз.</span>}
             </p>
             <div className="flex gap-3">
-              <button type="button" onClick={() => void syncNow()} className="btn flex-1 border-slate-200 bg-white py-2 text-slate-600">
+              <button type="button" onClick={() => void syncNow()} className="btn flex-1 border-slate-200 bg-surface py-2 text-slate-600">
                 Синхронизировать
               </button>
               <button
                 type="button"
                 onClick={() => void logout().then(onClose)}
-                className="btn flex-1 border-slate-200 bg-white py-2 text-red-600"
+                className="btn flex-1 border-slate-200 bg-surface py-2 text-red-600"
               >
                 Выйти
               </button>

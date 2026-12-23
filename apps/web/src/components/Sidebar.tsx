@@ -4,7 +4,8 @@ import { useState } from 'react';
 import { navigate } from '../App';
 import { FACTS, factOfDay } from '../facts';
 import { useProgress, useStreak, useTodayXp } from '../store';
-import { useAuth } from '../sync/sync';
+import { logout, useAuth } from '../sync/sync';
+import { ThemeSwitch } from './ThemeSwitch';
 import { AccountButton } from './Account';
 import { Mascot } from './Mascot';
 import { Badge } from './Badge';
@@ -13,7 +14,7 @@ import { Icon } from './Icon';
 
 export function Sidebar() {
   return (
-    <aside className="fixed inset-y-0 left-0 hidden w-80 flex-col gap-4 overflow-y-auto border-r-2 border-slate-100 bg-white px-5 py-6 lg:flex">
+    <aside className="fixed inset-y-0 left-0 hidden w-80 flex-col gap-4 overflow-y-auto border-r-2 border-slate-100 bg-surface px-5 py-6 lg:flex">
       <div className="flex items-center gap-2 px-1">
         <Mascot size={44} />
         <span className="text-2xl font-extrabold tracking-tight text-brand">kamzík</span>
@@ -28,7 +29,7 @@ export function Sidebar() {
   );
 }
 
-function Card({ title, children }: { title?: string; children: React.ReactNode }) {
+export function Card({ title, children }: { title?: string; children: React.ReactNode }) {
   return (
     <section className="rounded-2xl border-2 border-slate-200 p-4">
       {title && <h3 className="mb-3 text-sm font-extrabold uppercase tracking-wider text-slate-400">{title}</h3>}
@@ -91,15 +92,16 @@ function Profile() {
           <Icon name="dumbbell" size={22} className="mr-2" /> Тренировка
         </button>
       )}
-      <p className="mt-4 flex items-center justify-between text-sm text-slate-500">
-        Тема <span className="rounded-lg bg-slate-100 px-2 py-0.5 text-xs">светлая · тёмная скоро</span>
-      </p>
+      <div className="mt-4">
+        <ThemeSwitch />
+      </div>
+      {me && <LogoutButton className="mt-3" />}
     </Card>
   );
 }
 
 /** The next four badges to get (or the last ones, when all are open). */
-function Achievements() {
+export function Achievements() {
   const values = useFamilyValues();
   const open = ACHIEVEMENTS.filter((a) => values[a.family] >= a.goal).length;
   const next = FAMILIES.map((f) => ACHIEVEMENTS.find((a) => a.family === f.id && values[a.family] < a.goal))
@@ -121,7 +123,7 @@ function Achievements() {
   );
 }
 
-function Facts() {
+export function Facts() {
   const [i, setI] = useState(factOfDay);
   return (
     <Card title="Факты о Словакии">
@@ -130,6 +132,14 @@ function Facts() {
         Ещё факт →
       </button>
     </Card>
+  );
+}
+
+export function LogoutButton({ className = '' }: { className?: string }) {
+  return (
+    <button type="button" onClick={() => void logout()} className={`text-sm font-bold text-red-600 hover:text-red-700 ${className}`}>
+      Выйти
+    </button>
   );
 }
 
