@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 import type { DialogLine } from '@sk/shared';
-import { lineAudioUrl, playLine, playLines, speak, stopAudio } from '../../speech';
+import { lastPlayedLine, lineAudioUrl, playLine, playLines, speak, stopAudio } from '../../speech';
 import { Options } from './Choice';
 import { Title, type ExerciseProps } from './types';
 import { Icon } from '../../components/Icon';
@@ -48,11 +48,14 @@ export function DialogLines({
   );
 }
 
-/** Plays the context once when the exercise opens. */
+/** Plays the context once when the exercise opens. Lines up to the one just heard
+ * (the reply played after checking the previous step) are not played again. */
 function useAutoplay(lines: DialogLine[]) {
   const [playing, setPlaying] = useState(-1);
   useEffect(() => {
-    void playLines(lines, setPlaying);
+    const heardUpTo = lines.map((l) => l.sk).lastIndexOf(lastPlayedLine());
+    const rest = lines.slice(heardUpTo + 1);
+    void playLines(rest, (i) => setPlaying(i < 0 ? -1 : i + heardUpTo + 1));
     return stopAudio;
   }, [lines]);
   return playing;

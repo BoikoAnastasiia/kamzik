@@ -79,8 +79,14 @@ export function lineAudioUrl(line: { sk: string; audio?: string }): string | und
   return f ? `${import.meta.env.BASE_URL}audio/${f}` : undefined;
 }
 
+// The last single line played (e.g. the learner's reply after checking), so the next
+// dialog step does not play it again at its start.
+let lastLine = '';
+export const lastPlayedLine = () => lastLine;
+
 /** Plays one recording; falls back to the browser voice if there is none. */
 export function playLine(line: { sk: string; audio?: string }): Promise<void> {
+  lastLine = line.sk;
   stopAudio();
   return playOne(line, queueId);
 }
