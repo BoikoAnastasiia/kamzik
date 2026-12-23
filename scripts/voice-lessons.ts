@@ -11,7 +11,6 @@
 import { existsSync, renameSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { CACHE, VIKTORIA, cacheKey, findAudio, speakable } from './lib/audio';
-import { existsSync } from 'node:fs';
 import { lessonPhrases, wordListPhrases, type Phrase } from './lib/lesson-speech';
 
 const go = process.argv.includes('--go');

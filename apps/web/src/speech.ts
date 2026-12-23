@@ -35,6 +35,11 @@ export function recordingOf(text: string, slow = false): string | undefined {
   return recorded[slow ? '-35%' : '+0%']?.[text];
 }
 
+// Where the MP3s live: /audio in development, a public Azure Blob container in
+// the deployed site (VITE_AUDIO_BASE, set by npm run deploy).
+const AUDIO_BASE: string = import.meta.env.VITE_AUDIO_BASE || `${import.meta.env.BASE_URL}audio/`;
+const audioUrl = (file: string) => AUDIO_BASE + file;
+
 export function speak(text: string, slow = false) {
   const now = Date.now();
   if (text === last.text && slow === last.slow && now - last.at < 600) return;
@@ -42,7 +47,7 @@ export function speak(text: string, slow = false) {
   const file = recordingOf(text, slow);
   if (file) {
     halt();
-    const a = new Audio(`${import.meta.env.BASE_URL}audio/${file}`);
+    const a = new Audio(audioUrl(file));
     current = a;
     a.play().catch(() => {});
     return;
@@ -76,7 +81,7 @@ export function stopAudio() {
 /** URL of a line's recording, if it has one. */
 export function lineAudioUrl(line: { sk: string; audio?: string }): string | undefined {
   const f = line.audio ?? recordingOf(line.sk);
-  return f ? `${import.meta.env.BASE_URL}audio/${f}` : undefined;
+  return f ? audioUrl(f) : undefined;
 }
 
 // The last single line played (e.g. the learner's reply after checking), so the next
@@ -99,7 +104,7 @@ function playOne(line: { sk: string; audio?: string }, id: number): Promise<void
     return new Promise((r) => setTimeout(r, 400 + line.sk.length * 70));
   }
   return new Promise((resolve) => {
-    const a = new Audio(`${import.meta.env.BASE_URL}audio/${audio}`);
+    const a = new Audio(audioUrl(audio));
     current = a;
     a.onended = () => resolve();
     a.onerror = () => resolve();

@@ -22,7 +22,8 @@
     "api": "dotnet run --project apps/api/src/Kamzik.Api",
     "test:api": "dotnet test apps/api",
     "audio-sync": "tsx scripts/audio-sync.ts",
-    "voice-lessons": "tsx scripts/voice-lessons.ts"
+    "voice-lessons": "tsx scripts/voice-lessons.ts",
+    "deploy": "tsx scripts/deploy.ts"
   },
   "devDependencies": {
     "@azure/storage-blob": "^12.34.0",

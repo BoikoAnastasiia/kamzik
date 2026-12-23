@@ -18,6 +18,9 @@ data/sentences/
 data/exercises/
 apps/web/public/content/
 
+# deploy package (npm run deploy)
+.deploy/
+
 # .NET build output
 bin/
 obj/
