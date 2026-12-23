@@ -1,4 +1,7 @@
 import { useEffect, useMemo } from 'react';
+import { DndContext, PointerSensor, closestCenter, useSensor, useSensors, type DragEndEvent } from '@dnd-kit/core';
+import { SortableContext, arrayMove, rectSortingStrategy, useSortable } from '@dnd-kit/sortable';
+import { CSS } from '@dnd-kit/utilities';
 import { Speaker } from '../../components/Speaker';
 import { shuffleSeeded } from '../../components/util';
 import { playLine, speak } from '../../speech';
@@ -36,6 +39,13 @@ export function WordBank({ ex, checked, answer, onChange }: ExerciseProps<'word_
     emit([...chosen, i]);
   };
   const remove = (i: number) => emit(chosen.filter((c) => c !== i));
+  // Chosen tiles can be dragged into another order (mouse or finger). A tap without
+  // moving is still a click, which sends the tile back.
+  const sensors = useSensors(useSensor(PointerSensor, { activationConstraint: { distance: 6 } }));
+  const onDragEnd = ({ active, over }: DragEndEvent) => {
+    if (!over || active.id === over.id) return;
+    emit(arrayMove(chosen, chosen.indexOf(Number(active.id)), chosen.indexOf(Number(over.id))));
+  };
 
   const tileCls =
     'rounded-xl border-2 border-b-4 border-slate-200 bg-white px-3 py-2 text-lg font-semibold active:translate-y-0.5 active:border-b-2';
@@ -64,13 +74,15 @@ export function WordBank({ ex, checked, answer, onChange }: ExerciseProps<'word_
           <Bubble speak={ex.mode === 'sk_ru' ? ex.prompt : undefined}>{ex.prompt}</Bubble>
         </>
       )}
-      <div className="mb-8 flex min-h-28 flex-wrap content-start gap-2 border-y-2 border-slate-200 py-3">
-        {chosen.map((i) => (
-          <button key={i} type="button" disabled={checked} onClick={() => remove(i)} className={tileCls} lang={slovakTiles ? 'sk' : 'ru'}>
-            {tiles[i]}
-          </button>
-        ))}
-      </div>
+      <DndContext sensors={sensors} collisionDetection={closestCenter} onDragEnd={onDragEnd}>
+        <SortableContext items={chosen} strategy={rectSortingStrategy} disabled={checked}>
+          <div className="mb-8 flex min-h-28 flex-wrap content-start gap-2 border-y-2 border-slate-200 py-3">
+            {chosen.map((i) => (
+              <ChosenTile key={i} id={i} text={tiles[i]} disabled={checked} onClick={() => remove(i)} className={tileCls} lang={slovakTiles ? 'sk' : 'ru'} />
+            ))}
+          </div>
+        </SortableContext>
+      </DndContext>
       <div className="flex flex-wrap justify-center gap-2">
         {tiles.map((t, i) => {
           // After checking every tile stays readable: the right words are
@@ -93,6 +105,40 @@ export function WordBank({ ex, checked, answer, onChange }: ExerciseProps<'word_
         })}
       </div>
     </div>
+  );
+}
+
+/** A tile in the answer row: tap to send it back, drag to move it. */
+function ChosenTile({
+  id,
+  text,
+  disabled,
+  onClick,
+  className,
+  lang,
+}: {
+  id: number;
+  text: string;
+  disabled: boolean;
+  onClick: () => void;
+  className: string;
+  lang: string;
+}) {
+  const { attributes, listeners, setNodeRef, transform, transition, isDragging } = useSortable({ id, disabled });
+  return (
+    <button
+      ref={setNodeRef}
+      type="button"
+      disabled={disabled}
+      onClick={onClick}
+      lang={lang}
+      style={{ transform: CSS.Translate.toString(transform), transition }}
+      className={`${className} ${disabled ? '' : 'touch-none'} ${isDragging ? 'relative z-10 cursor-grabbing shadow-lg' : ''}`}
+      {...attributes}
+      {...listeners}
+    >
+      {text}
+    </button>
   );
 }
 
