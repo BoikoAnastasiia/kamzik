@@ -76,3 +76,21 @@ export function lessonXp(lesson: Pick<CourseLesson, 'kind' | 'icon'>): number {
 export const PERFECT_BONUS = 5;
 /** XP for a practice session (тренировка). */
 export const PRACTICE_XP = 10;
+
+/** "Слова раздела": the words of a unit's lessons with translations, by group. */
+export interface UnitWords {
+  unit: string;
+  title: string;
+  lessons: { id: string; title: string; groups: { name: string; words: { sk: string; ru: string }[] }[] }[];
+}
+
+const wordsCache = new Map<string, Promise<UnitWords | null>>();
+/** null when the unit has no word list (dialog-only or planned units). */
+export function loadWords(unitId: string): Promise<UnitWords | null> {
+  let p = wordsCache.get(unitId);
+  if (!p) {
+    p = fetch(`${base}/words/${unitId}.json`).then((r) => (r.ok ? (r.json() as Promise<UnitWords>) : null));
+    wordsCache.set(unitId, p);
+  }
+  return p;
+}

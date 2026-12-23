@@ -202,11 +202,23 @@ function UnitBlock({ unit, levelId, label, current }: { unit: CourseUnit; levelI
   const done = useProgress((s) => unit.lessons.filter((l) => s.lessons[l.id]).length);
   return (
     <div className="mb-6">
-      <div className={`sticky top-[60px] z-[5] rounded-2xl border-b-4 ${colors.banner} p-4 text-white`}>
-        <p className="text-xs font-bold uppercase opacity-80">
-          {label} · {done}/{unit.lessons.length}
-        </p>
-        <h3 className="text-xl font-extrabold">{unit.title}</h3>
+      <div className={`sticky top-[60px] z-[5] flex items-center gap-3 rounded-2xl border-b-4 ${colors.banner} p-4 text-white`}>
+        <div className="min-w-0 flex-1">
+          <p className="text-xs font-bold uppercase opacity-80">
+            {label} · {done}/{unit.lessons.length}
+          </p>
+          <h3 className="text-xl font-extrabold">{unit.title}</h3>
+        </div>
+        {unit.id.startsWith('s') && (
+          <button
+            type="button"
+            onClick={() => navigate(`words/${unit.id}`)}
+            className="flex shrink-0 items-center gap-2 rounded-xl border-2 border-white/40 px-3 py-2 text-sm font-extrabold uppercase hover:bg-white/10"
+            title="Слова раздела с переводом"
+          >
+            <Icon name="book" size={20} /> Слова
+          </button>
+        )}
       </div>
       <div className="flex flex-col items-center gap-5 pt-14 pb-8">
         {unit.lessons.map((l, i) => (

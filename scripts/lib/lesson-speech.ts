@@ -49,3 +49,12 @@ export function lessonPhrases(file: string): Phrase[] {
   }
   return [...out.values()];
 }
+
+/** The unit word list (apps/web/public/content/words/<unit>.json): every word, at normal speed. */
+export function wordListPhrases(file: string): Phrase[] {
+  const list = JSON.parse(readFileSync(file, 'utf8')) as { lessons: { groups: { words: { sk: string }[] }[] }[] };
+  const out = new Map<string, Phrase>();
+  for (const l of list.lessons)
+    for (const g of l.groups) for (const w of g.words) if (/\p{L}/u.test(w.sk)) out.set(w.sk, { text: w.sk, rate: NORMAL });
+  return [...out.values()];
+}

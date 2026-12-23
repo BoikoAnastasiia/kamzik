@@ -3,6 +3,7 @@ import { PathScreen } from './screens/PathScreen';
 import { LessonScreen } from './screens/LessonScreen';
 import { AchievementsScreen } from './screens/AchievementsScreen';
 import { AboutScreen } from './screens/AboutScreen';
+import { WordsScreen } from './screens/WordsScreen';
 
 /** Tiny hash router: #/ is the course path, #/lesson/<id> and #/practice play. */
 function useRoute() {
@@ -25,5 +26,6 @@ export function App() {
   if (page === 'practice') return <LessonScreen key="practice" mode={{ kind: 'practice' }} />;
   if (page === 'achievements') return <AchievementsScreen />;
   if (page === 'about') return <AboutScreen />;
+  if (page === 'words' && id) return <WordsScreen key={id} unitId={id} />;
   return <PathScreen />;
 }

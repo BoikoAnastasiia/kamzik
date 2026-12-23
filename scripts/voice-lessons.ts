@@ -11,7 +11,8 @@
 import { existsSync, renameSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { CACHE, VIKTORIA, cacheKey, findAudio, speakable } from './lib/audio';
-import { lessonPhrases, type Phrase } from './lib/lesson-speech';
+import { existsSync } from 'node:fs';
+import { lessonPhrases, wordListPhrases, type Phrase } from './lib/lesson-speech';
 
 const go = process.argv.includes('--go');
 const lessons = process.argv.slice(2).filter((a) => !a.startsWith('--'));
@@ -23,7 +24,9 @@ if (!lessons.length) {
 const todo = new Map<string, Phrase>();
 let total = 0;
 for (const id of lessons) {
-  const phrases = lessonPhrases(`apps/web/public/content/lessons/${id}.json`);
+  // A lesson id, or a unit id (s1-1) for the unit word list.
+  const lessonFile = `apps/web/public/content/lessons/${id}.json`;
+  const phrases = existsSync(lessonFile) ? lessonPhrases(lessonFile) : wordListPhrases(`apps/web/public/content/words/${id}.json`);
   const missing = phrases.filter((p) => !findAudio(p.text, VIKTORIA, p.rate));
   total += phrases.length;
   for (const p of missing) todo.set(cacheKey(p.text, VIKTORIA, p.rate), p);
