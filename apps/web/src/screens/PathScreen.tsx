@@ -97,7 +97,7 @@ export function PathScreen() {
   const current = allLessons({ ...course, levels: [] }).find((l) => !lessons[l.id])?.id;
 
   return (
-    <div className="min-h-full bg-surface lg:pl-80 lg:pr-20">
+    <div className="min-h-full bg-surface lg:pl-80 lg:pr-20 xl:pr-80">
       <Sidebar />
       <DecorStrip />
       <TopBar />

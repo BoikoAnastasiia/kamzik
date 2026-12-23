@@ -11,7 +11,7 @@ export function AchievementsScreen() {
   const done = ACHIEVEMENTS.filter((a) => values[a.family] >= a.goal).length;
 
   return (
-    <div className="min-h-full bg-surface lg:pl-80 lg:pr-20">
+    <div className="min-h-full bg-surface lg:pl-80 lg:pr-20 xl:pr-80">
       <Sidebar />
       <DecorStrip />
       <main className="mx-auto max-w-3xl px-4 pb-24 pt-6">
