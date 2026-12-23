@@ -21,6 +21,9 @@ export function Sidebar() {
       <Profile />
       <Achievements />
       <Facts />
+      <button type="button" onClick={() => navigate('about')} className="px-1 text-left text-sm font-bold text-slate-400 hover:text-slate-600">
+        О проекте
+      </button>
     </aside>
   );
 }

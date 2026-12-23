@@ -116,6 +116,9 @@ export function PathScreen() {
             ))}
           </section>
         ))}
+        <button type="button" onClick={() => navigate('about')} className="mx-auto mt-12 block text-sm font-bold text-slate-400 hover:text-slate-600 lg:hidden">
+          О проекте
+        </button>
       </main>
     </div>
   );
