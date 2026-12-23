@@ -177,11 +177,9 @@ export function ListenQuestion({ ex, checked, answer, onChange }: ExerciseProps<
               <Icon name="restart" size={22} />
             </button>
           )}
-          {!checked && (
-            <button type="button" onClick={() => setShowText(!showText)} className="ml-auto text-sm font-bold text-slate-400 underline">
-              {showText ? 'Скрыть текст' : 'Показать текст'}
-            </button>
-          )}
+          <button type="button" onClick={() => setShowText(!showText)} className="ml-auto text-sm font-bold text-slate-400 underline">
+            {showText ? 'Скрыть текст' : checked ? 'Показать текст и перевод' : 'Показать текст'}
+          </button>
         </div>
         <div className="mt-4 flex gap-1" aria-hidden>
           {ex.lines.map((_, i) => (
@@ -195,7 +193,8 @@ export function ListenQuestion({ ex, checked, answer, onChange }: ExerciseProps<
         </div>
       </div>
 
-      {(showText || checked) && (
+      {/* The text opens only on request, also after checking (then with the translation). */}
+      {showText && (
         <DialogLines lines={ex.lines} playing={p.line} showRu={checked} onLine={(i) => void p.playFrom(i)} />
       )}
       <Options options={ex.options} right={ex.answer} checked={checked} answer={answer} onChange={onChange} lang="ru" />
