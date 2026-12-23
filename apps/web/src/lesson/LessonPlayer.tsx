@@ -49,6 +49,8 @@ export function LessonPlayer({
 }) {
   const [total] = useState(() => withoutListening(exercises).length);
   const [queue, setQueue] = useState(() => withoutListening(exercises));
+  // Counts shown steps, so a step asked again right away starts fresh.
+  const [step, setStep] = useState(0);
   const [answer, setAnswer] = useState<Answer | null>(null);
   const [fb, setFb] = useState<FB | null>(null);
   const [mistakes, setMistakes] = useState<Set<string>>(new Set());
@@ -82,11 +84,12 @@ export function LessonPlayer({
   const next = useCallback(() => {
     if (!fb) return;
     const rest = queue.slice(1);
-    // A missed dialog step is not asked again at the end: the conversation has moved on.
-    // It still counts as a mistake in the lesson result.
-    const q = fb.verdict === 'correct' || isDialogStep(ex) ? rest : [...rest, ex];
+    // A missed step goes to the end of the queue; a missed dialog step is asked again
+    // right away, so the conversation goes on only once it is answered. Both count as mistakes.
+    const q = fb.verdict === 'correct' ? rest : isDialogStep(ex) ? [ex, ...rest] : [...rest, ex];
     setFb(null);
     setAnswer(null);
+    setStep((n) => n + 1);
     if (q.length === 0) onFinish({ total, mistakes: mistakes.size });
     else setQueue(q);
   }, [fb, queue, ex, total, mistakes, onFinish]);
@@ -146,7 +149,7 @@ export function LessonPlayer({
         </div>
       </header>
 
-      <main key={`${ex.id}-${queue.length}`} className="w-full flex-1 overflow-y-auto">
+      <main key={`${ex.id}-${step}`} className="w-full flex-1 overflow-y-auto">
         <div className="mx-auto flex min-h-full w-full max-w-2xl flex-col justify-center px-4 py-8 sm:px-6 sm:py-12">
         {mistakes.has(ex.id) && !fb && <p className="mb-3 flex items-center gap-1.5 text-sm font-bold uppercase text-amber-600"><Icon name="repeat" size={18} /> Ещё раз</p>}
         {ex.type === 'multiple_choice' && <MultipleChoice ex={ex} {...props} />}
