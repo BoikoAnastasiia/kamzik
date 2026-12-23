@@ -145,5 +145,5 @@ export function LogoutButton({ className = '' }: { className?: string }) {
 
 /** Right edge: a strip of little Tatra peaks in the flag's colours. */
 export function DecorStrip() {
-  return <div aria-hidden className="decor-strip fixed inset-y-0 right-0 hidden w-20 border-l-2 xl:w-80 border-slate-100 lg:block" />;
+  return <div aria-hidden className="decor-strip fixed inset-y-0 right-0 hidden w-20 border-l-2 xl:w-80 lg:block" />;
 }

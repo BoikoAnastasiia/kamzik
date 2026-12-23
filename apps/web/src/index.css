@@ -45,12 +45,14 @@ body {
 @keyframes mascot-sway { 0%,100% { transform: rotate(0) } 50% { transform: rotate(-2.5deg) } }
 @media (prefers-reduced-motion: reduce) { .mascot * { animation: none !important; } }
 
-/* Desktop right edge: rows of small peaks in white, blue and red. */
+/* Desktop right edge: soft yellow with rows of small peaks in gold, blue and red. */
 .decor-strip {
-  background-color: var(--color-slate-50);
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='96'%3E%3Cpath d='M0 30 L20 10 L40 30 L60 10 L80 30' fill='none' stroke='%23e2e8f0' stroke-width='4'/%3E%3Cpath d='M0 62 L20 42 L40 62 L60 42 L80 62' fill='none' stroke='%2393c5fd' stroke-width='4'/%3E%3Cpath d='M0 94 L20 74 L40 94 L60 74 L80 94' fill='none' stroke='%23fca5a5' stroke-width='4'/%3E%3C/svg%3E");
+  background-color: #fef3c7;
+  border-color: #fde68a;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='96'%3E%3Cpath d='M0 30 L20 10 L40 30 L60 10 L80 30' fill='none' stroke='%23fcd34d' stroke-width='4'/%3E%3Cpath d='M0 62 L20 42 L40 62 L60 42 L80 62' fill='none' stroke='%2393c5fd' stroke-width='4'/%3E%3Cpath d='M0 94 L20 74 L40 94 L60 74 L80 94' fill='none' stroke='%23fca5a5' stroke-width='4'/%3E%3C/svg%3E");
   background-size: 80px 96px;
 }
+.dark .decor-strip { background-color: #2a2312; border-color: #4f3d18; }
 
 /* Tailwind 4 gives buttons the default arrow; show a hand on anything clickable. */
 button:not(:disabled), [role="button"], label:has(input[type="checkbox"]) { cursor: pointer; }
