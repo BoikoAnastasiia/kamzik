@@ -22,7 +22,7 @@ export function AchievementsScreen() {
           <div>
             <h1 className="text-3xl font-extrabold">Ачивки</h1>
             <p className="text-slate-500">
-              Открыто {done} из {ACHIEVEMENTS.length}..
+              Открыто {done} из {ACHIEVEMENTS.length}.
             </p>
           </div>
           <label className="flex cursor-pointer items-center gap-2 text-sm text-slate-500">
