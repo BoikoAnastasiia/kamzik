@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T17:45:18.053Z",
+ "generatedAt": "2026-12-23T16:19:26.721Z",
  "phrases": {
   "Mucha sedí na stene.": {
    "sk-SK-ViktoriaNeural|+0%": "7176cc3ec4eaee318268d000cde1cd6b"
@@ -6066,6 +6066,177 @@
   },
   "Bez dokladov vám môžu dať pokutu od sto do tisíc eur.": {
    "sk-SK-ViktoriaNeural|+0%": "a99985cddc4d5755b7c186119bdc515d"
+  },
+  "ešte raz": {
+   "sk-SK-ViktoriaNeural|+0%": "b7bffcf003dca813ff09098f2aaf1a26",
+   "sk-SK-ViktoriaNeural|-35%": "2b117f6d66361679e97004dd934df75b"
+  },
+  "hlasnejšie": {
+   "sk-SK-ViktoriaNeural|+0%": "6b24fb6a72034fb39307c6e2e3bf4db4",
+   "sk-SK-ViktoriaNeural|-35%": "51da929dcb006de2b602d79aca7da678"
+  },
+  "nepočujem": {
+   "sk-SK-ViktoriaNeural|+0%": "0f6e2c61200be85b5c3a5f9ff45f705f",
+   "sk-SK-ViktoriaNeural|-35%": "ff32281f0f8a818add24bfed8f2416a3"
+  },
+  "vysvetliť": {
+   "sk-SK-ViktoriaNeural|+0%": "45594ddc8582b12fa82aa09fc8545417",
+   "sk-SK-ViktoriaNeural|-35%": "da1d24e21c91e03056ea2ba1544b8eae"
+  },
+  "hláskovať": {
+   "sk-SK-ViktoriaNeural|+0%": "78e54f9b63cfb2dbda3208dfca1ef238",
+   "sk-SK-ViktoriaNeural|-35%": "71ff941af438341178954d90ca7b7dd2"
+  },
+  "inými slovami": {
+   "sk-SK-ViktoriaNeural|+0%": "a336639bfa5696e9a8ddd87c8ba9f126",
+   "sk-SK-ViktoriaNeural|-35%": "0e40feb774ab3881dfc2b3eadb72cfe1"
+  },
+  "prekladač": {
+   "sk-SK-ViktoriaNeural|+0%": "e49decee7f377d64806e009794c7e90d",
+   "sk-SK-ViktoriaNeural|-35%": "36e1c2cc3a3999851c44afd354470a42"
+  },
+  "Čo to znamená?": {
+   "sk-SK-ViktoriaNeural|+0%": "96d98d530070ae456274f1ef81994f1e",
+   "sk-SK-ViktoriaNeural|-35%": "b3f1f7cefd9cc6778c421d1e1c8e9ab0"
+  },
+  "Príďte nalačno. — Čo to znamená, nalačno? — Ráno nič nejesť.": {
+   "sk-SK-ViktoriaNeural|+0%": "0b737ad3277724601b877a510d561ffd",
+   "sk-SK-ViktoriaNeural|-35%": "64a1d3a48f72e5c422b2720a5dd55604"
+  },
+  "Vyplňte tlačivo a podpíšte sa dole. — Kde presne sa mám podpísať?": {
+   "sk-SK-ViktoriaNeural|+0%": "1a74277ba1f68594c2bc3e9a88f09d40",
+   "sk-SK-ViktoriaNeural|-35%": "57d20abb4c37d5c4962f5afd3778f57a"
+  },
+  "Ako sa píše vaše priezvisko? — Môžem vám ho hláskovať?": {
+   "sk-SK-ViktoriaNeural|+0%": "1b060ae106e6dfd5a8425aa613358e63",
+   "sk-SK-ViktoriaNeural|-35%": "19c3dd8a3913fdd84e006c96d816abd4"
+  },
+  "Treba to zaplatiť bezodkladne. — Čo to znamená? — Do dvoch dní.": {
+   "sk-SK-ViktoriaNeural|+0%": "6933ff35a3ef6f602de830e0dbc313e5",
+   "sk-SK-ViktoriaNeural|-35%": "9fd9378a6d8b433c6abde2faf28cb216"
+  },
+  "Príďte na kontrolu budúci týždeň. — Myslíte v pondelok alebo v utorok?": {
+   "sk-SK-ViktoriaNeural|+0%": "d87a3650564a8ea0e4cca68c1c525c57",
+   "sk-SK-ViktoriaNeural|-35%": "1059fc92a73f35b463c73de11fa36a13"
+  },
+  "Môžete mi to vysvetliť inými slovami?": {
+   "sk-SK-ViktoriaNeural|+0%": "eef11fb817209028b0719a53cafdcee9",
+   "sk-SK-ViktoriaNeural|-35%": "29248359810b751c7a9a313acd889208"
+  },
+  "Môžete mi to napísať? Preložím si to v prekladači.": {
+   "sk-SK-ViktoriaNeural|+0%": "7015864e8e001af96b6e05ac4bd7b067",
+   "sk-SK-ViktoriaNeural|-35%": "9cacc93b967cdbe46b1d01d487e1398e"
+  },
+  "Ako ste to povedali?": {
+   "sk-SK-ViktoriaNeural|+0%": "a141d90d33fc06f27811978b14587be7"
+  },
+  "Ešte raz od začiatku, prosím.": {
+   "sk-SK-ViktoriaNeural|+0%": "295aa44af737966a18d7b5af1d0d131c"
+  },
+  "Teda zajtra o deviatej?": {
+   "sk-SK-ViktoriaNeural|+0%": "57467c563547c4a2965b463df373c47f"
+  },
+  "Je to tak?": {
+   "sk-SK-ViktoriaNeural|+0%": "c519372f3ae98ea7609e032678630147"
+  },
+  "Už rozumiem.": {
+   "sk-SK-ViktoriaNeural|+0%": "afe84f11aef8216490cb6b771a3ce83d"
+  },
+  "Hovoríte po ukrajinsky alebo po anglicky?": {
+   "sk-SK-ViktoriaNeural|+0%": "24232dad71ab0cf9c2abb9cd2f7a5a46"
+  },
+  "Prepáčte, hovoríte veľmi rýchlo a ja sa ešte len učím po slovensky.": {
+   "sk-SK-ViktoriaNeural|+0%": "cb61167486f6d5c15fde98f38138bc42"
+  },
+  "Nerozumiem všetkému, hovorím po slovensky len trochu.": {
+   "sk-SK-ViktoriaNeural|+0%": "bdd37585b29283917466ee0573a3ce92"
+  },
+  "Takže mám prísť zajtra o ôsmej a priniesť pas aj nájomnú zmluvu, je to tak?": {
+   "sk-SK-ViktoriaNeural|+0%": "755444136e92420d74eb0f75d9d67653"
+  },
+  "doplniť tovar": {
+   "sk-SK-ViktoriaNeural|+0%": "edd767d2113bb29baff68502e41b6519",
+   "sk-SK-ViktoriaNeural|-35%": "44173b1d0f270fa6d829947fd1461b46"
+  },
+  "vybaliť": {
+   "sk-SK-ViktoriaNeural|+0%": "6aa021d2ad94c2f62381fb61557bd6b8",
+   "sk-SK-ViktoriaNeural|-35%": "3ae2a68f9ff09f32366f7cc4ae3635cf"
+  },
+  "cenovka": {
+   "sk-SK-ViktoriaNeural|+0%": "d427fe085110f9bec5d179a9224e3d7e",
+   "sk-SK-ViktoriaNeural|-35%": "2b2f75ae6264448461ff3d2646e642a7"
+  },
+  "dátum spotreby": {
+   "sk-SK-ViktoriaNeural|+0%": "0be1d8fd73a212ea629dbe154d782896",
+   "sk-SK-ViktoriaNeural|-35%": "d8f39294dd0446b423ca341aa31b79b6"
+  },
+  "preceniť": {
+   "sk-SK-ViktoriaNeural|+0%": "2e8f8026674fc017c447ce753a0289c9",
+   "sk-SK-ViktoriaNeural|-35%": "f4a4860657574d54b8e47565ebc8c7da"
+  },
+  "zákazník": {
+   "sk-SK-ViktoriaNeural|+0%": "d3c9dba95a9b78c157eed947896087dd",
+   "sk-SK-ViktoriaNeural|-35%": "6bf0784b4246c4eec491cade7eaff5c6"
+  },
+  "vedúca predajne": {
+   "sk-SK-ViktoriaNeural|+0%": "cb1caedf1dc00675c05a4cf503b561af",
+   "sk-SK-ViktoriaNeural|-35%": "999a1c02fc719e15c66eb53bb8275e03"
+  },
+  "mraziak": {
+   "sk-SK-ViktoriaNeural|+0%": "ff866421550970b0ae8e3793fdc300f0",
+   "sk-SK-ViktoriaNeural|-35%": "511c0c581a16bfcc11b5396036a79336"
+  },
+  "Doplň mlieko do chladiaceho regálu, kým je málo ľudí.": {
+   "sk-SK-ViktoriaNeural|+0%": "bdf2fb5134e0d0e0734971cbd7625673",
+   "sk-SK-ViktoriaNeural|-35%": "79f5623e5578d902e95374a2299d7790"
+  },
+  "Staršie daj dopredu, nové dozadu.": {
+   "sk-SK-ViktoriaNeural|+0%": "406abfa1dc50172d556acf364ca6292d",
+   "sk-SK-ViktoriaNeural|-35%": "9e3d0be0dd2a08c2036d452f1c087f35"
+  },
+  "Skontroluj dátumy spotreby na jogurtoch.": {
+   "sk-SK-ViktoriaNeural|+0%": "ae9d32519c479f4251a08eb0143f5bf6",
+   "sk-SK-ViktoriaNeural|-35%": "6cdc5bf1a0421e4b11c24083e7868417"
+  },
+  "Toto sa zajtra končí, preceň to na polovicu.": {
+   "sk-SK-ViktoriaNeural|+0%": "08aaaecf5843b8a451ce9ec3c0354474",
+   "sk-SK-ViktoriaNeural|-35%": "e4a591dc19b1bc99aed8cdb58bd17273"
+  },
+  "Vybaľ paletu a krabice odnes do skladu.": {
+   "sk-SK-ViktoriaNeural|+0%": "8135db55e92c2b45af824306b7f8e456",
+   "sk-SK-ViktoriaNeural|-35%": "47b8659f8ddf79381087619831a5dc09"
+  },
+  "Chýba tu cenovka, vytlač novú.": {
+   "sk-SK-ViktoriaNeural|+0%": "d1249eed89492edaa1693a9ba760fdab",
+   "sk-SK-ViktoriaNeural|-35%": "65a9fae510685d9610614ec07b3fd7c9"
+  },
+  "Otvor druhú pokladňu, je tam rad.": {
+   "sk-SK-ViktoriaNeural|+0%": "bc0b64115125e40da47a45e964963b6b",
+   "sk-SK-ViktoriaNeural|-35%": "8bc2f0b3309180aab3cf74b0a1f0a26b"
+  },
+  "Kde nájdem ryžu? — V treťom rade vľavo.": {
+   "sk-SK-ViktoriaNeural|+0%": "02ba792eae47fb6f920fbcdc08a55ac0"
+  },
+  "Hneď vám to prinesiem zo skladu.": {
+   "sk-SK-ViktoriaNeural|+0%": "098c77e74101441df585a0e5d3a83240"
+  },
+  "Žiaľ, už to nemáme.": {
+   "sk-SK-ViktoriaNeural|+0%": "e9364bfca2b40424b64fce67fd4996d1"
+  },
+  "Nový tovar príde zajtra ráno.": {
+   "sk-SK-ViktoriaNeural|+0%": "33d7fe7197c571adaaf31702c59921a0"
+  },
+  "Neviem, opýtam sa kolegyne.": {
+   "sk-SK-ViktoriaNeural|+0%": "3782d51242da3e0f2c836eb3679eacc0"
+  },
+  "Vystriedaj ma na pokladni, idem na prestávku.": {
+   "sk-SK-ViktoriaNeural|+0%": "74ca8f30c6996cbab30ab386dfca4873"
+  },
+  "Ak niečo hľadáte, môžem vám pomôcť.": {
+   "sk-SK-ViktoriaNeural|+0%": "351f809bba13edd3bfb98ffa74b2cda3"
+  },
+  "Zajtra ideš na rannú, prídeš o šiestej a najprv vybalíš pečivo.": {
+   "sk-SK-ViktoriaNeural|+0%": "6eaf5e2bd513f1eba457f8305ebb6647"
   },
   "Dobrý deň, vitajte. Máte u nás rezerváciu?": {
    "sk-SK-ViktoriaNeural|+0%": "4fc08bec11d6460ae883323ac3bde118"
