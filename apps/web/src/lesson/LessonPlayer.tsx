@@ -19,6 +19,10 @@ export interface SessionStats {
 
 const lessonOf = (ex: Exercise) => ex.id.split(':')[0];
 
+/** A step of a dialog lesson (answer for one speaker): part of a running conversation. */
+const isDialogStep = (ex: Exercise) =>
+  (ex.type === 'word_bank' && ex.mode === 'dialog') || (ex.type === 'multiple_choice' && !!ex.context);
+
 /** "Мой ответ тоже верный" is for other correct wordings: not for accent
  * mistakes, and not for a gap answer that is one of the known wrong forms. */
 function canClaim(ex: Exercise, fb: FB): boolean {
@@ -78,7 +82,9 @@ export function LessonPlayer({
   const next = useCallback(() => {
     if (!fb) return;
     const rest = queue.slice(1);
-    const q = fb.verdict === 'correct' ? rest : [...rest, ex];
+    // A missed dialog step is not asked again at the end: the conversation has moved on.
+    // It still counts as a mistake in the lesson result.
+    const q = fb.verdict === 'correct' || isDialogStep(ex) ? rest : [...rest, ex];
     setFb(null);
     setAnswer(null);
     if (q.length === 0) onFinish({ total, mistakes: mistakes.size });

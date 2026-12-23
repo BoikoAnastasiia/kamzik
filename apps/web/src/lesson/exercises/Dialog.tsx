@@ -55,8 +55,12 @@ function useAutoplay(lines: DialogLine[]) {
   useEffect(() => {
     const heardUpTo = lines.map((l) => l.sk).lastIndexOf(lastPlayedLine());
     const rest = lines.slice(heardUpTo + 1);
-    void playLines(rest, (i) => setPlaying(i < 0 ? -1 : i + heardUpTo + 1));
-    return stopAudio;
+    // A timer, so a mount that is undone at once (React's development double run) plays nothing.
+    const t = setTimeout(() => void playLines(rest, (i) => setPlaying(i < 0 ? -1 : i + heardUpTo + 1)), 0);
+    return () => {
+      clearTimeout(t);
+      stopAudio();
+    };
   }, [lines]);
   return playing;
 }
