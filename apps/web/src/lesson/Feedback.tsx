@@ -32,10 +32,11 @@ export function Feedback({
       : 'border-red-700 bg-red-500 text-white';
 
   return (
-    <div className={`animate-pop ${tone} px-4 pb-[max(1rem,env(safe-area-inset-bottom))] pt-4 sm:px-10 sm:py-8`}>
+    <div className={`animate-pop ${tone} px-4 pb-[max(0.75rem,env(safe-area-inset-bottom))] pt-3 sm:px-10 sm:py-8`}>
       <div className="mx-auto flex max-w-5xl flex-col gap-3 sm:flex-row sm:items-center sm:gap-6">
         <Mascot size={80} mood={ok ? 'happy' : 'sad'} className="hidden shrink-0 sm:block" />
-        <div className="min-w-0 flex-1 space-y-2">
+        {/* On phones a long explanation scrolls inside, so the exercise above stays visible. */}
+        <div className="max-h-[38dvh] min-w-0 flex-1 space-y-2 overflow-y-auto sm:max-h-none">
         <p className="flex items-center gap-2 text-xl font-extrabold">
           <span className="grid h-8 w-8 shrink-0 place-items-center rounded-full bg-white/25">
             <Icon name={ok ? 'check' : fb.verdict === 'accents' ? 'warning' : 'cross'} size={20} />

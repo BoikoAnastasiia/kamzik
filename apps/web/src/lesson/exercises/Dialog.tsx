@@ -23,16 +23,16 @@ export function DialogLines({
   onLine?: (i: number) => void;
 }) {
   return (
-    <div className="mb-6 grid gap-3">
+    <div className="mb-3 grid gap-2 sm:mb-6 sm:gap-3">
       {lines.map((l, i) => {
         const mine = l.who === me;
         return (
           <div key={i} className={`flex flex-col ${mine ? 'items-end' : 'items-start'}`}>
-            <span className="mb-1 px-1 text-xs font-bold uppercase text-slate-400">{l.who}</span>
+            <span className="px-1 text-xs sm:mb-1 font-bold uppercase text-slate-400">{l.who}</span>
             <button
               type="button"
               onClick={() => (onLine ? onLine(i) : playLine(l))}
-              className={`max-w-[85%] rounded-2xl border-2 px-4 py-2 text-left text-lg transition ${
+              className={`max-w-[85%] rounded-2xl border-2 px-3 py-1.5 text-left text-base transition sm:px-4 sm:py-2 sm:text-lg ${
                 playing === i ? 'border-sky-400 bg-sky-50' : mine ? 'border-green-200 bg-green-50' : 'border-slate-200 bg-surface'
               }`}
               title="Прослушать"
@@ -189,7 +189,7 @@ export function ListenQuestion({ ex, checked, answer, onChange }: ExerciseProps<
       )}
       <Title>{ex.question}</Title>
 
-      <div className="mb-6 rounded-2xl border-2 border-slate-200 p-4">
+      <div className="mb-4 rounded-2xl border-2 border-slate-200 p-3 sm:mb-6 sm:p-4">
         <div className="flex items-center gap-3">
           <button type="button" onClick={main.act} className="btn min-w-44 border-sky-600 bg-sky-500 text-white">
             <Icon name={main.icon} size={22} className="mr-2" /> {main.label}

@@ -48,14 +48,18 @@ export function WordBank({ ex, checked, answer, onChange }: ExerciseProps<'word_
   };
 
   const tileCls =
-    'rounded-xl border-2 border-b-4 border-slate-200 bg-surface px-3 py-2 text-lg font-semibold active:translate-y-0.5 active:border-b-2';
+    'rounded-xl border-2 border-b-4 border-slate-200 bg-surface px-2.5 py-1.5 text-base font-semibold active:translate-y-0.5 active:border-b-2 sm:px-3 sm:py-2 sm:text-lg';
+  const rowCls = 'flex flex-wrap content-start gap-1.5 sm:gap-2';
+  // Takes the height of the full answer (plus one spare word) from the start, so the tiles
+  // below stay where they are while words move up.
+  const spare = [...ex.distractors].sort((a, b) => b.length - a.length)[0];
 
   return (
     <div>
       {ex.mode === 'listen' ? (
         <>
           <Title>Соберите фразу, которую услышали</Title>
-          <div className="mb-8 flex items-center justify-center gap-4">
+          <div className="mb-4 flex items-center justify-center gap-4 sm:mb-8">
             <Speaker text={ex.prompt} size="lg" />
             <Speaker text={ex.prompt} slow />
           </div>
@@ -65,8 +69,8 @@ export function WordBank({ ex, checked, answer, onChange }: ExerciseProps<'word_
         <>
           <Title>Помогите ответить</Title>
           <DialogContext lines={ex.context ?? []} me={ex.me} checked={checked} />
-          <p className="mb-2 text-sm font-bold uppercase text-slate-400">Ваша реплика — {ex.me}:</p>
-          <p className="mb-4 text-lg text-slate-600">{ex.prompt}</p>
+          <p className="mb-0.5 text-xs font-bold uppercase text-slate-400">Ваша реплика — {ex.me}:</p>
+          <p className="mb-3 text-base text-slate-600 sm:mb-4 sm:text-lg">{ex.prompt}</p>
         </>
       ) : (
         <>
@@ -76,14 +80,21 @@ export function WordBank({ ex, checked, answer, onChange }: ExerciseProps<'word_
       )}
       <DndContext sensors={sensors} collisionDetection={closestCenter} onDragEnd={onDragEnd}>
         <SortableContext items={chosen} strategy={rectSortingStrategy} disabled={checked}>
-          <div className="mb-8 flex min-h-28 flex-wrap content-start gap-2 border-y-2 border-slate-200 py-3">
+          <div className="mb-4 grid border-y-2 border-slate-200 py-2 *:[grid-area:1/1] sm:mb-8 sm:min-h-28 sm:py-3">
+            <div className={`${rowCls} invisible`} aria-hidden>
+              {[...ex.answer, ...(spare ? [spare] : [])].map((w, i) => (
+                <span key={i} className={tileCls}>{w}</span>
+              ))}
+            </div>
+            <div className={rowCls}>
             {chosen.map((i) => (
               <ChosenTile key={i} id={i} text={tiles[i]} disabled={checked} onClick={() => remove(i)} className={tileCls} lang={slovakTiles ? 'sk' : 'ru'} />
             ))}
+            </div>
           </div>
         </SortableContext>
       </DndContext>
-      <div className="flex flex-wrap justify-center gap-2">
+      <div className="flex flex-wrap justify-center gap-1.5 sm:gap-2">
         {tiles.map((t, i) => {
           // After checking every tile stays readable: the right words are
           // outlined green, the ones you used are faded.

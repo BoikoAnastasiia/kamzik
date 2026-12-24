@@ -30,7 +30,7 @@ export function MultipleChoice({ ex, checked, answer, onChange }: ExerciseProps<
       <div>
         <Title>Помогите ответить</Title>
         <DialogContext lines={ex.context} me={ex.me} checked={checked} />
-        <p className="mb-3 text-lg font-bold text-slate-700">{ex.prompt}</p>
+        <p className="mb-3 text-base font-bold sm:text-lg text-slate-700">{ex.prompt}</p>
         <Options options={ex.options} right={ex.answer} checked={checked} answer={answer} onChange={onChange} />
       </div>
     );
@@ -43,7 +43,7 @@ export function MultipleChoice({ ex, checked, answer, onChange }: ExerciseProps<
         {ex.promptLang === 'sk' && <Speaker text={ex.prompt} />}
         <p className="text-2xl font-semibold">{ex.prompt}</p>
       </div>
-      <div className="grid gap-3">
+      <div className="grid gap-2 sm:gap-3">
         {ex.options.map((o, i) => {
           const selected = answer === o;
           const state = checked && o === ex.answer ? 'right' : checked && selected ? 'wrong' : selected ? 'sel' : '';
@@ -53,7 +53,7 @@ export function MultipleChoice({ ex, checked, answer, onChange }: ExerciseProps<
               type="button"
               disabled={checked}
               onClick={() => choose(o)}
-              className={`btn justify-start text-left normal-case tracking-normal text-lg font-semibold ${
+              className={`btn justify-start text-left normal-case tracking-normal py-2.5 text-base font-semibold sm:py-3 sm:text-lg ${
                 state === 'right'
                   ? 'border-green-500 bg-green-50 text-green-700'
                   : state === 'wrong'

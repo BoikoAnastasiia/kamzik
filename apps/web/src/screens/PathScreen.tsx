@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from 'react';
 import type { LessonKind } from '@sk/shared';
 import { navigate } from '../App';
 import { allLessons, lessonXp, loadCourse, type Course, type CourseLesson, type CourseUnit } from '../content';
+import { nextLesson } from '../nextLesson';
 import { useProgress, useStreak, useTodayXp } from '../store';
 import { MenuButton } from '../components/MobileMenu';
 import { DecorStrip, Sidebar } from '../components/Sidebar';
@@ -68,12 +69,12 @@ const NODE_LABEL: Partial<Record<NonNullable<CourseLesson['icon']>, string>> = {
   trophy: 'Закрепление',
 };
 
-const LEVEL_COLORS: Record<string, { banner: string; node: string }> = {
-  s1: { banner: 'bg-green-500 border-green-600', node: 'bg-green-500 border-green-700' },
-  s2: { banner: 'bg-sky-500 border-sky-600', node: 'bg-sky-500 border-sky-700' },
-  a2: { banner: 'bg-green-500 border-green-600', node: 'bg-green-500 border-green-700' },
-  b1: { banner: 'bg-sky-500 border-sky-600', node: 'bg-sky-500 border-sky-700' },
-  b2: { banner: 'bg-violet-500 border-violet-600', node: 'bg-violet-500 border-violet-700' },
+const LEVEL_COLORS: Record<string, { banner: string; node: string; ring: string }> = {
+  s1: { banner: 'bg-green-500 border-green-600', node: 'bg-green-500 border-green-700', ring: 'ring-green-500' },
+  s2: { banner: 'bg-sky-500 border-sky-600', node: 'bg-sky-500 border-sky-700', ring: 'ring-sky-500' },
+  a2: { banner: 'bg-green-500 border-green-600', node: 'bg-green-500 border-green-700', ring: 'ring-green-500' },
+  b1: { banner: 'bg-sky-500 border-sky-600', node: 'bg-sky-500 border-sky-700', ring: 'ring-sky-500' },
+  b2: { banner: 'bg-violet-500 border-violet-600', node: 'bg-violet-500 border-violet-700', ring: 'ring-violet-500' },
 };
 
 // Horizontal offsets that make the path snake left and right.
@@ -91,10 +92,9 @@ export function PathScreen() {
   if (error) return <p className="p-8 text-center text-red-600">{error}</p>;
   if (!course) return <p className="animate-pulse p-8 text-center text-slate-400">Загрузка…</p>;
 
-  // The current lesson is the first one of the path not done yet. Every
-  // lesson stays playable: skipping ahead is fine. The old path (levels) is
+  // Every lesson stays playable: skipping ahead is fine. The old path (levels) is
   // not shown any more; its lessons are reused in new units later.
-  const current = allLessons({ ...course, levels: [] }).find((l) => !lessons[l.id])?.id;
+  const current = nextLesson(allLessons({ ...course, levels: [] }).map((l) => l.id), (id) => !!lessons[id]);
 
   return (
     <div className="min-h-full bg-surface lg:pl-80 lg:pr-20 xl:pr-80">
@@ -199,7 +199,8 @@ function UnitBlock({ unit, levelId, label, current }: { unit: CourseUnit; levelI
   const done = useProgress((s) => unit.lessons.filter((l) => s.lessons[l.id]).length);
   return (
     <div className="mb-6">
-      <div className={`sticky top-[60px] z-[5] flex items-center gap-3 rounded-2xl border-b-4 ${colors.banner} p-4 text-white`}>
+      {/* Sticky only on wide screens: on a phone the top bar already takes the room the "Начать" hint needs. */}
+      <div className={`z-[5] flex lg:sticky lg:top-[60px] items-center gap-3 rounded-2xl border-b-4 ${colors.banner} p-4 text-white`}>
         <div className="min-w-0 flex-1">
           <p className="text-xs font-bold uppercase opacity-80">
             {label} · {done}/{unit.lessons.length}
@@ -219,17 +220,18 @@ function UnitBlock({ unit, levelId, label, current }: { unit: CourseUnit; levelI
       </div>
       <div className="flex flex-col items-center gap-5 pt-14 pb-8">
         {unit.lessons.map((l, i) => (
-          <LessonNode key={l.id} lesson={l} offset={SNAKE[i % SNAKE.length]} isCurrent={l.id === current} color={colors.node} />
+          <LessonNode key={l.id} lesson={l} offset={SNAKE[i % SNAKE.length]} isCurrent={l.id === current} color={colors.node} ring={colors.ring} />
         ))}
       </div>
     </div>
   );
 }
 
-function LessonNode({ lesson, offset, isCurrent, color }: { lesson: CourseLesson; offset: number; isCurrent: boolean; color: string }) {
+function LessonNode({ lesson, offset, isCurrent, color, ring }: { lesson: CourseLesson; offset: number; isCurrent: boolean; color: string; ring: string }) {
   const result = useProgress((s) => s.lessons[lesson.id]);
   const [open, setOpen] = useState(false);
   const ref = useRef<HTMLDivElement>(null);
+  const card = useRef<HTMLDivElement>(null);
   const label = (lesson.icon && NODE_LABEL[lesson.icon]) ?? KIND[lesson.kind].label;
   // Old-path lessons have no icon: a test is the unit's final (cup), its review before it gets arrows.
   const art = lesson.icon
@@ -251,6 +253,8 @@ function LessonNode({ lesson, offset, isCurrent, color }: { lesson: CourseLesson
 
   useEffect(() => {
     if (!open) return;
+    // The card opens under the node: near the bottom of the screen, bring it into view.
+    card.current?.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
     const close = (e: MouseEvent) => !ref.current?.contains(e.target as Node) && setOpen(false);
     addEventListener('click', close);
     return () => removeEventListener('click', close);
@@ -262,13 +266,13 @@ function LessonNode({ lesson, offset, isCurrent, color }: { lesson: CourseLesson
       ? 'bg-amber-400 border-amber-600'
       : color
     : isCurrent
-      ? `${color} ring-8 ring-offset-0 ring-slate-100`
+      ? `${color} ring-[5px] ring-offset-[5px] ring-offset-surface ${ring}`
       : 'bg-slate-200 border-slate-300 grayscale';
 
   return (
-    <div ref={ref} className={`relative flex flex-col items-center ${open ? 'z-30' : ''}`} style={{ transform: `translateX(${offset}px)` }}>
+    <div ref={ref} className={`relative flex flex-col items-center ${isCurrent ? 'mt-8 mb-2 first:mt-2' : ''} ${open ? 'z-30' : ''}`} style={{ transform: `translateX(${offset}px)` }}>
       {isCurrent && !open && (
-        <span className="animate-bounce absolute -top-10 z-[1] whitespace-nowrap rounded-xl border-2 border-slate-200 bg-surface px-3 py-1 text-sm font-extrabold uppercase text-brand">
+        <span className="animate-bounce absolute -top-12 z-[1] whitespace-nowrap rounded-xl border-2 border-slate-200 bg-surface px-3 py-1 text-sm font-extrabold uppercase text-brand">
           Начать
         </span>
       )}
@@ -281,7 +285,7 @@ function LessonNode({ lesson, offset, isCurrent, color }: { lesson: CourseLesson
         {icon}
       </button>
       {open && (
-        <div className="animate-pop absolute top-[84px] z-20 w-72 rounded-2xl bg-[#1e293b] p-4 text-white shadow-xl">
+        <div ref={card} className="animate-pop absolute top-[90px] z-20 w-72 scroll-mb-8 rounded-2xl bg-[#1e293b] p-4 text-white shadow-xl">
           <p className="text-xs font-bold uppercase text-slate-400">
             {label} · {lesson.exercises} заданий
           </p>

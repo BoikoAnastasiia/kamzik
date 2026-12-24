@@ -54,7 +54,7 @@ export function LessonScreen({ mode }: { mode: Mode }) {
         <p className="animate-pulse text-slate-400">Загрузка…</p>
       </Centered>
     );
-  return <LessonPlayer exercises={exercises} onFinish={finish} onExit={() => navigate('')} />;
+  return <LessonPlayer sessionId={mode.kind === 'lesson' ? mode.lessonId : 'practice'} exercises={exercises} onFinish={finish} onExit={() => navigate('')} />;
 }
 
 function Result({ total, mistakes, xp }: SessionStats & { xp: number }) {

@@ -10,5 +10,5 @@ export interface ExerciseProps<T extends Exercise['type']> {
 }
 
 export const Title = ({ children }: { children: React.ReactNode }) => (
-  <h2 className="mb-5 text-2xl font-bold text-slate-800">{children}</h2>
+  <h2 className="mb-3 text-xl sm:mb-5 sm:text-2xl font-bold text-slate-800">{children}</h2>
 );

@@ -62,9 +62,9 @@ export function FillGap({ ex, checked, answer, onChange }: ExerciseProps<'fill_g
 
 export function Bubble({ children, speak: say }: { children: React.ReactNode; speak?: string }) {
   return (
-    <div className="mb-8 flex items-end gap-3">
-      <Mascot size={88} className="shrink-0" />
-      <div className="relative mb-6 flex items-center gap-3 rounded-2xl border-2 border-slate-200 px-4 py-3 text-lg font-semibold before:absolute before:-left-2 before:bottom-4 before:h-3.5 before:w-3.5 before:rotate-45 before:border-b-2 before:border-l-2 before:border-slate-200 before:bg-surface">
+    <div className="mb-3 flex items-end gap-3 sm:mb-8">
+      <Mascot size={88} className="h-16 w-16 shrink-0 sm:h-[88px] sm:w-[88px]" />
+      <div className="relative mb-3 flex items-center gap-3 rounded-2xl border-2 border-slate-200 px-3 py-2 text-base sm:mb-6 sm:px-4 sm:py-3 sm:text-lg font-semibold before:absolute before:-left-2 before:bottom-4 before:h-3.5 before:w-3.5 before:rotate-45 before:border-b-2 before:border-l-2 before:border-slate-200 before:bg-surface">
         {say && <Speaker text={say} size="sm" />}
         <span lang={say ? 'sk' : 'ru'}>{children}</span>
       </div>

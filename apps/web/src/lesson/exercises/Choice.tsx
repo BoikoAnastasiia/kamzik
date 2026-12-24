@@ -28,7 +28,7 @@ export function Options({
     return () => removeEventListener('keydown', onKey);
   });
   return (
-    <div className="grid gap-3">
+    <div className="grid gap-2 sm:gap-3">
       {options.map((o, i) => {
         const selected = answer === o;
         const state = checked && o === right ? 'right' : checked && selected ? 'wrong' : selected ? 'sel' : '';
@@ -39,7 +39,7 @@ export function Options({
             disabled={checked}
             onClick={() => onChange(o)}
             lang={lang}
-            className={`btn relative text-lg font-semibold normal-case tracking-normal ${
+            className={`btn relative px-12 py-2.5 text-base sm:py-3 sm:text-lg font-semibold normal-case tracking-normal ${
               state === 'right'
                 ? 'border-green-500 bg-green-50 text-green-700'
                 : state === 'wrong'
@@ -68,7 +68,7 @@ export function GapChoice({ ex, checked, answer, onChange }: ExerciseProps<'gap_
     <div>
       <Title>Вставьте пропущенное слово</Title>
       <Bubble>{ex.ru}</Bubble>
-      <p className="mb-8 text-2xl leading-relaxed font-semibold" lang="sk">
+      <p className="mb-4 text-xl leading-relaxed sm:mb-8 sm:text-2xl font-semibold" lang="sk">
         {ex.before}
         <span
           className={`mx-1 inline-block min-w-24 border-b-2 px-1 text-center ${

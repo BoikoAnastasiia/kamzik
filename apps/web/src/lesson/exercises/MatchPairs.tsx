@@ -40,7 +40,7 @@ export function MatchPairs({ ex, onChange }: ExerciseProps<'match_pairs'>) {
         disabled={isDone}
         onClick={() => pick(side, i)}
         lang={side}
-        className={`btn min-h-16 min-w-0 px-2 normal-case tracking-normal text-base font-semibold [overflow-wrap:anywhere] hyphens-auto ${
+        className={`btn min-h-14 sm:min-h-16 min-w-0 px-2 normal-case tracking-normal text-base font-semibold [overflow-wrap:anywhere] hyphens-auto ${
           isDone
             ? 'border-slate-100 bg-slate-50 text-slate-300'
             : isBad

@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useState } from 'react';
+import { useCallback, useEffect, useRef, useState } from 'react';
 import type { Exercise } from '@sk/shared';
 import { useProgress } from '../store';
 import { evaluate, isTyping, type Answer, type Feedback as FB } from './evaluate';
@@ -11,6 +11,8 @@ import { GapChoice, SpellChoice } from './exercises/Choice';
 import { ListenQuestion } from './exercises/Dialog';
 import { Icon } from '../components/Icon';
 import { needsListening, pauseListening, withoutListening } from './listening';
+import { clearSession, loadSession, saveSession } from './session';
+import { ScrollHint } from './ScrollHint';
 
 export interface SessionStats {
   total: number;
@@ -36,33 +38,62 @@ function canClaim(ex: Exercise, fb: FB): boolean {
 
 /**
  * Plays a list of exercises. A missed exercise goes to the end of the queue
- * and comes back until it is answered right.
+ * and comes back until it is answered right. A page reload goes on from the same step.
  */
 export function LessonPlayer({
+  sessionId,
   exercises,
   onFinish,
   onExit,
 }: {
+  /** Lesson id, or "practice": what a reload resumes. */
+  sessionId: string;
   exercises: Exercise[];
   onFinish: (s: SessionStats) => void;
   onExit: () => void;
 }) {
-  const [total] = useState(() => withoutListening(exercises).length);
-  const [queue, setQueue] = useState(() => withoutListening(exercises));
+  const [saved] = useState(() => loadSession(sessionId));
+  const [total] = useState(() => saved?.total ?? withoutListening(exercises).length);
+  const [queue, setQueue] = useState(() => saved?.queue ?? withoutListening(exercises));
   // Counts shown steps, so a step asked again right away starts fresh.
-  const [step, setStep] = useState(0);
-  const [answer, setAnswer] = useState<Answer | null>(null);
-  const [fb, setFb] = useState<FB | null>(null);
-  const [mistakes, setMistakes] = useState<Set<string>>(new Set());
-  const [seen, setSeen] = useState<Set<string>>(new Set());
+  const [step, setStep] = useState(saved?.step ?? 0);
+  const [answer, setAnswer] = useState<Answer | null>(saved?.answer ?? null);
+  const [fb, setFb] = useState<FB | null>(saved?.fb ?? null);
+  const [mistakes, setMistakes] = useState<Set<string>>(new Set(saved?.mistakes));
+  const [seen, setSeen] = useState<Set<string>>(new Set(saved?.seen));
   // Exercises already missed once only because of accents: the next accent slip counts.
-  const [accentSlips, setAccentSlips] = useState<Set<string>>(new Set());
+  const [accentSlips, setAccentSlips] = useState<Set<string>>(new Set(saved?.accentSlips));
+  const main = useRef<HTMLElement>(null);
+  // Finished or left: nothing more to save.
+  const over = useRef(false);
   const extraAnswers = useProgress((s) => s.extraAnswers);
   const recordWords = useProgress((s) => s.recordWords);
   const addExtraAnswer = useProgress((s) => s.addExtraAnswer);
 
   const ex = queue[0];
   const done = total - queue.length;
+
+  useEffect(() => {
+    if (over.current) return;
+    saveSession({
+      id: sessionId, total, queue, step, answer, fb,
+      mistakes: [...mistakes], seen: [...seen], accentSlips: [...accentSlips],
+    });
+  }, [sessionId, total, queue, step, answer, fb, mistakes, seen, accentSlips]);
+
+  const end = useCallback(() => {
+    over.current = true;
+    clearSession();
+  }, []);
+  const finish = useCallback(() => {
+    end();
+    onFinish({ total, mistakes: mistakes.size });
+  }, [end, onFinish, total, mistakes]);
+  const exit = () => {
+    if (done > 0 && !confirm('Выйти из урока? Прогресс урока не сохранится.')) return;
+    end();
+    onExit();
+  };
 
   const check = useCallback(() => {
     if (!ex || answer === null || fb) return;
@@ -90,16 +121,16 @@ export function LessonPlayer({
     setFb(null);
     setAnswer(null);
     setStep((n) => n + 1);
-    if (q.length === 0) onFinish({ total, mistakes: mistakes.size });
+    if (q.length === 0) finish();
     else setQueue(q);
-  }, [fb, queue, ex, total, mistakes, onFinish]);
+  }, [fb, queue, ex, finish]);
 
   // "Не могу слушать": skip this and every other listening exercise, and keep them away for 15 minutes.
   const cantListen = () => {
     pauseListening();
     const q = queue.filter((e) => !needsListening(e));
     setAnswer(null);
-    if (q.length === 0) onFinish({ total, mistakes: mistakes.size });
+    if (q.length === 0) finish();
     else setQueue(q);
   };
 
@@ -134,23 +165,27 @@ export function LessonPlayer({
   const props = { checked: fb !== null, answer, onChange: setAnswer };
 
   return (
-    <div className="flex h-full flex-col">
-      <header className="mx-auto flex w-full max-w-5xl items-center gap-4 px-4 pt-5 sm:px-10 sm:pt-12">
+    // Fixed to the visible screen: a phone browser that hides its toolbar makes the page taller
+    // than #root, which left an empty strip under the button.
+    <div className="fixed inset-0 flex flex-col bg-surface">
+      <header className="mx-auto flex w-full max-w-5xl items-center gap-4 px-4 pt-3 sm:px-10 sm:pt-12">
         <button
           type="button"
-          onClick={() => (done === 0 || confirm('Выйти из урока? Прогресс урока не сохранится.')) && onExit()}
+          onClick={exit}
           className="text-3xl leading-none text-slate-400 hover:text-slate-600"
           aria-label="Выйти"
         >
           ×
         </button>
-        <div className="h-4 flex-1 overflow-hidden rounded-full bg-slate-200">
+        <div className="h-3 flex-1 overflow-hidden rounded-full bg-slate-200">
           <div className="h-full rounded-full bg-brand transition-all duration-500" style={{ width: `${(done / total) * 100}%` }} />
         </div>
       </header>
 
-      <main key={`${ex.id}-${step}`} className="w-full flex-1 overflow-y-auto">
-        <div className="mx-auto flex min-h-full w-full max-w-2xl flex-col justify-center px-4 py-8 sm:px-6 sm:py-12">
+      <div className="relative min-h-0 w-full flex-1">
+      <main ref={main} key={`${ex.id}-${step}`} className="h-full w-full overflow-y-auto overscroll-contain">
+        {/* On phones the content starts at the top: centred, it would jump with every new row of tiles. */}
+        <div className="mx-auto flex min-h-full w-full max-w-2xl flex-col px-4 py-4 sm:justify-center sm:px-6 sm:py-12">
         {mistakes.has(ex.id) && !fb && <p className="mb-3 flex items-center gap-1.5 text-sm font-bold uppercase text-amber-600"><Icon name="repeat" size={18} /> Ещё раз</p>}
         {ex.type === 'multiple_choice' && <MultipleChoice ex={ex} {...props} />}
         {ex.type === 'match_pairs' && <MatchPairs ex={ex} {...props} />}
@@ -164,12 +199,14 @@ export function LessonPlayer({
         {ex.type === 'listen_question' && <ListenQuestion ex={ex} {...props} />}
         </div>
       </main>
+      {!fb && <ScrollHint key={`hint-${step}`} target={main} />}
+      </div>
 
       <footer className="border-t-2 border-slate-100">
         {fb ? (
           <Feedback fb={fb} onContinue={next} onMineIsRight={canClaim(ex, fb) ? mineIsRight : undefined} />
         ) : (
-          <div className="mx-auto flex max-w-5xl flex-col-reverse gap-3 px-4 pb-[max(1rem,env(safe-area-inset-bottom))] pt-4 sm:flex-row sm:items-center sm:px-10 sm:py-8">
+          <div className="mx-auto flex max-w-5xl flex-col-reverse gap-3 px-4 pb-[max(0.75rem,env(safe-area-inset-bottom))] pt-3 sm:flex-row sm:items-center sm:px-10 sm:py-8">
             {needsListening(ex) && (
               <button type="button" onClick={cantListen} className="btn w-full border-slate-200 bg-surface text-slate-500 sm:w-auto">
                 Не могу слушать
