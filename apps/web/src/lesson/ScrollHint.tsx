@@ -6,7 +6,8 @@ export function ScrollHint({ target }: { target: RefObject<HTMLElement | null> }
   useEffect(() => {
     const el = target.current;
     if (!el) return;
-    const update = () => setMore(el.scrollHeight - el.scrollTop - el.clientHeight > 24);
+    // The last 16 px are only padding; less than half a tile below them needs no arrow.
+    const update = () => setMore(el.scrollHeight - el.scrollTop - el.clientHeight > 40);
     update();
     el.addEventListener('scroll', update, { passive: true });
     const ro = new ResizeObserver(update);

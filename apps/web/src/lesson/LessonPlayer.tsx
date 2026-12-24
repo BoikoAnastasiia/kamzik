@@ -14,6 +14,7 @@ import { Icon } from '../components/Icon';
 import { needsListening, pauseListening, withoutListening } from './listening';
 import { clearSession, loadSession, saveSession } from './session';
 import { isHole, keepRight } from './retry';
+import { useScreenHeight } from './useScreenHeight';
 import { ScrollHint } from './ScrollHint';
 
 export interface SessionStats {
@@ -67,6 +68,8 @@ export function LessonPlayer({
   const [accentSlips, setAccentSlips] = useState<Set<string>>(new Set(saved?.accentSlips));
   // A missed tile exercise comes back with the right words already in place.
   const [kept, setKept] = useState<Record<string, string[]>>(saved?.kept ?? {});
+  const screen = useRef<HTMLDivElement>(null);
+  useScreenHeight(screen);
   const main = useRef<HTMLElement>(null);
   const sheet = useRef<HTMLDivElement>(null);
   const footer = useRef<HTMLElement>(null);
@@ -198,9 +201,8 @@ export function LessonPlayer({
   const props = { checked: fb !== null, answer, onChange: setAnswer };
 
   return (
-    // Fixed to the visible screen: a phone browser that hides its toolbar makes the page taller
-    // than #root, which left an empty strip under the button.
-    <div className="fixed inset-0 flex flex-col bg-surface">
+    // Fixed to the top of the screen; the height follows the visible window (useScreenHeight).
+    <div ref={screen} className="fixed inset-x-0 top-0 flex h-dvh flex-col bg-surface">
       <header className="mx-auto flex w-full max-w-5xl items-center gap-4 px-4 pt-3 sm:px-10 sm:pt-12">
         <button
           type="button"
@@ -242,9 +244,9 @@ export function LessonPlayer({
             <Feedback fb={fb} onContinue={next} onMineIsRight={canClaim(ex, fb) ? mineIsRight : undefined} />
           </div>
         )}
-          <div className={`${fb ? 'invisible' : ''} mx-auto flex max-w-5xl flex-col-reverse gap-3 px-4 pb-[max(0.75rem,env(safe-area-inset-bottom))] pt-3 sm:flex-row sm:items-center sm:px-10 sm:py-8`}>
+          <div className={`${fb ? 'invisible' : ''} mx-auto flex max-w-5xl flex-col-reverse gap-1 px-4 pb-[max(0.75rem,env(safe-area-inset-bottom))] pt-3 sm:flex-row sm:items-center sm:px-10 sm:py-8`}>
             {needsListening(ex) && (
-              <button type="button" onClick={cantListen} className="btn w-full border-slate-200 bg-surface text-slate-500 sm:w-auto">
+              <button type="button" onClick={cantListen} className="py-2 text-sm font-bold uppercase tracking-wide text-slate-500 sm:btn sm:border-slate-200 sm:bg-surface sm:text-base">
                 Не могу слушать
               </button>
             )}

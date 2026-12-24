@@ -2,7 +2,7 @@ import { speak } from '../speech';
 import { Icon } from './Icon';
 
 export function Speaker({ text, size = 'md', slow = false }: { text: string; size?: 'sm' | 'md' | 'lg'; slow?: boolean }) {
-  const cls = { sm: 'h-8 w-8 text-base', md: 'h-12 w-12 text-xl', lg: 'h-20 w-20 text-4xl' }[size];
+  const cls = { sm: 'h-8 w-8 text-base', md: 'h-12 w-12 text-xl', lg: 'h-16 w-16 text-4xl sm:h-20 sm:w-20' }[size];
   return (
     <button
       type="button"
