@@ -22,8 +22,8 @@ function wavePath(fast: number, slow: number, shift: number) {
   return `M${[...top, ...bottom].join('L')}Z`;
 }
 const WAVES = [
-  { d: wavePath(5, 2, 0.1), seconds: 8.4, opacity: 0.28 },
-  { d: wavePath(8, 3, 0.45), seconds: 5.4, opacity: 0.4 },
+  { d: wavePath(5, 2, 0.1), seconds: 12, opacity: 0.28 },
+  { d: wavePath(8, 3, 0.45), seconds: 7.6, opacity: 0.4 },
 ];
 
 /** Which letters show their Russian side now. */

@@ -58,8 +58,8 @@ body {
 .letters-face + .letters-face { transform: rotateY(180deg); }
 .letters-sound { transform: scaleY(.07); transition: transform .6s cubic-bezier(.3,0,.2,1); }
 .letters-sound.letters-playing { transform: scaleY(1); }
-.letters-wave { animation: letters-run 8.4s linear infinite paused; }
-.letters-voice { animation: letters-voice 3.1s ease-in-out infinite paused; }
+.letters-wave { animation: letters-run 12s linear infinite paused; }
+.letters-voice { animation: letters-voice 4.4s ease-in-out infinite paused; }
 .letters-playing .letters-wave, .letters-playing .letters-voice { animation-play-state: running; }
 @keyframes letters-run { to { transform: translateX(-50%) } }
 @keyframes letters-voice { 0%,100% { transform: scaleY(1) } 22% { transform: scaleY(.8) } 45% { transform: scaleY(1.04) } 70% { transform: scaleY(.72) } }
