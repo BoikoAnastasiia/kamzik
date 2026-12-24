@@ -1,5 +1,5 @@
 {
-  "_about": "Unit 3 of section 1. Same order as s1-1. Dialog: scene 20 (cake shop), the learner answers for Marek. Scene: scene 19 (a watch as a present). Not published yet (content/published.json). Built by npm run build-units.",
+  "_about": "Unit 3 of section 1. Same order as s1-1. Dialog: scene 20 (cake shop), the learner answers for Marek. Scene: scene 19 (a watch as a present). Built by npm run build-units.",
   "section": {
     "id": "s1",
     "order": 1,
