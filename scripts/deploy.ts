@@ -26,8 +26,13 @@ import { join } from "node:path";
 import { BlobServiceClient } from "@azure/storage-blob";
 import { lessonPhrases, wordListPhrases } from "./lib/lesson-speech";
 
-/** Units open on the public site. */
-const PUBLISHED = new Set(["s1-1", "s1-2"]);
+/** Units open on the public site, with the lesson ids that learners' progress refers to. */
+const published = (
+  JSON.parse(readFileSync("content/published.json", "utf8")) as {
+    units: Record<string, string[]>;
+  }
+).units;
+const PUBLISHED = new Set(Object.keys(published));
 const AUDIO_CONTAINER = "web-audio";
 const DIST = "apps/web/dist";
 const OUT = ".deploy";
@@ -92,6 +97,14 @@ course.levels = [];
 if (kept.size === 0)
   throw new Error(
     `None of ${[...PUBLISHED]} found in course.json: run export-content`,
+  );
+// Progress is saved by lesson id: a lost id would undo a lesson people have finished.
+const ids = Object.values(published).flat();
+const lost = ids.filter((id) => !kept.has(id));
+const unlisted = [...kept].filter((id) => !ids.includes(id));
+if (lost.length || unlisted.length)
+  throw new Error(
+    `content/published.json and the course differ. Gone from the course: ${lost.join(", ") || "none"}. Not listed: ${unlisted.join(", ") || "none"}.`,
   );
 writeFileSync(coursePath, JSON.stringify(course));
 

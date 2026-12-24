@@ -1,0 +1,7 @@
+{
+  "_about": "Units open on the public site and their lesson ids. Learners' progress is stored under these ids: never rename, reuse or remove one. Rewording exercises inside a lesson is fine; a really different lesson gets a new id. npm run deploy stops when an id is missing.",
+  "units": {
+    "s1-1": ["s1-1-1", "s1-1-dialog", "s1-1-2", "s1-1-scene", "s1-1-3", "s1-1-review"],
+    "s1-2": ["s1-2-1", "s1-2-dialog", "s1-2-2", "s1-2-scene", "s1-2-3", "s1-2-review"]
+  }
+}

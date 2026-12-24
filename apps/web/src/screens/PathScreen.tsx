@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from 'react';
 import type { LessonKind } from '@sk/shared';
 import { navigate } from '../App';
 import { allLessons, lessonXp, loadCourse, type Course, type CourseLesson, type CourseUnit } from '../content';
-import { nextLesson } from '../nextLesson';
+import { doneLessons, nextLesson } from '../nextLesson';
 import { useProgress, useStreak, useTodayXp } from '../store';
 import { MenuButton } from '../components/MobileMenu';
 import { DecorStrip, Sidebar } from '../components/Sidebar';
@@ -94,7 +94,8 @@ export function PathScreen() {
 
   // Every lesson stays playable: skipping ahead is fine. The old path (levels) is
   // not shown any more; its lessons are reused in new units later.
-  const current = nextLesson(allLessons({ ...course, levels: [] }).map((l) => l.id), (id) => !!lessons[id]);
+  const done = doneLessons((course.sections ?? []).flatMap((s) => s.units), lessons);
+  const current = nextLesson(allLessons({ ...course, levels: [] }).map((l) => l.id), (id) => done.has(id));
 
   return (
     <div className="min-h-full bg-surface lg:pl-80 lg:pr-20 xl:pr-80">
@@ -111,7 +112,7 @@ export function PathScreen() {
               unit.planned ? (
                 <PlannedUnit key={unit.id} title={unit.title} label={`Секция ${section.order}, раздел ${unit.order}`} />
               ) : (
-                <UnitBlock key={unit.id} unit={unit} levelId={section.id} label={`Секция ${section.order}, раздел ${unit.order}`} current={current} />
+                <UnitBlock key={unit.id} unit={unit} levelId={section.id} label={`Секция ${section.order}, раздел ${unit.order}`} current={current} done={done} />
               )
             ))}
           </section>
@@ -194,16 +195,15 @@ function PlannedUnit({ title, label }: { title: string; label: string }) {
   );
 }
 
-function UnitBlock({ unit, levelId, label, current }: { unit: CourseUnit; levelId: string; label: string; current?: string }) {
+function UnitBlock({ unit, levelId, label, current, done }: { unit: CourseUnit; levelId: string; label: string; current?: string; done: Set<string> }) {
   const colors = LEVEL_COLORS[levelId] ?? LEVEL_COLORS.a2;
-  const done = useProgress((s) => unit.lessons.filter((l) => s.lessons[l.id]).length);
   return (
     <div className="mb-6">
       {/* Sticky only on wide screens: on a phone the top bar already takes the room the "Начать" hint needs. */}
       <div className={`z-[5] flex lg:sticky lg:top-[60px] items-center gap-3 rounded-2xl border-b-4 ${colors.banner} p-4 text-white`}>
         <div className="min-w-0 flex-1">
           <p className="text-xs font-bold uppercase opacity-80">
-            {label} · {done}/{unit.lessons.length}
+            {label} · {unit.lessons.filter((l) => done.has(l.id)).length}/{unit.lessons.length}
           </p>
           <h3 className="text-xl font-extrabold">{unit.title}</h3>
         </div>
@@ -220,14 +220,14 @@ function UnitBlock({ unit, levelId, label, current }: { unit: CourseUnit; levelI
       </div>
       <div className="flex flex-col items-center gap-5 pt-14 pb-8">
         {unit.lessons.map((l, i) => (
-          <LessonNode key={l.id} lesson={l} offset={SNAKE[i % SNAKE.length]} isCurrent={l.id === current} color={colors.node} ring={colors.ring} />
+          <LessonNode key={l.id} lesson={l} offset={SNAKE[i % SNAKE.length]} isCurrent={l.id === current} isDone={done.has(l.id)} color={colors.node} ring={colors.ring} />
         ))}
       </div>
     </div>
   );
 }
 
-function LessonNode({ lesson, offset, isCurrent, color, ring }: { lesson: CourseLesson; offset: number; isCurrent: boolean; color: string; ring: string }) {
+function LessonNode({ lesson, offset, isCurrent, isDone, color, ring }: { lesson: CourseLesson; offset: number; isCurrent: boolean; isDone: boolean; color: string; ring: string }) {
   const result = useProgress((s) => s.lessons[lesson.id]);
   const [open, setOpen] = useState(false);
   const ref = useRef<HTMLDivElement>(null);
@@ -242,7 +242,7 @@ function LessonNode({ lesson, offset, isCurrent, color, ring }: { lesson: Course
         ? REPEAT_ICON
         : NODE_ICON.lesson;
   const icon = (
-    <svg viewBox="0 0 24 24" width="36" height="36" className={`mx-auto ${result || isCurrent ? 'text-white' : 'text-slate-400'}`} aria-hidden>
+    <svg viewBox="0 0 24 24" width="36" height="36" className={`mx-auto ${isDone || isCurrent ? 'text-white' : 'text-slate-400'}`} aria-hidden>
       {art}
     </svg>
   );
@@ -261,8 +261,9 @@ function LessonNode({ lesson, offset, isCurrent, color, ring }: { lesson: Course
   }, [open]);
 
   // Gold only for a lesson once passed without mistakes; passed with mistakes keeps the unit colour.
-  const nodeCls = result
-    ? result.bestAccuracy >= 1
+  // Done without a result: counted by the unit's final lesson.
+  const nodeCls = isDone
+    ? result && result.bestAccuracy >= 1
       ? 'bg-amber-400 border-amber-600'
       : color
     : isCurrent
@@ -290,6 +291,7 @@ function LessonNode({ lesson, offset, isCurrent, color, ring }: { lesson: Course
             {label} · {lesson.exercises} заданий
           </p>
           <p className="mb-3 text-lg font-bold leading-snug">{lesson.title}</p>
+          {isDone && !result && <p className="-mt-2 mb-3 text-sm text-slate-300">Засчитан: вы прошли закрепление раздела.</p>}
           <button
             type="button"
             onClick={() => navigate(`lesson/${lesson.id}`)}
