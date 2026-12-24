@@ -1,5 +1,6 @@
-// Listening to a scene: Slovak letters slowly turn into the Russian ones that sound the same, over a
-// calm sound wave. A pause freezes everything. Animated in index.css (letters-*).
+// Listening to a scene: Slovak letters keep turning into the Russian ones that sound the same. Behind
+// them is the sound: a solid wave that runs while it plays and sinks to a thin line when it stops.
+// Animated in index.css (letters-*).
 const LETTERS = [
   { sk: 'Š', ru: 'Ш', color: '#E0525B' },
   { sk: 'Č', ru: 'Ч', color: '#3F86DB' },
@@ -7,23 +8,46 @@ const LETTERS = [
   { sk: 'C', ru: 'Ц', color: '#D97B1E' },
   { sk: 'Ň', ru: 'НЬ', color: '#16A34A' },
 ];
-const BARS = Array.from({ length: 31 }, (_, i) => ({ height: 40 + ((i * 37) % 55), delay: -((i * 0.43) % 3.6) }));
 
-export function LettersScene({ state }: { state: 'idle' | 'playing' | 'paused' | 'done' }) {
-  const on = state === 'playing' || state === 'paused';
+/** A filled wave, the same above and below the middle, drawn twice in a row so that it can run in a loop. */
+function wavePath(fast: number, slow: number, shift: number) {
+  const N = 160;
+  const bump = (turns: number) => 0.5 + 0.5 * Math.sin(2 * Math.PI * turns);
+  const size = (x: number) => 4 + 43 * bump(fast * x + shift) * (0.55 + 0.45 * bump(slow * x + shift * 2));
+  const xs = Array.from({ length: N * 2 + 1 }, (_, i) => i / N);
+  const top = xs.map((x) => `${(x * 100).toFixed(2)} ${(50 - size(x)).toFixed(1)}`);
+  const bottom = xs.map((x) => `${(x * 100).toFixed(2)} ${(50 + size(x)).toFixed(1)}`).reverse();
+  return `M${[...top, ...bottom].join('L')}Z`;
+}
+const WAVES = [
+  { d: wavePath(5, 2, 0.1), seconds: 7, opacity: 0.28 },
+  { d: wavePath(8, 3, 0.45), seconds: 4.5, opacity: 0.4 },
+];
+
+export function LettersScene({ playing }: { playing: boolean }) {
   return (
     <div
-      className={`relative mb-3 flex h-24 items-center justify-center gap-2 overflow-hidden rounded-xl bg-slate-50 sm:mb-4 sm:h-28 sm:gap-4 ${on ? 'letters-on' : ''} ${state === 'paused' ? 'letters-paused' : ''}`}
+      className="relative mb-3 flex h-24 items-center justify-center gap-2 overflow-hidden rounded-xl bg-sky-50 sm:mb-4 sm:h-28 sm:gap-4"
       aria-hidden
     >
-      <div className="absolute inset-x-3 inset-y-2 flex items-center justify-between opacity-30">
-        {BARS.map((b, i) => (
-          <span key={i} className="letters-bar w-1 rounded-full bg-sky-400" style={{ height: `${b.height}%`, animationDelay: `${b.delay}s` }} />
-        ))}
+      <div className={`letters-sound absolute inset-0 ${playing ? 'letters-playing' : ''}`}>
+        <div className="letters-voice absolute inset-0">
+          {WAVES.map((w) => (
+            <svg
+              key={w.seconds}
+              viewBox="0 0 200 100"
+              preserveAspectRatio="none"
+              className="letters-wave absolute inset-y-0 left-0 h-full w-[200%] max-w-none"
+              style={{ animationDuration: `${w.seconds}s` }}
+            >
+              <path d={w.d} fill="#38BDF8" opacity={w.opacity} />
+            </svg>
+          ))}
+        </div>
       </div>
       {LETTERS.map((l, i) => {
-        // One after another, like a slow wave; the first one turns soon after the start.
-        const style = { animationDelay: `${i * 0.9 - 4}s` };
+        // One runs after another; the delay is negative so that the first turn comes soon.
+        const style = { animationDelay: `${i * 0.18 - 1.8}s` };
         return (
           <div
             key={l.sk}

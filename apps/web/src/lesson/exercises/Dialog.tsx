@@ -210,7 +210,7 @@ export function ListenQuestion({ ex, checked, answer, onChange }: ExerciseProps<
       <Title>{ex.question}</Title>
 
       <div className="mb-4 rounded-2xl border-2 border-slate-200 p-3 sm:mb-6 sm:p-4">
-        <LettersScene state={p.state} />
+        <LettersScene playing={p.state === 'playing'} />
         <div className="flex items-center gap-3">
           <button type="button" onClick={main.act} className="btn min-w-44 border-sky-600 bg-sky-500 text-white">
             <Icon name={main.icon} size={22} className="mr-2" /> {main.label}
