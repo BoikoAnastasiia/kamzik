@@ -24,9 +24,9 @@ export interface SessionStats {
 
 const lessonOf = (ex: Exercise) => ex.id.split(':')[0];
 
-/** A step of a dialog lesson (answer for one speaker): part of a running conversation. */
+/** A step of a dialog (answer for one speaker) or of a scene (question about a piece): part of a running conversation. */
 const isDialogStep = (ex: Exercise) =>
-  (ex.type === 'word_bank' && ex.mode === 'dialog') || (ex.type === 'multiple_choice' && !!ex.context);
+  (ex.type === 'word_bank' && ex.mode === 'dialog') || (ex.type === 'multiple_choice' && !!ex.context) || ex.type === 'listen_question';
 
 /** "Мой ответ тоже верный" is for other correct wordings: not for accent
  * mistakes, and not for a gap answer that is one of the known wrong forms. */

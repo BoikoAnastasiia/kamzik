@@ -90,9 +90,6 @@ export function MyFace({ who, reply, lines }: { who: string; reply: string; line
   return <Persona left who={who} action={!sound || own ? undefined : sound.text === reply ? 'talk' : 'nod'} />;
 }
 
-// Parts already heard in this session: the next question of the same part does not replay it.
-const heard = new Set<string>();
-
 type PlayerState = 'idle' | 'playing' | 'paused' | 'done';
 
 /**
@@ -173,22 +170,17 @@ function useScenePlayer(lines: DialogLine[]) {
 }
 
 export function ListenQuestion({ ex, checked, answer, onChange }: ExerciseProps<'listen_question'>) {
-  const key = `${ex.id.split(':')[0]}:${ex.part}`;
   const [showText, setShowText] = useState(false);
-  const [firstOfScene] = useState(() => ex.part === 1 && !heard.has(key));
   const p = useScenePlayer(ex.lines);
 
-  // Plays the part once on opening. A timer, so a mount that is undone at once
-  // (React's development double run) does not use up the autoplay.
+  // Every question has its own piece of the scene and plays it on opening, also when it is asked
+  // again after a mistake. Not when a reload brings back an answered one.
   useEffect(() => {
-    if (heard.has(key)) return;
-    const t = setTimeout(() => {
-      heard.add(key);
-      void p.playFrom(0);
-    }, 0);
+    if (checked) return;
+    const t = setTimeout(() => void p.playFrom(0), 0);
     return () => clearTimeout(t);
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [key]);
+  }, []);
 
   const main =
     p.state === 'playing'
@@ -201,11 +193,10 @@ export function ListenQuestion({ ex, checked, answer, onChange }: ExerciseProps<
 
   return (
     <div className={exerciseCls}>
-      {/* The scene plays in pieces, each followed by its questions. Learners found any label
-          for that ("part N of M", "new / same piece") confusing, so only the very first
-          question says how it works; the player always plays the piece the question is about. */}
-      {firstOfScene && (
-        <p className="mb-2 text-sm text-slate-500">Сценка идёт кусочками: послушайте кусочек и ответьте на вопросы о нём.</p>
+      {/* Like a quiz: a piece of the scene, one question about it, the next piece. Learners found
+          labels like "part N of M" confusing, so only the first question says how it works. */}
+      {ex.part === 1 && (
+        <p className="mb-2 text-sm text-slate-500">Послушайте кусочек разговора и ответьте на вопрос. Потом будет следующий кусочек.</p>
       )}
       <Title>{ex.question}</Title>
 

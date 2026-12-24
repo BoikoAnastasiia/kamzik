@@ -1,7 +1,7 @@
 // Builds the lessons of the hand-made units in content/units/*.json:
 //   dialog  — the learner answers for one speaker of a trainer scene
 //             (reply from tiles, or pick the reply that fits)
-//   scene   — a scene in parts, questions after each part
+//   scene   — a scene in small parts, one question about each part
 //   review  — exercises of the unit's regular lessons, mixed
 // Voices come from the trainer's cache (scripts/lib/audio.ts), copied as MP3.
 // Run build-exercises for the regular lessons first.
@@ -33,7 +33,9 @@ export interface UnitFile {
   unit: { id: string; order: number; title: string };
   lessons: { id: string; icon: 'lesson' | 'dialog' | 'scene' | 'trophy'; title?: string }[];
   dialog?: { scene: number; me: string; turns: Turn[] };
-  scene?: { scene: number; parts: { lines: [number, number]; questions: Question[] }[] };
+  /** One part, one question, like a quiz. The answer must be heard in the part itself; the parts follow
+   * each other and together make the whole scene. */
+  scene?: { scene: number; parts: { lines: [number, number]; question: Question }[] };
   review?: { from: string[] };
 }
 
@@ -95,24 +97,25 @@ function buildScene(u: UnitFile, id: string): Exercise[] {
   const s = u.scene!;
   const scene = readScene(s.scene);
   const rand = rng(id);
-  let n = 0;
-  return s.parts.flatMap((p, pi) => {
+  let next = 1;
+  return s.parts.map((p, pi) => {
+    if (p.lines[0] !== next) throw new Error(`${id}: part ${pi + 1} must start at line ${next}`);
+    next = p.lines[1] + 1;
+    const q = p.question;
     const lines = scene.lines.slice(p.lines[0] - 1, p.lines[1]).map(line);
-    return p.questions.map((q) => {
-      if (!q.options.includes(q.answer)) throw new Error(`${id}: answer "${q.answer}" not among options`);
-      return {
-        id: `${id}:q-${++n}`,
-        words: [],
-        type: 'listen_question',
-        part: pi + 1,
-        parts: s.parts.length,
-        lines,
-        question: q.q,
-        options: shuffle(q.options, rand),
-        answer: q.answer,
-        ...(q.note ? { noteRu: q.note } : {}),
-      } satisfies Exercise;
-    });
+    if (!q.options.includes(q.answer)) throw new Error(`${id}: answer "${q.answer}" not among options`);
+    return {
+      id: `${id}:q-${pi + 1}`,
+      words: [],
+      type: 'listen_question',
+      part: pi + 1,
+      parts: s.parts.length,
+      lines,
+      question: q.q,
+      options: shuffle(q.options, rand),
+      answer: q.answer,
+      ...(q.note ? { noteRu: q.note } : {}),
+    } satisfies Exercise;
   });
 }
 
