@@ -43,19 +43,28 @@ body {
 @keyframes mascot-flick { 0%,88%,100% { transform: rotate(0) } 91% { transform: rotate(-16deg) } 94% { transform: rotate(4deg) } }
 @keyframes mascot-hop { 0% { transform: translateY(0) scale(1.08,.92) } 40% { transform: translateY(-14px) scale(.95,1.06) } 75% { transform: translateY(0) scale(1.06,.94) } 100% { transform: translateY(0) scale(1,1) } }
 @keyframes mascot-sway { 0%,100% { transform: rotate(0) } 50% { transform: rotate(-2.5deg) } }
-/* In lessons: talking, nodding to the one who talks, swaying to the sound (slower for the turtle). */
-.mascot-portrait { overflow: hidden; border-radius: 9999px; background: var(--color-slate-100); }
-.mascot-mouth { transform-box: fill-box; transform-origin: top center; animation: mascot-talk .36s ease-in-out infinite; }
-.mascot-talk .mascot-head { animation: mascot-chat .9s ease-in-out infinite; }
-.mascot-nod .mascot-head { animation: mascot-nod 1.7s ease-in-out infinite; }
+/* Listening tasks: swaying to the sound (slower for the turtle). */
 .mascot-music .mascot-head { animation: mascot-groove 1s ease-in-out infinite; }
 .mascot-music .mascot-body { animation: mascot-breathe .5s ease-in-out infinite; }
 .mascot-music-slow .mascot-head { animation: mascot-groove 2.6s ease-in-out infinite; }
 .mascot-music-slow .mascot-body { animation: mascot-breathe 1.3s ease-in-out infinite; }
-@keyframes mascot-talk { 0%,100% { transform: scale(.8,.3) } 50% { transform: scale(1,1.15) } }
-@keyframes mascot-chat { 0%,100% { transform: rotate(-2deg) } 50% { transform: rotate(2deg) translateY(-1px) } }
-@keyframes mascot-nod { 0%,55%,100% { transform: translateY(0) } 15%,40% { transform: translateY(3.5px) } 28% { transform: translateY(.5px) } }
 @keyframes mascot-groove { 0%,100% { transform: rotate(-8deg) } 25%,75% { transform: translateY(2.5px) } 50% { transform: rotate(8deg) } }
+/* Faces in dialogs: blinking and glancing about; the speaker's mouth and brows move, the listener nods. */
+.persona { overflow: hidden; }
+.persona-head { transform-origin: 50px 82px; animation: persona-idle 4.4s ease-in-out infinite; }
+.persona-eye { animation: mascot-blink 4.1s infinite; }
+.persona-pupil { animation: persona-glance 6.5s ease-in-out infinite; }
+.persona-mouth { animation: persona-speak .62s ease-in-out infinite; }
+.persona-talk .persona-head { animation: persona-chat 1.3s ease-in-out infinite; }
+.persona-talk .persona-brows { animation: persona-brows 1.3s ease-in-out infinite; }
+.persona-nod .persona-head { animation: persona-nod 1.9s ease-in-out infinite; }
+@keyframes persona-idle { 0%,100% { transform: rotate(0) } 50% { transform: rotate(2deg) } }
+@keyframes persona-glance { 0%,58%,76%,100% { transform: translate(0,0) } 62%,72% { transform: translate(-3px,-1.2px) } }
+@keyframes persona-speak { 0%,100% { transform: scale(.75,.25) } 22% { transform: scale(1,1) } 42% { transform: scale(.7,.5) } 68% { transform: scale(1.08,.85) } 84% { transform: scale(.9,.35) } }
+@keyframes persona-chat { 0%,100% { transform: rotate(-3deg) } 35% { transform: rotate(4deg) translateY(-1.5px) } 65% { transform: rotate(1deg) translateY(.5px) } }
+@keyframes persona-brows { 0%,55%,100% { transform: translateY(0) } 20%,40% { transform: translateY(-3px) } }
+@keyframes persona-nod { 0%,50%,100% { transform: rotate(3deg) } 12%,36% { transform: rotate(5deg) translateY(4.5px) } 24% { transform: rotate(4deg) translateY(1px) } }
+@media (prefers-reduced-motion: reduce) { .persona * { animation: none !important; } }
 @media (prefers-reduced-motion: reduce) { .mascot * { animation: none !important; } }
 
 /* Desktop right edge in the spirit of Slovak folk cross-stitch: a ribbon on narrow screens;

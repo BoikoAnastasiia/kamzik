@@ -2,10 +2,10 @@
 // winter coat and a forelock between short hooked horns. Flat SVG, animated with CSS
 // (see index.css: mascot-*). Moods change the eyes, brows, mouth and ears.
 export type Mood = 'idle' | 'happy' | 'sad';
-/** What the character is doing: talking, nodding to somebody, swaying to the sound in headphones. */
-export type Action = 'talk' | 'nod' | 'music' | 'music-slow';
+/** Swaying to the sound in the headphones. */
+export type Action = 'music' | 'music-slow';
 
-const KAMZIK = {
+const C = {
   coat: '#6B5141',
   bib: '#A58670',
   leg: '#4E3C31',
@@ -17,12 +17,6 @@ const KAMZIK = {
   earIn: '#F2C4B2',
   tongue: '#EE8E8E',
 };
-/** His friend: lighter fur, a headscarf, eyelashes and an earring. */
-const KOZA: typeof KAMZIK = { ...KAMZIK, coat: '#C79A74', bib: '#E6CBAE', leg: '#8F6A4E', horn: '#5A463A', face: '#FFF6E8', band: '#DDB794' };
-const SCARVES = ['#D9434E', '#3B7DD8', '#8A5BC7'];
-const SCARF = 'M-22 5 C-25 -13 -14 -21 0 -21 C14 -21 25 -13 22 5 C19 -6 11 -12.5 0 -12.5 C-11 -12.5 -19 -6 -22 5 Z';
-const DOTS = [[-17.5, -7], [-10.5, -14.5], [0, -17], [10.5, -14.5], [17.5, -7]];
-const KNOT = 'M0 18.5 C-4 14.5 -11 15 -11 18.5 C-11 22 -4 22.5 0 18.5 C4 22.5 11 22 11 18.5 C11 15 4 14.5 0 18.5 Z';
 
 // Scalloped (fluffy) closed outline around an ellipse.
 function fluff(cx: number, cy: number, rx: number, ry: number, n: number, bump: number) {
@@ -55,7 +49,7 @@ const CHIN_FUR =
   'M-18 9.5 Q-15.5 12.6 -12.4 13.8 Q-9.4 14.2 -8 16.2 Q-4.2 15.6 -3 17.6 Q0 16.6 3 17.6 Q4.2 15.6 8 16.2 Q9.4 14.2 12.4 13.8 Q15.5 12.6 18 9.5 L21 23 L-21 23 Z';
 const HEAD_AT = 'translate(60 47) scale(1.06)';
 
-function Ear({ side, droop, C }: { side: 'l' | 'r'; droop: number; C: typeof KAMZIK }) {
+function Ear({ side, droop }: { side: 'l' | 'r'; droop: number }) {
   return (
     <g className={`mascot-ear-${side}`}>
       <g transform={`${side === 'l' ? 'scale(-1 1) ' : ''}rotate(${droop} 16 -3)`}>
@@ -66,7 +60,7 @@ function Ear({ side, droop, C }: { side: 'l' | 'r'; droop: number; C: typeof KAM
   );
 }
 
-function Head({ mood, C, scarf, talking, headphones }: { mood: Mood; C: typeof KAMZIK; scarf?: string; talking: boolean; headphones: boolean }) {
+function Head({ mood, headphones, listening }: { mood: Mood; headphones: boolean; listening: boolean }) {
   const happy = mood === 'happy';
   const sad = mood === 'sad';
   const eyeY = sad ? 3.6 : 3;
@@ -79,24 +73,15 @@ function Head({ mood, C, scarf, talking, headphones }: { mood: Mood; C: typeof K
           <path d={HORN} fill={C.horn} transform="scale(-1 1)" />
           <path d={HORN} fill={C.horn} />
         </g>
-        <Ear C={C} side="l" droop={sad ? 38 : 0} />
-        <Ear C={C} side="r" droop={sad ? 38 : 0} />
+        <Ear side="l" droop={sad ? 38 : 0} />
+        <Ear side="r" droop={sad ? 38 : 0} />
         <ellipse cx="0" cy="0" rx="21" ry="19" fill={C.coat} />
         <path d={FACE} fill={C.face} />
         <path d={BAND} fill={C.band} transform="scale(-1 1)" />
         <path d={BAND} fill={C.band} />
-        {scarf ? (
-          <>
-            <path d={SCARF} fill={scarf} />
-            {DOTS.map(([x, y]) => (
-              <circle key={x} cx={x} cy={y} r="1.3" fill="#fff" opacity=".9" />
-            ))}
-          </>
-        ) : (
-          <path d={TUFT} fill={C.coat} />
-        )}
+        <path d={TUFT} fill={C.coat} />
         <g className="mascot-eyes">
-          {happy ? (
+          {happy || listening ? (
             <>
               <path d="M-13.5 4.5 Q-9 -3.5 -4.5 4.5" stroke={C.eye} strokeWidth="2.8" fill="none" strokeLinecap="round" />
               <path d="M4.5 4.5 Q9 -3.5 13.5 4.5" stroke={C.eye} strokeWidth="2.8" fill="none" strokeLinecap="round" />
@@ -112,15 +97,6 @@ function Head({ mood, C, scarf, talking, headphones }: { mood: Mood; C: typeof K
             </>
           )}
         </g>
-        {scarf && !happy && (
-          <path
-            d="M-13 0 L-16 -2.2 M-11.6 -1.8 L-13.8 -4.6 M13 0 L16 -2.2 M11.6 -1.8 L13.8 -4.6"
-            stroke={C.eye}
-            strokeWidth="1.3"
-            strokeLinecap="round"
-          />
-        )}
-        {scarf && <circle cx="22.5" cy="8" r="2.1" fill="#F5B921" />}
         {sad && (
           <>
             <path d="M-12.5 -5.2 Q-8.5 -7.6 -5 -8.6" stroke={C.horn} strokeWidth="1.8" fill="none" strokeLinecap="round" />
@@ -130,12 +106,7 @@ function Head({ mood, C, scarf, talking, headphones }: { mood: Mood; C: typeof K
         <ellipse cx="-15" cy="10" rx="3.4" ry="2.2" fill={C.blush} opacity=".75" />
         <ellipse cx="15" cy="10" rx="3.4" ry="2.2" fill={C.blush} opacity=".75" />
         <ellipse cx="0" cy="8.8" rx="2.5" ry="1.7" fill={C.horn} />
-        {talking ? (
-          <g className="mascot-mouth">
-            <ellipse cx="0" cy="13.4" rx="3.6" ry="3" fill={C.horn} />
-            <ellipse cx="0" cy="14.8" rx="2" ry="1.2" fill={C.tongue} />
-          </g>
-        ) : happy ? (
+        {happy ? (
           <>
             <path d="M-4.4 10.8 Q0 18 4.4 10.8 Z" fill={C.horn} stroke={C.horn} strokeWidth="1" strokeLinejoin="round" />
             <ellipse cx="0" cy="13.6" rx="1.9" ry="1.3" fill={C.tongue} />
@@ -163,30 +134,22 @@ export function Mascot({
   mood = 'idle',
   className = '',
   action,
-  friend,
   headphones = false,
-  portrait = false,
 }: {
   size?: number;
   mood?: Mood;
   className?: string;
   action?: Action;
-  /** Draws his friend instead; the name picks the colour of her headscarf. */
-  friend?: string;
   headphones?: boolean;
-  /** Only the head and shoulders, for small sizes. */
-  portrait?: boolean;
 }) {
-  const C = friend ? KOZA : KAMZIK;
-  const scarf = friend ? SCARVES[[...friend].reduce((n, c) => n + c.charCodeAt(0), 0) % SCARVES.length] : undefined;
   return (
     <svg
-      viewBox={portrait ? '16 8 88 88' : '0 0 120 120'}
+      viewBox="0 0 120 120"
       width={size}
       height={size}
-      className={`mascot mascot-${mood} ${action ? `mascot-${action}` : ''} ${portrait ? 'mascot-portrait' : ''} ${className}`}
+      className={`mascot mascot-${mood} ${action ? `mascot-${action}` : ''} ${className}`}
       role="img"
-      aria-label={friend ? 'Козочка' : 'Камзик'}
+      aria-label="Камзик"
     >
       <ellipse cx="60" cy="113" rx="32" ry="3.5" fill="#0f172a" opacity="0.08" />
       <g className="mascot-all">
@@ -196,16 +159,10 @@ export function Mascot({
           <path d={BODY} fill={C.coat} />
           <path d={BELLY} fill={C.bib} />
         </g>
-        <Head mood={mood} C={C} scarf={scarf} talking={action === 'talk'} headphones={headphones} />
+        <Head mood={mood} headphones={headphones} listening={!!action} />
         {/* fur over the chin, so head and body read as one plush */}
         <path transform={HEAD_AT} fill={C.coat} d={CHIN_FUR} />
-        {scarf && <path transform={HEAD_AT} fill={scarf} d={KNOT} />}
       </g>
     </svg>
   );
-}
-
-/** The character for a person in a dialog. Russian names and roles of women end in -а/-я. */
-export function Persona({ who, action, className = '' }: { who: string; action?: Action; className?: string }) {
-  return <Mascot portrait size={44} friend={/[ая]$/i.test(who) ? who : undefined} action={action} className={`shrink-0 ${className}`} />;
 }

@@ -4,7 +4,7 @@ import { lastPlayedLine, lineAudioUrl, playLine, playLines, speak, stopAudio, us
 import { Options } from './Choice';
 import { Middle, Title, exerciseCls, type ExerciseProps } from './types';
 import { Icon } from '../../components/Icon';
-import { Persona, type Action } from '../../components/Mascot';
+import { Persona, type Action } from '../../components/Persona';
 
 /** Chat bubbles of a dialog; the learner's own lines sit on the right. */
 export function DialogLines({
@@ -37,7 +37,7 @@ export function DialogLines({
         const mine = l.who === me;
         return (
           <div key={i} className={`flex items-end gap-2 ${mine ? 'flex-row-reverse' : ''}`}>
-            {faces && <Persona who={l.who} action={action(i)} />}
+            {faces && <Persona who={l.who} action={action(i)} left={mine} />}
             <div className={`flex min-w-0 flex-1 flex-col ${mine ? 'items-end' : 'items-start'}`}>
             <span className="px-1 text-xs sm:mb-1 font-bold uppercase text-slate-400">{l.who}</span>
             <button
@@ -86,7 +86,7 @@ export function DialogContext({ lines, me, checked }: { lines: DialogLine[]; me?
 export function MyFace({ who, reply, lines }: { who: string; reply: string; lines: DialogLine[] }) {
   const sound = useSounding();
   const own = lines.some((l) => l.who === who && l.sk === sound?.text);
-  return <Persona who={who} action={!sound || own ? undefined : sound.text === reply ? 'talk' : 'nod'} />;
+  return <Persona left who={who} action={!sound || own ? undefined : sound.text === reply ? 'talk' : 'nod'} />;
 }
 
 // Parts already heard in this session: the next question of the same part does not replay it.
