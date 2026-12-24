@@ -86,6 +86,15 @@ function Head({ mood, headphones, listening }: { mood: Mood; headphones: boolean
               <path d="M-13.5 4.5 Q-9 -3.5 -4.5 4.5" stroke={C.eye} strokeWidth="2.8" fill="none" strokeLinecap="round" />
               <path d="M4.5 4.5 Q9 -3.5 13.5 4.5" stroke={C.eye} strokeWidth="2.8" fill="none" strokeLinecap="round" />
             </>
+          ) : headphones ? (
+            // Waiting for the sound: looks at the button or the radio beside him.
+            [-9, 9].map((x) => (
+              <g key={x}>
+                <ellipse cx={x} cy="2.6" rx="5" ry="5.8" fill="#fff" />
+                <ellipse cx={x + 1.6} cy="3" rx="2.9" ry="3.6" fill={C.eye} />
+                <circle cx={x + 2.6} cy="1.4" r="1" fill="#fff" />
+              </g>
+            ))
           ) : (
             <>
               <ellipse cx="-9" cy={eyeY} rx="4.5" ry="5.5" fill={C.eye} />
