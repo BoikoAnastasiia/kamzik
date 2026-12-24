@@ -1,7 +1,7 @@
 import { useEffect } from 'react';
 import { Speaker } from '../../components/Speaker';
 import { AFTER_SOUND, playLine, speak } from '../../speech';
-import { DialogContext } from './Dialog';
+import { DialogContext, MyFace } from './Dialog';
 import { Options } from './Choice';
 import { Middle, Title, exerciseCls, type ExerciseProps } from './types';
 
@@ -32,7 +32,10 @@ export function MultipleChoice({ ex, checked, answer, onChange }: ExerciseProps<
       <div className={exerciseCls}>
         <Title>Помогите ответить</Title>
         <DialogContext lines={ex.context} me={ex.me} checked={checked} />
-        <p className="mb-3 text-base font-bold sm:text-lg text-slate-700">{ex.prompt}</p>
+        <div className="mb-3 flex flex-row-reverse items-center justify-between gap-2">
+          {ex.me && <MyFace who={ex.me} reply={ex.answer} lines={ex.context} />}
+          <p className="text-base font-bold sm:text-lg text-slate-700">{ex.prompt}</p>
+        </div>
         <Middle>
           <Options options={ex.options} right={ex.answer} checked={checked} answer={answer} onChange={onChange} />
         </Middle>

@@ -43,6 +43,19 @@ body {
 @keyframes mascot-flick { 0%,88%,100% { transform: rotate(0) } 91% { transform: rotate(-16deg) } 94% { transform: rotate(4deg) } }
 @keyframes mascot-hop { 0% { transform: translateY(0) scale(1.08,.92) } 40% { transform: translateY(-14px) scale(.95,1.06) } 75% { transform: translateY(0) scale(1.06,.94) } 100% { transform: translateY(0) scale(1,1) } }
 @keyframes mascot-sway { 0%,100% { transform: rotate(0) } 50% { transform: rotate(-2.5deg) } }
+/* In lessons: talking, nodding to the one who talks, swaying to the sound (slower for the turtle). */
+.mascot-portrait { overflow: hidden; border-radius: 9999px; background: var(--color-slate-100); }
+.mascot-mouth { transform-box: fill-box; transform-origin: top center; animation: mascot-talk .36s ease-in-out infinite; }
+.mascot-talk .mascot-head { animation: mascot-chat .9s ease-in-out infinite; }
+.mascot-nod .mascot-head { animation: mascot-nod 1.7s ease-in-out infinite; }
+.mascot-music .mascot-head { animation: mascot-groove 1s ease-in-out infinite; }
+.mascot-music .mascot-body { animation: mascot-breathe .5s ease-in-out infinite; }
+.mascot-music-slow .mascot-head { animation: mascot-groove 2.6s ease-in-out infinite; }
+.mascot-music-slow .mascot-body { animation: mascot-breathe 1.3s ease-in-out infinite; }
+@keyframes mascot-talk { 0%,100% { transform: scale(.8,.3) } 50% { transform: scale(1,1.15) } }
+@keyframes mascot-chat { 0%,100% { transform: rotate(-2deg) } 50% { transform: rotate(2deg) translateY(-1px) } }
+@keyframes mascot-nod { 0%,55%,100% { transform: translateY(0) } 15%,40% { transform: translateY(3.5px) } 28% { transform: translateY(.5px) } }
+@keyframes mascot-groove { 0%,100% { transform: rotate(-8deg) } 25%,75% { transform: translateY(2.5px) } 50% { transform: rotate(8deg) } }
 @media (prefers-reduced-motion: reduce) { .mascot * { animation: none !important; } }
 
 /* Desktop right edge in the spirit of Slovak folk cross-stitch: a ribbon on narrow screens;

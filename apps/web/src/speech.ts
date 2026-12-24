@@ -1,3 +1,5 @@
+import { useSyncExternalStore } from 'react';
+
 // Slovak voice. Phrases recorded with Azure (content/voice.json maps a phrase
 // to its MP3 in /audio) play as recordings; anything else falls back to the
 // browser's own speech engine (macOS, iOS and Android ship a Slovak voice).
@@ -43,6 +45,33 @@ export function recordingOf(text: string, slow = false): string | undefined {
 const AUDIO_BASE: string = import.meta.env.VITE_AUDIO_BASE || `${import.meta.env.BASE_URL}audio/`;
 const audioUrl = (file: string) => AUDIO_BASE + file;
 
+/** The phrase heard at this moment: the mascots move their mouths and nod to it. */
+export interface Sound {
+  text: string;
+  slow: boolean;
+}
+let sounding: Sound | null = null;
+const listeners = new Set<() => void>();
+function setSounding(s: Sound | null) {
+  sounding = s;
+  listeners.forEach((l) => l());
+}
+const subscribe = (l: () => void) => {
+  listeners.add(l);
+  return () => listeners.delete(l);
+};
+export const useSounding = () => useSyncExternalStore(subscribe, () => sounding);
+
+/** Reports a recording as heard from its real start to its end, pause or failure. */
+function track(a: HTMLAudioElement, text: string, slow = false) {
+  const mine: Sound = { text, slow };
+  const over = () => {
+    if (sounding === mine) setSounding(null);
+  };
+  a.addEventListener('playing', () => setSounding(mine));
+  for (const e of ['ended', 'pause', 'error']) a.addEventListener(e, over);
+}
+
 export function speak(text: string, slow = false) {
   const now = Date.now();
   if (text === last.text && slow === last.slow && now - last.at < 600) return;
@@ -51,6 +80,7 @@ export function speak(text: string, slow = false) {
   if (file) {
     halt();
     const a = new Audio(audioUrl(file));
+    track(a, text, slow);
     current = a;
     a.play().catch(() => {});
     return;
@@ -62,6 +92,11 @@ export function speak(text: string, slow = false) {
   const v = slovakVoice();
   if (v) u.voice = v;
   u.rate = slow ? 0.6 : 0.95;
+  const mine: Sound = { text, slow };
+  u.onstart = () => setSounding(mine);
+  u.onend = u.onerror = () => {
+    if (sounding === mine) setSounding(null);
+  };
   speechSynthesis.speak(u);
 }
 
@@ -108,6 +143,7 @@ function playOne(line: { sk: string; audio?: string }, id: number): Promise<void
   }
   return new Promise((resolve) => {
     const a = new Audio(audioUrl(audio));
+    track(a, line.sk);
     current = a;
     a.onended = () => resolve();
     a.onerror = () => resolve();

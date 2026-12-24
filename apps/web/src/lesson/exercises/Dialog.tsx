@@ -1,9 +1,10 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 import type { DialogLine } from '@sk/shared';
-import { lastPlayedLine, lineAudioUrl, playLine, playLines, speak, stopAudio } from '../../speech';
+import { lastPlayedLine, lineAudioUrl, playLine, playLines, speak, stopAudio, useSounding } from '../../speech';
 import { Options } from './Choice';
 import { Middle, Title, exerciseCls, type ExerciseProps } from './types';
 import { Icon } from '../../components/Icon';
+import { Persona, type Action } from '../../components/Mascot';
 
 /** Chat bubbles of a dialog; the learner's own lines sit on the right. */
 export function DialogLines({
@@ -13,6 +14,7 @@ export function DialogLines({
   showText = true,
   showRu = false,
   onLine,
+  faces = false,
 }: {
   lines: DialogLine[];
   me?: string;
@@ -21,18 +23,27 @@ export function DialogLines({
   showRu?: boolean;
   /** Tap on a line; by default it just plays that line. */
   onLine?: (i: number) => void;
+  /** The speakers' faces next to their lines. */
+  faces?: boolean;
 }) {
+  const sound = useSounding();
+  // The one whose line is heard talks, everybody else listens.
+  const talking = lines.findIndex((l) => l.sk === sound?.text);
+  const action = (i: number): Action | undefined =>
+    !sound ? undefined : i === talking ? 'talk' : lines[i].who === lines[talking]?.who ? undefined : 'nod';
   return (
     <div className="mb-3 grid gap-2 sm:mb-6 sm:gap-3">
       {lines.map((l, i) => {
         const mine = l.who === me;
         return (
-          <div key={i} className={`flex flex-col ${mine ? 'items-end' : 'items-start'}`}>
+          <div key={i} className={`flex items-end gap-2 ${mine ? 'flex-row-reverse' : ''}`}>
+            {faces && <Persona who={l.who} action={action(i)} />}
+            <div className={`flex min-w-0 flex-1 flex-col ${mine ? 'items-end' : 'items-start'}`}>
             <span className="px-1 text-xs sm:mb-1 font-bold uppercase text-slate-400">{l.who}</span>
             <button
               type="button"
               onClick={() => (onLine ? onLine(i) : playLine(l))}
-              className={`max-w-[85%] rounded-2xl border-2 px-3 py-1.5 text-left text-base transition sm:px-4 sm:py-2 sm:text-lg ${
+              className={`${faces ? '' : 'max-w-[85%]'} rounded-2xl border-2 px-3 py-1.5 text-left text-base transition sm:px-4 sm:py-2 sm:text-lg ${
                 playing === i ? 'border-sky-400 bg-sky-50' : mine ? 'border-green-200 bg-green-50' : 'border-slate-200 bg-surface'
               }`}
               title="Прослушать"
@@ -41,6 +52,7 @@ export function DialogLines({
               {showText ? <span lang="sk">{l.sk}</span> : <span className="text-slate-400">• • •</span>}
               {showRu && <span className="mt-1 block text-sm text-slate-500">{l.ru}</span>}
             </button>
+            </div>
           </div>
         );
       })}
@@ -67,7 +79,14 @@ function useAutoplay(lines: DialogLine[]) {
 
 export function DialogContext({ lines, me, checked }: { lines: DialogLine[]; me?: string; checked: boolean }) {
   const playing = useAutoplay(lines);
-  return <DialogLines lines={lines} me={me} playing={playing} showRu={checked} />;
+  return <DialogLines faces lines={lines} me={me} playing={playing} showRu={checked} />;
+}
+
+/** The learner's side of the talk: listens to the others, says the reply once it is checked. */
+export function MyFace({ who, reply, lines }: { who: string; reply: string; lines: DialogLine[] }) {
+  const sound = useSounding();
+  const own = lines.some((l) => l.who === who && l.sk === sound?.text);
+  return <Persona who={who} action={!sound || own ? undefined : sound.text === reply ? 'talk' : 'nod'} />;
 }
 
 // Parts already heard in this session: the next question of the same part does not replay it.

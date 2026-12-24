@@ -4,10 +4,11 @@ import { SortableContext, arrayMove, rectSortingStrategy, useSortable } from '@d
 import { CSS } from '@dnd-kit/utilities';
 import { Speaker } from '../../components/Speaker';
 import { shuffleSeeded } from '../../components/util';
-import { AFTER_SOUND, playLine, speak } from '../../speech';
+import { Mascot } from '../../components/Mascot';
+import { AFTER_SOUND, playLine, speak, useSounding } from '../../speech';
 import { Bubble } from './Typing';
 import { isHole } from '../retry';
-import { DialogContext } from './Dialog';
+import { DialogContext, MyFace } from './Dialog';
 import { Middle, Title, exerciseCls, type ExerciseProps } from './types';
 
 /** `retry`: the right words of the last try are in place, the others are empty places. */
@@ -18,6 +19,7 @@ export function WordBank({ ex, checked, answer, onChange, retry }: ExerciseProps
   // The player gets the words; the tile indexes are kept in data attributes.
   const emit = (idx: number[]) => onChange(idx.length ? (idx.map(String) as string[]) : null);
 
+  const sound = useSounding();
   const slovakTiles = ex.mode !== 'sk_ru';
   // Tile indexes of the main answer (a repeated word takes the next free tile).
   const right = useMemo(() => {
@@ -69,6 +71,12 @@ export function WordBank({ ex, checked, answer, onChange, retry }: ExerciseProps
         <>
           <Title>Соберите фразу, которую услышали</Title>
           <div className="mb-4 flex items-center justify-center gap-4 sm:mb-8">
+            <Mascot
+              headphones
+              size={96}
+              className="h-16 w-16 shrink-0 sm:h-24 sm:w-24"
+              action={sound?.text === ex.prompt ? (sound.slow ? 'music-slow' : 'music') : undefined}
+            />
             <Speaker text={ex.prompt} size="lg" />
             <Speaker text={ex.prompt} slow />
           </div>
@@ -78,8 +86,13 @@ export function WordBank({ ex, checked, answer, onChange, retry }: ExerciseProps
         <>
           <Title>Помогите ответить</Title>
           <DialogContext lines={ex.context ?? []} me={ex.me} checked={checked} />
-          <p className="mb-0.5 text-xs font-bold uppercase text-slate-400">Ваша реплика — {ex.me}:</p>
-          <p className="mb-3 text-base text-slate-600 sm:mb-4 sm:text-lg">{ex.prompt}</p>
+          <div className="mb-3 flex flex-row-reverse items-center justify-between gap-2 sm:mb-4">
+            {ex.me && <MyFace who={ex.me} reply={ex.acceptedAnswers[0]} lines={ex.context ?? []} />}
+            <div className="min-w-0">
+              <p className="mb-0.5 text-xs font-bold uppercase text-slate-400">Ваша реплика — {ex.me}:</p>
+              <p className="text-base text-slate-600 sm:text-lg">{ex.prompt}</p>
+            </div>
+          </div>
         </>
       ) : (
         <>
