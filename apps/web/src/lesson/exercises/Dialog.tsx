@@ -4,7 +4,7 @@ import { lastPlayedLine, lineAudioUrl, playLine, playLines, speak, stopAudio, us
 import { Options } from './Choice';
 import { Middle, Title, exerciseCls, type ExerciseProps } from './types';
 import { Icon } from '../../components/Icon';
-import { RadioScene } from '../../components/RadioScene';
+import { LettersScene } from '../../components/LettersScene';
 import { Persona, type Action } from '../../components/Persona';
 
 /** Chat bubbles of a dialog; the learner's own lines sit on the right. */
@@ -210,7 +210,7 @@ export function ListenQuestion({ ex, checked, answer, onChange }: ExerciseProps<
       <Title>{ex.question}</Title>
 
       <div className="mb-4 rounded-2xl border-2 border-slate-200 p-3 sm:mb-6 sm:p-4">
-        <RadioScene state={p.state} />
+        <LettersScene state={p.state} />
         <div className="flex items-center gap-3">
           <button type="button" onClick={main.act} className="btn min-w-44 border-sky-600 bg-sky-500 text-white">
             <Icon name={main.icon} size={22} className="mr-2" /> {main.label}
