@@ -1,7 +1,7 @@
 import { useEffect } from 'react';
 import { speak } from '../../speech';
 import { Bubble } from './Typing';
-import { Title, type ExerciseProps } from './types';
+import { Middle, Title, exerciseCls, type ExerciseProps } from './types';
 
 /** Big option buttons; keys 1–4 pick one. */
 export function Options({
@@ -28,7 +28,7 @@ export function Options({
     return () => removeEventListener('keydown', onKey);
   });
   return (
-    <div className="grid gap-2 sm:gap-3">
+    <div data-answer className="grid gap-2 sm:gap-3">
       {options.map((o, i) => {
         const selected = answer === o;
         const state = checked && o === right ? 'right' : checked && selected ? 'wrong' : selected ? 'sel' : '';
@@ -65,7 +65,7 @@ export function GapChoice({ ex, checked, answer, onChange }: ExerciseProps<'gap_
   };
   const shown = typeof answer === 'string' ? answer : '';
   return (
-    <div>
+    <div className={exerciseCls}>
       <Title>Вставьте пропущенное слово</Title>
       <Bubble>{ex.ru}</Bubble>
       <p className="mb-4 text-xl leading-relaxed sm:mb-8 sm:text-2xl font-semibold" lang="sk">
@@ -79,17 +79,21 @@ export function GapChoice({ ex, checked, answer, onChange }: ExerciseProps<'gap_
         </span>
         {ex.after}
       </p>
-      <Options options={ex.options} right={ex.answer} checked={checked} answer={answer} onChange={pick} />
+      <Middle>
+        <Options options={ex.options} right={ex.answer} checked={checked} answer={answer} onChange={pick} />
+      </Middle>
     </div>
   );
 }
 
 export function SpellChoice({ ex, checked, answer, onChange }: ExerciseProps<'spell_choice'>) {
   return (
-    <div>
+    <div className={exerciseCls}>
       <Title>{ex.title ?? 'Как правильно пишется?'}</Title>
       <Bubble>{ex.prompt}</Bubble>
-      <Options options={ex.options} right={ex.answer} checked={checked} answer={answer} onChange={onChange} />
+      <Middle>
+        <Options options={ex.options} right={ex.answer} checked={checked} answer={answer} onChange={onChange} />
+      </Middle>
     </div>
   );
 }

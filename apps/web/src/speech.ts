@@ -15,6 +15,9 @@ if (typeof speechSynthesis !== 'undefined') {
   });
 }
 
+/** Pause before a voice that follows the answer sound, so they do not overlap (ms). */
+export const AFTER_SOUND = 650;
+
 export function canSpeak(): boolean {
   return typeof speechSynthesis !== 'undefined';
 }

@@ -117,6 +117,9 @@
       {
         "sk": "Ja si dám malé pivo.",
         "ru": "Мне маленькое пиво.",
+        "skAlternatives": [
+          "Dám si malé pivo."
+        ],
         "ruAlternatives": [
           "Я возьму маленькое пиво.",
           "Мне, пожалуйста, маленькое пиво."

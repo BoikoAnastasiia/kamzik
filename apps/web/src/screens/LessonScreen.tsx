@@ -5,6 +5,8 @@ import { navigate } from '../App';
 import { allLessons, lessonXp, loadCourse, loadLesson, PERFECT_BONUS, PRACTICE_XP } from '../content';
 import { LessonPlayer, type SessionStats } from '../lesson/LessonPlayer';
 import { buildPractice } from '../lesson/practice';
+import { playSound } from '../sounds';
+import { stopAudio } from '../speech';
 import { useProgress, useStreak } from '../store';
 import { Icon } from '../components/Icon';
 
@@ -24,6 +26,8 @@ export function LessonScreen({ mode }: { mode: Mode }) {
   }, [mode]);
 
   const finish = async (s: SessionStats) => {
+    stopAudio();
+    playSound(s.mistakes === 0 ? 'perfect' : 'finish');
     let base = PRACTICE_XP;
     if (mode.kind === 'lesson') {
       const lesson = allLessons(await loadCourse()).find((l) => l.id === mode.lessonId);

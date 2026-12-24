@@ -73,7 +73,8 @@ function choices(target: VocabItem, key: 'sk' | 'ru'): string[] {
   // Prefer distractors of the same part of speech.
   const same = shuffle(pool.filter((w) => w.pos === target.pos), rand);
   const rest = shuffle(pool.filter((w) => w.pos !== target.pos), rand);
-  const picked = [...same, ...rest].slice(0, 3).map((w) => w[key]);
+  // Two words can share a translation (ahoj, čau): show it once.
+  const picked = [...new Set([...same, ...rest].map((w) => w[key]))].slice(0, 3);
   return shuffle([target[key], ...picked], rand);
 }
 const mcWords = (words.slice(10, 14).length === 4 ? words.slice(10, 14) : words.slice(0, 4)).slice(0, tapOnly ? 2 : 4);

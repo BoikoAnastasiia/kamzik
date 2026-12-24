@@ -44,12 +44,14 @@
     "me": "P",
     "turns": [
       {
+        "cue": "Скажите, что бронь есть: на семь, на фамилию Новак, на четверых.",
         "choice": [
           "Nie, nemáme. Je tu voľno?",
           "Áno, na zajtra na obed."
         ]
       },
       {
+        "cue": "Предложите Зузке сесть и скажите, что друзья опаздывают.",
         "choice": [
           "Sadni si, Zuzka. Janka s Marekom už sedia pri okne.",
           "Poď, Zuzka, ideme domov."
@@ -85,6 +87,7 @@
           "ty",
           "Zuzka"
         ],
+        "accept": ["Dám si veľké pivo. A ty, Zuzka?"],
         "distractors": [
           "sa",
           "veľký",
@@ -106,6 +109,7 @@
           "za",
           "teba"
         ],
+        "accept": ["Škoda! Tak vypijem aj za teba."],
         "distractors": [
           "vypiješ",
           "tebe"
@@ -135,6 +139,7 @@
         }
       },
       {
+        "cue": "Вам понравились рёбрышки: предложите Зузке одну порцию на двоих.",
         "choice": [
           "Počuješ? Halušky! Ja nechcem nič.",
           "Rebierka? Tie nemám rád."
@@ -162,18 +167,21 @@
         }
       },
       {
+        "cue": "Поблагодарите и пожелайте приятного аппетита. Друзей всё ещё нет.",
         "choice": [
           "Ďakujeme. Na zdravie! Janka s Marekom už jedia.",
           "Prepáčte, toto sme si neobjednali."
         ]
       },
       {
+        "cue": "Вы удивлены. Пусть друзья придут хотя бы на десерт.",
         "choice": [
           "To nie je možné! Povedz im, nech idú domov.",
           "Výborne, aspoň zaplatia oni."
         ]
       },
       {
+        "cue": "Похвалите еду, попросите завернуть остаток и закажите блинчики.",
         "choice": [
           "Nechutilo nám, tanier bol studený.",
           "Bolo to výborné. Ale palacinky nechceme, ideme spať."

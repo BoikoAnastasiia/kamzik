@@ -15,6 +15,10 @@ interface Turn {
   tiles?: string[];
   distractors?: string[];
   notes?: Record<string, string>;
+  /** Other right wordings from the same tiles, e.g. without an optional "ja". */
+  accept?: string[];
+  /** For a choice: what to say, in Russian. Without it several replies could fit. */
+  cue?: string;
   /** Wrong replies; the right one is the speaker's real line. */
   choice?: string[];
 }
@@ -70,16 +74,17 @@ function buildDialog(u: UnitFile, id: string): Exercise[] {
         prompt: l.ru,
         ru: l.ru,
         answer: t.tiles,
-        acceptedAnswers: [me.sk],
+        acceptedAnswers: [me.sk, ...(t.accept ?? [])],
         distractors: t.distractors ?? [],
         notes: Object.fromEntries(Object.entries(t.notes ?? {}).map(([k, v]) => [k.toLowerCase(), v])),
       } satisfies Exercise;
     }
+    if (!t.cue) throw new Error(`${id} turn ${n + 1}: a choice needs a cue`);
     return {
       ...base,
       type: 'multiple_choice',
       promptLang: 'sk',
-      prompt: `Что ответит ${l.who}?`,
+      prompt: t.cue,
       options: shuffle([me.sk, ...(t.choice ?? [])], rand),
       answer: me.sk,
       answerRu: l.ru,

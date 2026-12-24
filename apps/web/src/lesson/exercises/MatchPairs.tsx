@@ -1,7 +1,7 @@
 import { useMemo, useState } from 'react';
 import { shuffleSeeded } from '../../components/util';
 import { speak } from '../../speech';
-import { Title, type ExerciseProps } from './types';
+import { Middle, Title, exerciseCls, type ExerciseProps } from './types';
 
 type Side = 'sk' | 'ru';
 
@@ -56,12 +56,14 @@ export function MatchPairs({ ex, onChange }: ExerciseProps<'match_pairs'>) {
   };
 
   return (
-    <div>
+    <div className={exerciseCls}>
       <Title>Найдите пары</Title>
-      <div className="grid grid-cols-[minmax(0,1fr)_minmax(0,1fr)] gap-3">
-        <div className="grid gap-3">{left.map((p, i) => tile('sk', i, p.sk, p.sk))}</div>
-        <div className="grid gap-3">{right.map((p, i) => tile('ru', i, p.ru, p.sk))}</div>
-      </div>
+      <Middle>
+        {/* One grid with equal rows: both columns stay level when a translation takes two lines. */}
+        <div className="grid auto-rows-fr grid-cols-[minmax(0,1fr)_minmax(0,1fr)] gap-3">
+          {left.flatMap((p, i) => [tile('sk', i, p.sk, p.sk), tile('ru', i, right[i].ru, right[i].sk)])}
+        </div>
+      </Middle>
     </div>
   );
 }

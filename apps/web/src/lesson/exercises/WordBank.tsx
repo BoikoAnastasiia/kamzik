@@ -4,10 +4,10 @@ import { SortableContext, arrayMove, rectSortingStrategy, useSortable } from '@d
 import { CSS } from '@dnd-kit/utilities';
 import { Speaker } from '../../components/Speaker';
 import { shuffleSeeded } from '../../components/util';
-import { playLine, speak } from '../../speech';
+import { AFTER_SOUND, playLine, speak } from '../../speech';
 import { Bubble } from './Typing';
 import { DialogContext } from './Dialog';
-import { Title, type ExerciseProps } from './types';
+import { Middle, Title, exerciseCls, type ExerciseProps } from './types';
 
 export function WordBank({ ex, checked, answer, onChange }: ExerciseProps<'word_bank'>) {
   // Tiles are identified by index, because the same word can appear twice.
@@ -31,7 +31,9 @@ export function WordBank({ ex, checked, answer, onChange }: ExerciseProps<'word_
   }, [ex]);
   // A dialog reply is played in the speaker's own voice once checked.
   useEffect(() => {
-    if (checked && ex.mode === 'dialog') playLine({ sk: ex.acceptedAnswers[0], audio: ex.audio });
+    if (!checked || ex.mode !== 'dialog') return;
+    const t = setTimeout(() => void playLine({ sk: ex.acceptedAnswers[0], audio: ex.audio }), AFTER_SOUND);
+    return () => clearTimeout(t);
   }, [checked, ex]);
 
   const add = (i: number) => {
@@ -55,7 +57,7 @@ export function WordBank({ ex, checked, answer, onChange }: ExerciseProps<'word_
   const spare = [...ex.distractors].sort((a, b) => b.length - a.length)[0];
 
   return (
-    <div>
+    <div className={exerciseCls}>
       {ex.mode === 'listen' ? (
         <>
           <Title>Соберите фразу, которую услышали</Title>
@@ -78,9 +80,10 @@ export function WordBank({ ex, checked, answer, onChange }: ExerciseProps<'word_
           <Bubble speak={ex.mode === 'sk_ru' ? ex.prompt : undefined}>{ex.prompt}</Bubble>
         </>
       )}
+      <Middle>
       <DndContext sensors={sensors} collisionDetection={closestCenter} onDragEnd={onDragEnd}>
         <SortableContext items={chosen} strategy={rectSortingStrategy} disabled={checked}>
-          <div className="mb-4 grid border-y-2 border-slate-200 py-2 *:[grid-area:1/1] sm:mb-8 sm:min-h-28 sm:py-3">
+          <div data-answer className="mb-4 grid border-y-2 border-slate-200 py-2 *:[grid-area:1/1] sm:mb-8 sm:min-h-28 sm:py-3">
             <div className={`${rowCls} invisible`} aria-hidden>
               {[...ex.answer, ...(spare ? [spare] : [])].map((w, i) => (
                 <span key={i} className={tileCls}>{w}</span>
@@ -115,6 +118,7 @@ export function WordBank({ ex, checked, answer, onChange }: ExerciseProps<'word_
           );
         })}
       </div>
+      </Middle>
     </div>
   );
 }

@@ -53,12 +53,14 @@
         }
       },
       {
+        "cue": "Удивитесь: он ходил в горы с тёщей?",
         "choice": [
           "Svokra je chorá? To je mi ľúto.",
           "Takže ste nefotili nič?"
         ]
       },
       {
+        "cue": "Скажите, что он вас рассмешил, и спросите про еду.",
         "choice": [
           "Takže ty si bol hore prvý? Bravo!",
           "Prečo ste nešli autom?"
@@ -66,6 +68,7 @@
       },
       {
         "tiles": ["V", "sobotu", "som", "upratovala", "a", "v", "nedeľu", "som", "ležala", "na", "gauči"],
+        "accept": ["V sobotu som upratovala a v nedeľu ležala na gauči."],
         "distractors": ["sobota", "nedelu", "ležal", "gauč"],
         "notes": {
           "sobota": "В какой день? Винительный падеж: v sobotu, v nedeľu.",
@@ -75,18 +78,21 @@
         }
       },
       {
+        "cue": "Согласитесь и добавьте: пока не пришли гости.",
         "choice": [
           "Áno, v Tatrách bolo krásne.",
           "Nie, ja som pracovala celý víkend."
         ]
       },
       {
+        "cue": "Объясните, кто пришёл: родители, без предупреждения.",
         "choice": [
           "O piatej, v kaviarni.",
           "Nikto neprišiel, bolo ticho."
         ]
       },
       {
+        "cue": "Подтвердите. Теперь у вас отбивные на всю неделю.",
         "choice": [
           "Nie, mama dnes nevarí.",
           "Mama nemá rada chladničky."
@@ -103,6 +109,7 @@
       },
       {
         "tiles": ["Nič", "A", "telefón", "si", "vypnem"],
+        "accept": ["Nič. A telefón vypnem!"],
         "distractors": ["telefon", "vypneš", "sa"],
         "notes": {
           "telefon": "telefón пишется с долгой ó.",

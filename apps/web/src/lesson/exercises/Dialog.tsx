@@ -2,7 +2,7 @@ import { useCallback, useEffect, useRef, useState } from 'react';
 import type { DialogLine } from '@sk/shared';
 import { lastPlayedLine, lineAudioUrl, playLine, playLines, speak, stopAudio } from '../../speech';
 import { Options } from './Choice';
-import { Title, type ExerciseProps } from './types';
+import { Middle, Title, exerciseCls, type ExerciseProps } from './types';
 import { Icon } from '../../components/Icon';
 
 /** Chat bubbles of a dialog; the learner's own lines sit on the right. */
@@ -180,7 +180,7 @@ export function ListenQuestion({ ex, checked, answer, onChange }: ExerciseProps<
   const filled = p.state === 'done' ? ex.lines.length : p.line;
 
   return (
-    <div>
+    <div className={exerciseCls}>
       {/* The scene plays in pieces, each followed by its questions. Learners found any label
           for that ("part N of M", "new / same piece") confusing, so only the very first
           question says how it works; the player always plays the piece the question is about. */}
@@ -225,7 +225,9 @@ export function ListenQuestion({ ex, checked, answer, onChange }: ExerciseProps<
       {showText && (
         <DialogLines lines={ex.lines} playing={p.line} showRu={checked} onLine={(i) => void p.playFrom(i)} />
       )}
-      <Options options={ex.options} right={ex.answer} checked={checked} answer={answer} onChange={onChange} lang="ru" />
+      <Middle>
+        <Options options={ex.options} right={ex.answer} checked={checked} answer={answer} onChange={onChange} lang="ru" />
+      </Middle>
     </div>
   );
 }

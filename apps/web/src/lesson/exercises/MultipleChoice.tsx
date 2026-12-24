@@ -1,9 +1,9 @@
 import { useEffect } from 'react';
 import { Speaker } from '../../components/Speaker';
-import { playLine, speak } from '../../speech';
+import { AFTER_SOUND, playLine, speak } from '../../speech';
 import { DialogContext } from './Dialog';
 import { Options } from './Choice';
-import { Title, type ExerciseProps } from './types';
+import { Middle, Title, exerciseCls, type ExerciseProps } from './types';
 
 export function MultipleChoice({ ex, checked, answer, onChange }: ExerciseProps<'multiple_choice'>) {
   // Keys 1–4 pick an option.
@@ -22,28 +22,33 @@ export function MultipleChoice({ ex, checked, answer, onChange }: ExerciseProps<
   };
   // After checking a dialog reply, the right line is played in the speaker's voice.
   useEffect(() => {
-    if (checked && ex.context) playLine({ sk: ex.answer, audio: ex.audio });
+    if (!checked || !ex.context) return;
+    const t = setTimeout(() => void playLine({ sk: ex.answer, audio: ex.audio }), AFTER_SOUND);
+    return () => clearTimeout(t);
   }, [checked, ex]);
 
   if (ex.context) {
     return (
-      <div>
+      <div className={exerciseCls}>
         <Title>Помогите ответить</Title>
         <DialogContext lines={ex.context} me={ex.me} checked={checked} />
         <p className="mb-3 text-base font-bold sm:text-lg text-slate-700">{ex.prompt}</p>
-        <Options options={ex.options} right={ex.answer} checked={checked} answer={answer} onChange={onChange} />
+        <Middle>
+          <Options options={ex.options} right={ex.answer} checked={checked} answer={answer} onChange={onChange} />
+        </Middle>
       </div>
     );
   }
 
   return (
-    <div>
+    <div className={exerciseCls}>
       <Title>{ex.promptLang === 'ru' ? 'Как это по-словацки?' : 'Что это значит?'}</Title>
       <div className="mb-6 flex items-center gap-3">
         {ex.promptLang === 'sk' && <Speaker text={ex.prompt} />}
         <p className="text-2xl font-semibold">{ex.prompt}</p>
       </div>
-      <div className="grid gap-2 sm:gap-3">
+      <Middle>
+      <div data-answer className="grid gap-2 sm:gap-3">
         {ex.options.map((o, i) => {
           const selected = answer === o;
           const state = checked && o === ex.answer ? 'right' : checked && selected ? 'wrong' : selected ? 'sel' : '';
@@ -69,6 +74,7 @@ export function MultipleChoice({ ex, checked, answer, onChange }: ExerciseProps<
           );
         })}
       </div>
+      </Middle>
     </div>
   );
 }

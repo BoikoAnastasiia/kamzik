@@ -1,6 +1,7 @@
-import { useCallback, useEffect, useRef, useState } from 'react';
+import { useCallback, useEffect, useLayoutEffect, useRef, useState } from 'react';
 import type { Exercise } from '@sk/shared';
 import { useProgress } from '../store';
+import { playSound } from '../sounds';
 import { evaluate, isTyping, type Answer, type Feedback as FB } from './evaluate';
 import { Feedback } from './Feedback';
 import { MatchPairs } from './exercises/MatchPairs';
@@ -64,6 +65,10 @@ export function LessonPlayer({
   // Exercises already missed once only because of accents: the next accent slip counts.
   const [accentSlips, setAccentSlips] = useState<Set<string>>(new Set(saved?.accentSlips));
   const main = useRef<HTMLElement>(null);
+  const sheet = useRef<HTMLDivElement>(null);
+  const footer = useRef<HTMLElement>(null);
+  // How much of the exercise the feedback covers: room to scroll it out from under.
+  const [covered, setCovered] = useState(0);
   // Finished or left: nothing more to save.
   const over = useRef(false);
   const extraAnswers = useProgress((s) => s.extraAnswers);
@@ -80,6 +85,19 @@ export function LessonPlayer({
       mistakes: [...mistakes], seen: [...seen], accentSlips: [...accentSlips],
     });
   }, [sessionId, total, queue, step, answer, fb, mistakes, seen, accentSlips]);
+
+  // The feedback slides over the exercise, so nothing moves on "Проверить". Only when it
+  // hides the learner's answer, the exercise scrolls up to show it.
+  useLayoutEffect(() => {
+    setCovered(fb && sheet.current && footer.current ? Math.max(0, sheet.current.offsetHeight - footer.current.offsetHeight) : 0);
+  }, [fb]);
+  useEffect(() => {
+    const el = main.current;
+    const mine = el?.querySelector('[data-answer]');
+    if (!covered || !el || !mine) return;
+    const hidden = mine.getBoundingClientRect().bottom + 12 - (el.getBoundingClientRect().bottom - covered);
+    if (hidden > 0) el.scrollBy({ top: hidden, behavior: 'smooth' });
+  }, [covered]);
 
   const end = useCallback(() => {
     over.current = true;
@@ -104,6 +122,7 @@ export function LessonPlayer({
       else setAccentSlips(new Set(accentSlips).add(ex.id));
     }
     setFb(result);
+    playSound(result.verdict === 'accents' ? 'almost' : result.verdict);
     const right = result.verdict === 'correct';
     if (!seen.has(ex.id)) {
       setSeen(new Set(seen).add(ex.id));
@@ -136,6 +155,7 @@ export function LessonPlayer({
 
   const mineIsRight = () => {
     if (!fb?.typed) return;
+    playSound('correct');
     addExtraAnswer(ex.id, fb.typed);
     const m = new Set(mistakes);
     m.delete(ex.id);
@@ -184,7 +204,7 @@ export function LessonPlayer({
 
       <div className="relative min-h-0 w-full flex-1">
       <main ref={main} key={`${ex.id}-${step}`} className="h-full w-full overflow-y-auto overscroll-contain">
-        {/* On phones the content starts at the top: centred, it would jump with every new row of tiles. */}
+        {/* On phones the task is at the top and the answers are centred below it (Middle in exercises/types). */}
         <div className="mx-auto flex min-h-full w-full max-w-2xl flex-col px-4 py-4 sm:justify-center sm:px-6 sm:py-12">
         {mistakes.has(ex.id) && !fb && <p className="mb-3 flex items-center gap-1.5 text-sm font-bold uppercase text-amber-600"><Icon name="repeat" size={18} /> Ещё раз</p>}
         {ex.type === 'multiple_choice' && <MultipleChoice ex={ex} {...props} />}
@@ -198,15 +218,18 @@ export function LessonPlayer({
         {ex.type === 'spell_choice' && <SpellChoice ex={ex} {...props} />}
         {ex.type === 'listen_question' && <ListenQuestion ex={ex} {...props} />}
         </div>
+        {covered > 0 && <div style={{ height: covered }} />}
       </main>
       {!fb && <ScrollHint key={`hint-${step}`} target={main} />}
       </div>
 
-      <footer className="border-t-2 border-slate-100">
-        {fb ? (
-          <Feedback fb={fb} onContinue={next} onMineIsRight={canClaim(ex, fb) ? mineIsRight : undefined} />
-        ) : (
-          <div className="mx-auto flex max-w-5xl flex-col-reverse gap-3 px-4 pb-[max(0.75rem,env(safe-area-inset-bottom))] pt-3 sm:flex-row sm:items-center sm:px-10 sm:py-8">
+      <footer ref={footer} className="border-t-2 border-slate-100">
+        {fb && (
+          <div ref={sheet} className="absolute inset-x-0 bottom-0 z-10">
+            <Feedback fb={fb} onContinue={next} onMineIsRight={canClaim(ex, fb) ? mineIsRight : undefined} />
+          </div>
+        )}
+          <div className={`${fb ? 'invisible' : ''} mx-auto flex max-w-5xl flex-col-reverse gap-3 px-4 pb-[max(0.75rem,env(safe-area-inset-bottom))] pt-3 sm:flex-row sm:items-center sm:px-10 sm:py-8`}>
             {needsListening(ex) && (
               <button type="button" onClick={cantListen} className="btn w-full border-slate-200 bg-surface text-slate-500 sm:w-auto">
                 Не могу слушать
@@ -223,7 +246,6 @@ export function LessonPlayer({
               </button>
             )}
           </div>
-        )}
       </footer>
     </div>
   );
