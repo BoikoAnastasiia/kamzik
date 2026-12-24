@@ -44,17 +44,15 @@
     "me": "P",
     "turns": [
       {
-        "cue": "Скажите, что бронь есть: на семь, на фамилию Новак, на четверых.",
         "choice": [
-          "Nie, nemáme. Je tu voľno?",
-          "Áno, na zajtra na obed."
+          "Áno, u zubára, zajtra ráno.",
+          "Nie, ďakujem, kávu si nedám."
         ]
       },
       {
-        "cue": "Предложите Зузке сесть и скажите, что друзья опаздывают.",
         "choice": [
-          "Sadni si, Zuzka. Janka s Marekom už sedia pri okne.",
-          "Poď, Zuzka, ideme domov."
+          "Ďakujeme, bolo to výborné. Dovidenia!",
+          "Ďakujeme, ale okno sme si neobjednali."
         ]
       },
       {
@@ -139,10 +137,9 @@
         }
       },
       {
-        "cue": "Вам понравились рёбрышки: предложите Зузке одну порцию на двоих.",
         "choice": [
-          "Počuješ? Halušky! Ja nechcem nič.",
-          "Rebierka? Tie nemám rád."
+          "Počuješ? Dnes majú len polievku.",
+          "Škoda, že dnes nemáte rebierka."
         ]
       },
       {
@@ -167,24 +164,21 @@
         }
       },
       {
-        "cue": "Поблагодарите и пожелайте приятного аппетита. Друзей всё ещё нет.",
         "choice": [
-          "Ďakujeme. Na zdravie! Janka s Marekom už jedia.",
-          "Prepáčte, toto sme si neobjednali."
+          "Ďakujeme. A kedy prinesiete rebierka?",
+          "Ďakujeme. Prečo je ten tanier taký studený?"
         ]
       },
       {
-        "cue": "Вы удивлены. Пусть друзья придут хотя бы на десерт.",
         "choice": [
-          "To nie je možné! Povedz im, nech idú domov.",
-          "Výborne, aspoň zaplatia oni."
+          "Výborne! Takže už sedia tu pri našom stole.",
+          "Prečo nám Janka nič nenapíše?"
         ]
       },
       {
-        "cue": "Похвалите еду, попросите завернуть остаток и закажите блинчики.",
         "choice": [
-          "Nechutilo nám, tanier bol studený.",
-          "Bolo to výborné. Ale palacinky nechceme, ideme spať."
+          "Áno, máme rezerváciu na siedmu.",
+          "Áno, ten film sa nám veľmi páčil."
         ]
       },
       {

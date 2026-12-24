@@ -17,9 +17,9 @@ interface Turn {
   notes?: Record<string, string>;
   /** Other right wordings from the same tiles, e.g. without an optional "ja". */
   accept?: string[];
-  /** For a choice: what to say, in Russian. Without it several replies could fit. */
-  cue?: string;
-  /** Wrong replies; the right one is the speaker's real line. */
+  /** Wrong replies; the right one is the speaker's real line. Learners do not know the scene: judging
+   * only by the two lines on the screen, each wrong one must contradict them or make no sense.
+   * A reply that is merely less likely is not wrong. */
   choice?: string[];
 }
 interface Question {
@@ -79,12 +79,11 @@ function buildDialog(u: UnitFile, id: string): Exercise[] {
         notes: Object.fromEntries(Object.entries(t.notes ?? {}).map(([k, v]) => [k.toLowerCase(), v])),
       } satisfies Exercise;
     }
-    if (!t.cue) throw new Error(`${id} turn ${n + 1}: a choice needs a cue`);
     return {
       ...base,
       type: 'multiple_choice',
       promptLang: 'sk',
-      prompt: t.cue,
+      prompt: `Что ответит ${l.who}?`,
       options: shuffle([me.sk, ...(t.choice ?? [])], rand),
       answer: me.sk,
       answerRu: l.ru,

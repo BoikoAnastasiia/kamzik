@@ -53,17 +53,15 @@
         }
       },
       {
-        "cue": "Удивитесь: он ходил в горы с тёщей?",
         "choice": [
-          "Svokra je chorá? To je mi ľúto.",
+          "Takže svokra zostala doma?",
           "Takže ste nefotili nič?"
         ]
       },
       {
-        "cue": "Скажите, что он вас рассмешил, и спросите про еду.",
         "choice": [
           "Takže ty si bol hore prvý? Bravo!",
-          "Prečo ste nešli autom?"
+          "Takže svokra to vzdala a nešla hore?"
         ]
       },
       {
@@ -78,24 +76,21 @@
         }
       },
       {
-        "cue": "Согласитесь и добавьте: пока не пришли гости.",
         "choice": [
-          "Áno, v Tatrách bolo krásne.",
-          "Nie, ja som pracovala celý víkend."
+          "Áno, aj ja som bola celý víkend v Tatrách.",
+          "Nie, celý víkend som bola v práci."
         ]
       },
       {
-        "cue": "Объясните, кто пришёл: родители, без предупреждения.",
         "choice": [
-          "O piatej, v kaviarni.",
+          "Áno, gauč je veľmi pohodlný.",
           "Nikto neprišiel, bolo ticho."
         ]
       },
       {
-        "cue": "Подтвердите. Теперь у вас отбивные на всю неделю.",
         "choice": [
-          "Nie, mama dnes nevarí.",
-          "Mama nemá rada chladničky."
+          "Nie, mama u mňa nebola, prišli len kolegovia.",
+          "Áno, mama si kúpila nové auto."
         ]
       },
       {
