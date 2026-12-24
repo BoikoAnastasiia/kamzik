@@ -635,6 +635,362 @@
           ]
         }
       ]
+    },
+    {
+      "id": "s1-3",
+      "level": "a2",
+      "order": 3,
+      "title": "Покупки и подарки",
+      "lessons": [
+        {
+          "id": "s1-3-1",
+          "level": "a2",
+          "unitOrder": 3,
+          "order": 1,
+          "title": "В кондитерской",
+          "kind": "vocabulary",
+          "pageCount": 1,
+          "vocabulary": [
+            {
+              "sk": "tento",
+              "ru": "этот",
+              "pos": "pronoun",
+              "group": "Какой именно"
+            },
+            {
+              "sk": "tamten",
+              "ru": "вон тот",
+              "pos": "pronoun",
+              "group": "Какой именно"
+            },
+            {
+              "sk": "koláč",
+              "ru": "пирог",
+              "pos": "noun",
+              "group": "Сладкое",
+              "gender": "masc_inanimate"
+            },
+            {
+              "sk": "torta",
+              "ru": "торт",
+              "pos": "noun",
+              "group": "Сладкое",
+              "gender": "fem"
+            },
+            {
+              "sk": "zákusok",
+              "ru": "пирожное",
+              "pos": "noun",
+              "group": "Сладкое",
+              "gender": "masc_inanimate"
+            },
+            {
+              "sk": "medovník",
+              "ru": "пряник",
+              "pos": "noun",
+              "group": "Сладкое",
+              "gender": "masc_inanimate"
+            },
+            {
+              "sk": "kúsok",
+              "ru": "кусок, кусочек",
+              "pos": "noun",
+              "group": "Сладкое",
+              "gender": "masc_inanimate"
+            },
+            {
+              "sk": "jahoda",
+              "ru": "клубника",
+              "pos": "noun",
+              "group": "Сладкое",
+              "gender": "fem"
+            },
+            {
+              "sk": "čokoládový",
+              "ru": "шоколадный",
+              "pos": "adjective",
+              "group": "Какой"
+            },
+            {
+              "sk": "ovocný",
+              "ru": "фруктовый",
+              "pos": "adjective",
+              "group": "Какой"
+            },
+            {
+              "sk": "hore",
+              "ru": "наверху",
+              "pos": "adverb",
+              "group": "Где"
+            },
+            {
+              "sk": "vedľa",
+              "ru": "рядом с",
+              "pos": "preposition",
+              "group": "Где"
+            },
+            {
+              "sk": "pokladňa",
+              "ru": "касса",
+              "pos": "noun",
+              "group": "Где",
+              "gender": "fem"
+            },
+            {
+              "sk": "zabaliť",
+              "ru": "упаковать, завернуть",
+              "pos": "verb",
+              "group": "Покупка"
+            },
+            {
+              "sk": "oslava",
+              "ru": "праздник (день рождения и т. п.)",
+              "pos": "noun",
+              "group": "Покупка",
+              "gender": "fem"
+            }
+          ]
+        },
+        {
+          "id": "s1-3-2",
+          "level": "a2",
+          "unitOrder": 3,
+          "order": 2,
+          "title": "Подарок",
+          "kind": "vocabulary",
+          "pageCount": 1,
+          "vocabulary": [
+            {
+              "sk": "darček",
+              "ru": "подарок",
+              "pos": "noun",
+              "group": "Подарок",
+              "gender": "masc_inanimate"
+            },
+            {
+              "sk": "hľadať",
+              "ru": "искать",
+              "pos": "verb",
+              "group": "Подарок"
+            },
+            {
+              "sk": "vybrať si",
+              "ru": "выбрать (себе)",
+              "pos": "verb",
+              "group": "Подарок"
+            },
+            {
+              "sk": "hodinky",
+              "ru": "часы (наручные)",
+              "pos": "noun",
+              "group": "Часы",
+              "gender": "plural_only"
+            },
+            {
+              "sk": "športový",
+              "ru": "спортивный",
+              "pos": "adjective",
+              "group": "Часы"
+            },
+            {
+              "sk": "batéria",
+              "ru": "батарейка",
+              "pos": "noun",
+              "group": "Часы",
+              "gender": "fem"
+            },
+            {
+              "sk": "vydržať",
+              "ru": "выдержать, продержаться",
+              "pos": "verb",
+              "group": "Часы"
+            },
+            {
+              "sk": "nabíjať",
+              "ru": "заряжать",
+              "pos": "verb",
+              "group": "Часы"
+            },
+            {
+              "sk": "tlačidlo",
+              "ru": "кнопка",
+              "pos": "noun",
+              "group": "Часы",
+              "gender": "neut"
+            },
+            {
+              "sk": "pokaziť sa",
+              "ru": "сломаться",
+              "pos": "verb",
+              "group": "Ремонт и обмен"
+            },
+            {
+              "sk": "opraviť",
+              "ru": "починить",
+              "pos": "verb",
+              "group": "Ремонт и обмен"
+            },
+            {
+              "sk": "vymeniť",
+              "ru": "поменять",
+              "pos": "verb",
+              "group": "Ремонт и обмен"
+            },
+            {
+              "sk": "bloček",
+              "ru": "чек",
+              "pos": "noun",
+              "group": "Ремонт и обмен",
+              "gender": "masc_inanimate"
+            },
+            {
+              "sk": "krabica",
+              "ru": "коробка",
+              "pos": "noun",
+              "group": "Ремонт и обмен",
+              "gender": "fem"
+            },
+            {
+              "sk": "rozdiel",
+              "ru": "разница",
+              "pos": "noun",
+              "group": "Сравниваем",
+              "gender": "masc_inanimate"
+            },
+            {
+              "sk": "rovnaký",
+              "ru": "одинаковый",
+              "pos": "adjective",
+              "group": "Сравниваем"
+            },
+            {
+              "sk": "drahší",
+              "ru": "дороже",
+              "pos": "adjective",
+              "group": "Сравниваем"
+            }
+          ]
+        },
+        {
+          "id": "s1-3-3",
+          "level": "a2",
+          "unitOrder": 3,
+          "order": 3,
+          "title": "Одежда и скидки",
+          "kind": "vocabulary",
+          "pageCount": 1,
+          "vocabulary": [
+            {
+              "sk": "tričko",
+              "ru": "футболка",
+              "pos": "noun",
+              "group": "Одежда",
+              "gender": "neut"
+            },
+            {
+              "sk": "nohavice",
+              "ru": "брюки",
+              "pos": "noun",
+              "group": "Одежда",
+              "gender": "plural_only"
+            },
+            {
+              "sk": "sukňa",
+              "ru": "юбка",
+              "pos": "noun",
+              "group": "Одежда",
+              "gender": "fem"
+            },
+            {
+              "sk": "šaty",
+              "ru": "платье",
+              "pos": "noun",
+              "group": "Одежда",
+              "gender": "plural_only"
+            },
+            {
+              "sk": "topánky",
+              "ru": "туфли, ботинки",
+              "pos": "noun",
+              "group": "Одежда",
+              "gender": "plural_only"
+            },
+            {
+              "sk": "bunda",
+              "ru": "куртка",
+              "pos": "noun",
+              "group": "Одежда",
+              "gender": "fem"
+            },
+            {
+              "sk": "svetlý",
+              "ru": "светлый",
+              "pos": "adjective",
+              "group": "Одежда"
+            },
+            {
+              "sk": "veľkosť",
+              "ru": "размер",
+              "pos": "noun",
+              "group": "Примерка",
+              "gender": "fem"
+            },
+            {
+              "sk": "vyskúšať si",
+              "ru": "примерить",
+              "pos": "verb",
+              "group": "Примерка"
+            },
+            {
+              "sk": "kabínka",
+              "ru": "примерочная",
+              "pos": "noun",
+              "group": "Примерка",
+              "gender": "fem"
+            },
+            {
+              "sk": "zľava",
+              "ru": "скидка",
+              "pos": "noun",
+              "group": "Цена",
+              "gender": "fem"
+            },
+            {
+              "sk": "lacný",
+              "ru": "дешёвый",
+              "pos": "adjective",
+              "group": "Цена"
+            },
+            {
+              "sk": "drahý",
+              "ru": "дорогой",
+              "pos": "adjective",
+              "group": "Цена"
+            },
+            {
+              "sk": "peniaze",
+              "ru": "деньги",
+              "pos": "noun",
+              "group": "Цена",
+              "gender": "plural_only"
+            },
+            {
+              "sk": "hotovosť",
+              "ru": "наличные",
+              "pos": "noun",
+              "group": "Цена",
+              "gender": "fem"
+            },
+            {
+              "sk": "karta",
+              "ru": "карта",
+              "pos": "noun",
+              "group": "Цена",
+              "gender": "fem"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

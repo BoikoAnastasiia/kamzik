@@ -1,0 +1,324 @@
+{
+  "_about": "Unit 3 of section 1. Same order as s1-1. Dialog: scene 20 (cake shop), the learner answers for Marek. Scene: scene 19 (a watch as a present). Not published yet (content/published.json). Built by npm run build-units.",
+  "section": {
+    "id": "s1",
+    "order": 1,
+    "title": "Разговорный словацкий"
+  },
+  "unit": {
+    "id": "s1-3",
+    "order": 3,
+    "title": "Покупки и подарки"
+  },
+  "lessons": [
+    {
+      "id": "s1-3-1",
+      "icon": "lesson"
+    },
+    {
+      "id": "s1-3-dialog",
+      "icon": "dialog",
+      "title": "Помогите ответить: в кондитерской"
+    },
+    {
+      "id": "s1-3-2",
+      "icon": "lesson"
+    },
+    {
+      "id": "s1-3-scene",
+      "icon": "scene",
+      "title": "Сценка: часы в подарок"
+    },
+    {
+      "id": "s1-3-3",
+      "icon": "lesson"
+    },
+    {
+      "id": "s1-3-review",
+      "icon": "trophy",
+      "title": "Закрепление раздела"
+    }
+  ],
+  "dialog": {
+    "scene": 20,
+    "me": "M",
+    "turns": [
+      {
+        "tiles": [
+          "Dajte",
+          "mi",
+          "tento",
+          "koláč",
+          "ten",
+          "pri",
+          "vás"
+        ],
+        "distractors": [
+          "táto",
+          "mňa",
+          "vám"
+        ],
+        "notes": {
+          "táto": "koláč — мужской род → tento koláč. táto torta — женский.",
+          "mňa": "Дайте кому? Дательный: mi. mňa — меня.",
+          "vám": "pri + местный: pri vás. vám — дательный."
+        }
+      },
+      {
+        "tiles": [
+          "Nie",
+          "ten",
+          "vedľa",
+          "neho",
+          "Tvarohový"
+        ],
+        "distractors": [
+          "jeho",
+          "tá",
+          "Tvarohová"
+        ],
+        "notes": {
+          "jeho": "После предлога — neho: vedľa neho. jeho — «его» (чей).",
+          "tá": "Речь о koláč — мужской род → ten.",
+          "tvarohová": "koláč — мужской род → tvarohový."
+        }
+      },
+      {
+        "tiles": [
+          "Dva",
+          "A",
+          "čo",
+          "je",
+          "tamto",
+          "hore",
+          "na",
+          "poličke"
+        ],
+        "distractors": [
+          "Dve",
+          "tamten",
+          "polička"
+        ],
+        "notes": {
+          "dve": "kúsok — мужской род → dva kúsky. dve — для женского и среднего.",
+          "tamten": "«Что вон то?» — неизвестная вещь, средний род: tamto.",
+          "polička": "Где? na + местный: na poličke."
+        }
+      },
+      {
+        "tiles": [
+          "A",
+          "tamtá",
+          "torta",
+          "v",
+          "chladničke"
+        ],
+        "distractors": [
+          "tamten",
+          "chladnička",
+          "torty"
+        ],
+        "notes": {
+          "tamten": "torta — женский род → tamtá torta.",
+          "chladnička": "Где? v + местный: v chladničke.",
+          "torty": "Торт один: torta. torty — несколько."
+        }
+      },
+      {
+        "tiles": [
+          "Tá",
+          "je",
+          "pekná",
+          "Je",
+          "s",
+          "jahodami"
+        ],
+        "distractors": [
+          "Ten",
+          "pekný",
+          "jahody"
+        ],
+        "notes": {
+          "ten": "torta — женский род → tá.",
+          "pekný": "torta — женский род → pekná.",
+          "jahody": "s + творительный: s jahodami."
+        }
+      },
+      {
+        "tiles": [
+          "A",
+          "tie",
+          "malé",
+          "zákusky",
+          "tam"
+        ],
+        "distractors": [
+          "tí",
+          "malí",
+          "zákuskov"
+        ],
+        "notes": {
+          "tí": "tí — только о мужчинах (tí páni). О вещах — tie.",
+          "malí": "malí — о мужчинах. О вещах — malé.",
+          "zákuskov": "Здесь именительный: tie zákusky. zákuskov — после päť и больше."
+        }
+      },
+      {
+        "choice": [
+          "V utorok o siedmej.",
+          "Áno, je to môj brat."
+        ]
+      },
+      {
+        "choice": [
+          "Tak mi dajte osem, všetky sú pre mňa.",
+          "Škoda, že už neostal ani jeden."
+        ]
+      },
+      {
+        "tiles": [
+          "Tú",
+          "hviezdu",
+          "To",
+          "je",
+          "pre",
+          "dcérku"
+        ],
+        "distractors": [
+          "Tá",
+          "hviezda",
+          "dcérka"
+        ],
+        "notes": {
+          "tá": "Дайте что? Винительный: tú hviezdu.",
+          "hviezda": "Дайте что? Винительный: hviezdu.",
+          "dcérka": "pre + винительный: pre dcérku."
+        }
+      },
+      {
+        "choice": [
+          "Áno, zjedol som to všetko včera.",
+          "Nie, ďakujem, nič som si nekúpil."
+        ]
+      },
+      {
+        "choice": [
+          "Áno, o dvanástej mám čas.",
+          "Bývam na treťom poschodí."
+        ]
+      },
+      {
+        "choice": [
+          "Dobrý deň, máte otvorené?",
+          "Škoda, že torty vôbec nerobíte."
+        ]
+      }
+    ]
+  },
+  "scene": {
+    "scene": 19,
+    "parts": [
+      {
+        "lines": [
+          1,
+          8
+        ],
+        "questions": [
+          {
+            "q": "Кому Оксана выбирает подарок?",
+            "options": [
+              "Парню, который бегает",
+              "Брату, который плавает",
+              "Коллеге на день рождения"
+            ],
+            "answer": "Парню, который бегает",
+            "note": "Darček pre priateľa. Je blázon do behu."
+          },
+          {
+            "q": "Что случилось со старыми часами после ремонта?",
+            "options": [
+              "Заело стрелку",
+              "Он их потерял",
+              "Села батарейка"
+            ],
+            "answer": "Заело стрелку",
+            "note": "O dva mesiace sa zasekla ručička."
+          }
+        ]
+      },
+      {
+        "lines": [
+          9,
+          16
+        ],
+        "questions": [
+          {
+            "q": "Почему модель с музыкой не нужна?",
+            "options": [
+              "Он слушает музыку с телефона",
+              "Он не любит музыку",
+              "Её нет в магазине"
+            ],
+            "answer": "Он слушает музыку с телефона",
+            "note": "Mobil má pri behu aj tak, počúva hudbu."
+          },
+          {
+            "q": "Как управлять часами в перчатках?",
+            "options": [
+              "Кнопками",
+              "Через сенсорный экран",
+              "Никак"
+            ],
+            "answer": "Кнопками",
+            "note": "Dotykový displej v rukaviciach nefunguje, ale tieto majú aj tlačidlá."
+          },
+          {
+            "q": "Чем отличаются две модели?",
+            "options": [
+              "Размером и батарейкой",
+              "Только цветом",
+              "Ничем"
+            ],
+            "answer": "Размером и батарейкой",
+            "note": "Väčšie vydržia dva týždne, menšie len týždeň."
+          }
+        ]
+      },
+      {
+        "lines": [
+          17,
+          23
+        ],
+        "questions": [
+          {
+            "q": "Что перепутал продавец?",
+            "options": [
+              "Дал часы поменьше",
+              "Дал часы другого цвета",
+              "Назвал не ту цену"
+            ],
+            "answer": "Дал часы поменьше",
+            "note": "Prepáčte, to sú tie menšie."
+          },
+          {
+            "q": "Как можно поменять часы?",
+            "options": [
+              "За 30 дней, с чеком и в коробке",
+              "За две недели, без чека",
+              "Поменять нельзя"
+            ],
+            "answer": "За 30 дней, с чеком и в коробке",
+            "note": "Do tridsiatich dní, s bločkom a v pôvodnej krabici."
+          }
+        ]
+      }
+    ]
+  },
+  "review": {
+    "from": [
+      "s1-3-1",
+      "s1-3-2",
+      "s1-3-3"
+    ]
+  }
+}

@@ -1,0 +1,939 @@
+{
+  "unitId": "s1-3",
+  "lessons": {
+    "s1-3-1": [
+      {
+        "sk": "Dajte mi tento koláč, prosím.",
+        "ru": "Дайте мне этот пирог, пожалуйста.",
+        "targetWords": [
+          "tento",
+          "koláč"
+        ],
+        "gap": {
+          "form": "tento",
+          "baseForm": "tento",
+          "otherForms": [
+            "táto",
+            "toto"
+          ],
+          "noteRu": "koláč — мужской род → tento. táto — женский (táto torta), toto — средний (toto srdce)."
+        }
+      },
+      {
+        "sk": "Táto torta je s jahodami.",
+        "ru": "Этот торт с клубникой.",
+        "targetWords": [
+          "tento",
+          "torta",
+          "jahoda"
+        ],
+        "gap": {
+          "form": "Táto",
+          "baseForm": "tento",
+          "otherForms": [
+            "Tento",
+            "Toto"
+          ],
+          "noteRu": "По-русски «торт» мужского рода, а torta — женского → táto torta."
+        }
+      },
+      {
+        "sk": "Tamtá torta je už predaná.",
+        "ru": "Вон тот торт уже продан.",
+        "targetWords": [
+          "tamten",
+          "torta"
+        ],
+        "gap": {
+          "form": "predaná",
+          "baseForm": "predaný",
+          "otherForms": [
+            "predaný",
+            "predané"
+          ],
+          "noteRu": "torta — женский род → predaná. predaný — мужской, predané — средний."
+        }
+      },
+      {
+        "sk": "Vezmem si dva kúsky.",
+        "ru": "Я возьму два куска.",
+        "skAlternatives": [
+          "Vezmem dva kúsky."
+        ],
+        "ruAlternatives": [
+          "Возьму два куска.",
+          "Я возьму два кусочка."
+        ],
+        "targetWords": [
+          "kúsok"
+        ],
+        "gap": {
+          "form": "kúsky",
+          "baseForm": "kúsok",
+          "otherForms": [
+            "kúskov",
+            "kúsok"
+          ],
+          "noteRu": "После dva — обычное множественное число: dva kúsky. kúskov — после päť и больше (päť kúskov)."
+        }
+      },
+      {
+        "sk": "Koľko stojí jeden medovník?",
+        "ru": "Сколько стоит один пряник?",
+        "targetWords": [
+          "medovník"
+        ],
+        "gap": {
+          "form": "jeden",
+          "baseForm": "jeden",
+          "otherForms": [
+            "jedna",
+            "jedno"
+          ],
+          "noteRu": "medovník — мужской род → jeden. jedna — женский (jedna torta), jedno — средний."
+        }
+      },
+      {
+        "sk": "Medovníky sú hore na poličke.",
+        "ru": "Пряники наверху на полке.",
+        "targetWords": [
+          "medovník",
+          "hore"
+        ],
+        "gap": {
+          "form": "poličke",
+          "baseForm": "polička",
+          "otherForms": [
+            "polička",
+            "poličku"
+          ],
+          "noteRu": "Где? na + местный падеж: na poličke. na poličku — куда? (положить на полку)."
+        }
+      },
+      {
+        "sk": "Tieto zákusky sú s orieškami.",
+        "ru": "Эти пирожные с орешками.",
+        "targetWords": [
+          "tento",
+          "zákusok"
+        ],
+        "gap": {
+          "form": "Tieto",
+          "baseForm": "tento",
+          "otherForms": [
+            "Títo",
+            "Toto"
+          ],
+          "noteRu": "О вещах во множественном числе — tieto. títo — только о мужчинах (títo páni), toto — средний род ед. ч."
+        }
+      },
+      {
+        "sk": "Ku káve si dám zákusok.",
+        "ru": "К кофе я возьму пирожное.",
+        "ruAlternatives": [
+          "К кофе возьму пирожное."
+        ],
+        "targetWords": [
+          "zákusok"
+        ],
+        "gap": {
+          "form": "káve",
+          "baseForm": "káva",
+          "otherForms": [
+            "káva",
+            "kávu"
+          ],
+          "noteRu": "k (ku) + дательный: ku káve. kávu — винительный (dám si kávu)."
+        }
+      },
+      {
+        "sk": "Môžete mi to zabaliť?",
+        "ru": "Можете мне это упаковать?",
+        "ruAlternatives": [
+          "Вы можете мне это упаковать?",
+          "Можете мне это завернуть?"
+        ],
+        "targetWords": [
+          "zabaliť"
+        ],
+        "gap": {
+          "form": "zabaliť",
+          "baseForm": "zabaliť",
+          "otherForms": [
+            "zabalíte",
+            "zabalí"
+          ],
+          "noteRu": "После môžete — неопределённая форма: zabaliť. zabalíte — «вы упакуете»."
+        }
+      },
+      {
+        "sk": "Pokladňa je vedľa dverí.",
+        "ru": "Касса рядом с дверью.",
+        "ruAlternatives": [
+          "Касса возле двери."
+        ],
+        "targetWords": [
+          "pokladňa",
+          "vedľa"
+        ],
+        "gap": {
+          "form": "dverí",
+          "baseForm": "dvere",
+          "otherForms": [
+            "dvere",
+            "dverám"
+          ],
+          "noteRu": "vedľa + родительный: vedľa dverí. dverám — дательный (k dverám — к двери)."
+        }
+      },
+      {
+        "sk": "Na oslavu sme objednali tortu.",
+        "ru": "На праздник мы заказали торт.",
+        "targetWords": [
+          "oslava",
+          "torta"
+        ],
+        "gap": {
+          "form": "tortu",
+          "baseForm": "torta",
+          "otherForms": [
+            "torta",
+            "torty"
+          ],
+          "noteRu": "Заказали что? Винительный: tortu. torty — родительный (kúsok torty) или множественное число."
+        }
+      },
+      {
+        "sk": "Čokoládová torta je najlepšia.",
+        "ru": "Шоколадный торт самый лучший.",
+        "ruAlternatives": [
+          "Шоколадный торт лучше всех."
+        ],
+        "targetWords": [
+          "čokoládový",
+          "torta"
+        ],
+        "gap": {
+          "form": "Čokoládová",
+          "baseForm": "čokoládový",
+          "otherForms": [
+            "Čokoládový",
+            "Čokoládové"
+          ],
+          "noteRu": "torta — женский род → čokoládová."
+        }
+      },
+      {
+        "sk": "Ovocný koláč nie je príliš sladký.",
+        "ru": "Фруктовый пирог не слишком сладкий.",
+        "ruAlternatives": [
+          "Фруктовый пирог не очень сладкий."
+        ],
+        "targetWords": [
+          "ovocný",
+          "koláč"
+        ],
+        "gap": {
+          "form": "sladký",
+          "baseForm": "sladký",
+          "otherForms": [
+            "sladká",
+            "sladké"
+          ],
+          "noteRu": "koláč — мужской род → sladký. sladká — для женского (sladká torta)."
+        }
+      },
+      {
+        "sk": "Mama pečie koláč s jablkami.",
+        "ru": "Мама печёт пирог с яблоками.",
+        "targetWords": [
+          "koláč"
+        ],
+        "gap": {
+          "form": "jablkami",
+          "baseForm": "jablko",
+          "otherForms": [
+            "jablká",
+            "jabĺk"
+          ],
+          "noteRu": "s + творительный: s jablkami. jabĺk — родительный (päť jabĺk)."
+        }
+      },
+      {
+        "sk": "Deti majú rady jahody.",
+        "ru": "Дети любят клубнику.",
+        "targetWords": [
+          "jahoda"
+        ],
+        "gap": {
+          "form": "rady",
+          "baseForm": "rád",
+          "otherForms": [
+            "radi",
+            "rád"
+          ],
+          "noteRu": "deti → majú rady. radi — о мужчинах (chlapci majú radi), rád — он один."
+        }
+      },
+      {
+        "sk": "Kto sedí vedľa teba?",
+        "ru": "Кто сидит рядом с тобой?",
+        "targetWords": [
+          "vedľa"
+        ],
+        "gap": {
+          "form": "teba",
+          "baseForm": "ty",
+          "otherForms": [
+            "tebe",
+            "tebou"
+          ],
+          "noteRu": "vedľa + родительный: vedľa teba. tebou — творительный (s tebou)."
+        }
+      },
+      {
+        "sk": "Na oslave bolo veľa ľudí.",
+        "ru": "На празднике было много людей.",
+        "targetWords": [
+          "oslava"
+        ],
+        "gap": {
+          "form": "bolo",
+          "baseForm": "byť",
+          "otherForms": [
+            "boli",
+            "bola"
+          ],
+          "noteRu": "С veľa глагол в среднем роде ед. числа: bolo veľa ľudí, как «было много людей»."
+        }
+      }
+    ],
+    "s1-3-2": [
+      {
+        "sk": "Hľadám darček pre kamaráta.",
+        "ru": "Я ищу подарок для друга.",
+        "ruAlternatives": [
+          "Ищу подарок для друга.",
+          "Я ищу подарок другу.",
+          "Ищу подарок другу."
+        ],
+        "targetWords": [
+          "hľadať",
+          "darček"
+        ],
+        "gap": {
+          "form": "kamaráta",
+          "baseForm": "kamarát",
+          "otherForms": [
+            "kamarát",
+            "kamarátovi"
+          ],
+          "noteRu": "pre + винительный: pre kamaráta. kamarátovi — дательный (dám kamarátovi)."
+        }
+      },
+      {
+        "sk": "Neviem si vybrať darček pre mamu.",
+        "ru": "Не могу выбрать подарок для мамы.",
+        "skAlternatives": [
+          "Neviem vybrať darček pre mamu."
+        ],
+        "ruAlternatives": [
+          "Не могу выбрать подарок маме.",
+          "Я не могу выбрать подарок для мамы."
+        ],
+        "targetWords": [
+          "vybrať si",
+          "darček"
+        ],
+        "gap": {
+          "form": "mamu",
+          "baseForm": "mama",
+          "otherForms": [
+            "mama",
+            "mame"
+          ],
+          "noteRu": "pre + винительный: pre mamu. mame — дательный (dám mame)."
+        }
+      },
+      {
+        "sk": "Tieto hodinky sú príliš drahé.",
+        "ru": "Эти часы слишком дорогие.",
+        "targetWords": [
+          "hodinky"
+        ],
+        "gap": {
+          "form": "drahé",
+          "baseForm": "drahý",
+          "otherForms": [
+            "drahí",
+            "drahá"
+          ],
+          "noteRu": "hodinky — только во множественном числе, вещь → drahé. drahí — о мужчинах."
+        }
+      },
+      {
+        "sk": "Hodinky sa po roku pokazili.",
+        "ru": "Через год часы сломались.",
+        "ruAlternatives": [
+          "Часы через год сломались."
+        ],
+        "targetWords": [
+          "hodinky",
+          "pokaziť sa"
+        ],
+        "gap": {
+          "form": "pokazili",
+          "baseForm": "pokaziť sa",
+          "otherForms": [
+            "pokazila",
+            "pokazilo"
+          ],
+          "noteRu": "hodinky — только во множественном числе, как «часы» → pokazili sa."
+        }
+      },
+      {
+        "sk": "Dala som hodinky opraviť.",
+        "ru": "Я отдала часы в ремонт.",
+        "targetWords": [
+          "hodinky",
+          "opraviť"
+        ],
+        "gap": {
+          "form": "opraviť",
+          "baseForm": "opraviť",
+          "otherForms": [
+            "opravila",
+            "opravím"
+          ],
+          "noteRu": "«Отдать в ремонт» — dať opraviť: dať + неопределённая форма. opravila som — я починила сама."
+        }
+      },
+      {
+        "sk": "Batéria vydrží dva týždne.",
+        "ru": "Батарейки хватает на две недели.",
+        "ruAlternatives": [
+          "Батарейка держится две недели.",
+          "Батарея держится две недели."
+        ],
+        "targetWords": [
+          "batéria",
+          "vydržať"
+        ],
+        "gap": {
+          "form": "týždne",
+          "baseForm": "týždeň",
+          "otherForms": [
+            "týždňov",
+            "týždeň"
+          ],
+          "noteRu": "После dva — обычное множественное число: dva týždne. týždňov — после päť и больше."
+        }
+      },
+      {
+        "sk": "Telefón nabíjam každý večer.",
+        "ru": "Я заряжаю телефон каждый вечер.",
+        "ruAlternatives": [
+          "Телефон я заряжаю каждый вечер."
+        ],
+        "targetWords": [
+          "nabíjať"
+        ],
+        "gap": {
+          "form": "každý",
+          "baseForm": "každý",
+          "otherForms": [
+            "každú",
+            "každé"
+          ],
+          "noteRu": "večer — мужской род → každý večer. každú — женский (každú noc), každé — средний (každé ráno)."
+        }
+      },
+      {
+        "sk": "Stlačte toto tlačidlo.",
+        "ru": "Нажмите эту кнопку.",
+        "ruAlternatives": [
+          "Нажмите на эту кнопку."
+        ],
+        "targetWords": [
+          "tlačidlo"
+        ],
+        "gap": {
+          "form": "toto",
+          "baseForm": "tento",
+          "otherForms": [
+            "táto",
+            "tento"
+          ],
+          "noteRu": "«Кнопка» женского рода, а tlačidlo — среднего → toto tlačidlo."
+        }
+      },
+      {
+        "sk": "Aký je medzi nimi rozdiel?",
+        "ru": "Какая между ними разница?",
+        "ruAlternatives": [
+          "В чём между ними разница?"
+        ],
+        "targetWords": [
+          "rozdiel"
+        ],
+        "gap": {
+          "form": "Aký",
+          "baseForm": "aký",
+          "otherForms": [
+            "Aká",
+            "Aké"
+          ],
+          "noteRu": "«Разница» женского рода, а rozdiel — мужского → aký rozdiel."
+        }
+      },
+      {
+        "sk": "Máme rovnaké hodinky!",
+        "ru": "У нас одинаковые часы!",
+        "targetWords": [
+          "rovnaký",
+          "hodinky"
+        ],
+        "gap": {
+          "form": "rovnaké",
+          "baseForm": "rovnaký",
+          "otherForms": [
+            "rovnakí",
+            "rovnaký"
+          ],
+          "noteRu": "hodinky — вещь во множественном числе → rovnaké. rovnakí — о мужчинах."
+        }
+      },
+      {
+        "sk": "Tento model je o stovku drahší.",
+        "ru": "Эта модель на сотню дороже.",
+        "targetWords": [
+          "drahší"
+        ],
+        "gap": {
+          "form": "drahší",
+          "baseForm": "drahý",
+          "otherForms": [
+            "drahý",
+            "drahšia"
+          ],
+          "noteRu": "«Дороже» — сравнительная степень: drahší. drahý — просто дорогой. model — мужской род, drahšia — для женского."
+        }
+      },
+      {
+        "sk": "Môžem ich vymeniť do tridsiatich dní?",
+        "ru": "Могу я поменять их в течение тридцати дней?",
+        "ruAlternatives": [
+          "Можно поменять их в течение тридцати дней?",
+          "Я могу поменять их в течение тридцати дней?"
+        ],
+        "targetWords": [
+          "vymeniť"
+        ],
+        "gap": {
+          "form": "dní",
+          "baseForm": "deň",
+          "otherForms": [
+            "dni",
+            "dňoch"
+          ],
+          "noteRu": "do + родительный: do tridsiatich dní. dni — именительный (tri dni)."
+        }
+      },
+      {
+        "sk": "Bloček je v krabici.",
+        "ru": "Чек в коробке.",
+        "targetWords": [
+          "bloček",
+          "krabica"
+        ],
+        "gap": {
+          "form": "krabici",
+          "baseForm": "krabica",
+          "otherForms": [
+            "krabica",
+            "krabicu"
+          ],
+          "noteRu": "Где? v + местный: v krabici. do krabice — куда? (в коробку)."
+        }
+      },
+      {
+        "sk": "Vymeníme vám to len s bločkom.",
+        "ru": "Мы поменяем вам это только с чеком.",
+        "ruAlternatives": [
+          "Поменяем вам это только с чеком."
+        ],
+        "targetWords": [
+          "vymeniť",
+          "bloček"
+        ],
+        "gap": {
+          "form": "bločkom",
+          "baseForm": "bloček",
+          "otherForms": [
+            "bloček",
+            "bločky"
+          ],
+          "noteRu": "s + творительный: s bločkom."
+        }
+      },
+      {
+        "sk": "Kúpila mu športové hodinky.",
+        "ru": "Она купила ему спортивные часы.",
+        "ruAlternatives": [
+          "Купила ему спортивные часы."
+        ],
+        "targetWords": [
+          "športový",
+          "hodinky"
+        ],
+        "gap": {
+          "form": "mu",
+          "baseForm": "on",
+          "otherForms": [
+            "ho",
+            "on"
+          ],
+          "noteRu": "Купила кому? Дательный: mu. ho — кого? (vidím ho)."
+        }
+      },
+      {
+        "sk": "Ktoré hodinky sa ti páčia?",
+        "ru": "Какие часы тебе нравятся?",
+        "targetWords": [
+          "hodinky"
+        ],
+        "gap": {
+          "form": "páčia",
+          "baseForm": "páčiť sa",
+          "otherForms": [
+            "páči",
+            "páčim"
+          ],
+          "noteRu": "hodinky — множественное число → páčia sa. páči sa — об одном предмете."
+        }
+      },
+      {
+        "sk": "Brat hľadá športovú bundu.",
+        "ru": "Брат ищет спортивную куртку.",
+        "targetWords": [
+          "hľadať",
+          "športový"
+        ],
+        "gap": {
+          "form": "športovú",
+          "baseForm": "športový",
+          "otherForms": [
+            "športová",
+            "športové"
+          ],
+          "noteRu": "Ищет что? Винительный: športovú bundu. športová — именительный."
+        }
+      }
+    ],
+    "s1-3-3": [
+      {
+        "sk": "Môžem si vyskúšať tieto topánky?",
+        "ru": "Можно примерить эти туфли?",
+        "skAlternatives": [
+          "Môžem vyskúšať tieto topánky?"
+        ],
+        "ruAlternatives": [
+          "Можно мне примерить эти туфли?",
+          "Можно примерить эти ботинки?",
+          "Могу я примерить эти туфли?"
+        ],
+        "targetWords": [
+          "vyskúšať si",
+          "topánky"
+        ],
+        "gap": {
+          "form": "tieto",
+          "baseForm": "tento",
+          "otherForms": [
+            "títo",
+            "toto"
+          ],
+          "noteRu": "О вещах во множественном числе — tieto. títo — только о мужчинах."
+        }
+      },
+      {
+        "sk": "Kabínka je vzadu vľavo.",
+        "ru": "Примерочная сзади слева.",
+        "targetWords": [
+          "kabínka"
+        ]
+      },
+      {
+        "sk": "Máte túto sukňu vo väčšej veľkosti?",
+        "ru": "У вас есть эта юбка большего размера?",
+        "ruAlternatives": [
+          "Эта юбка есть у вас большего размера?"
+        ],
+        "targetWords": [
+          "sukňa",
+          "veľkosť"
+        ],
+        "gap": {
+          "form": "túto",
+          "baseForm": "tento",
+          "otherForms": [
+            "táto",
+            "tejto"
+          ],
+          "noteRu": "máte + винительный: túto sukňu. táto — именительный (táto sukňa je pekná)."
+        }
+      },
+      {
+        "sk": "Akú máte veľkosť?",
+        "ru": "Какой у вас размер?",
+        "targetWords": [
+          "veľkosť"
+        ],
+        "gap": {
+          "form": "Akú",
+          "baseForm": "aký",
+          "otherForms": [
+            "Aká",
+            "Aký"
+          ],
+          "noteRu": "«Размер» мужского рода, а veľkosť — женского. máte + винительный: akú veľkosť."
+        }
+      },
+      {
+        "sk": "Toto tričko je mi malé.",
+        "ru": "Эта футболка мне мала.",
+        "targetWords": [
+          "tričko"
+        ],
+        "gap": {
+          "form": "malé",
+          "baseForm": "malý",
+          "otherForms": [
+            "malá",
+            "malý"
+          ],
+          "noteRu": "tričko — средний род → malé. malá — для женского (malá sukňa)."
+        }
+      },
+      {
+        "sk": "Nohavice sú trochu dlhé.",
+        "ru": "Брюки немного длинные.",
+        "ruAlternatives": [
+          "Брюки немного длинноваты.",
+          "Брюки чуть длинные."
+        ],
+        "targetWords": [
+          "nohavice"
+        ],
+        "gap": {
+          "form": "dlhé",
+          "baseForm": "dlhý",
+          "otherForms": [
+            "dlhá",
+            "dlhí"
+          ],
+          "noteRu": "nohavice — только во множественном числе, вещь → dlhé."
+        }
+      },
+      {
+        "sk": "Dnes je na všetko zľava.",
+        "ru": "Сегодня на всё скидка.",
+        "targetWords": [
+          "zľava"
+        ],
+        "gap": {
+          "form": "všetko",
+          "baseForm": "všetko",
+          "otherForms": [
+            "všetkom",
+            "všetkého"
+          ],
+          "noteRu": "Скидка на что? na + винительный: na všetko. všetkom — местный (o všetkom)."
+        }
+      },
+      {
+        "sk": "Bunda je v zľave.",
+        "ru": "Куртка со скидкой.",
+        "ruAlternatives": [
+          "Куртка на скидке."
+        ],
+        "targetWords": [
+          "bunda",
+          "zľava"
+        ],
+        "gap": {
+          "form": "zľave",
+          "baseForm": "zľava",
+          "otherForms": [
+            "zľava",
+            "zľavu"
+          ],
+          "noteRu": "«Со скидкой» — v zľave: v + местный."
+        }
+      },
+      {
+        "sk": "Tieto šaty stoja osemdesiat eur.",
+        "ru": "Это платье стоит восемьдесят евро.",
+        "targetWords": [
+          "šaty"
+        ],
+        "gap": {
+          "form": "stoja",
+          "baseForm": "stáť",
+          "otherForms": [
+            "stojí",
+            "stojím"
+          ],
+          "noteRu": "šaty (платье) — всегда во множественном числе → stoja, хотя платье одно."
+        }
+      },
+      {
+        "sk": "Modré šaty ti veľmi pristanú.",
+        "ru": "Синее платье тебе очень идёт.",
+        "targetWords": [
+          "šaty"
+        ],
+        "gap": {
+          "form": "ti",
+          "baseForm": "ty",
+          "otherForms": [
+            "ťa",
+            "ty"
+          ],
+          "noteRu": "Идёт кому? Дательный: ti. ťa — кого? (vidím ťa)."
+        }
+      },
+      {
+        "sk": "Nemáte niečo lacnejšie?",
+        "ru": "У вас нет чего-нибудь подешевле?",
+        "ruAlternatives": [
+          "Нет ли у вас чего-нибудь подешевле?"
+        ],
+        "targetWords": [
+          "lacný"
+        ],
+        "gap": {
+          "form": "lacnejšie",
+          "baseForm": "lacný",
+          "otherForms": [
+            "lacnejší",
+            "lacnejšia"
+          ],
+          "noteRu": "niečo — средний род → lacnejšie."
+        }
+      },
+      {
+        "sk": "Topánky sú drahé, ale kvalitné.",
+        "ru": "Туфли дорогие, но качественные.",
+        "ruAlternatives": [
+          "Ботинки дорогие, но качественные."
+        ],
+        "targetWords": [
+          "topánky",
+          "drahý"
+        ],
+        "gap": {
+          "form": "kvalitné",
+          "baseForm": "kvalitný",
+          "otherForms": [
+            "kvalitní",
+            "kvalitná"
+          ],
+          "noteRu": "topánky — вещи во множественном числе → kvalitné. kvalitní — о мужчинах."
+        }
+      },
+      {
+        "sk": "Nemám pri sebe hotovosť.",
+        "ru": "У меня нет с собой наличных.",
+        "targetWords": [
+          "hotovosť"
+        ],
+        "gap": {
+          "form": "sebe",
+          "baseForm": "sebe",
+          "otherForms": [
+            "seba",
+            "sebou"
+          ],
+          "noteRu": "«С собой» — pri sebe: pri + местный."
+        }
+      },
+      {
+        "sk": "Môžem zaplatiť kartou?",
+        "ru": "Можно заплатить картой?",
+        "ruAlternatives": [
+          "Можно оплатить картой?",
+          "Могу я заплатить картой?",
+          "Я могу заплатить картой?"
+        ],
+        "targetWords": [
+          "karta"
+        ],
+        "gap": {
+          "form": "kartou",
+          "baseForm": "karta",
+          "otherForms": [
+            "karta",
+            "kartu"
+          ],
+          "noteRu": "Чем? Творительный: kartou."
+        }
+      },
+      {
+        "sk": "Na drahú bundu nemám peniaze.",
+        "ru": "На дорогую куртку у меня нет денег.",
+        "ruAlternatives": [
+          "У меня нет денег на дорогую куртку."
+        ],
+        "targetWords": [
+          "drahý",
+          "bunda",
+          "peniaze"
+        ],
+        "gap": {
+          "form": "peniaze",
+          "baseForm": "peniaze",
+          "otherForms": [
+            "peňazí",
+            "peniazmi"
+          ],
+          "noteRu": "По-русски «нет денег» — родительный, а по-словацки после nemám — винительный: nemám peniaze."
+        }
+      },
+      {
+        "sk": "Svetlé nohavice sú veľmi pekné.",
+        "ru": "Светлые брюки очень красивые.",
+        "targetWords": [
+          "svetlý",
+          "nohavice"
+        ],
+        "gap": {
+          "form": "Svetlé",
+          "baseForm": "svetlý",
+          "otherForms": [
+            "Svetlí",
+            "Svetlá"
+          ],
+          "noteRu": "nohavice — вещь во множественном числе → svetlé. svetlí — о мужчинах."
+        }
+      },
+      {
+        "sk": "Kúpila som dve lacné tričká.",
+        "ru": "Я купила две дешёвые футболки.",
+        "targetWords": [
+          "lacný",
+          "tričko"
+        ],
+        "gap": {
+          "form": "dve",
+          "baseForm": "dva",
+          "otherForms": [
+            "dva",
+            "dvoch"
+          ],
+          "noteRu": "tričko — средний род → dve tričká. dva — для мужского рода (dva koláče)."
+        }
+      }
+    ]
+  }
+}
