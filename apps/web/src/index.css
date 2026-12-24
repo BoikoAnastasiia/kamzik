@@ -49,30 +49,21 @@ body {
 .mascot-music-slow .mascot-head { animation: mascot-groove 2.6s ease-in-out infinite; }
 .mascot-music-slow .mascot-body { animation: mascot-breathe 1.3s ease-in-out infinite; }
 @keyframes mascot-groove { 0%,100% { transform: rotate(-8deg) } 25%,75% { transform: translateY(2.5px) } 50% { transform: rotate(8deg) } }
-/* Letters of the scenes: a tile gathers speed, flips and softly settles, 6.4 s for there and back.
-   The sound wave behind runs only while the recording plays. */
-.letters-tile { animation: letters-turn 6.4s infinite; }
-.letters-sk { animation: letters-sk 6.4s step-end infinite; }
-.letters-ru { opacity: 0; animation: letters-ru 6.4s step-end infinite; }
+/* Letters of the scenes: a card turns over, gathering speed and softly settling. The sound wave behind
+   runs only while the recording plays. */
+.letters-tile { perspective: 420px; }
+.letters-card { transform-style: preserve-3d; transition: transform 1s cubic-bezier(.5,0,.15,1); }
+.letters-turned { transform: rotateY(180deg); }
+.letters-face { -webkit-backface-visibility: hidden; backface-visibility: hidden; }
+.letters-face + .letters-face { transform: rotateY(180deg); }
 .letters-sound { transform: scaleY(.07); transition: transform .6s cubic-bezier(.3,0,.2,1); }
 .letters-sound.letters-playing { transform: scaleY(1); }
 .letters-wave { animation: letters-run 7s linear infinite paused; }
 .letters-voice { animation: letters-voice 2.6s ease-in-out infinite paused; }
 .letters-playing .letters-wave, .letters-playing .letters-voice { animation-play-state: running; }
-@keyframes letters-turn {
-  0%,37% { transform: scale(1); animation-timing-function: cubic-bezier(.6,0,.9,.5) }
-  43% { transform: scale(0,1.06); animation-timing-function: cubic-bezier(.1,.6,.3,1) }
-  49% { transform: scale(1.07,.98); animation-timing-function: ease-in-out }
-  54%,87% { transform: scale(1); animation-timing-function: cubic-bezier(.6,0,.9,.5) }
-  93% { transform: scale(0,1.06); animation-timing-function: cubic-bezier(.1,.6,.3,1) }
-  97.5% { transform: scale(1.07,.98); animation-timing-function: ease-in-out }
-  100% { transform: scale(1) }
-}
-@keyframes letters-sk { 0% { opacity: 1 } 43% { opacity: 0 } 93%,100% { opacity: 1 } }
-@keyframes letters-ru { 0% { opacity: 0 } 43% { opacity: 1 } 93%,100% { opacity: 0 } }
 @keyframes letters-run { to { transform: translateX(-50%) } }
 @keyframes letters-voice { 0%,100% { transform: scaleY(1) } 22% { transform: scaleY(.8) } 45% { transform: scaleY(1.04) } 70% { transform: scaleY(.72) } }
-@media (prefers-reduced-motion: reduce) { .letters-tile, .letters-tile *, .letters-wave, .letters-voice { animation: none !important; } }
+@media (prefers-reduced-motion: reduce) { .letters-wave, .letters-voice { animation: none !important; } }
 /* Faces in dialogs: blinking and glancing about; the speaker's mouth and brows move, the listener nods. */
 .persona { overflow: hidden; }
 .persona-head { transform-origin: 50px 82px; animation: persona-idle 4.4s ease-in-out infinite; }

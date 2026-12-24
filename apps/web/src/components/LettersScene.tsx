@@ -1,5 +1,7 @@
-// Listening to a scene: Slovak letters keep turning into the Russian ones that sound the same. Behind
-// them is the sound: a solid wave that runs while it plays and sinks to a thin line when it stops.
+import { useEffect, useState } from 'react';
+
+// Listening to a scene: Slovak letters turn into the Russian ones that sound the same, only one at a
+// time and in no particular order, so that the row stays calm. Behind them is the sound: a solid wave that runs while it plays and sinks to a thin line when it stops.
 // Animated in index.css (letters-*).
 const LETTERS = [
   { sk: 'Š', ru: 'Ш', color: '#E0525B' },
@@ -24,7 +26,30 @@ const WAVES = [
   { d: wavePath(8, 3, 0.45), seconds: 4.5, opacity: 0.4 },
 ];
 
+/** Which letters show their Russian side now. */
+function useTurning() {
+  const [russian, setRussian] = useState<number[]>([]);
+  useEffect(() => {
+    if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    let recent: number[] = [];
+    let timer = 0;
+    const next = (wait: number) => {
+      timer = window.setTimeout(() => {
+        const free = LETTERS.map((_, i) => i).filter((i) => !recent.includes(i));
+        const pick = free[Math.floor(Math.random() * free.length)];
+        recent = [...recent, pick].slice(-2);
+        setRussian((now) => (now.includes(pick) ? now.filter((i) => i !== pick) : [...now, pick]));
+        next(1700 + Math.random() * 900);
+      }, wait);
+    };
+    next(1000);
+    return () => clearTimeout(timer);
+  }, []);
+  return russian;
+}
+
 export function LettersScene({ playing }: { playing: boolean }) {
+  const russian = useTurning();
   return (
     <div
       className="relative mb-3 flex h-24 items-center justify-center gap-2 overflow-hidden rounded-xl bg-sky-50 sm:mb-4 sm:h-28 sm:gap-4"
@@ -45,20 +70,21 @@ export function LettersScene({ playing }: { playing: boolean }) {
           ))}
         </div>
       </div>
-      {LETTERS.map((l, i) => {
-        // One runs after another; the delay is negative so that the first turn comes soon.
-        const style = { animationDelay: `${i * 0.18 - 1.8}s` };
-        return (
-          <div
-            key={l.sk}
-            className="letters-tile relative h-14 w-12 rounded-xl border-2 bg-white font-extrabold sm:h-16 sm:w-14"
-            style={{ ...style, borderColor: l.color, color: l.color }}
-          >
-            <span className="letters-sk absolute inset-0 flex items-center justify-center text-3xl" style={style}>{l.sk}</span>
-            <span className={`letters-ru absolute inset-0 flex items-center justify-center ${l.ru.length > 1 ? 'text-xl' : 'text-3xl'}`} style={style}>{l.ru}</span>
+      {LETTERS.map((l, i) => (
+        <div key={l.sk} className="letters-tile relative h-14 w-12 sm:h-16 sm:w-14">
+          <div className={`letters-card absolute inset-0 ${russian.includes(i) ? 'letters-turned' : ''}`}>
+            {[l.sk, l.ru].map((text) => (
+              <span
+                key={text}
+                className={`letters-face absolute inset-0 flex items-center justify-center rounded-xl border-2 bg-white font-extrabold ${text.length > 1 ? 'text-xl' : 'text-3xl'}`}
+                style={{ borderColor: l.color, color: l.color }}
+              >
+                {text}
+              </span>
+            ))}
           </div>
-        );
-      })}
+        </div>
+      ))}
     </div>
   );
 }
