@@ -6,12 +6,14 @@ import { Speaker } from '../../components/Speaker';
 import { shuffleSeeded } from '../../components/util';
 import { AFTER_SOUND, playLine, speak } from '../../speech';
 import { Bubble } from './Typing';
+import { isHole } from '../retry';
 import { DialogContext } from './Dialog';
 import { Middle, Title, exerciseCls, type ExerciseProps } from './types';
 
-export function WordBank({ ex, checked, answer, onChange }: ExerciseProps<'word_bank'>) {
+/** `retry`: the right words of the last try are in place, the others are empty places. */
+export function WordBank({ ex, checked, answer, onChange, retry }: ExerciseProps<'word_bank'> & { retry: boolean }) {
   // Tiles are identified by index, because the same word can appear twice.
-  const tiles = useMemo(() => shuffleSeeded([...ex.answer, ...ex.distractors], ex.id), [ex]);
+  const tiles = useMemo(() => wordBankTiles(ex), [ex]);
   const chosen: number[] = useMemo(() => (Array.isArray(answer) ? (answer as unknown as string[]).map(Number) : []), [answer]);
   // The player gets the words; the tile indexes are kept in data attributes.
   const emit = (idx: number[]) => onChange(idx.length ? (idx.map(String) as string[]) : null);
@@ -38,9 +40,13 @@ export function WordBank({ ex, checked, answer, onChange }: ExerciseProps<'word_
 
   const add = (i: number) => {
     if (slovakTiles && ex.mode !== 'dialog') speak(tiles[i]);
-    emit([...chosen, i]);
+    const at = chosen.findIndex(isHole);
+    emit(at < 0 ? [...chosen, i] : chosen.map((c, j) => (j === at ? i : c)));
   };
-  const remove = (i: number) => emit(chosen.filter((c) => c !== i));
+  // On a retry a word sent back leaves its place empty, so the next one lands there.
+  // Tapping an empty place removes it.
+  const remove = (i: number) =>
+    emit(retry && !isHole(i) ? chosen.map((c) => (c === i ? Math.min(0, ...chosen) - 1 : c)) : chosen.filter((c) => c !== i));
   // Chosen tiles can be dragged into another order (mouse or finger). A tap without
   // moving is still a click, which sends the tile back.
   const sensors = useSensors(useSensor(PointerSensor, { activationConstraint: { distance: 6 } }));
@@ -51,6 +57,7 @@ export function WordBank({ ex, checked, answer, onChange }: ExerciseProps<'word_
 
   const tileCls =
     'rounded-xl border-2 border-b-4 border-slate-200 bg-surface px-2.5 py-1.5 text-base font-semibold active:translate-y-0.5 active:border-b-2 sm:px-3 sm:py-2 sm:text-lg';
+  const holeCls = 'w-16 rounded-xl border-2 border-dashed border-sky-400 bg-sky-50 px-2.5 py-1.5 text-base sm:w-20 sm:px-3 sm:py-2 sm:text-lg';
   const rowCls = 'flex flex-wrap content-start gap-1.5 sm:gap-2';
   // Takes the height of the full answer (plus one spare word) from the start, so the tiles
   // below stay where they are while words move up.
@@ -91,7 +98,7 @@ export function WordBank({ ex, checked, answer, onChange }: ExerciseProps<'word_
             </div>
             <div className={rowCls}>
             {chosen.map((i) => (
-              <ChosenTile key={i} id={i} text={tiles[i]} disabled={checked} onClick={() => remove(i)} className={tileCls} lang={slovakTiles ? 'sk' : 'ru'} />
+              <ChosenTile key={i} id={i} text={tiles[i]} disabled={checked} onClick={() => remove(i)} className={isHole(i) ? holeCls : tileCls} lang={slovakTiles ? 'sk' : 'ru'} />
             ))}
             </div>
           </div>
@@ -133,7 +140,8 @@ function ChosenTile({
   lang,
 }: {
   id: number;
-  text: string;
+  /** Undefined for an empty place. */
+  text?: string;
   disabled: boolean;
   onClick: () => void;
   className: string;
@@ -151,14 +159,20 @@ function ChosenTile({
       className={`${className} ${disabled ? '' : 'touch-none'} ${isDragging ? 'relative z-10 cursor-grabbing shadow-lg' : ''}`}
       {...attributes}
       {...listeners}
+      aria-label={text ? undefined : 'Пустое место: выберите слово'}
     >
-      {text}
+      {text ?? '\u00a0'}
     </button>
   );
 }
 
+type Bank = { answer: string[]; distractors: string[]; id: string };
+
+/** All tiles in the order they are shown. */
+export const wordBankTiles = (ex: Bank): string[] => shuffleSeeded([...ex.answer, ...ex.distractors], ex.id);
+
 /** The words of a word-bank answer, from the tile indexes it stores. */
-export function wordBankWords(ex: { answer: string[]; distractors: string[]; id: string }, answer: string[]): string[] {
-  const tiles = shuffleSeeded([...ex.answer, ...ex.distractors], ex.id);
+export function wordBankWords(ex: Bank, answer: string[]): string[] {
+  const tiles = wordBankTiles(ex);
   return answer.map((i) => tiles[Number(i)]);
 }

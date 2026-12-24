@@ -7,12 +7,13 @@ import { Feedback } from './Feedback';
 import { MatchPairs } from './exercises/MatchPairs';
 import { MultipleChoice } from './exercises/MultipleChoice';
 import { FillGap, ListenType, TranslateRuSk, TranslateSkRu } from './exercises/Typing';
-import { WordBank, wordBankWords } from './exercises/WordBank';
+import { WordBank, wordBankTiles, wordBankWords } from './exercises/WordBank';
 import { GapChoice, SpellChoice } from './exercises/Choice';
 import { ListenQuestion } from './exercises/Dialog';
 import { Icon } from '../components/Icon';
 import { needsListening, pauseListening, withoutListening } from './listening';
 import { clearSession, loadSession, saveSession } from './session';
+import { isHole, keepRight } from './retry';
 import { ScrollHint } from './ScrollHint';
 
 export interface SessionStats {
@@ -64,6 +65,8 @@ export function LessonPlayer({
   const [seen, setSeen] = useState<Set<string>>(new Set(saved?.seen));
   // Exercises already missed once only because of accents: the next accent slip counts.
   const [accentSlips, setAccentSlips] = useState<Set<string>>(new Set(saved?.accentSlips));
+  // A missed tile exercise comes back with the right words already in place.
+  const [kept, setKept] = useState<Record<string, string[]>>(saved?.kept ?? {});
   const main = useRef<HTMLElement>(null);
   const sheet = useRef<HTMLDivElement>(null);
   const footer = useRef<HTMLElement>(null);
@@ -82,9 +85,9 @@ export function LessonPlayer({
     if (over.current) return;
     saveSession({
       id: sessionId, total, queue, step, answer, fb,
-      mistakes: [...mistakes], seen: [...seen], accentSlips: [...accentSlips],
+      mistakes: [...mistakes], seen: [...seen], accentSlips: [...accentSlips], kept,
     });
-  }, [sessionId, total, queue, step, answer, fb, mistakes, seen, accentSlips]);
+  }, [sessionId, total, queue, step, answer, fb, mistakes, seen, accentSlips, kept]);
 
   // The feedback slides over the exercise, so nothing moves on "Проверить". Only when it
   // hides the learner's answer, the exercise scrolls up to show it.
@@ -113,8 +116,11 @@ export function LessonPlayer({
     onExit();
   };
 
+  // Every empty place must be filled (or removed) first.
+  const ready = answer !== null && !(ex?.type === 'word_bank' && (answer as string[]).some(isHole));
+
   const check = useCallback(() => {
-    if (!ex || answer === null || fb) return;
+    if (!ex || answer === null || !ready || fb) return;
     const a = ex.type === 'word_bank' ? wordBankWords(ex, answer as string[]) : answer;
     let result = evaluate(ex, a, extraAnswers[ex.id]);
     if (result.verdict === 'accents') {
@@ -129,7 +135,7 @@ export function LessonPlayer({
       if (ex.words.length) recordWords(ex.words, lessonOf(ex), right);
     }
     if (!right) setMistakes(new Set(mistakes).add(ex.id));
-  }, [ex, answer, fb, extraAnswers, seen, mistakes, recordWords, accentSlips]);
+  }, [ex, answer, ready, fb, extraAnswers, seen, mistakes, recordWords, accentSlips]);
 
   const next = useCallback(() => {
     if (!fb) return;
@@ -137,18 +143,25 @@ export function LessonPlayer({
     // A missed step goes to the end of the queue; a missed dialog step is asked again
     // right away, so the conversation goes on only once it is answered. Both count as mistakes.
     const q = fb.verdict === 'correct' ? rest : isDialogStep(ex) ? [ex, ...rest] : [...rest, ex];
+    let nextKept = kept;
+    if (fb.verdict !== 'correct' && ex.type === 'word_bank') {
+      const { [ex.id]: _, ...others } = kept;
+      const start = keepRight(wordBankTiles(ex), answer as string[], [...ex.acceptedAnswers, ...(extraAnswers[ex.id] ?? [])]);
+      nextKept = start ? { ...others, [ex.id]: start } : others;
+      setKept(nextKept);
+    }
     setFb(null);
-    setAnswer(null);
+    setAnswer((q[0] && nextKept[q[0].id]) ?? null);
     setStep((n) => n + 1);
     if (q.length === 0) finish();
     else setQueue(q);
-  }, [fb, queue, ex, finish]);
+  }, [fb, queue, ex, answer, kept, extraAnswers, finish]);
 
   // "Не могу слушать": skip this and every other listening exercise, and keep them away for 15 minutes.
   const cantListen = () => {
     pauseListening();
     const q = queue.filter((e) => !needsListening(e));
-    setAnswer(null);
+    setAnswer((q[0] && kept[q[0].id]) ?? null);
     if (q.length === 0) finish();
     else setQueue(q);
   };
@@ -213,7 +226,7 @@ export function LessonPlayer({
         {ex.type === 'translate_sk_ru' && <TranslateSkRu ex={ex} {...props} />}
         {ex.type === 'listen_type' && <ListenType ex={ex} {...props} />}
         {ex.type === 'fill_gap' && <FillGap ex={ex} {...props} />}
-        {ex.type === 'word_bank' && <WordBank ex={ex} {...props} />}
+        {ex.type === 'word_bank' && <WordBank ex={ex} {...props} retry={!!kept[ex.id]} />}
         {ex.type === 'gap_choice' && <GapChoice ex={ex} {...props} />}
         {ex.type === 'spell_choice' && <SpellChoice ex={ex} {...props} />}
         {ex.type === 'listen_question' && <ListenQuestion ex={ex} {...props} />}
@@ -238,7 +251,7 @@ export function LessonPlayer({
             {ex.type !== 'match_pairs' && (
               <button
                 type="button"
-                disabled={answer === null}
+                disabled={!ready}
                 onClick={check}
                 className="btn w-full border-brand-dark bg-brand text-white sm:ml-auto sm:w-auto sm:min-w-48"
               >

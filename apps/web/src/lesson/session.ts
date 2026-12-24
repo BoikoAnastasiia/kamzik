@@ -16,6 +16,8 @@ export interface LessonSession {
   mistakes: string[];
   seen: string[];
   accentSlips: string[];
+  /** Right words kept for the next try, by exercise id (see retry.ts). */
+  kept?: Record<string, string[]>;
 }
 
 export function loadSession(id: string): LessonSession | null {
