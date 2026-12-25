@@ -24,6 +24,13 @@ body {
 @utility animate-shake { animation: shake 0.25s ease-in-out 2; }
 @keyframes pop { 0% { transform: scale(.8); opacity: 0 } 100% { transform: scale(1); opacity: 1 } }
 @utility animate-pop { animation: pop 0.2s ease-out; }
+/* "Leave the lesson?": fades in, the sheet comes up from the bottom. */
+@keyframes leave-fade { from { opacity: 0 } }
+@keyframes leave-rise { from { transform: translateY(40%) } }
+.leave-sheet { animation: leave-fade .2s ease-out; }
+.leave-sheet::backdrop { background: none; }
+.leave-sheet > div { animation: leave-rise .28s cubic-bezier(.2,.9,.3,1); }
+@media (prefers-reduced-motion: reduce) { .leave-sheet, .leave-sheet > div { animation: none; } }
 @keyframes slide-in { 0% { transform: translateX(100%) } 100% { transform: translateX(0) } }
 @utility animate-slide-in { animation: slide-in 0.2s ease-out; }
 

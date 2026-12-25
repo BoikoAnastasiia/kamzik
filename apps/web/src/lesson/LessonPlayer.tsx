@@ -16,6 +16,7 @@ import { clearSession, loadSession, saveSession } from './session';
 import { isHole, keepRight } from './retry';
 import { useScreenHeight } from './useScreenHeight';
 import { ScrollHint } from './ScrollHint';
+import { LeaveSheet } from './LeaveSheet';
 
 export interface SessionStats {
   total: number;
@@ -113,11 +114,13 @@ export function LessonPlayer({
     end();
     onFinish({ total, mistakes: mistakes.size });
   }, [end, onFinish, total, mistakes]);
-  const exit = () => {
-    if (done > 0 && !confirm('Выйти из урока? Прогресс урока не сохранится.')) return;
+  const [leaving, setLeaving] = useState(false);
+  const leave = () => {
     end();
     onExit();
   };
+  // Nothing done yet, nothing to lose: no question.
+  const exit = () => (done > 0 ? setLeaving(true) : leave());
 
   // Every empty place must be filled (or removed) first.
   const ready = answer !== null && !(ex?.type === 'word_bank' && (answer as string[]).some(isHole));
@@ -185,8 +188,9 @@ export function LessonPlayer({
     if (answer === 'matched' && !fb) check();
   }, [answer, fb, check]);
 
-  // Enter checks, then continues.
+  // Enter checks, then continues. Not under the "leave?" question, which has its own buttons.
   useEffect(() => {
+    if (leaving) return;
     const onKey = (e: KeyboardEvent) => {
       if (e.key !== 'Enter' || e.shiftKey) return;
       e.preventDefault();
@@ -195,7 +199,7 @@ export function LessonPlayer({
     };
     addEventListener('keydown', onKey);
     return () => removeEventListener('keydown', onKey);
-  }, [fb, next, check]);
+  }, [fb, next, check, leaving]);
 
   if (!ex) return null;
   const props = { checked: fb !== null, answer, onChange: setAnswer };
@@ -262,6 +266,7 @@ export function LessonPlayer({
             )}
           </div>
       </footer>
+      {leaving && <LeaveSheet done={done} total={total} onStay={() => setLeaving(false)} onLeave={leave} />}
     </div>
   );
 }
