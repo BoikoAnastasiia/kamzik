@@ -48,22 +48,28 @@ body {
 @keyframes mascot-blink { 0%,93%,100% { transform: scaleY(1) } 95% { transform: scaleY(.1) } }
 @keyframes mascot-flick { 0%,88%,100% { transform: rotate(0) } 91% { transform: rotate(-16deg) } 94% { transform: rotate(4deg) } }
 @keyframes mascot-hop { 0% { transform: translateY(0) scale(1.08,.92) } 40% { transform: translateY(-14px) scale(.95,1.06) } 75% { transform: translateY(0) scale(1.06,.94) } 100% { transform: translateY(0) scale(1,1) } }
-/* The sad face, one 7 s story: looks down with hanging ears, glances up hopefully, blinks, sighs and
-   looks down again. The face sliding over the head reads as the head turning down and up. */
+/* The sad face, one 7 s story: looks down, then up with wide wet eyes, a tear gathers, the lip trembles,
+   he sniffs twice and looks down again. The face sliding over the head reads as the head turning. */
 .sad { overflow: visible; }
-.sad-head, .sad-look, .sad-eyes, .sad-ear, .sad-brow, .sad-mouth { animation: 7s ease-in-out infinite; }
+.sad-head, .sad-look, .sad-eyes, .sad-ear, .sad-brow, .sad-mouth, .sad-nose, .sad-tear { animation: 7s ease-in-out infinite; }
 .sad-head { transform-origin: 50px 92px; animation-name: sad-head; }
 .sad-look { animation-name: sad-look; }
-.sad-eyes { transform-origin: 50px 64px; animation-name: sad-eyes; }
-.sad-ear { transform-origin: 25px 44px; animation-name: sad-ear; }
+.sad-eyes { transform-origin: 50px 70px; animation-name: sad-eyes; }
+.sad-glint { animation: sad-glint 1.1s ease-in-out infinite; }
+.sad-ear { transform-origin: 23px 34px; animation-name: sad-ear; }
 .sad-brow { animation-name: sad-brow; }
-.sad-mouth { transform-origin: 50px 77px; animation-name: sad-mouth; }
-@keyframes sad-head { 0%,30%,100% { transform: translateY(2px) rotate(-4deg) } 42%,74% { transform: rotate(3deg) } 81% { transform: translateY(-1px) scale(1.015,1.03) rotate(2deg) } 92% { transform: translateY(3px) scale(1.02,.97) rotate(-3deg) } }
-@keyframes sad-look { 0%,30%,100% { transform: translateY(3px) } 42%,80% { transform: translateY(-2px) } 92% { transform: translateY(3.5px) } }
-@keyframes sad-eyes { 0%,30%,100% { transform: scaleY(.78) } 40%,54% { transform: scaleY(1) } 56% { transform: scaleY(.1) } 59%,80% { transform: scaleY(1) } 90% { transform: scaleY(.68) } }
-@keyframes sad-ear { 0%,30%,100% { transform: rotate(-9deg) } 43%,76% { transform: rotate(9deg) } 92% { transform: rotate(-13deg) } }
-@keyframes sad-brow { 0%,30%,100% { transform: translateY(1.5px) } 42%,78% { transform: translateY(-1.5px) } }
-@keyframes sad-mouth { 0%,30%,60%,100% { transform: scaleX(1) } 66%,74% { transform: scaleX(.78) } 88% { transform: scaleX(1.12) } }
+.sad-nose { transform-origin: 50px 74px; animation-name: sad-nose; }
+.sad-mouth { transform-origin: 50px 82px; animation-name: sad-mouth; }
+.sad-tear { transform-origin: 77px 68px; animation-name: sad-tear; }
+@keyframes sad-head { 0%,20%,100% { transform: translateY(2px) rotate(-3deg) } 32%,68% { transform: rotate(5deg) } 73% { transform: translateY(-2px) rotate(4deg) } 76% { transform: rotate(4deg) } 79% { transform: translateY(-2px) rotate(4deg) } 83% { transform: rotate(3deg) } 95% { transform: translateY(3px) rotate(-3deg) } }
+@keyframes sad-look { 0%,20%,100% { transform: translateY(3px) } 32%,83% { transform: translateY(-2.5px) } 95% { transform: translateY(3.5px) } }
+@keyframes sad-eyes { 0%,18%,100% { transform: scaleY(.8) } 32%,38% { transform: scale(1) } 40% { transform: scaleY(.1) } 43% { transform: scale(1) } 52%,82% { transform: scale(1.05,1.08) } 95% { transform: scaleY(.76) } }
+@keyframes sad-glint { 0%,100% { transform: translate(0,0) } 50% { transform: translate(.5px,.7px) } }
+@keyframes sad-ear { 0%,20%,100% { transform: rotate(0) } 34%,82% { transform: rotate(7deg) } 95% { transform: rotate(-3deg) } }
+@keyframes sad-brow { 0%,20%,100% { transform: translateY(1.5px) } 34%,82% { transform: translateY(-.5px) } }
+@keyframes sad-nose { 0%,69%,76%,83%,100% { transform: scale(1) } 73%,79% { transform: translateY(-1px) scale(1.12,.86) } }
+@keyframes sad-mouth { 0%,46%,70%,100% { transform: translateX(0) } 49%,55%,61%,67% { transform: translateX(-.5px) scaleX(.86) } 52%,58%,64% { transform: translateX(.5px) scaleX(.92) } }
+@keyframes sad-tear { 0%,42%,96%,100% { transform: scale(0) } 62%,84% { transform: scale(.85) } }
 @media (prefers-reduced-motion: reduce) { .sad * { animation: none !important; } }
 /* Listening tasks: swaying to the sound (slower for the turtle). */
 .mascot-music .mascot-head { animation: mascot-groove 1s ease-in-out infinite; }
