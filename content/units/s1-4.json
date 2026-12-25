@@ -1,5 +1,5 @@
 {
-  "_about": "Unit 4 of section 1. Same order as s1-1. Dialog: scene 2 (at the doctor), the learner answers for the patient. Scene: scene 9 (pharmacy). Built by npm run build-units. Not published yet.",
+  "_about": "Unit 4 of section 1. Same order as s1-1. Dialog: scene 2 (at the doctor), the learner answers for the patient. Scene: scene 9 (pharmacy). Built by npm run build-units.",
   "section": {
     "id": "s1",
     "order": 1,
