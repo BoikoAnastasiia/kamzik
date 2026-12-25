@@ -34,7 +34,7 @@ body {
 @keyframes slide-in { 0% { transform: translateX(100%) } 100% { transform: translateX(0) } }
 @utility animate-slide-in { animation: slide-in 0.2s ease-out; }
 
-/* Kamzík mascot: breathing, blinking, ear flicks; a squash-and-stretch hop when happy, a slow sway when sad. */
+/* Kamzík mascot: breathing, blinking, ear flicks; a squash-and-stretch hop when happy. */
 .mascot { overflow: visible; }
 .mascot-all, .mascot-body, .mascot-head, .mascot-eyes, .mascot-ear-l, .mascot-ear-r { transform-box: fill-box; }
 .mascot-body { transform-origin: bottom center; animation: mascot-breathe 3.2s ease-in-out infinite; }
@@ -43,13 +43,28 @@ body {
 .mascot-ear-l { transform-origin: right center; animation: mascot-flick 8s ease-in-out infinite; }
 .mascot-ear-r { transform-origin: left center; animation: mascot-flick 8s ease-in-out 3s infinite reverse; }
 .mascot-happy .mascot-all { transform-origin: bottom center; animation: mascot-hop .8s cubic-bezier(.34,1.56,.64,1) 2; }
-.mascot-sad .mascot-head { animation: mascot-sway 4s ease-in-out infinite; }
 @keyframes mascot-breathe { 0%,100% { transform: scale(1,1) } 50% { transform: scale(1.015,1.03) } }
 @keyframes mascot-bob { 0%,100% { transform: translateY(0) } 50% { transform: translateY(-1px) } }
 @keyframes mascot-blink { 0%,93%,100% { transform: scaleY(1) } 95% { transform: scaleY(.1) } }
 @keyframes mascot-flick { 0%,88%,100% { transform: rotate(0) } 91% { transform: rotate(-16deg) } 94% { transform: rotate(4deg) } }
 @keyframes mascot-hop { 0% { transform: translateY(0) scale(1.08,.92) } 40% { transform: translateY(-14px) scale(.95,1.06) } 75% { transform: translateY(0) scale(1.06,.94) } 100% { transform: translateY(0) scale(1,1) } }
-@keyframes mascot-sway { 0%,100% { transform: rotate(0) } 50% { transform: rotate(-2.5deg) } }
+/* The sad face, one 7 s story: looks down with hanging ears, glances up hopefully, blinks, sighs and
+   looks down again. The face sliding over the head reads as the head turning down and up. */
+.sad { overflow: visible; }
+.sad-head, .sad-look, .sad-eyes, .sad-ear, .sad-brow, .sad-mouth { animation: 7s ease-in-out infinite; }
+.sad-head { transform-origin: 50px 92px; animation-name: sad-head; }
+.sad-look { animation-name: sad-look; }
+.sad-eyes { transform-origin: 50px 64px; animation-name: sad-eyes; }
+.sad-ear { transform-origin: 25px 44px; animation-name: sad-ear; }
+.sad-brow { animation-name: sad-brow; }
+.sad-mouth { transform-origin: 50px 77px; animation-name: sad-mouth; }
+@keyframes sad-head { 0%,30%,100% { transform: translateY(2px) rotate(-4deg) } 42%,74% { transform: rotate(3deg) } 81% { transform: translateY(-1px) scale(1.015,1.03) rotate(2deg) } 92% { transform: translateY(3px) scale(1.02,.97) rotate(-3deg) } }
+@keyframes sad-look { 0%,30%,100% { transform: translateY(3px) } 42%,80% { transform: translateY(-2px) } 92% { transform: translateY(3.5px) } }
+@keyframes sad-eyes { 0%,30%,100% { transform: scaleY(.78) } 40%,54% { transform: scaleY(1) } 56% { transform: scaleY(.1) } 59%,80% { transform: scaleY(1) } 90% { transform: scaleY(.68) } }
+@keyframes sad-ear { 0%,30%,100% { transform: rotate(-9deg) } 43%,76% { transform: rotate(9deg) } 92% { transform: rotate(-13deg) } }
+@keyframes sad-brow { 0%,30%,100% { transform: translateY(1.5px) } 42%,78% { transform: translateY(-1.5px) } }
+@keyframes sad-mouth { 0%,30%,60%,100% { transform: scaleX(1) } 66%,74% { transform: scaleX(.78) } 88% { transform: scaleX(1.12) } }
+@media (prefers-reduced-motion: reduce) { .sad * { animation: none !important; } }
 /* Listening tasks: swaying to the sound (slower for the turtle). */
 .mascot-music .mascot-head { animation: mascot-groove 1s ease-in-out infinite; }
 .mascot-music .mascot-body { animation: mascot-breathe .5s ease-in-out infinite; }

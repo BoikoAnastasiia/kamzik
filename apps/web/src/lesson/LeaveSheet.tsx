@@ -19,7 +19,7 @@ export function LeaveSheet({ done, total, onStay, onLeave }: { done: number; tot
     >
       <div className="w-full rounded-t-3xl bg-surface px-6 pb-[max(1rem,env(safe-area-inset-bottom))] pt-6 text-center sm:max-w-sm sm:rounded-3xl sm:pb-5">
         <div className="mb-3 flex justify-center">
-          <Mascot mood="sad" size={96} />
+          <Mascot mood="sad" size={104} />
         </div>
         <h2 id="leave-title" className="mb-2 text-xl font-extrabold">Выйти из урока?</h2>
         <p className="mb-6 text-slate-500">

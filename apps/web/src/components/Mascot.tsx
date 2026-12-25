@@ -1,6 +1,8 @@
 // Kamzík: a Tatra chamois, the app's mascot. A round plush with a small head sunk into the
 // winter coat and a forelock between short hooked horns. Flat SVG, animated with CSS
-// (see index.css: mascot-*). Moods change the eyes, brows, mouth and ears.
+// (see index.css: mascot-*). When he is sad, only his face is shown (SadFace).
+import { SadFace } from './SadFace';
+
 export type Mood = 'idle' | 'happy' | 'sad';
 /** Swaying to the sound in the headphones. */
 export type Action = 'music' | 'music-slow';
@@ -49,10 +51,10 @@ const CHIN_FUR =
   'M-18 9.5 Q-15.5 12.6 -12.4 13.8 Q-9.4 14.2 -8 16.2 Q-4.2 15.6 -3 17.6 Q0 16.6 3 17.6 Q4.2 15.6 8 16.2 Q9.4 14.2 12.4 13.8 Q15.5 12.6 18 9.5 L21 23 L-21 23 Z';
 const HEAD_AT = 'translate(60 47) scale(1.06)';
 
-function Ear({ side, droop }: { side: 'l' | 'r'; droop: number }) {
+function Ear({ side }: { side: 'l' | 'r' }) {
   return (
     <g className={`mascot-ear-${side}`}>
-      <g transform={`${side === 'l' ? 'scale(-1 1) ' : ''}rotate(${droop} 16 -3)`}>
+      <g transform={side === 'l' ? 'scale(-1 1)' : undefined}>
         <path d={EAR} fill={C.coat} />
         <path d={EAR_INNER} fill={C.earIn} />
       </g>
@@ -62,19 +64,15 @@ function Ear({ side, droop }: { side: 'l' | 'r'; droop: number }) {
 
 function Head({ mood, headphones, listening }: { mood: Mood; headphones: boolean; listening: boolean }) {
   const happy = mood === 'happy';
-  const sad = mood === 'sad';
-  const eyeY = sad ? 3.6 : 3;
-  const glint = sad ? 2.1 : 1.8;
-  const glint2 = sad ? 1.1 : 0.8;
   return (
-    <g transform={`${HEAD_AT}${sad ? ' rotate(-9 0 14)' : ''}`}>
+    <g transform={HEAD_AT}>
       <g className="mascot-head">
         <g transform="translate(0 -13) scale(1 .86) translate(0 13)">
           <path d={HORN} fill={C.horn} transform="scale(-1 1)" />
           <path d={HORN} fill={C.horn} />
         </g>
-        <Ear side="l" droop={sad ? 38 : 0} />
-        <Ear side="r" droop={sad ? 38 : 0} />
+        <Ear side="l" />
+        <Ear side="r" />
         <ellipse cx="0" cy="0" rx="21" ry="19" fill={C.coat} />
         <path d={FACE} fill={C.face} />
         <path d={BAND} fill={C.band} transform="scale(-1 1)" />
@@ -97,21 +95,15 @@ function Head({ mood, headphones, listening }: { mood: Mood; headphones: boolean
             ))
           ) : (
             <>
-              <ellipse cx="-9" cy={eyeY} rx="4.5" ry="5.5" fill={C.eye} />
-              <ellipse cx="9" cy={eyeY} rx="4.5" ry="5.5" fill={C.eye} />
-              <circle cx="-10.4" cy="0.8" r={glint} fill="#fff" />
-              <circle cx="7.6" cy="0.8" r={glint} fill="#fff" />
-              <circle cx="-7.4" cy="5.6" r={glint2} fill="#fff" />
-              <circle cx="10.6" cy="5.6" r={glint2} fill="#fff" />
+              <ellipse cx="-9" cy="3" rx="4.5" ry="5.5" fill={C.eye} />
+              <ellipse cx="9" cy="3" rx="4.5" ry="5.5" fill={C.eye} />
+              <circle cx="-10.4" cy="0.8" r="1.8" fill="#fff" />
+              <circle cx="7.6" cy="0.8" r="1.8" fill="#fff" />
+              <circle cx="-7.4" cy="5.6" r="0.8" fill="#fff" />
+              <circle cx="10.6" cy="5.6" r="0.8" fill="#fff" />
             </>
           )}
         </g>
-        {sad && (
-          <>
-            <path d="M-12.5 -5.2 Q-8.5 -7.6 -5 -8.6" stroke={C.horn} strokeWidth="1.8" fill="none" strokeLinecap="round" />
-            <path d="M12.5 -5.2 Q8.5 -7.6 5 -8.6" stroke={C.horn} strokeWidth="1.8" fill="none" strokeLinecap="round" />
-          </>
-        )}
         <ellipse cx="-15" cy="10" rx="3.4" ry="2.2" fill={C.blush} opacity=".75" />
         <ellipse cx="15" cy="10" rx="3.4" ry="2.2" fill={C.blush} opacity=".75" />
         <ellipse cx="0" cy="8.8" rx="2.5" ry="1.7" fill={C.horn} />
@@ -120,8 +112,6 @@ function Head({ mood, headphones, listening }: { mood: Mood; headphones: boolean
             <path d="M-4.4 10.8 Q0 18 4.4 10.8 Z" fill={C.horn} stroke={C.horn} strokeWidth="1" strokeLinejoin="round" />
             <ellipse cx="0" cy="13.6" rx="1.9" ry="1.3" fill={C.tongue} />
           </>
-        ) : sad ? (
-          <path d="M-2.4 13 Q0 11.2 2.4 13" stroke={C.horn} strokeWidth="1.4" fill="none" strokeLinecap="round" />
         ) : (
           <path d="M-3 11.2 Q-1.5 13.4 0 11.4 Q1.5 13.4 3 11.2" stroke={C.horn} strokeWidth="1.3" fill="none" strokeLinecap="round" />
         )}
@@ -151,6 +141,7 @@ export function Mascot({
   action?: Action;
   headphones?: boolean;
 }) {
+  if (mood === 'sad') return <SadFace size={size} className={className} />;
   return (
     <svg
       viewBox="0 0 120 120"
