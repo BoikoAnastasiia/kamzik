@@ -28,7 +28,7 @@ export function lessonPhrases(file: string): Phrase[] {
         else if (!e.context) for (const o of e.options) add(o);
         break;
       case 'gap_choice':
-        for (const o of e.options) add(o);
+        for (const o of [...e.options, ...(e.twin?.options ?? [])]) add(o);
         break;
       case 'word_bank':
         if (e.mode === 'dialog') break;

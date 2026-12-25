@@ -130,7 +130,7 @@ export const WordBank = Base.extend({
 });
 
 /** A sentence with one blank and 2–4 forms to pick from. */
-export const GapChoice = Base.extend({
+const GapChoiceOne = Base.extend({
   type: z.literal('gap_choice'),
   before: z.string(),
   after: z.string(),
@@ -141,9 +141,13 @@ export const GapChoice = Base.extend({
   noteRu: z.string(),
   notes: Notes,
 });
+export const GapChoice = GapChoiceOne.extend({
+  /** A similar phrase with another word, asked soon after a mistake in this one. */
+  twin: GapChoiceOne.optional(),
+});
 
 /** "How is it spelled?": the right spelling among look-alikes with wrong accents. */
-export const SpellChoice = Base.extend({
+const SpellChoiceOne = Base.extend({
   type: z.literal('spell_choice'),
   /** Heading; default "Как правильно пишется?". */
   title: z.string().optional(),
@@ -152,6 +156,10 @@ export const SpellChoice = Base.extend({
   options: z.array(z.string()).min(2).max(4),
   answer: z.string(),
   notes: Notes,
+});
+export const SpellChoice = SpellChoiceOne.extend({
+  /** See GapChoice. */
+  twin: SpellChoiceOne.optional(),
 });
 
 export const FillGap = Base.extend({

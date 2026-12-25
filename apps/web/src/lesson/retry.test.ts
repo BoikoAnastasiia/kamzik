@@ -1,5 +1,6 @@
 import { expect, test } from 'vitest';
-import { keepRight } from './retry';
+import type { Exercise } from '@sk/shared';
+import { isTwin, keepRight, requeue } from './retry';
 
 const tiles = ['Vezmem', 'si', 'dva', 'kúsky', 'dve', 'kusky', 'sa'];
 const accepted = ['Vezmem si dva kúsky.', 'Vezmem dva kúsky.'];
@@ -19,3 +20,15 @@ test('mostly wrong: from the start', () => expect(next('sa dve kusky')).toBeUnde
 test('the learner’s own word order is kept', () => expect(next('dve kúsky si Vezmem', accepted.slice(0, 1))).toBe('_ kúsky si Vezmem'));
 test('empty places left from the last try are not words', () =>
   expect(keepRight(tiles, ['0', '1', '-1', '5'], accepted.slice(0, 1))).toEqual(['0', '1', '-1', '-2']));
+
+const step = (id: string, twin?: Exercise) => ({ id, type: 'gap_choice', ...(twin && { twin }) }) as Exercise;
+const ids = (q: Exercise[]) => q.map((e) => e.id).join(' ');
+test('a missed exercise goes to the end', () => expect(ids(requeue([step('a'), step('b'), step('c')]))).toBe('b c a'));
+test('its similar phrase comes two steps later, only once', () => {
+  const q = requeue([step('a', step('a-twin')), step('b'), step('c'), step('d')]);
+  expect(ids(q)).toBe('b c a-twin d a');
+  expect(isTwin(q[2])).toBe(true);
+  expect(ids(requeue([q[4], q[3]]))).toBe('d a');
+});
+test('the last exercise missed: the similar phrase, then the exercise again', () =>
+  expect(ids(requeue([step('a', step('a-twin'))]))).toBe('a-twin a'));

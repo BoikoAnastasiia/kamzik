@@ -66,7 +66,7 @@ export function GapChoice({ ex, checked, answer, onChange }: ExerciseProps<'gap_
   const shown = typeof answer === 'string' ? answer : '';
   return (
     <div className={exerciseCls}>
-      <Title>Вставьте пропущенное слово</Title>
+      <Title>{ex.answer.includes(' ') ? 'Вставьте пропущенные слова' : 'Вставьте пропущенное слово'}</Title>
       <Bubble>{ex.ru}</Bubble>
       <p className="mb-4 text-xl leading-relaxed sm:mb-8 sm:text-2xl font-semibold" lang="sk">
         {ex.before}

@@ -1,4 +1,4 @@
-import { words } from '@sk/shared';
+import { words, type Exercise } from '@sk/shared';
 
 /** More empty places than this and the phrase is built again from nothing. */
 const MAX_HOLES = 2;
@@ -42,4 +42,18 @@ export function keepRight(tiles: string[], chosen: string[], accepted: string[])
   const own = mine.flatMap((m) => (kept.includes(m) ? [m.tile] : n < holes ? [hole()] : []));
   while (n < holes) own.push(hole());
   return own;
+}
+
+/** The similar phrase asked after a mistake (`twin` of an exercise): an extra step, outside the lesson's count. */
+export const isTwin = (ex: Exercise) => ex.id.endsWith('-twin');
+
+/**
+ * The queue after a missed exercise. It goes to the end; if it has a similar phrase, that one
+ * comes after two other steps, while the explanation is still fresh, and only once.
+ */
+export function requeue(queue: Exercise[]): Exercise[] {
+  const [ex, ...rest] = queue;
+  if (!('twin' in ex) || !ex.twin) return [...rest, ex];
+  const { twin, ...plain } = ex;
+  return [...rest.slice(0, 2), twin, ...rest.slice(2), plain as Exercise];
 }

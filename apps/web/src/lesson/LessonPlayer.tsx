@@ -13,7 +13,7 @@ import { ListenQuestion } from './exercises/Dialog';
 import { Icon } from '../components/Icon';
 import { needsListening, pauseListening, withoutListening } from './listening';
 import { clearSession, loadSession, saveSession } from './session';
-import { isHole, keepRight } from './retry';
+import { isHole, isTwin, keepRight, requeue } from './retry';
 import { useScreenHeight } from './useScreenHeight';
 import { ScrollHint } from './ScrollHint';
 import { LeaveSheet } from './LeaveSheet';
@@ -83,7 +83,7 @@ export function LessonPlayer({
   const addExtraAnswer = useProgress((s) => s.addExtraAnswer);
 
   const ex = queue[0];
-  const done = total - queue.length;
+  const done = total - queue.filter((e) => !isTwin(e)).length;
 
   useEffect(() => {
     if (over.current) return;
@@ -140,7 +140,8 @@ export function LessonPlayer({
       setSeen(new Set(seen).add(ex.id));
       if (ex.words.length) recordWords(ex.words, lessonOf(ex), right);
     }
-    if (!right) setMistakes(new Set(mistakes).add(ex.id));
+    // The phrase it repeats is already counted.
+    if (!right && !isTwin(ex)) setMistakes(new Set(mistakes).add(ex.id));
   }, [ex, answer, ready, fb, extraAnswers, seen, mistakes, recordWords, accentSlips]);
 
   const next = useCallback(() => {
@@ -148,7 +149,7 @@ export function LessonPlayer({
     const rest = queue.slice(1);
     // A missed step goes to the end of the queue; a missed dialog step is asked again
     // right away, so the conversation goes on only once it is answered. Both count as mistakes.
-    const q = fb.verdict === 'correct' ? rest : isDialogStep(ex) ? [ex, ...rest] : [...rest, ex];
+    const q = fb.verdict === 'correct' ? rest : isDialogStep(ex) ? [ex, ...rest] : requeue(queue);
     let nextKept = kept;
     if (fb.verdict !== 'correct' && ex.type === 'word_bank') {
       const { [ex.id]: _, ...others } = kept;
