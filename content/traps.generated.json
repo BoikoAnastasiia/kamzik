@@ -41,7 +41,10 @@
   "s1-3-3",
   "s1-4-1",
   "s1-4-2",
-  "s1-4-3"
+  "s1-4-3",
+  "s1-5-1",
+  "s1-5-2",
+  "s1-5-3"
  ],
  "words": {
   "Aké": [
@@ -6978,6 +6981,300 @@
    [
     "zubarovi",
     "rootLong"
+   ]
+  ],
+  "čakali": [
+   [
+    "čakaľi",
+    "softEI"
+   ]
+  ],
+  "čašníci": [
+   [
+    "čašnící",
+    "rhythm"
+   ],
+   [
+    "čašňíci",
+    "softEI"
+   ]
+  ],
+  "čašníčky": [
+   [
+    "čašníčký",
+    "rhythm"
+   ],
+   [
+    "čašňíčky",
+    "softEI"
+   ]
+  ],
+  "čokoládová": [
+   [
+    "čokoládova",
+    "longEnd"
+   ],
+   [
+    "čokoladová",
+    "rootLong"
+   ]
+  ],
+  "dovolenku": [
+   [
+    "dovoľenku",
+    "softEI"
+   ]
+  ],
+  "hotovosti": [
+   [
+    "hotovosťi",
+    "softEI"
+   ]
+  ],
+  "chodím": [
+   [
+    "chodim",
+    "verbLong"
+   ],
+   [
+    "choďím",
+    "softEI"
+   ]
+  ],
+  "choré": [
+   [
+    "chore",
+    "longEnd"
+   ]
+  ],
+  "kamaráti": [
+   [
+    "kamarátí",
+    "rhythm"
+   ],
+   [
+    "kamaráťi",
+    "softEI"
+   ]
+  ],
+  "káv": [
+   [
+    "kav",
+    "rootLong"
+   ]
+  ],
+  "koláče": [
+   [
+    "koláčé",
+    "rhythm"
+   ],
+   [
+    "kolače",
+    "rootLong"
+   ]
+  ],
+  "kolegovia": [
+   [
+    "koľegovia",
+    "softEI"
+   ],
+   [
+    "kolegoviá",
+    "diphthong"
+   ]
+  ],
+  "kolegyňou": [
+   [
+    "koľegyňou",
+    "softEI"
+   ],
+   [
+    "kolegynou",
+    "soft"
+   ]
+  ],
+  "ktorý": [
+   [
+    "ktory",
+    "longEnd"
+   ]
+  ],
+  "meškajú": [
+   [
+    "meškaju",
+    "longEnd"
+   ]
+  ],
+  "návštevu": [
+   [
+    "návšťevu",
+    "softEI"
+   ],
+   [
+    "navštevu",
+    "rootLong"
+   ]
+  ],
+  "nepomohol": [
+   [
+    "ňepomohol",
+    "softEI"
+   ]
+  ],
+  "nepoznám": [
+   [
+    "nepoznam",
+    "verbLong"
+   ],
+   [
+    "ňepoznám",
+    "softEI"
+   ]
+  ],
+  "Obsluhujú": [
+   [
+    "Obsluhuju",
+    "longEnd"
+   ]
+  ],
+  "pohotovosti": [
+   [
+    "pohotovosťi",
+    "softEI"
+   ]
+  ],
+  "Polievku": [
+   [
+    "Polievkú",
+    "rhythm"
+   ],
+   [
+    "Poliévku",
+    "diphthong"
+   ]
+  ],
+  "Prosíme": [
+   [
+    "Prosímé",
+    "rhythm"
+   ],
+   [
+    "Prosime",
+    "rootLong"
+   ]
+  ],
+  "rodičia": [
+   [
+    "roďičia",
+    "softEI"
+   ],
+   [
+    "rodičiá",
+    "diphthong"
+   ]
+  ],
+  "spokojná": [
+   [
+    "spokojna",
+    "longEnd"
+   ]
+  ],
+  "stále": [
+   [
+    "stálé",
+    "rhythm"
+   ],
+   [
+    "stáľe",
+    "softEI"
+   ]
+  ],
+  "Štyria": [
+   [
+    "Štyriá",
+    "diphthong"
+   ]
+  ],
+  "tabletke": [
+   [
+    "tabľetke",
+    "softEI"
+   ]
+  ],
+  "tabletky": [
+   [
+    "tabľetky",
+    "softEI"
+   ]
+  ],
+  "tamtie": [
+   [
+    "tamtié",
+    "diphthong"
+   ]
+  ],
+  "tanieri": [
+   [
+    "tanierí",
+    "rhythm"
+   ],
+   [
+    "taniéri",
+    "diphthong"
+   ]
+  ],
+  "Títo": [
+   [
+    "Tító",
+    "rhythm"
+   ]
+  ],
+  "túto": [
+   [
+    "tútó",
+    "rhythm"
+   ]
+  ],
+  "týmto": [
+   [
+    "týmtó",
+    "rhythm"
+   ],
+   [
+    "tymto",
+    "rootLong"
+   ]
+  ],
+  "víkende": [
+   [
+    "víkenďe",
+    "softEI"
+   ],
+   [
+    "vikende",
+    "rootLong"
+   ]
+  ],
+  "Vyskúšajte": [
+   [
+    "Vyskúšajťe",
+    "softEI"
+   ],
+   [
+    "Vyskušajte",
+    "rootLong"
+   ]
+  ],
+  "zákuskov": [
+   [
+    "zakuskov",
+    "rootLong"
+   ]
+  ],
+  "zdraví": [
+   [
+    "zdravi",
+    "longEnd"
    ]
   ]
  }

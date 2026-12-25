@@ -1372,6 +1372,391 @@
           ]
         }
       ]
+    },
+    {
+      "id": "s1-5",
+      "level": "a2",
+      "order": 5,
+      "title": "Повторение: разделы 1–4",
+      "lessons": [
+        {
+          "id": "s1-5-1",
+          "level": "a2",
+          "unitOrder": 5,
+          "order": 1,
+          "title": "Этот, эта, эти",
+          "kind": "vocabulary",
+          "pageCount": 1,
+          "vocabulary": [
+            {
+              "sk": "tento",
+              "ru": "этот",
+              "pos": "pronoun",
+              "group": "Повторяем"
+            },
+            {
+              "sk": "tamten",
+              "ru": "вон тот",
+              "pos": "pronoun",
+              "group": "Повторяем"
+            },
+            {
+              "sk": "darček",
+              "ru": "подарок",
+              "pos": "noun",
+              "group": "Повторяем",
+              "gender": "masc_inanimate"
+            },
+            {
+              "sk": "tričko",
+              "ru": "футболка",
+              "pos": "noun",
+              "group": "Повторяем",
+              "gender": "neut"
+            },
+            {
+              "sk": "topánky",
+              "ru": "туфли, ботинки",
+              "pos": "noun",
+              "group": "Повторяем",
+              "gender": "plural_only"
+            },
+            {
+              "sk": "sukňa",
+              "ru": "юбка",
+              "pos": "noun",
+              "group": "Повторяем",
+              "gender": "fem"
+            },
+            {
+              "sk": "šaty",
+              "ru": "платье",
+              "pos": "noun",
+              "group": "Повторяем",
+              "gender": "plural_only"
+            },
+            {
+              "sk": "hodinky",
+              "ru": "часы (наручные)",
+              "pos": "noun",
+              "group": "Повторяем",
+              "gender": "plural_only"
+            },
+            {
+              "sk": "koláč",
+              "ru": "пирог",
+              "pos": "noun",
+              "group": "Повторяем",
+              "gender": "masc_inanimate"
+            },
+            {
+              "sk": "torta",
+              "ru": "торт",
+              "pos": "noun",
+              "group": "Повторяем",
+              "gender": "fem"
+            },
+            {
+              "sk": "polievka",
+              "ru": "суп",
+              "pos": "noun",
+              "group": "Повторяем",
+              "gender": "fem"
+            },
+            {
+              "sk": "kolega",
+              "ru": "коллега",
+              "pos": "noun",
+              "group": "Повторяем",
+              "gender": "masc_animate"
+            },
+            {
+              "sk": "liek",
+              "ru": "лекарство",
+              "pos": "noun",
+              "group": "Повторяем",
+              "gender": "masc_inanimate"
+            },
+            {
+              "sk": "tabletka",
+              "ru": "таблетка",
+              "pos": "noun",
+              "group": "Повторяем",
+              "gender": "fem"
+            },
+            {
+              "sk": "koleno",
+              "ru": "колено",
+              "pos": "noun",
+              "group": "Повторяем",
+              "gender": "neut"
+            }
+          ]
+        },
+        {
+          "id": "s1-5-2",
+          "level": "a2",
+          "unitOrder": 5,
+          "order": 2,
+          "title": "Dva, dve, dvaja",
+          "kind": "vocabulary",
+          "pageCount": 1,
+          "vocabulary": [
+            {
+              "sk": "dva",
+              "ru": "два (мужской род)",
+              "pos": "numeral",
+              "group": "Сколько"
+            },
+            {
+              "sk": "dve",
+              "ru": "две, два (женский и средний род)",
+              "pos": "numeral",
+              "group": "Сколько"
+            },
+            {
+              "sk": "dvaja",
+              "ru": "двое (мужчин)",
+              "pos": "numeral",
+              "group": "Сколько"
+            },
+            {
+              "sk": "traja",
+              "ru": "трое (мужчин)",
+              "pos": "numeral",
+              "group": "Сколько"
+            },
+            {
+              "sk": "štyria",
+              "ru": "четверо (мужчин)",
+              "pos": "numeral",
+              "group": "Сколько"
+            },
+            {
+              "sk": "obaja",
+              "ru": "оба (мужчины, люди)",
+              "pos": "numeral",
+              "group": "Сколько"
+            },
+            {
+              "sk": "kamarát",
+              "ru": "друг",
+              "pos": "noun",
+              "gender": "masc_animate",
+              "group": "Повторяем"
+            },
+            {
+              "sk": "čašník",
+              "ru": "официант",
+              "pos": "noun",
+              "group": "Повторяем",
+              "gender": "masc_animate"
+            },
+            {
+              "sk": "čašníčka",
+              "ru": "официантка",
+              "pos": "noun",
+              "group": "Повторяем",
+              "gender": "fem"
+            },
+            {
+              "sk": "kolega",
+              "ru": "коллега",
+              "pos": "noun",
+              "group": "Повторяем",
+              "gender": "masc_animate"
+            },
+            {
+              "sk": "pivo",
+              "ru": "пиво",
+              "pos": "noun",
+              "group": "Повторяем",
+              "gender": "neut"
+            },
+            {
+              "sk": "káva",
+              "ru": "кофе",
+              "pos": "noun",
+              "group": "Повторяем",
+              "gender": "fem"
+            },
+            {
+              "sk": "koláč",
+              "ru": "пирог",
+              "pos": "noun",
+              "group": "Повторяем",
+              "gender": "masc_inanimate"
+            },
+            {
+              "sk": "zákusok",
+              "ru": "пирожное",
+              "pos": "noun",
+              "group": "Повторяем",
+              "gender": "masc_inanimate"
+            },
+            {
+              "sk": "tabletka",
+              "ru": "таблетка",
+              "pos": "noun",
+              "group": "Повторяем",
+              "gender": "fem"
+            },
+            {
+              "sk": "týždeň",
+              "ru": "неделя",
+              "pos": "noun",
+              "gender": "masc_inanimate",
+              "group": "Повторяем"
+            },
+            {
+              "sk": "čakáreň",
+              "ru": "зал ожидания",
+              "pos": "noun",
+              "group": "Повторяем",
+              "gender": "fem"
+            },
+            {
+              "sk": "rodičia",
+              "ru": "родители",
+              "pos": "noun",
+              "gender": "masc_animate",
+              "group": "Повторяем"
+            },
+            {
+              "sk": "zdravý",
+              "ru": "здоровый",
+              "pos": "adjective",
+              "group": "Повторяем"
+            }
+          ]
+        },
+        {
+          "id": "s1-5-3",
+          "level": "a2",
+          "unitOrder": 5,
+          "order": 3,
+          "title": "Коварные мелочи",
+          "kind": "vocabulary",
+          "pageCount": 1,
+          "vocabulary": [
+            {
+              "sk": "vyskúšať si",
+              "ru": "примерить",
+              "pos": "verb",
+              "group": "Повторяем"
+            },
+            {
+              "sk": "pokaziť sa",
+              "ru": "сломаться",
+              "pos": "verb",
+              "group": "Повторяем"
+            },
+            {
+              "sk": "dať si",
+              "ru": "взять (себе), заказать",
+              "pos": "verb",
+              "group": "Повторяем"
+            },
+            {
+              "sk": "vybrať si",
+              "ru": "выбрать (себе)",
+              "pos": "verb",
+              "group": "Повторяем"
+            },
+            {
+              "sk": "objednať si",
+              "ru": "заказать (себе)",
+              "pos": "verb",
+              "group": "Повторяем"
+            },
+            {
+              "sk": "ako sa máte",
+              "ru": "как дела? (на «вы»)",
+              "pos": "phrase",
+              "group": "Повторяем"
+            },
+            {
+              "sk": "bolieť",
+              "ru": "болеть (о части тела)",
+              "pos": "verb",
+              "group": "Повторяем"
+            },
+            {
+              "sk": "unavený",
+              "ru": "уставший",
+              "pos": "adjective",
+              "group": "Повторяем"
+            },
+            {
+              "sk": "meškať",
+              "ru": "опаздывать",
+              "pos": "verb",
+              "group": "Повторяем"
+            },
+            {
+              "sk": "lekár",
+              "ru": "врач",
+              "pos": "noun",
+              "group": "Повторяем",
+              "gender": "masc_animate"
+            },
+            {
+              "sk": "lekáreň",
+              "ru": "аптека",
+              "pos": "noun",
+              "group": "Повторяем",
+              "gender": "fem"
+            },
+            {
+              "sk": "hotovosť",
+              "ru": "наличные",
+              "pos": "noun",
+              "group": "Повторяем",
+              "gender": "fem"
+            },
+            {
+              "sk": "chladnička",
+              "ru": "холодильник",
+              "pos": "noun",
+              "gender": "fem",
+              "group": "Повторяем"
+            },
+            {
+              "sk": "návšteva",
+              "ru": "гости, визит",
+              "pos": "noun",
+              "gender": "fem",
+              "group": "Повторяем"
+            },
+            {
+              "sk": "ochutnať",
+              "ru": "попробовать (на вкус)",
+              "pos": "verb",
+              "group": "Повторяем"
+            },
+            {
+              "sk": "zabaliť",
+              "ru": "упаковать, завернуть",
+              "pos": "verb",
+              "group": "Повторяем"
+            },
+            {
+              "sk": "obed",
+              "ru": "обед",
+              "pos": "noun",
+              "group": "Повторяем",
+              "gender": "masc_inanimate"
+            },
+            {
+              "sk": "pohotovosť",
+              "ru": "неотложка",
+              "pos": "noun",
+              "group": "Повторяем",
+              "gender": "fem"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

@@ -1,0 +1,342 @@
+{
+  "_about": "Unit 5 of section 1: revision of units 1–4 (tento/táto/toto, dva/dve/dvaja, small traps). Only voices already heard: the dialog of unit 3 (scene 20) again; scene 15, the dialog of unit 1, now as a listening quiz with new questions. Not published yet.",
+  "section": {
+    "id": "s1",
+    "order": 1,
+    "title": "Разговорный словацкий"
+  },
+  "unit": {
+    "id": "s1-5",
+    "order": 5,
+    "title": "Повторение: разделы 1–4"
+  },
+  "lessons": [
+    {
+      "id": "s1-5-1",
+      "icon": "lesson"
+    },
+    {
+      "id": "s1-5-dialog",
+      "icon": "dialog",
+      "title": "Помогите ответить: снова в кондитерской"
+    },
+    {
+      "id": "s1-5-2",
+      "icon": "lesson"
+    },
+    {
+      "id": "s1-5-scene",
+      "icon": "scene",
+      "title": "Сценка: выходные Томаша и Ленки"
+    },
+    {
+      "id": "s1-5-3",
+      "icon": "lesson"
+    },
+    {
+      "id": "s1-5-review",
+      "icon": "trophy",
+      "title": "Закрепление раздела"
+    }
+  ],
+  "dialog": {
+    "scene": 20,
+    "me": "M",
+    "turns": [
+      {
+        "tiles": [
+          "Dajte",
+          "mi",
+          "tento",
+          "koláč",
+          "ten",
+          "pri",
+          "vás"
+        ],
+        "distractors": [
+          "táto",
+          "mňa",
+          "vám"
+        ],
+        "notes": {
+          "táto": "koláč — мужской род → tento koláč. táto torta — женский.",
+          "mňa": "Дайте кому? Дательный: mi. mňa — меня.",
+          "vám": "pri + местный: pri vás. vám — дательный."
+        }
+      },
+      {
+        "tiles": [
+          "Nie",
+          "ten",
+          "vedľa",
+          "neho",
+          "Tvarohový"
+        ],
+        "distractors": [
+          "jeho",
+          "tá",
+          "Tvarohová"
+        ],
+        "notes": {
+          "jeho": "После предлога — neho: vedľa neho. jeho — «его» (чей).",
+          "tá": "Речь о koláč — мужской род → ten.",
+          "tvarohová": "koláč — мужской род → tvarohový."
+        }
+      },
+      {
+        "tiles": [
+          "Dva",
+          "A",
+          "čo",
+          "je",
+          "tamto",
+          "hore",
+          "na",
+          "poličke"
+        ],
+        "distractors": [
+          "Dve",
+          "tamten",
+          "polička"
+        ],
+        "notes": {
+          "dve": "kúsok — мужской род → dva kúsky. dve — для женского и среднего.",
+          "tamten": "«Что вон то?» — неизвестная вещь, средний род: tamto.",
+          "polička": "Где? na + местный: na poličke."
+        }
+      },
+      {
+        "tiles": [
+          "A",
+          "tamtá",
+          "torta",
+          "v",
+          "chladničke"
+        ],
+        "distractors": [
+          "tamten",
+          "chladnička",
+          "torty"
+        ],
+        "notes": {
+          "tamten": "torta — женский род → tamtá torta.",
+          "chladnička": "Где? v + местный: v chladničke.",
+          "torty": "Торт один: torta. torty — несколько."
+        }
+      },
+      {
+        "tiles": [
+          "Tá",
+          "je",
+          "pekná",
+          "Je",
+          "s",
+          "jahodami"
+        ],
+        "distractors": [
+          "Ten",
+          "pekný",
+          "jahody"
+        ],
+        "notes": {
+          "ten": "torta — женский род → tá.",
+          "pekný": "torta — женский род → pekná.",
+          "jahody": "s + творительный: s jahodami."
+        }
+      },
+      {
+        "tiles": [
+          "A",
+          "tie",
+          "malé",
+          "zákusky",
+          "tam"
+        ],
+        "distractors": [
+          "tí",
+          "malí",
+          "zákuskov"
+        ],
+        "notes": {
+          "tí": "tí — только о мужчинах (tí páni). О вещах — tie.",
+          "malí": "malí — о мужчинах. О вещах — malé.",
+          "zákuskov": "Здесь именительный: tie zákusky. zákuskov — после päť и больше."
+        }
+      },
+      {
+        "choice": [
+          "V utorok o siedmej.",
+          "Áno, je to môj brat."
+        ]
+      },
+      {
+        "choice": [
+          "Tak mi dajte osem, všetky sú pre mňa.",
+          "Škoda, že už neostal ani jeden."
+        ]
+      },
+      {
+        "tiles": [
+          "Tú",
+          "hviezdu",
+          "To",
+          "je",
+          "pre",
+          "dcérku"
+        ],
+        "distractors": [
+          "Tá",
+          "hviezda",
+          "dcérka"
+        ],
+        "notes": {
+          "tá": "Дайте что? Винительный: tú hviezdu.",
+          "hviezda": "Дайте что? Винительный: hviezdu.",
+          "dcérka": "pre + винительный: pre dcérku."
+        }
+      },
+      {
+        "choice": [
+          "Áno, zjedol som to všetko včera.",
+          "Nie, ďakujem, nič som si nekúpil."
+        ]
+      },
+      {
+        "choice": [
+          "Áno, o dvanástej mám čas.",
+          "Bývam na treťom poschodí."
+        ]
+      },
+      {
+        "choice": [
+          "Dobrý deň, máte otvorené?",
+          "Škoda, že torty vôbec nerobíte."
+        ]
+      }
+    ]
+  },
+  "scene": {
+    "scene": 15,
+    "parts": [
+      {
+        "lines": [
+          1,
+          3
+        ],
+        "question": {
+          "q": "Где Томаш провёл выходные?",
+          "options": [
+            "В Татрах",
+            "Дома на диване",
+            "На море"
+          ],
+          "answer": "В Татрах",
+          "note": "Boli sme v Tatrách."
+        }
+      },
+      {
+        "lines": [
+          4,
+          6
+        ],
+        "question": {
+          "q": "Что Томашу понравилось в горах?",
+          "options": [
+            "Вид",
+            "Погода",
+            "Еда"
+          ],
+          "answer": "Вид",
+          "note": "Ten výhľad bol úžasný!"
+        }
+      },
+      {
+        "lines": [
+          7,
+          9
+        ],
+        "question": {
+          "q": "Почему дорога заняла три часа?",
+          "options": [
+            "Тёща всё фотографировала",
+            "Они заблудились",
+            "Шёл сильный снег"
+          ],
+          "answer": "Тёща всё фотографировала",
+          "note": "Svokra chcela všetko fotiť."
+        }
+      },
+      {
+        "lines": [
+          10,
+          13
+        ],
+        "question": {
+          "q": "Кто первым поднялся наверх?",
+          "options": [
+            "Тёща",
+            "Томаш",
+            "Ленка"
+          ],
+          "answer": "Тёща",
+          "note": "Bola hore prvá a ja som ledva dýchal."
+        }
+      },
+      {
+        "lines": [
+          14,
+          17
+        ],
+        "question": {
+          "q": "Что Ленка делала в субботу?",
+          "options": [
+            "Убирала",
+            "Лежала на диване",
+            "Ходила в горы"
+          ],
+          "answer": "Убирала",
+          "note": "V sobotu som upratovala a v nedeľu som ležala na gauči."
+        }
+      },
+      {
+        "lines": [
+          18,
+          21
+        ],
+        "question": {
+          "q": "Кто пришёл к Ленке без предупреждения?",
+          "options": [
+            "Родители",
+            "Коллеги",
+            "Соседи"
+          ],
+          "answer": "Родители",
+          "note": "Rodičia, bez ohlásenia."
+        }
+      },
+      {
+        "lines": [
+          22,
+          24
+        ],
+        "question": {
+          "q": "Что Ленка собирается сделать в следующие выходные?",
+          "options": [
+            "Выключить телефон",
+            "Поехать в Татры",
+            "Позвать гостей"
+          ],
+          "answer": "Выключить телефон",
+          "note": "Telefón si vypnem!"
+        }
+      }
+    ]
+  },
+  "review": {
+    "from": [
+      "s1-5-1",
+      "s1-5-2",
+      "s1-5-3"
+    ]
+  }
+}

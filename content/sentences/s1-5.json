@@ -1,0 +1,1026 @@
+{
+  "unitId": "s1-5",
+  "lessons": {
+    "s1-5-1": [
+      {
+        "sk": "Tento darček je pre mamu.",
+        "ru": "Этот подарок для мамы.",
+        "targetWords": [
+          "tento",
+          "darček"
+        ],
+        "gap": {
+          "form": "Tento",
+          "baseForm": "tento",
+          "otherForms": [
+            "Táto",
+            "Toto"
+          ],
+          "noteRu": "darček — мужской род → tento. táto — женский, toto — средний."
+        }
+      },
+      {
+        "sk": "Táto polievka je horúca.",
+        "ru": "Этот суп горячий.",
+        "targetWords": [
+          "tento",
+          "polievka"
+        ],
+        "gap": {
+          "form": "Táto",
+          "baseForm": "tento",
+          "otherForms": [
+            "Tento",
+            "Toto"
+          ],
+          "noteRu": "По-русски «суп» мужского рода, а polievka — женского → táto polievka."
+        }
+      },
+      {
+        "sk": "Toto tričko je mi malé.",
+        "ru": "Эта футболка мне мала.",
+        "ruAlternatives": [
+          "Мне мала эта футболка."
+        ],
+        "targetWords": [
+          "tento",
+          "tričko"
+        ],
+        "gap": {
+          "form": "Toto",
+          "baseForm": "tento",
+          "otherForms": [
+            "Táto",
+            "Tento"
+          ],
+          "noteRu": "«Футболка» — она, а tričko — оно: средний род → toto tričko."
+        }
+      },
+      {
+        "sk": "Tieto topánky sú drahé.",
+        "ru": "Эти ботинки дорогие.",
+        "ruAlternatives": [
+          "Эти туфли дорогие."
+        ],
+        "targetWords": [
+          "tento",
+          "topánky"
+        ],
+        "gap": {
+          "form": "Tieto",
+          "baseForm": "tento",
+          "otherForms": [
+            "Títo",
+            "Toto"
+          ],
+          "noteRu": "О вещах — tieto. títo — только о мужчинах."
+        }
+      },
+      {
+        "sk": "Títo kolegovia stále meškajú.",
+        "ru": "Эти коллеги всё время опаздывают.",
+        "ruAlternatives": [
+          "Эти коллеги постоянно опаздывают.",
+          "Эти коллеги вечно опаздывают."
+        ],
+        "targetWords": [
+          "tento",
+          "kolega"
+        ],
+        "gap": {
+          "form": "Títo",
+          "baseForm": "tento",
+          "otherForms": [
+            "Tieto",
+            "Tento"
+          ],
+          "noteRu": "О мужчинах и смешанной компании — títo kolegovia. tieto — о женщинах и вещах."
+        }
+      },
+      {
+        "sk": "Vezmem si túto sukňu.",
+        "ru": "Я возьму эту юбку.",
+        "skAlternatives": [
+          "Zoberiem si túto sukňu."
+        ],
+        "ruAlternatives": [
+          "Возьму эту юбку."
+        ],
+        "targetWords": [
+          "tento",
+          "sukňa"
+        ],
+        "gap": {
+          "form": "túto",
+          "baseForm": "tento",
+          "otherForms": [
+            "táto",
+            "tejto"
+          ],
+          "noteRu": "Возьму что? Винительный: táto sukňa → túto sukňu."
+        }
+      },
+      {
+        "sk": "Tieto šaty sú príliš dlhé.",
+        "ru": "Это платье слишком длинное.",
+        "targetWords": [
+          "tento",
+          "šaty"
+        ],
+        "gap": {
+          "form": "Tieto",
+          "baseForm": "tento",
+          "otherForms": [
+            "Toto",
+            "Táto"
+          ],
+          "noteRu": "šaty — всегда множественное число: tieto šaty sú."
+        }
+      },
+      {
+        "sk": "Tamtá torta je čokoládová.",
+        "ru": "Вон тот торт шоколадный.",
+        "targetWords": [
+          "tamten",
+          "torta"
+        ],
+        "gap": {
+          "form": "Tamtá",
+          "baseForm": "tamten",
+          "otherForms": [
+            "Tamten",
+            "Tamto"
+          ],
+          "noteRu": "torta — женский род → tamtá torta."
+        }
+      },
+      {
+        "sk": "Chcem tamten koláč, nie tento.",
+        "ru": "Я хочу вон тот пирог, а не этот.",
+        "ruAlternatives": [
+          "Хочу вон тот пирог, а не этот.",
+          "Я хочу вон тот пирог, не этот."
+        ],
+        "targetWords": [
+          "tamten",
+          "tento",
+          "koláč"
+        ],
+        "gap": {
+          "form": "tamten",
+          "baseForm": "tamten",
+          "otherForms": [
+            "tamtá",
+            "tamto"
+          ],
+          "noteRu": "koláč — мужской род → tamten koláč."
+        }
+      },
+      {
+        "sk": "Tento liek mi nepomohol.",
+        "ru": "Это лекарство мне не помогло.",
+        "ruAlternatives": [
+          "Мне не помогло это лекарство."
+        ],
+        "targetWords": [
+          "tento",
+          "liek"
+        ],
+        "gap": {
+          "form": "nepomohol",
+          "baseForm": "nepomôcť",
+          "otherForms": [
+            "nepomohlo",
+            "nepomohla"
+          ],
+          "noteRu": "liek — мужской род → nepomohol, хотя «лекарство» — оно."
+        }
+      },
+      {
+        "sk": "Po tejto tabletke je mi zle.",
+        "ru": "После этой таблетки мне плохо.",
+        "ruAlternatives": [
+          "Мне плохо после этой таблетки."
+        ],
+        "targetWords": [
+          "tento",
+          "tabletka"
+        ],
+        "gap": {
+          "form": "tejto",
+          "baseForm": "tento",
+          "otherForms": [
+            "táto",
+            "túto"
+          ],
+          "noteRu": "po + местный: po tejto tabletke. túto — винительный."
+        }
+      },
+      {
+        "sk": "Bolí ma toto koleno.",
+        "ru": "У меня болит это колено.",
+        "ruAlternatives": [
+          "У меня болит вот это колено."
+        ],
+        "targetWords": [
+          "tento",
+          "koleno"
+        ],
+        "gap": {
+          "form": "toto",
+          "baseForm": "tento",
+          "otherForms": [
+            "táto",
+            "tento"
+          ],
+          "noteRu": "koleno — средний род → toto koleno."
+        }
+      },
+      {
+        "sk": "Koľko stoja tamtie hodinky?",
+        "ru": "Сколько стоят вон те часы?",
+        "targetWords": [
+          "tamten",
+          "hodinky"
+        ],
+        "gap": {
+          "form": "tamtie",
+          "baseForm": "tamten",
+          "otherForms": [
+            "tamten",
+            "tamtí"
+          ],
+          "noteRu": "hodinky — всегда множественное число → tamtie. tamtí — о мужчинах."
+        }
+      },
+      {
+        "sk": "S týmto darčekom som spokojná.",
+        "ru": "Этим подарком я довольна.",
+        "skAlternatives": [
+          "S týmto darčekom som spokojný."
+        ],
+        "ruAlternatives": [
+          "Я довольна этим подарком.",
+          "Я доволен этим подарком.",
+          "Этим подарком я доволен."
+        ],
+        "targetWords": [
+          "tento",
+          "darček"
+        ],
+        "gap": {
+          "form": "týmto",
+          "baseForm": "tento",
+          "otherForms": [
+            "tento",
+            "tohto"
+          ],
+          "noteRu": "s + творительный: s týmto darčekom."
+        }
+      },
+      {
+        "sk": "Tohto kolegu ešte nepoznám.",
+        "ru": "Этого коллегу я ещё не знаю.",
+        "ruAlternatives": [
+          "Я ещё не знаю этого коллегу.",
+          "Этого коллегу я пока не знаю."
+        ],
+        "targetWords": [
+          "tento",
+          "kolega"
+        ],
+        "gap": {
+          "form": "Tohto",
+          "baseForm": "tento",
+          "otherForms": [
+            "Tento",
+            "Tomuto"
+          ],
+          "noteRu": "Не знаю кого? Мужчина в винительном: tohto kolegu."
+        }
+      },
+      {
+        "sk": "Kolega, ktorý tu sedí, je chorý.",
+        "ru": "Коллега, который здесь сидит, болеет.",
+        "ruAlternatives": [
+          "Коллега, который тут сидит, болеет."
+        ],
+        "targetWords": [
+          "kolega"
+        ],
+        "gap": {
+          "form": "ktorý",
+          "baseForm": "ktorý",
+          "otherForms": [
+            "ktorá",
+            "ktoré"
+          ],
+          "noteRu": "kolega — мужчина → ktorý, хотя слово кончается на -a."
+        }
+      }
+    ],
+    "s1-5-2": [
+      {
+        "sk": "Dvaja kamaráti sedia pri stole.",
+        "ru": "Двое друзей сидят за столом.",
+        "ruAlternatives": [
+          "Два друга сидят за столом."
+        ],
+        "targetWords": [
+          "dvaja",
+          "kamarát"
+        ],
+        "gap": {
+          "form": "Dvaja",
+          "baseForm": "dva",
+          "otherForms": [
+            "Dva",
+            "Dve"
+          ],
+          "noteRu": "О мужчинах — dvaja kamaráti. dva — о вещах мужского рода: dva koláče."
+        }
+      },
+      {
+        "sk": "Dve čašníčky sú dnes choré.",
+        "ru": "Две официантки сегодня болеют.",
+        "ruAlternatives": [
+          "Сегодня болеют две официантки."
+        ],
+        "targetWords": [
+          "dve",
+          "čašníčka"
+        ],
+        "gap": {
+          "form": "Dve",
+          "baseForm": "dva",
+          "otherForms": [
+            "Dva",
+            "Dvaja"
+          ],
+          "noteRu": "Женский род → dve čašníčky. dvaja — только о мужчинах."
+        }
+      },
+      {
+        "sk": "Obsluhujú nás traja čašníci.",
+        "ru": "Нас обслуживают трое официантов.",
+        "ruAlternatives": [
+          "Нас обслуживают три официанта."
+        ],
+        "targetWords": [
+          "traja",
+          "čašník"
+        ],
+        "gap": {
+          "form": "traja",
+          "baseForm": "tri",
+          "otherForms": [
+            "tri",
+            "tretí"
+          ],
+          "noteRu": "О мужчинах — traja čašníci. tri — о женщинах и вещах."
+        }
+      },
+      {
+        "sk": "Prosíme si dve pivá.",
+        "ru": "Нам, пожалуйста, два пива.",
+        "skAlternatives": [
+          "Dáme si dve pivá."
+        ],
+        "ruAlternatives": [
+          "Два пива, пожалуйста.",
+          "Нам два пива, пожалуйста."
+        ],
+        "targetWords": [
+          "dve",
+          "pivo"
+        ],
+        "gap": {
+          "form": "dve",
+          "baseForm": "dva",
+          "otherForms": [
+            "dva",
+            "dvaja"
+          ],
+          "noteRu": "pivo — средний род → dve pivá. По-русски «два», по-словацки dve."
+        }
+      },
+      {
+        "sk": "Dajte mi dva koláče, prosím.",
+        "ru": "Дайте мне два пирога, пожалуйста.",
+        "ruAlternatives": [
+          "Дайте мне, пожалуйста, два пирога."
+        ],
+        "targetWords": [
+          "dva",
+          "koláč"
+        ],
+        "gap": {
+          "form": "dva",
+          "baseForm": "dva",
+          "otherForms": [
+            "dve",
+            "dvaja"
+          ],
+          "noteRu": "koláč — вещь мужского рода → dva koláče. dvaja — только о мужчинах."
+        }
+      },
+      {
+        "sk": "Tri kávy a jeden čaj, prosím.",
+        "ru": "Три кофе и один чай, пожалуйста.",
+        "ruAlternatives": [
+          "Три кофе и один чай."
+        ],
+        "targetWords": [
+          "káva"
+        ],
+        "gap": {
+          "form": "kávy",
+          "baseForm": "káva",
+          "otherForms": [
+            "káv",
+            "káva"
+          ],
+          "noteRu": "После 2, 3, 4 — tri kávy. káv — после päť и больше."
+        }
+      },
+      {
+        "sk": "Dnes som vypila päť káv.",
+        "ru": "Сегодня я выпила пять чашек кофе.",
+        "skAlternatives": [
+          "Dnes som vypil päť káv."
+        ],
+        "ruAlternatives": [
+          "Сегодня я выпил пять чашек кофе.",
+          "Я сегодня выпила пять чашек кофе.",
+          "Сегодня я выпила пять кофе."
+        ],
+        "targetWords": [
+          "káva"
+        ],
+        "gap": {
+          "form": "káv",
+          "baseForm": "káva",
+          "otherForms": [
+            "kávy",
+            "kávu"
+          ],
+          "noteRu": "После päť и больше — родительный множественного: päť káv."
+        }
+      },
+      {
+        "sk": "Na oslavu treba päť zákuskov.",
+        "ru": "На праздник нужно пять пирожных.",
+        "ruAlternatives": [
+          "На праздник надо пять пирожных."
+        ],
+        "targetWords": [
+          "zákusok"
+        ],
+        "gap": {
+          "form": "zákuskov",
+          "baseForm": "zákusok",
+          "otherForms": [
+            "zákusky",
+            "zákusok"
+          ],
+          "noteRu": "После päť и больше — päť zákuskov. zákusky — после 2, 3, 4."
+        }
+      },
+      {
+        "sk": "Na tanieri sú dva zákusky.",
+        "ru": "На тарелке два пирожных.",
+        "ruAlternatives": [
+          "На тарелке лежат два пирожных."
+        ],
+        "targetWords": [
+          "dva",
+          "zákusok"
+        ],
+        "gap": {
+          "form": "sú",
+          "baseForm": "byť",
+          "otherForms": [
+            "je",
+            "som"
+          ],
+          "noteRu": "Две, три, четыре вещи — sú. je — когда одна или пять и больше."
+        }
+      },
+      {
+        "sk": "V čakárni je päť ľudí.",
+        "ru": "В зале ожидания пять человек.",
+        "ruAlternatives": [
+          "В зале ожидания пять людей."
+        ],
+        "targetWords": [
+          "čakáreň"
+        ],
+        "gap": {
+          "form": "je",
+          "baseForm": "byť",
+          "otherForms": [
+            "sú",
+            "som"
+          ],
+          "noteRu": "С päť и больше глагол в единственном числе: je päť ľudí. Но: sú dvaja ľudia."
+        }
+      },
+      {
+        "sk": "Štyria kolegovia majú dovolenku.",
+        "ru": "Четверо коллег в отпуске.",
+        "ruAlternatives": [
+          "Четыре коллеги в отпуске.",
+          "У четверых коллег отпуск."
+        ],
+        "targetWords": [
+          "štyria",
+          "kolega"
+        ],
+        "gap": {
+          "form": "Štyria",
+          "baseForm": "štyri",
+          "otherForms": [
+            "Štyri",
+            "Štvrtý"
+          ],
+          "noteRu": "О мужчинах — štyria kolegovia. štyri — о женщинах и вещах."
+        }
+      },
+      {
+        "sk": "Večer si vezmi dve tabletky.",
+        "ru": "Вечером прими две таблетки.",
+        "skAlternatives": [
+          "Večer si daj dve tabletky."
+        ],
+        "ruAlternatives": [
+          "Вечером выпей две таблетки."
+        ],
+        "targetWords": [
+          "dve",
+          "tabletka"
+        ],
+        "gap": {
+          "form": "dve",
+          "baseForm": "dva",
+          "otherForms": [
+            "dva",
+            "dvaja"
+          ],
+          "noteRu": "tabletka — женский род → dve tabletky."
+        }
+      },
+      {
+        "sk": "Čakáme ešte na dvoch kolegov.",
+        "ru": "Мы ждём ещё двух коллег.",
+        "ruAlternatives": [
+          "Ждём ещё двух коллег.",
+          "Мы ещё ждём двух коллег."
+        ],
+        "targetWords": [
+          "dvaja",
+          "kolega"
+        ],
+        "gap": {
+          "form": "dvoch",
+          "baseForm": "dvaja",
+          "otherForms": [
+            "dvaja",
+            "dva"
+          ],
+          "noteRu": "Ждём кого? Мужчины в винительном: na dvoch kolegov."
+        }
+      },
+      {
+        "sk": "O dva týždne máme oslavu.",
+        "ru": "Через две недели у нас праздник.",
+        "ruAlternatives": [
+          "У нас через две недели праздник."
+        ],
+        "targetWords": [
+          "dva",
+          "týždeň"
+        ],
+        "gap": {
+          "form": "dva",
+          "baseForm": "dva",
+          "otherForms": [
+            "dve",
+            "dvaja"
+          ],
+          "noteRu": "«Неделя» — она, а týždeň — он → dva týždne."
+        }
+      },
+      {
+        "sk": "Obaja rodičia sú doma.",
+        "ru": "Оба родителя дома.",
+        "targetWords": [
+          "obaja",
+          "rodičia"
+        ],
+        "gap": {
+          "form": "Obaja",
+          "baseForm": "oba",
+          "otherForms": [
+            "Obe",
+            "Oba"
+          ],
+          "noteRu": "О мужчинах и смешанной паре — obaja, как dvaja. obe — о женщинах."
+        }
+      },
+      {
+        "sk": "Naši kolegovia sú veľmi milí.",
+        "ru": "Наши коллеги очень милые.",
+        "ruAlternatives": [
+          "Наши коллеги очень приятные."
+        ],
+        "targetWords": [
+          "kolega"
+        ],
+        "gap": {
+          "form": "milí",
+          "baseForm": "milý",
+          "otherForms": [
+            "milé",
+            "milý"
+          ],
+          "noteRu": "О мужчинах и смешанной компании — milí. milé — о женщинах и вещах."
+        }
+      },
+      {
+        "sk": "Všetci čašníci sú už zdraví.",
+        "ru": "Все официанты уже здоровы.",
+        "targetWords": [
+          "čašník",
+          "zdravý"
+        ],
+        "gap": {
+          "form": "zdraví",
+          "baseForm": "zdravý",
+          "otherForms": [
+            "zdravé",
+            "zdravý"
+          ],
+          "noteRu": "О мужчинах — zdraví. zdravé — о женщинах, детях и вещах."
+        }
+      }
+    ],
+    "s1-5-3": [
+      {
+        "sk": "Vyskúšajte si túto bundu.",
+        "ru": "Примерьте эту куртку.",
+        "targetWords": [
+          "vyskúšať si"
+        ],
+        "gap": {
+          "form": "si",
+          "baseForm": "sa",
+          "otherForms": [
+            "sa",
+            "vy"
+          ],
+          "noteRu": "Примерить себе — vyskúšať si. sa тут не подходит."
+        }
+      },
+      {
+        "sk": "Telefón sa mi zase pokazil.",
+        "ru": "У меня опять сломался телефон.",
+        "ruAlternatives": [
+          "Телефон у меня опять сломался.",
+          "У меня снова сломался телефон."
+        ],
+        "targetWords": [
+          "pokaziť sa"
+        ],
+        "gap": {
+          "form": "sa",
+          "baseForm": "sa",
+          "otherForms": [
+            "si",
+            "ma"
+          ],
+          "noteRu": "Сломаться (само) — pokaziť sa. si — «себе»."
+        }
+      },
+      {
+        "sk": "Čo si dáte na pitie?",
+        "ru": "Что вы будете пить?",
+        "targetWords": [
+          "dať si"
+        ],
+        "gap": {
+          "form": "si",
+          "baseForm": "sa",
+          "otherForms": [
+            "sa",
+            "vás"
+          ],
+          "noteRu": "Заказать, взять себе — dať si: čo si dáte?"
+        }
+      },
+      {
+        "sk": "Bolí ma noha a je mi zle.",
+        "ru": "У меня болит нога, и мне плохо.",
+        "ruAlternatives": [
+          "У меня болит нога и мне плохо."
+        ],
+        "targetWords": [
+          "bolieť"
+        ],
+        "gap": {
+          "form": "mi",
+          "baseForm": "ja",
+          "otherForms": [
+            "ma",
+            "mnou"
+          ],
+          "noteRu": "Рядом оба: bolí ma (меня), но je mi zle (мне)."
+        }
+      },
+      {
+        "sk": "Som unavená z práce.",
+        "ru": "Я устала от работы.",
+        "skAlternatives": [
+          "Som unavený z práce."
+        ],
+        "ruAlternatives": [
+          "Я устал от работы."
+        ],
+        "targetWords": [
+          "unavený"
+        ],
+        "gap": {
+          "form": "práce",
+          "baseForm": "práca",
+          "otherForms": [
+            "prácou",
+            "práci"
+          ],
+          "noteRu": "Устать от чего — unavený z + родительный: z práce."
+        }
+      },
+      {
+        "sk": "Neviem si vybrať dezert.",
+        "ru": "Не могу выбрать десерт.",
+        "skAlternatives": [
+          "Neviem vybrať dezert."
+        ],
+        "ruAlternatives": [
+          "Я не могу выбрать десерт."
+        ],
+        "targetWords": [
+          "vybrať si"
+        ],
+        "gap": {
+          "form": "si",
+          "baseForm": "sa",
+          "otherForms": [
+            "sa",
+            "mi"
+          ],
+          "noteRu": "Выбрать себе — vybrať si."
+        }
+      },
+      {
+        "sk": "Prepáčte, že meškám.",
+        "ru": "Извините, что опаздываю.",
+        "skAlternatives": [
+          "Prepáč, že meškám."
+        ],
+        "ruAlternatives": [
+          "Извините, что я опаздываю.",
+          "Простите, что опаздываю.",
+          "Извините за опоздание."
+        ],
+        "targetWords": [
+          "meškať"
+        ],
+        "gap": {
+          "form": "Prepáčte",
+          "baseForm": "prepáčiť",
+          "otherForms": [
+            "Prepáč",
+            "Prepáčiť"
+          ],
+          "noteRu": "На «вы» — prepáčte. prepáč — на «ты»."
+        }
+      },
+      {
+        "sk": "Od lekára idem rovno do lekárne.",
+        "ru": "От врача я иду прямо в аптеку.",
+        "ruAlternatives": [
+          "От врача иду прямо в аптеку.",
+          "Я иду от врача прямо в аптеку."
+        ],
+        "targetWords": [
+          "lekár",
+          "lekáreň"
+        ],
+        "gap": {
+          "form": "lekára",
+          "baseForm": "lekár",
+          "otherForms": [
+            "lekárovi",
+            "lekárom"
+          ],
+          "noteRu": "od + родительный: od lekára. k lekárovi — к врачу."
+        }
+      },
+      {
+        "sk": "Platíte kartou alebo v hotovosti?",
+        "ru": "Вы платите картой или наличными?",
+        "ruAlternatives": [
+          "Картой или наличными вы платите?",
+          "Платите картой или наличными?"
+        ],
+        "targetWords": [
+          "hotovosť"
+        ],
+        "gap": {
+          "form": "hotovosti",
+          "baseForm": "hotovosť",
+          "otherForms": [
+            "hotovosť",
+            "hotovosťou"
+          ],
+          "noteRu": "Наличными — v hotovosti: v + местный."
+        }
+      },
+      {
+        "sk": "Polievku dám do chladničky.",
+        "ru": "Суп я поставлю в холодильник.",
+        "ruAlternatives": [
+          "Я поставлю суп в холодильник.",
+          "Суп поставлю в холодильник."
+        ],
+        "targetWords": [
+          "chladnička"
+        ],
+        "gap": {
+          "form": "chladničky",
+          "baseForm": "chladnička",
+          "otherForms": [
+            "chladničke",
+            "chladnička"
+          ],
+          "noteRu": "Куда? do + родительный: do chladničky. v chladničke — где?"
+        }
+      },
+      {
+        "sk": "Polievka je už v chladničke.",
+        "ru": "Суп уже в холодильнике.",
+        "targetWords": [
+          "chladnička"
+        ],
+        "gap": {
+          "form": "chladničke",
+          "baseForm": "chladnička",
+          "otherForms": [
+            "chladničky",
+            "chladničku"
+          ],
+          "noteRu": "Где? v + местный: v chladničke. do chladničky — куда?"
+        }
+      },
+      {
+        "sk": "Cez víkend máme návštevu.",
+        "ru": "На выходных у нас гости.",
+        "ruAlternatives": [
+          "В выходные у нас гости.",
+          "У нас на выходных гости."
+        ],
+        "targetWords": [
+          "návšteva"
+        ],
+        "gap": {
+          "form": "návštevu",
+          "baseForm": "návšteva",
+          "otherForms": [
+            "návšteva",
+            "návštevou"
+          ],
+          "noteRu": "По-словацки гости — одно слово женского рода: máme návštevu."
+        }
+      },
+      {
+        "sk": "Ochutnaj moje halušky!",
+        "ru": "Попробуй мои галушки!",
+        "targetWords": [
+          "ochutnať"
+        ],
+        "gap": {
+          "form": "Ochutnaj",
+          "baseForm": "ochutnať",
+          "otherForms": [
+            "Ochutnáš",
+            "Ochutnať"
+          ],
+          "noteRu": "Просьба на «ты» — ochutnaj. ochutnáš — «ты попробуешь»."
+        }
+      },
+      {
+        "sk": "Môžete mi zabaliť zvyšok?",
+        "ru": "Можете завернуть мне остаток?",
+        "ruAlternatives": [
+          "Вы можете завернуть мне остаток?",
+          "Можете упаковать мне остаток?",
+          "Можете завернуть мне остатки?"
+        ],
+        "targetWords": [
+          "zabaliť"
+        ],
+        "gap": {
+          "form": "mi",
+          "baseForm": "ja",
+          "otherForms": [
+            "ma",
+            "mnou"
+          ],
+          "noteRu": "Завернуть кому? Дательный: mi. ma — «меня»."
+        }
+      },
+      {
+        "sk": "S kolegyňou chodím na obed.",
+        "ru": "С коллегой я хожу на обед.",
+        "ruAlternatives": [
+          "Я хожу на обед с коллегой.",
+          "С коллегой хожу на обед."
+        ],
+        "targetWords": [
+          "obed"
+        ],
+        "gap": {
+          "form": "kolegyňou",
+          "baseForm": "kolegyňa",
+          "otherForms": [
+            "kolegyňa",
+            "kolegyňu"
+          ],
+          "noteRu": "С кем? s + творительный: s kolegyňou."
+        }
+      },
+      {
+        "sk": "Ako sa máte po víkende?",
+        "ru": "Как у вас дела после выходных?",
+        "ruAlternatives": [
+          "Как вы после выходных?"
+        ],
+        "targetWords": [
+          "ako sa máte"
+        ],
+        "gap": {
+          "form": "sa",
+          "baseForm": "sa",
+          "otherForms": [
+            "si",
+            "vás"
+          ],
+          "noteRu": "Как дела — ako sa máte, всегда с sa."
+        }
+      },
+      {
+        "sk": "Chcela by som si objednať polievku.",
+        "ru": "Я хотела бы заказать суп.",
+        "skAlternatives": [
+          "Chcel by som si objednať polievku."
+        ],
+        "ruAlternatives": [
+          "Я бы хотела заказать суп.",
+          "Я хотел бы заказать суп.",
+          "Я бы хотел заказать суп."
+        ],
+        "targetWords": [
+          "objednať si"
+        ],
+        "gap": {
+          "form": "si",
+          "baseForm": "sa",
+          "otherForms": [
+            "sa",
+            "mi"
+          ],
+          "noteRu": "Заказать еду себе — objednať si. objednať sa — записаться (к врачу)."
+        }
+      },
+      {
+        "sk": "Na pohotovosti sme čakali tri hodiny.",
+        "ru": "В неотложке мы ждали три часа.",
+        "ruAlternatives": [
+          "Мы ждали в неотложке три часа.",
+          "Мы три часа ждали в неотложке."
+        ],
+        "targetWords": [
+          "pohotovosť"
+        ],
+        "gap": {
+          "form": "pohotovosti",
+          "baseForm": "pohotovosť",
+          "otherForms": [
+            "pohotovosť",
+            "pohotovosťou"
+          ],
+          "noteRu": "Где? na + местный: na pohotovosti. na pohotovosť — куда?"
+        }
+      }
+    ]
+  }
+}

@@ -1,5 +1,5 @@
 {
-  "_about": "The whole new path, also the units not built yet. A unit with a file in content/units is playable; the others show on the path in grey with 'скоро'. Each unit: lesson, dialog, lesson, scene, lesson, review. scenes = trainer scenes (already voiced) for its two audio lessons; trainerLessons = trainer lessons whose voiced phrases fit the unit's words.",
+  "_about": "The whole new path, also the units not built yet. A unit with a file in content/units is playable; the others show on the path in grey with 'скоро'. Each unit: lesson, dialog, lesson, scene, lesson, review. After every 4 units comes a revision unit: only words and voices already met. scenes = trainer scenes (already voiced) for its two audio lessons; trainerLessons = trainer lessons whose voiced phrases fit the unit's words.",
   "sections": [
     {
       "id": "s1",
@@ -10,7 +10,8 @@
         { "order": 2, "title": "Еда и ресторан", "scenes": [13, 16], "trainerLessons": [138, 150, 163] },
         { "order": 3, "title": "Покупки и подарки", "scenes": [20, 19], "trainerLessons": [137, 146, 176, 179] },
         { "order": 4, "title": "Здоровье: врач и аптека", "scenes": [2, 9], "trainerLessons": [152, 154, 167, 188, 194] },
-        { "order": 5, "title": "Дом и почта", "scenes": [5, 6], "trainerLessons": [148, 158, 177, 186, 187, 192] }
+        { "order": 5, "title": "Повторение: разделы 1–4", "scenes": [20, 15], "trainerLessons": [] },
+        { "order": 6, "title": "Дом и почта", "scenes": [5, 6], "trainerLessons": [148, 158, 177, 186, 187, 192] }
       ]
     },
     {
