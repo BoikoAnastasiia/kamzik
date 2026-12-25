@@ -1,0 +1,306 @@
+{
+  "_about": "Unit 4 of section 1. Same order as s1-1. Dialog: scene 2 (at the doctor), the learner answers for the patient. Scene: scene 9 (pharmacy). Built by npm run build-units. Not published yet.",
+  "section": {
+    "id": "s1",
+    "order": 1,
+    "title": "Разговорный словацкий"
+  },
+  "unit": {
+    "id": "s1-4",
+    "order": 4,
+    "title": "Здоровье: врач и аптека"
+  },
+  "lessons": [
+    {
+      "id": "s1-4-1",
+      "icon": "lesson"
+    },
+    {
+      "id": "s1-4-dialog",
+      "icon": "dialog",
+      "title": "Помогите ответить: у врача"
+    },
+    {
+      "id": "s1-4-2",
+      "icon": "lesson"
+    },
+    {
+      "id": "s1-4-scene",
+      "icon": "scene",
+      "title": "Сценка: сироп для ребёнка"
+    },
+    {
+      "id": "s1-4-3",
+      "icon": "lesson"
+    },
+    {
+      "id": "s1-4-review",
+      "icon": "trophy",
+      "title": "Закрепление раздела"
+    }
+  ],
+  "dialog": {
+    "scene": 2,
+    "me": "P",
+    "turns": [
+      {
+        "tiles": [
+          "Nie",
+          "nie",
+          "som",
+          "Je",
+          "mi",
+          "zle",
+          "už",
+          "tretí",
+          "deň"
+        ],
+        "distractors": [
+          "ma",
+          "zlý",
+          "tretia"
+        ],
+        "notes": {
+          "ma": "Плохо кому? Дательный: je mi zle. ma — «меня»: bolí ma.",
+          "zlý": "О самочувствии — наречие: je mi zle. zlý — «злой, плохой».",
+          "tretia": "deň — мужской род → tretí deň."
+        },
+        "accept": [
+          "Nie. Je mi zle už tretí deň."
+        ]
+      },
+      {
+        "choice": [
+          "Áno, ďakujem, bolo to výborné.",
+          "Dobre, polievku si dám neskôr."
+        ]
+      },
+      {
+        "tiles": [
+          "Bolí",
+          "ma",
+          "hrdlo",
+          "kašlem",
+          "a",
+          "v",
+          "noci",
+          "som",
+          "mal",
+          "teplotu"
+        ],
+        "distractors": [
+          "mi",
+          "noc",
+          "teplota"
+        ],
+        "notes": {
+          "mi": "bolí + винительный: bolí ma. mi — «мне»: je mi zle.",
+          "noc": "Когда? v + местный: v noci.",
+          "teplota": "mať + винительный: mal som teplotu."
+        }
+      },
+      {
+        "tiles": [
+          "Od",
+          "pondelka",
+          "Večer",
+          "skoro",
+          "tridsaťdeväť"
+        ],
+        "distractors": [
+          "Do",
+          "pondelok",
+          "Večera"
+        ],
+        "notes": {
+          "do": "«С понедельника» — od pondelka. do — «до».",
+          "pondelok": "od + родительный: od pondelka.",
+          "večera": "večera — «ужин». Вечером — večer."
+        }
+      },
+      {
+        "tiles": [
+          "Bral",
+          "som",
+          "len",
+          "niečo",
+          "na",
+          "horúčku",
+          "Alergiu",
+          "nemám"
+        ],
+        "distractors": [
+          "Brala",
+          "horúčka",
+          "Alergia"
+        ],
+        "notes": {
+          "brala": "Говорит пан Новак, мужчина: bral som.",
+          "horúčka": "«От жара» — na + винительный: na horúčku.",
+          "alergia": "Нет чего? По-словацки винительный: alergiu nemám."
+        }
+      },
+      {
+        "choice": [
+          "Výborne, takže mi dáte antibiotiká.",
+          "Škoda, že máte choré pľúca."
+        ]
+      },
+      {
+        "tiles": [
+          "Prepáčte",
+          "takže",
+          "papierový",
+          "recept",
+          "nedostanem"
+        ],
+        "distractors": [
+          "Prepáč",
+          "papierová",
+          "nedostane"
+        ],
+        "notes": {
+          "prepáč": "С врачом на «вы»: prepáčte. prepáč — на «ты».",
+          "papierová": "recept — мужской род → papierový.",
+          "nedostane": "«Я не получу» — nedostanem. nedostane — «он не получит»."
+        }
+      },
+      {
+        "choice": [
+          "V pondelok a v stredu.",
+          "Áno, papierový recept už mám."
+        ]
+      },
+      {
+        "choice": [
+          "Dobrý deň, som tu prvýkrát.",
+          "Dobre, v piatok vám predpíšem lieky."
+        ]
+      }
+    ]
+  },
+  "scene": {
+    "scene": 9,
+    "parts": [
+      {
+        "lines": [
+          1,
+          4
+        ],
+        "question": {
+          "q": "Для кого лекарство?",
+          "options": [
+            "Для ребёнка",
+            "Для самой мамы",
+            "Для бабушки"
+          ],
+          "answer": "Для ребёнка",
+          "note": "E-recept od detskej lekárky, kartička poistenca dieťaťa."
+        }
+      },
+      {
+        "lines": [
+          5,
+          8
+        ],
+        "question": {
+          "q": "Почему аптекарь предлагает замену?",
+          "options": [
+            "Нужного сиропа нет",
+            "Замена дешевле",
+            "У ребёнка аллергия"
+          ],
+          "answer": "Нужного сиропа нет",
+          "note": "Presne tento nemáme, ale môžem vám dať náhradu."
+        }
+      },
+      {
+        "lines": [
+          9,
+          10
+        ],
+        "question": {
+          "q": "Как приготовить сироп?",
+          "options": [
+            "Налить кипячёной воды до черты и встряхнуть",
+            "Смешать с молоком и подогреть",
+            "Ничего не нужно, он уже готов"
+          ],
+          "answer": "Налить кипячёной воды до черты и встряхнуть",
+          "note": "Nalejete prevarenú vodu po túto čiaru a dobre zatrasiete."
+        }
+      },
+      {
+        "lines": [
+          11,
+          13
+        ],
+        "question": {
+          "q": "Как давать сироп?",
+          "options": [
+            "Два раза в день после еды",
+            "Один раз в день натощак",
+            "Только если есть температура"
+          ],
+          "answer": "Два раза в день после еды",
+          "note": "Dvakrát denne, ráno a večer, po jedle."
+        }
+      },
+      {
+        "lines": [
+          14,
+          15
+        ],
+        "question": {
+          "q": "Что сделать с остатками сиропа?",
+          "options": [
+            "Принести в аптеку",
+            "Вылить в раковину",
+            "Оставить до следующей болезни"
+          ],
+          "answer": "Принести в аптеку",
+          "note": "Zvyšok nevylievajte, prineste ho sem do lekárne."
+        }
+      },
+      {
+        "lines": [
+          16,
+          18
+        ],
+        "question": {
+          "q": "Какие пластыри выбрала мама?",
+          "options": [
+            "С единорогами",
+            "С машинками",
+            "Без картинок"
+          ],
+          "answer": "С единорогами",
+          "note": "Tieto s autíčkami alebo s jednorožcami? — S jednorožcami."
+        }
+      },
+      {
+        "lines": [
+          19,
+          22
+        ],
+        "question": {
+          "q": "От чего мама отказалась?",
+          "options": [
+            "От пробиотиков",
+            "От пластырей",
+            "От сиропа"
+          ],
+          "answer": "От пробиотиков",
+          "note": "Máme akciu na probiotiká. — Nie, ďakujem, to je všetko."
+        }
+      }
+    ]
+  },
+  "review": {
+    "from": [
+      "s1-4-1",
+      "s1-4-2",
+      "s1-4-3"
+    ]
+  }
+}

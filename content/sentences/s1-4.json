@@ -1,0 +1,1113 @@
+{
+  "unitId": "s1-4",
+  "lessons": {
+    "s1-4-1": [
+      {
+        "sk": "Som objednaná na desiatu.",
+        "ru": "У меня запись на десять.",
+        "skAlternatives": [
+          "Som objednaný na desiatu.",
+          "Mám termín na desiatu."
+        ],
+        "ruAlternatives": [
+          "Я записана на десять.",
+          "Я записан на десять."
+        ],
+        "targetWords": [
+          "objednaný"
+        ],
+        "gap": {
+          "form": "desiatu",
+          "baseForm": "desiaty",
+          "otherForms": [
+            "desiatej",
+            "desiata"
+          ],
+          "noteRu": "На который час? na + винительный: na desiatu. desiatej — «в десять»: o desiatej."
+        }
+      },
+      {
+        "sk": "Čo vás trápi?",
+        "ru": "Что вас беспокоит?",
+        "targetWords": [
+          "trápiť"
+        ],
+        "gap": {
+          "form": "vás",
+          "baseForm": "vy",
+          "otherForms": [
+            "vám",
+            "vami"
+          ],
+          "noteRu": "Беспокоит кого? Винительный: vás. vám — «вам»."
+        }
+      },
+      {
+        "sk": "Je mi zle a mám teplotu.",
+        "ru": "Мне плохо, и у меня температура.",
+        "ruAlternatives": [
+          "Мне плохо, у меня температура."
+        ],
+        "targetWords": [
+          "teplota"
+        ],
+        "gap": {
+          "form": "mi",
+          "baseForm": "ja",
+          "otherForms": [
+            "ma",
+            "mnou"
+          ],
+          "noteRu": "Плохо кому? Дательный: je mi zle. ma — «меня»: bolí ma hlava."
+        }
+      },
+      {
+        "sk": "Bolí ma hlava a hrdlo.",
+        "ru": "У меня болит голова и горло.",
+        "ruAlternatives": [
+          "У меня болят голова и горло."
+        ],
+        "targetWords": [
+          "bolieť",
+          "hlava",
+          "hrdlo"
+        ],
+        "gap": {
+          "form": "ma",
+          "baseForm": "ja",
+          "otherForms": [
+            "mi",
+            "mnou"
+          ],
+          "noteRu": "bolí + винительный: bolí ma. mi — «мне»: je mi zle."
+        }
+      },
+      {
+        "sk": "Kašlem už tretí deň.",
+        "ru": "Я кашляю уже третий день.",
+        "ruAlternatives": [
+          "Уже третий день кашляю.",
+          "Я уже третий день кашляю.",
+          "Кашляю уже третий день."
+        ],
+        "targetWords": [
+          "kašľať"
+        ],
+        "gap": {
+          "form": "tretí",
+          "baseForm": "tretí",
+          "otherForms": [
+            "tretia",
+            "tretie"
+          ],
+          "noteRu": "deň — мужской род → tretí. tretia — женский (tretia noc)."
+        }
+      },
+      {
+        "sk": "V noci som mala horúčku.",
+        "ru": "Ночью у меня был жар.",
+        "skAlternatives": [
+          "V noci som mal horúčku."
+        ],
+        "ruAlternatives": [
+          "У меня ночью был жар.",
+          "Ночью у меня была высокая температура."
+        ],
+        "targetWords": [
+          "horúčka"
+        ],
+        "gap": {
+          "form": "horúčku",
+          "baseForm": "horúčka",
+          "otherForms": [
+            "horúčka",
+            "horúčkou"
+          ],
+          "noteRu": "mať + винительный: mala som horúčku."
+        }
+      },
+      {
+        "sk": "Beriete nejaké lieky?",
+        "ru": "Вы принимаете какие-нибудь лекарства?",
+        "skAlternatives": [
+          "Užívate nejaké lieky?"
+        ],
+        "ruAlternatives": [
+          "Принимаете какие-нибудь лекарства?",
+          "Вы принимаете какие-то лекарства?"
+        ],
+        "targetWords": [
+          "liek"
+        ],
+        "gap": {
+          "form": "nejaké",
+          "baseForm": "nejaký",
+          "otherForms": [
+            "nejakí",
+            "nejaký"
+          ],
+          "noteRu": "О вещах во множественном числе — nejaké. nejakí — только о мужчинах, nejaký — один."
+        }
+      },
+      {
+        "sk": "Mám alergiu na mačky.",
+        "ru": "У меня аллергия на кошек.",
+        "targetWords": [
+          "alergia"
+        ],
+        "gap": {
+          "form": "mačky",
+          "baseForm": "mačka",
+          "otherForms": [
+            "mačiek",
+            "mačkám"
+          ],
+          "noteRu": "na + винительный: na mačky. По-русски «на кошек», а в словацком у животных он совпадает с именительным."
+        }
+      },
+      {
+        "sk": "Dýchajte zhlboka, prosím.",
+        "ru": "Дышите глубоко, пожалуйста.",
+        "ruAlternatives": [
+          "Дышите, пожалуйста, глубоко.",
+          "Дышите глубже, пожалуйста."
+        ],
+        "targetWords": [
+          "dýchať"
+        ],
+        "gap": {
+          "form": "Dýchajte",
+          "baseForm": "dýchať",
+          "otherForms": [
+            "Dýchate",
+            "Dýchať"
+          ],
+          "noteRu": "Просьба на «вы» — dýchajte. dýchate — «вы дышите»."
+        }
+      },
+      {
+        "sk": "Počkajte v čakárni, prosím.",
+        "ru": "Подождите в зале ожидания, пожалуйста.",
+        "ruAlternatives": [
+          "Подождите, пожалуйста, в зале ожидания."
+        ],
+        "targetWords": [
+          "čakáreň"
+        ],
+        "gap": {
+          "form": "čakárni",
+          "baseForm": "čakáreň",
+          "otherForms": [
+            "čakáreň",
+            "čakárne"
+          ],
+          "noteRu": "Где? v + местный: v čakárni. čakárne — do čakárne (куда?)."
+        }
+      },
+      {
+        "sk": "Dajte mi kartičku poistenca.",
+        "ru": "Дайте мне карточку страховки.",
+        "ruAlternatives": [
+          "Дайте мне страховую карточку.",
+          "Дайте мне карточку страхования."
+        ],
+        "targetWords": [
+          "kartička poistenca"
+        ],
+        "gap": {
+          "form": "kartičku",
+          "baseForm": "kartička",
+          "otherForms": [
+            "kartička",
+            "kartičkou"
+          ],
+          "noteRu": "Дайте что? Винительный: kartičku."
+        }
+      },
+      {
+        "sk": "Príďte v piatok na kontrolu.",
+        "ru": "Приходите в пятницу на контроль.",
+        "ruAlternatives": [
+          "Приходите в пятницу на повторный приём.",
+          "Приходите в пятницу на осмотр."
+        ],
+        "targetWords": [
+          "kontrola"
+        ],
+        "gap": {
+          "form": "kontrolu",
+          "baseForm": "kontrola",
+          "otherForms": [
+            "kontrole",
+            "kontrola"
+          ],
+          "noteRu": "Куда? na + винительный: na kontrolu. na kontrole — где?"
+        }
+      },
+      {
+        "sk": "Celý týždeň som bola chorá.",
+        "ru": "Я всю неделю болела.",
+        "skAlternatives": [
+          "Celý týždeň som bol chorý."
+        ],
+        "ruAlternatives": [
+          "Всю неделю я болела.",
+          "Я всю неделю болел.",
+          "Всю неделю я болел.",
+          "Я болела всю неделю."
+        ],
+        "targetWords": [
+          "chorý"
+        ],
+        "gap": {
+          "form": "Celý",
+          "baseForm": "celý",
+          "otherForms": [
+            "Celá",
+            "Celé"
+          ],
+          "noteRu": "týždeň — мужской род → celý týždeň, хотя «неделя» женского."
+        }
+      },
+      {
+        "sk": "Syn je chorý a leží doma.",
+        "ru": "Сын болеет и лежит дома.",
+        "ruAlternatives": [
+          "Сын болен и лежит дома."
+        ],
+        "targetWords": [
+          "chorý"
+        ],
+        "gap": {
+          "form": "chorý",
+          "baseForm": "chorý",
+          "otherForms": [
+            "chorá",
+            "choré"
+          ],
+          "noteRu": "syn — мужской род → chorý. chorá — о женщине."
+        }
+      },
+      {
+        "sk": "Zajtra idem k lekárovi.",
+        "ru": "Завтра я иду к врачу.",
+        "ruAlternatives": [
+          "Завтра иду к врачу."
+        ],
+        "targetWords": [
+          "lekár"
+        ],
+        "gap": {
+          "form": "lekárovi",
+          "baseForm": "lekár",
+          "otherForms": [
+            "lekára",
+            "lekárom"
+          ],
+          "noteRu": "К кому? k + дательный: k lekárovi. lekára — u lekára (у врача)."
+        }
+      },
+      {
+        "sk": "Bola som u lekára.",
+        "ru": "Я была у врача.",
+        "skAlternatives": [
+          "Bol som u lekára."
+        ],
+        "ruAlternatives": [
+          "Я был у врача."
+        ],
+        "targetWords": [
+          "lekár"
+        ],
+        "gap": {
+          "form": "lekára",
+          "baseForm": "lekár",
+          "otherForms": [
+            "lekárovi",
+            "lekárom"
+          ],
+          "noteRu": "У кого? u + родительный: u lekára. lekárovi — k lekárovi (к врачу)."
+        }
+      },
+      {
+        "sk": "Keď mám horúčku, bolí ma hlava.",
+        "ru": "Когда у меня жар, у меня болит голова.",
+        "ruAlternatives": [
+          "Когда у меня жар, болит голова."
+        ],
+        "targetWords": [
+          "horúčka",
+          "bolieť",
+          "hlava"
+        ],
+        "gap": {
+          "form": "hlava",
+          "baseForm": "hlava",
+          "otherForms": [
+            "hlavu",
+            "hlavy"
+          ],
+          "noteRu": "Болит что? Именительный: hlava. В винительном тот, кому больно: ma."
+        }
+      },
+      {
+        "sk": "Po obede ma bolelo brucho.",
+        "ru": "После обеда у меня болел живот.",
+        "ruAlternatives": [
+          "У меня после обеда болел живот."
+        ],
+        "targetWords": [
+          "bolieť",
+          "brucho"
+        ],
+        "gap": {
+          "form": "bolelo",
+          "baseForm": "bolieť",
+          "otherForms": [
+            "bolel",
+            "bolela"
+          ],
+          "noteRu": "brucho — среднего рода → bolelo. bolel — мужской (bolel ma zub)."
+        }
+      }
+    ],
+    "s1-4-2": [
+      {
+        "sk": "Ráno som bola v lekárni.",
+        "ru": "Утром я была в аптеке.",
+        "skAlternatives": [
+          "Ráno som bol v lekárni."
+        ],
+        "ruAlternatives": [
+          "Утром я был в аптеке.",
+          "Я утром была в аптеке."
+        ],
+        "targetWords": [
+          "lekáreň"
+        ],
+        "gap": {
+          "form": "lekárni",
+          "baseForm": "lekáreň",
+          "otherForms": [
+            "lekáreň",
+            "lekárne"
+          ],
+          "noteRu": "Где? v + местный: v lekárni. lekárne — do lekárne (в аптеку)."
+        }
+      },
+      {
+        "sk": "Máte niečo na prechladnutie bez receptu?",
+        "ru": "У вас есть что-нибудь от простуды без рецепта?",
+        "ruAlternatives": [
+          "Есть у вас что-нибудь от простуды без рецепта?"
+        ],
+        "targetWords": [
+          "prechladnutie",
+          "recept"
+        ],
+        "gap": {
+          "form": "receptu",
+          "baseForm": "recept",
+          "otherForms": [
+            "recept",
+            "recepte"
+          ],
+          "noteRu": "bez + родительный: bez receptu."
+        }
+      },
+      {
+        "sk": "Na tento liek potrebujete recept.",
+        "ru": "На это лекарство вам нужен рецепт.",
+        "ruAlternatives": [
+          "На это лекарство нужен рецепт."
+        ],
+        "targetWords": [
+          "recept"
+        ],
+        "gap": {
+          "form": "tento",
+          "baseForm": "tento",
+          "otherForms": [
+            "táto",
+            "toto"
+          ],
+          "noteRu": "liek — мужской род → tento, хотя «лекарство» среднего."
+        }
+      },
+      {
+        "sk": "Potrebujem sirup na kašeľ.",
+        "ru": "Мне нужен сироп от кашля.",
+        "skAlternatives": [
+          "Potrebujem sirup proti kašľu."
+        ],
+        "targetWords": [
+          "sirup",
+          "kašeľ"
+        ],
+        "gap": {
+          "form": "kašeľ",
+          "baseForm": "kašeľ",
+          "otherForms": [
+            "kašľa",
+            "kašli"
+          ],
+          "noteRu": "«От чего» о лекарстве — na + винительный: na kašeľ."
+        }
+      },
+      {
+        "sk": "Užívajte to trikrát denne po jedle.",
+        "ru": "Принимайте это три раза в день после еды.",
+        "ruAlternatives": [
+          "Принимайте три раза в день после еды.",
+          "Принимайте это трижды в день после еды."
+        ],
+        "targetWords": [
+          "užívať",
+          "denne",
+          "po jedle"
+        ],
+        "gap": {
+          "form": "jedle",
+          "baseForm": "jedlo",
+          "otherForms": [
+            "jedlo",
+            "jedla"
+          ],
+          "noteRu": "После чего? po + местный: po jedle."
+        }
+      },
+      {
+        "sk": "Dávajte mu sirup dvakrát denne.",
+        "ru": "Давайте ему сироп два раза в день.",
+        "ruAlternatives": [
+          "Давайте ему сироп дважды в день."
+        ],
+        "targetWords": [
+          "sirup",
+          "denne"
+        ],
+        "gap": {
+          "form": "mu",
+          "baseForm": "on",
+          "otherForms": [
+            "ho",
+            "jeho"
+          ],
+          "noteRu": "Давать кому? Дательный: mu. ho — «его»."
+        }
+      },
+      {
+        "sk": "Mám nádchu a kašeľ.",
+        "ru": "У меня насморк и кашель.",
+        "targetWords": [
+          "nádcha",
+          "kašeľ"
+        ],
+        "gap": {
+          "form": "nádchu",
+          "baseForm": "nádcha",
+          "otherForms": [
+            "nádcha",
+            "nádchou"
+          ],
+          "noteRu": "mať + винительный. nádcha — женского рода → mám nádchu."
+        }
+      },
+      {
+        "sk": "Sirup skladujte v chladničke.",
+        "ru": "Храните сироп в холодильнике.",
+        "ruAlternatives": [
+          "Сироп храните в холодильнике."
+        ],
+        "targetWords": [
+          "sirup",
+          "skladovať"
+        ],
+        "gap": {
+          "form": "chladničke",
+          "baseForm": "chladnička",
+          "otherForms": [
+            "chladnička",
+            "chladničku"
+          ],
+          "noteRu": "Где? v + местный: v chladničke."
+        }
+      },
+      {
+        "sk": "Kúpila som kvapky do nosa.",
+        "ru": "Я купила капли в нос.",
+        "skAlternatives": [
+          "Kúpil som kvapky do nosa."
+        ],
+        "ruAlternatives": [
+          "Купила капли в нос.",
+          "Я купил капли в нос.",
+          "Я купила капли для носа."
+        ],
+        "targetWords": [
+          "kvapky"
+        ],
+        "gap": {
+          "form": "nosa",
+          "baseForm": "nos",
+          "otherForms": [
+            "nos",
+            "nose"
+          ],
+          "noteRu": "do + родительный: do nosa."
+        }
+      },
+      {
+        "sk": "Potrebujem náplasti pre dieťa.",
+        "ru": "Мне нужны пластыри для ребёнка.",
+        "ruAlternatives": [
+          "Мне нужен пластырь для ребёнка."
+        ],
+        "targetWords": [
+          "náplasť"
+        ],
+        "gap": {
+          "form": "dieťa",
+          "baseForm": "dieťa",
+          "otherForms": [
+            "dieťaťa",
+            "dieťaťu"
+          ],
+          "noteRu": "pre + винительный: pre dieťa. По-русски «для» требует родительного, по-словацки — нет."
+        }
+      },
+      {
+        "sk": "Vezmi si tabletku na horúčku.",
+        "ru": "Прими таблетку от температуры.",
+        "skAlternatives": [
+          "Daj si tabletku na horúčku."
+        ],
+        "ruAlternatives": [
+          "Выпей таблетку от температуры.",
+          "Прими таблетку от жара."
+        ],
+        "targetWords": [
+          "tabletka"
+        ],
+        "gap": {
+          "form": "tabletku",
+          "baseForm": "tabletka",
+          "otherForms": [
+            "tabletka",
+            "tabletkou"
+          ],
+          "noteRu": "Прими что? Винительный: tabletku."
+        }
+      },
+      {
+        "sk": "Sirup je v malej fľaštičke.",
+        "ru": "Сироп в маленькой бутылочке.",
+        "ruAlternatives": [
+          "Сироп в маленьком флаконе.",
+          "Сироп в маленьком пузырьке."
+        ],
+        "targetWords": [
+          "sirup",
+          "fľaštička"
+        ],
+        "gap": {
+          "form": "malej",
+          "baseForm": "malý",
+          "otherForms": [
+            "malá",
+            "malú"
+          ],
+          "noteRu": "Где? Местный падеж: v malej fľaštičke. malú — винительный."
+        }
+      },
+      {
+        "sk": "Tento sirup nemáme, ale máme náhradu.",
+        "ru": "Этого сиропа у нас нет, но есть замена.",
+        "ruAlternatives": [
+          "Этого сиропа нет, но у нас есть замена.",
+          "Этого сиропа у нас нет, но у нас есть замена."
+        ],
+        "targetWords": [
+          "sirup",
+          "náhrada"
+        ],
+        "gap": {
+          "form": "náhradu",
+          "baseForm": "náhrada",
+          "otherForms": [
+            "náhrada",
+            "náhradou"
+          ],
+          "noteRu": "máme + винительный: máme náhradu."
+        }
+      },
+      {
+        "sk": "Zaplatíte len doplatok, dve eurá.",
+        "ru": "Вы заплатите только доплату, два евро.",
+        "ruAlternatives": [
+          "Заплатите только доплату, два евро."
+        ],
+        "targetWords": [
+          "doplatok"
+        ],
+        "gap": {
+          "form": "dve",
+          "baseForm": "dva",
+          "otherForms": [
+            "dva",
+            "dvaja"
+          ],
+          "noteRu": "euro — средний род → dve eurá. dva — мужской род, dvaja — о мужчинах."
+        }
+      },
+      {
+        "sk": "Ako mám pripraviť sirup?",
+        "ru": "Как мне приготовить сироп?",
+        "ruAlternatives": [
+          "Как приготовить сироп?"
+        ],
+        "targetWords": [
+          "pripraviť",
+          "sirup"
+        ],
+        "gap": {
+          "form": "pripraviť",
+          "baseForm": "pripraviť",
+          "otherForms": [
+            "pripravím",
+            "pripraví"
+          ],
+          "noteRu": "«Мне надо сделать» — mám + неопределённая форма: mám pripraviť."
+        }
+      },
+      {
+        "sk": "O týždeň budeš zdravá.",
+        "ru": "Через неделю ты будешь здорова.",
+        "skAlternatives": [
+          "O týždeň budeš zdravý."
+        ],
+        "ruAlternatives": [
+          "Через неделю будешь здорова.",
+          "Через неделю ты будешь здоров."
+        ],
+        "targetWords": [
+          "zdravý"
+        ],
+        "gap": {
+          "form": "týždeň",
+          "baseForm": "týždeň",
+          "otherForms": [
+            "týždňa",
+            "týždni"
+          ],
+          "noteRu": "«Через» о времени — o + винительный: o týždeň."
+        }
+      },
+      {
+        "sk": "Deti sú už zdravé.",
+        "ru": "Дети уже здоровы.",
+        "targetWords": [
+          "zdravý"
+        ],
+        "gap": {
+          "form": "zdravé",
+          "baseForm": "zdravý",
+          "otherForms": [
+            "zdraví",
+            "zdravý"
+          ],
+          "noteRu": "deti → zdravé. zdraví — о мужчинах или смешанной компании (sme zdraví)."
+        }
+      },
+      {
+        "sk": "Idem do lekárne po kvapky.",
+        "ru": "Я иду в аптеку за каплями.",
+        "ruAlternatives": [
+          "Иду в аптеку за каплями."
+        ],
+        "targetWords": [
+          "lekáreň",
+          "kvapky"
+        ],
+        "gap": {
+          "form": "lekárne",
+          "baseForm": "lekáreň",
+          "otherForms": [
+            "lekáreň",
+            "lekárni"
+          ],
+          "noteRu": "Куда? do + родительный: do lekárne. v lekárni — где?"
+        }
+      }
+    ],
+    "s1-4-3": [
+      {
+        "sk": "Chcela by som sa objednať k zubárovi.",
+        "ru": "Я хотела бы записаться к стоматологу.",
+        "skAlternatives": [
+          "Chcel by som sa objednať k zubárovi."
+        ],
+        "ruAlternatives": [
+          "Я бы хотела записаться к стоматологу.",
+          "Я хотел бы записаться к стоматологу.",
+          "Я бы хотел записаться к стоматологу."
+        ],
+        "targetWords": [
+          "zubár"
+        ],
+        "gap": {
+          "form": "zubárovi",
+          "baseForm": "zubár",
+          "otherForms": [
+            "zubára",
+            "zubárom"
+          ],
+          "noteRu": "К кому? k + дательный: k zubárovi."
+        }
+      },
+      {
+        "sk": "Najbližší voľný termín je v januári.",
+        "ru": "Ближайшая свободная запись — в январе.",
+        "ruAlternatives": [
+          "Ближайшая свободная дата — в январе.",
+          "Ближайшее свободное время — в январе."
+        ],
+        "targetWords": [
+          "voľný",
+          "termín"
+        ],
+        "gap": {
+          "form": "januári",
+          "baseForm": "január",
+          "otherForms": [
+            "január",
+            "januára"
+          ],
+          "noteRu": "Когда? v + местный: v januári. januára — в датах: piateho januára."
+        }
+      },
+      {
+        "sk": "Nemám výmenný lístok.",
+        "ru": "У меня нет направления.",
+        "targetWords": [
+          "výmenný lístok"
+        ],
+        "gap": {
+          "form": "výmenný",
+          "baseForm": "výmenný",
+          "otherForms": [
+            "výmenná",
+            "výmenné"
+          ],
+          "noteRu": "lístok — мужской род → výmenný."
+        }
+      },
+      {
+        "sk": "Máte výmenný lístok od lekára?",
+        "ru": "У вас есть направление от врача?",
+        "ruAlternatives": [
+          "Есть у вас направление от врача?"
+        ],
+        "targetWords": [
+          "výmenný lístok"
+        ],
+        "gap": {
+          "form": "lekára",
+          "baseForm": "lekár",
+          "otherForms": [
+            "lekárovi",
+            "lekárom"
+          ],
+          "noteRu": "От кого? od + родительный: od lekára."
+        }
+      },
+      {
+        "sk": "Ak je to akútne, choďte na pohotovosť.",
+        "ru": "Если это срочно, идите в неотложку.",
+        "ruAlternatives": [
+          "Если срочно, идите в неотложку."
+        ],
+        "targetWords": [
+          "pohotovosť"
+        ],
+        "gap": {
+          "form": "pohotovosť",
+          "baseForm": "pohotovosť",
+          "otherForms": [
+            "pohotovosti",
+            "pohotovosťou"
+          ],
+          "noteRu": "Куда? na + винительный: na pohotovosť. na pohotovosti — где?"
+        }
+      },
+      {
+        "sk": "Rýchlo zavolaj záchranku!",
+        "ru": "Быстро вызови скорую!",
+        "ruAlternatives": [
+          "Быстрее вызови скорую!",
+          "Быстро звони в скорую!"
+        ],
+        "targetWords": [
+          "záchranka"
+        ],
+        "gap": {
+          "form": "zavolaj",
+          "baseForm": "zavolať",
+          "otherForms": [
+            "zavoláš",
+            "zavolať"
+          ],
+          "noteRu": "Просьба на «ты» — zavolaj. zavoláš — «ты позвонишь»."
+        }
+      },
+      {
+        "sk": "Spadla som z rebríka.",
+        "ru": "Я упала с лестницы.",
+        "skAlternatives": [
+          "Spadol som z rebríka."
+        ],
+        "ruAlternatives": [
+          "Я упал с лестницы.",
+          "Я упала со стремянки."
+        ],
+        "targetWords": [
+          "spadnúť"
+        ],
+        "gap": {
+          "form": "rebríka",
+          "baseForm": "rebrík",
+          "otherForms": [
+            "rebrík",
+            "rebríkom"
+          ],
+          "noteRu": "Откуда? z + родительный: z rebríka."
+        }
+      },
+      {
+        "sk": "Udrela som si koleno.",
+        "ru": "Я ударила колено.",
+        "skAlternatives": [
+          "Udrel som si koleno."
+        ],
+        "ruAlternatives": [
+          "Я ударил колено.",
+          "Я ушибла колено.",
+          "Я ушиб колено."
+        ],
+        "targetWords": [
+          "koleno"
+        ],
+        "gap": {
+          "form": "si",
+          "baseForm": "si",
+          "otherForms": [
+            "sa",
+            "mi"
+          ],
+          "noteRu": "Ударить себе что-то — udrieť si: udrela som si koleno. sa — удариться самой: udrela som sa."
+        }
+      },
+      {
+        "sk": "Ruka našťastie nie je zlomená.",
+        "ru": "Рука, к счастью, не сломана.",
+        "skAlternatives": [
+          "Našťastie ruka nie je zlomená."
+        ],
+        "ruAlternatives": [
+          "К счастью, рука не сломана."
+        ],
+        "targetWords": [
+          "ruka",
+          "zlomený"
+        ],
+        "gap": {
+          "form": "zlomená",
+          "baseForm": "zlomený",
+          "otherForms": [
+            "zlomený",
+            "zlomené"
+          ],
+          "noteRu": "ruka — женский род → zlomená. zlomené — средний (koleno)."
+        }
+      },
+      {
+        "sk": "Veľmi ma bolí noha.",
+        "ru": "У меня сильно болит нога.",
+        "ruAlternatives": [
+          "У меня очень болит нога."
+        ],
+        "targetWords": [
+          "noha"
+        ],
+        "gap": {
+          "form": "noha",
+          "baseForm": "noha",
+          "otherForms": [
+            "nohu",
+            "nohe"
+          ],
+          "noteRu": "Болит что? Именительный: noha."
+        }
+      },
+      {
+        "sk": "Pošleme vás na röntgen.",
+        "ru": "Мы отправим вас на рентген.",
+        "ruAlternatives": [
+          "Отправим вас на рентген."
+        ],
+        "targetWords": [
+          "röntgen"
+        ],
+        "gap": {
+          "form": "vás",
+          "baseForm": "vy",
+          "otherForms": [
+            "vám",
+            "vami"
+          ],
+          "noteRu": "Отправим кого? Винительный: vás. vám — «вам»."
+        }
+      },
+      {
+        "sk": "Sadru budete mať tri týždne.",
+        "ru": "Гипс у вас будет три недели.",
+        "ruAlternatives": [
+          "У вас три недели будет гипс.",
+          "Вы будете в гипсе три недели.",
+          "Вы три недели будете в гипсе."
+        ],
+        "targetWords": [
+          "sadra"
+        ],
+        "gap": {
+          "form": "týždne",
+          "baseForm": "týždeň",
+          "otherForms": [
+            "týždňov",
+            "týždeň"
+          ],
+          "noteRu": "После tri — tri týždne. týždňov — после päť и больше."
+        }
+      },
+      {
+        "sk": "Sestrička mi dala injekciu.",
+        "ru": "Медсестра сделала мне укол.",
+        "ruAlternatives": [
+          "Медсестра мне сделала укол."
+        ],
+        "targetWords": [
+          "sestrička"
+        ],
+        "gap": {
+          "form": "mi",
+          "baseForm": "ja",
+          "otherForms": [
+            "ma",
+            "mnou"
+          ],
+          "noteRu": "Кому? Дательный: mi. ma — «меня»."
+        }
+      },
+      {
+        "sk": "Babka leží v nemocnici.",
+        "ru": "Бабушка лежит в больнице.",
+        "ruAlternatives": [
+          "Бабушка в больнице."
+        ],
+        "targetWords": [
+          "nemocnica"
+        ],
+        "gap": {
+          "form": "nemocnici",
+          "baseForm": "nemocnica",
+          "otherForms": [
+            "nemocnica",
+            "nemocnicu"
+          ],
+          "noteRu": "Где? v + местный: v nemocnici."
+        }
+      },
+      {
+        "sk": "Kolega mal v práci úraz.",
+        "ru": "У коллеги была травма на работе.",
+        "ruAlternatives": [
+          "У коллеги на работе была травма.",
+          "Коллега получил травму на работе."
+        ],
+        "targetWords": [
+          "úraz"
+        ],
+        "gap": {
+          "form": "práci",
+          "baseForm": "práca",
+          "otherForms": [
+            "práca",
+            "prácu"
+          ],
+          "noteRu": "Где? v + местный: v práci. По-русски «на работе», по-словацки «в»."
+        }
+      },
+      {
+        "sk": "V pondelok mám termín u zubára.",
+        "ru": "В понедельник у меня запись к стоматологу.",
+        "ruAlternatives": [
+          "У меня в понедельник запись к стоматологу."
+        ],
+        "targetWords": [
+          "termín",
+          "zubár"
+        ],
+        "gap": {
+          "form": "zubára",
+          "baseForm": "zubár",
+          "otherForms": [
+            "zubárovi",
+            "zubárom"
+          ],
+          "noteRu": "u + родительный: termín u zubára, хотя по-русски запись «к»."
+        }
+      },
+      {
+        "sk": "Máte voľný termín v stredu?",
+        "ru": "У вас есть свободная запись на среду?",
+        "ruAlternatives": [
+          "Есть у вас свободная запись на среду?",
+          "У вас есть свободное время в среду?"
+        ],
+        "targetWords": [
+          "voľný",
+          "termín"
+        ],
+        "gap": {
+          "form": "stredu",
+          "baseForm": "streda",
+          "otherForms": [
+            "streda",
+            "strede"
+          ],
+          "noteRu": "В какой день? v + винительный: v stredu."
+        }
+      },
+      {
+        "sk": "Syn spadol a zlomil si ruku.",
+        "ru": "Сын упал и сломал руку.",
+        "ruAlternatives": [
+          "Сын упал и сломал себе руку."
+        ],
+        "targetWords": [
+          "spadnúť",
+          "ruka"
+        ],
+        "gap": {
+          "form": "ruku",
+          "baseForm": "ruka",
+          "otherForms": [
+            "ruka",
+            "rukou"
+          ],
+          "noteRu": "Сломал что? Винительный: ruku."
+        }
+      }
+    ]
+  }
+}

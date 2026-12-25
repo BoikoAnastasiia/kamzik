@@ -26,7 +26,7 @@ export const AUTHOR = 'claude-opus-5-5 (hand-written in Claude Code)';
 const MIN_SENTENCES = 14;
 const MIN_GAPS = 6;
 const LENGTH: Record<LevelId, [number, number]> = { a1: [2, 10], a2: [3, 12], b1: [3, 14], b2: [3, 16] };
-const SLOVAK = /^[A-Za-zÁÄČĎÉÍĹĽŇÓÔŔŠŤÚÝŽáäčďéíĺľňóôŕšťúýž0-9 .,!?;:'"„“()\-–—]+$/;
+const SLOVAK = /^[A-Za-zÁÄČĎÉÍĹĽŇÓÔŔŠŤÚÝŽáäčďéíĺľňóôŕšťúýžöÖ0-9 .,!?;:'"„“()\-–—]+$/;
 const RUSSIAN = /^[А-Яа-яЁё0-9 .,!?;:'"„“«»()\-–—]+$/;
 
 const RawSentence = z

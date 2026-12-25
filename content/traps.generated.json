@@ -38,7 +38,10 @@
   "s1-2-3",
   "s1-3-1",
   "s1-3-2",
-  "s1-3-3"
+  "s1-3-3",
+  "s1-4-1",
+  "s1-4-2",
+  "s1-4-3"
  ],
  "words": {
   "Aké": [
@@ -6423,6 +6426,558 @@
    [
     "zlave",
     "soft"
+   ]
+  ],
+  "akútne": [
+   [
+    "akútné",
+    "rhythm"
+   ],
+   [
+    "akútňe",
+    "softEI"
+   ]
+  ],
+  "alergiu": [
+   [
+    "aľergiu",
+    "softEI"
+   ],
+   [
+    "alergiú",
+    "diphthong"
+   ]
+  ],
+  "Beriete": [
+   [
+    "Berieté",
+    "rhythm"
+   ],
+   [
+    "Berieťe",
+    "softEI"
+   ]
+  ],
+  "bolelo": [
+   [
+    "boľelo",
+    "softEI"
+   ]
+  ],
+  "Bolí": [
+   [
+    "Boľí",
+    "softEI"
+   ]
+  ],
+  "budeš": [
+   [
+    "buďeš",
+    "softEI"
+   ]
+  ],
+  "budete": [
+   [
+    "buďete",
+    "softEI"
+   ]
+  ],
+  "čakárni": [
+   [
+    "čakárňi",
+    "softEI"
+   ]
+  ],
+  "Dávajte": [
+   [
+    "Dávajťe",
+    "softEI"
+   ],
+   [
+    "Davajte",
+    "rootLong"
+   ]
+  ],
+  "denne": [
+   [
+    "ďenne",
+    "softEI"
+   ]
+  ],
+  "desiatu": [
+   [
+    "desiatú",
+    "rhythm"
+   ],
+   [
+    "ďesiatu",
+    "softEI"
+   ]
+  ],
+  "dieťa": [
+   [
+    "dieťá",
+    "rhythm"
+   ],
+   [
+    "diéťa",
+    "diphthong"
+   ]
+  ],
+  "dvakrát": [
+   [
+    "dvakrat",
+    "rootLong"
+   ]
+  ],
+  "Dýchajte": [
+   [
+    "Dýchajťe",
+    "softEI"
+   ],
+   [
+    "Dychajte",
+    "rootLong"
+   ]
+  ],
+  "fľaštičke": [
+   [
+    "fľašťičke",
+    "softEI"
+   ],
+   [
+    "flaštičke",
+    "soft"
+   ]
+  ],
+  "horúčku": [
+   [
+    "horúčkú",
+    "rhythm"
+   ],
+   [
+    "horučku",
+    "rootLong"
+   ]
+  ],
+  "choďte": [
+   [
+    "choďťe",
+    "softEI"
+   ],
+   [
+    "chodte",
+    "soft"
+   ]
+  ],
+  "idem": [
+   [
+    "iďem",
+    "softEI"
+   ]
+  ],
+  "Idem": [
+   [
+    "Iďem",
+    "softEI"
+   ]
+  ],
+  "injekciu": [
+   [
+    "injekciú",
+    "diphthong"
+   ]
+  ],
+  "januári": [
+   [
+    "januárí",
+    "rhythm"
+   ],
+   [
+    "januari",
+    "rootLong"
+   ]
+  ],
+  "jedle": [
+   [
+    "jedľe",
+    "softEI"
+   ]
+  ],
+  "kartičku": [
+   [
+    "karťičku",
+    "softEI"
+   ]
+  ],
+  "kašeľ": [
+   [
+    "kašel",
+    "soft"
+   ]
+  ],
+  "Kašlem": [
+   [
+    "Kašľem",
+    "softEI"
+   ]
+  ],
+  "Keď": [
+   [
+    "Ked",
+    "soft"
+   ]
+  ],
+  "koleno": [
+   [
+    "koľeno",
+    "softEI"
+   ]
+  ],
+  "lekára": [
+   [
+    "lekárá",
+    "rhythm"
+   ],
+   [
+    "ľekára",
+    "softEI"
+   ]
+  ],
+  "lekárne": [
+   [
+    "lekárné",
+    "rhythm"
+   ],
+   [
+    "ľekárne",
+    "softEI"
+   ]
+  ],
+  "lekárni": [
+   [
+    "ľekárni",
+    "softEI"
+   ]
+  ],
+  "lekárovi": [
+   [
+    "ľekárovi",
+    "softEI"
+   ],
+   [
+    "lekarovi",
+    "rootLong"
+   ]
+  ],
+  "liek": [
+   [
+    "liék",
+    "diphthong"
+   ]
+  ],
+  "lieky": [
+   [
+    "lieký",
+    "rhythm"
+   ],
+   [
+    "liéky",
+    "diphthong"
+   ]
+  ],
+  "malej": [
+   [
+    "maľej",
+    "softEI"
+   ]
+  ],
+  "nádchu": [
+   [
+    "nádchú",
+    "rhythm"
+   ],
+   [
+    "nadchu",
+    "rootLong"
+   ]
+  ],
+  "náhradu": [
+   [
+    "nahradu",
+    "rootLong"
+   ]
+  ],
+  "Najbližší": [
+   [
+    "Najbližši",
+    "longEnd"
+   ],
+   [
+    "Najbľižší",
+    "softEI"
+   ]
+  ],
+  "náplasti": [
+   [
+    "náplasťi",
+    "softEI"
+   ],
+   [
+    "naplasti",
+    "rootLong"
+   ]
+  ],
+  "našťastie": [
+   [
+    "našťastié",
+    "diphthong"
+   ],
+   [
+    "naštastie",
+    "soft"
+   ]
+  ],
+  "nejaké": [
+   [
+    "nejake",
+    "longEnd"
+   ],
+   [
+    "ňejaké",
+    "softEI"
+   ]
+  ],
+  "nemocnici": [
+   [
+    "ňemocnici",
+    "softEI"
+   ]
+  ],
+  "objednaná": [
+   [
+    "objednana",
+    "longEnd"
+   ]
+  ],
+  "piatok": [
+   [
+    "piatók",
+    "rhythm"
+   ],
+   [
+    "piátok",
+    "diphthong"
+   ]
+  ],
+  "Počkajte": [
+   [
+    "Počkajťe",
+    "softEI"
+   ]
+  ],
+  "pohotovosť": [
+   [
+    "pohotovost",
+    "soft"
+   ]
+  ],
+  "poistenca": [
+   [
+    "poisťenca",
+    "softEI"
+   ]
+  ],
+  "pondelok": [
+   [
+    "ponďelok",
+    "softEI"
+   ]
+  ],
+  "Pošleme": [
+   [
+    "Pošľeme",
+    "softEI"
+   ]
+  ],
+  "potrebujete": [
+   [
+    "potrebujeťe",
+    "softEI"
+   ]
+  ],
+  "prechladnutie": [
+   [
+    "prechladnutié",
+    "diphthong"
+   ]
+  ],
+  "Príďte": [
+   [
+    "Príďté",
+    "rhythm"
+   ],
+   [
+    "Príďťe",
+    "softEI"
+   ]
+  ],
+  "pripraviť": [
+   [
+    "pripravit",
+    "soft"
+   ]
+  ],
+  "rebríka": [
+   [
+    "rebríká",
+    "rhythm"
+   ],
+   [
+    "rebrika",
+    "rootLong"
+   ]
+  ],
+  "Rýchlo": [
+   [
+    "Rýchló",
+    "rhythm"
+   ],
+   [
+    "Rychlo",
+    "rootLong"
+   ]
+  ],
+  "skladujte": [
+   [
+    "skladujťe",
+    "softEI"
+   ]
+  ],
+  "tabletku": [
+   [
+    "tabľetku",
+    "softEI"
+   ]
+  ],
+  "teplotu": [
+   [
+    "ťeplotu",
+    "softEI"
+   ]
+  ],
+  "termín": [
+   [
+    "termin",
+    "rootLong"
+   ]
+  ],
+  "trápi": [
+   [
+    "trápí",
+    "rhythm"
+   ],
+   [
+    "trapi",
+    "rootLong"
+   ]
+  ],
+  "tretí": [
+   [
+    "treti",
+    "longEnd"
+   ],
+   [
+    "treťí",
+    "softEI"
+   ]
+  ],
+  "trikrát": [
+   [
+    "trikrat",
+    "rootLong"
+   ]
+  ],
+  "úraz": [
+   [
+    "úráz",
+    "rhythm"
+   ]
+  ],
+  "Užívajte": [
+   [
+    "Užívajťe",
+    "softEI"
+   ],
+   [
+    "Uživajte",
+    "rootLong"
+   ]
+  ],
+  "Veľmi": [
+   [
+    "Velmi",
+    "soft"
+   ]
+  ],
+  "výmenný": [
+   [
+    "výmenny",
+    "longEnd"
+   ],
+   [
+    "vymenný",
+    "rootLong"
+   ]
+  ],
+  "záchranku": [
+   [
+    "zachranku",
+    "rootLong"
+   ]
+  ],
+  "Zaplatíte": [
+   [
+    "Zaplatíté",
+    "rhythm"
+   ],
+   [
+    "Zaplaťíte",
+    "softEI"
+   ]
+  ],
+  "zdravá": [
+   [
+    "zdrava",
+    "longEnd"
+   ]
+  ],
+  "zdravé": [
+   [
+    "zdrave",
+    "longEnd"
+   ]
+  ],
+  "zlomená": [
+   [
+    "zlomena",
+    "longEnd"
+   ]
+  ],
+  "zubára": [
+   [
+    "zubárá",
+    "rhythm"
+   ],
+   [
+    "zubara",
+    "rootLong"
+   ]
+  ],
+  "zubárovi": [
+   [
+    "zubarovi",
+    "rootLong"
    ]
   ]
  }

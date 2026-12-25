@@ -991,6 +991,387 @@
           ]
         }
       ]
+    },
+    {
+      "id": "s1-4",
+      "level": "a2",
+      "order": 4,
+      "title": "Здоровье: врач и аптека",
+      "lessons": [
+        {
+          "id": "s1-4-1",
+          "level": "a2",
+          "unitOrder": 4,
+          "order": 1,
+          "title": "У врача",
+          "kind": "vocabulary",
+          "pageCount": 1,
+          "vocabulary": [
+            {
+              "sk": "lekár",
+              "ru": "врач",
+              "pos": "noun",
+              "group": "Приём",
+              "gender": "masc_animate"
+            },
+            {
+              "sk": "čakáreň",
+              "ru": "зал ожидания",
+              "pos": "noun",
+              "group": "Приём",
+              "gender": "fem"
+            },
+            {
+              "sk": "objednaný",
+              "ru": "записанный (на приём)",
+              "pos": "adjective",
+              "group": "Приём"
+            },
+            {
+              "sk": "kartička poistenca",
+              "ru": "карточка страховки",
+              "pos": "phrase",
+              "group": "Приём"
+            },
+            {
+              "sk": "kontrola",
+              "ru": "контроль, повторный приём",
+              "pos": "noun",
+              "group": "Приём",
+              "gender": "fem"
+            },
+            {
+              "sk": "trápiť",
+              "ru": "беспокоить, мучить",
+              "pos": "verb",
+              "group": "Что болит"
+            },
+            {
+              "sk": "bolieť",
+              "ru": "болеть (о части тела)",
+              "pos": "verb",
+              "group": "Что болит"
+            },
+            {
+              "sk": "hlava",
+              "ru": "голова",
+              "pos": "noun",
+              "group": "Что болит",
+              "gender": "fem"
+            },
+            {
+              "sk": "hrdlo",
+              "ru": "горло",
+              "pos": "noun",
+              "group": "Что болит",
+              "gender": "neut"
+            },
+            {
+              "sk": "brucho",
+              "ru": "живот",
+              "pos": "noun",
+              "group": "Что болит",
+              "gender": "neut"
+            },
+            {
+              "sk": "chorý",
+              "ru": "больной",
+              "pos": "adjective",
+              "group": "Болезнь"
+            },
+            {
+              "sk": "teplota",
+              "ru": "температура",
+              "pos": "noun",
+              "group": "Болезнь",
+              "gender": "fem"
+            },
+            {
+              "sk": "horúčka",
+              "ru": "жар, высокая температура",
+              "pos": "noun",
+              "group": "Болезнь",
+              "gender": "fem"
+            },
+            {
+              "sk": "kašľať",
+              "ru": "кашлять",
+              "pos": "verb",
+              "group": "Болезнь"
+            },
+            {
+              "sk": "alergia",
+              "ru": "аллергия",
+              "pos": "noun",
+              "group": "Болезнь",
+              "gender": "fem"
+            },
+            {
+              "sk": "dýchať",
+              "ru": "дышать",
+              "pos": "verb",
+              "group": "Болезнь"
+            },
+            {
+              "sk": "liek",
+              "ru": "лекарство",
+              "pos": "noun",
+              "group": "Болезнь",
+              "gender": "masc_inanimate"
+            }
+          ]
+        },
+        {
+          "id": "s1-4-2",
+          "level": "a2",
+          "unitOrder": 4,
+          "order": 2,
+          "title": "В аптеке",
+          "kind": "vocabulary",
+          "pageCount": 1,
+          "vocabulary": [
+            {
+              "sk": "lekáreň",
+              "ru": "аптека",
+              "pos": "noun",
+              "group": "В аптеке",
+              "gender": "fem"
+            },
+            {
+              "sk": "recept",
+              "ru": "рецепт",
+              "pos": "noun",
+              "group": "В аптеке",
+              "gender": "masc_inanimate"
+            },
+            {
+              "sk": "náhrada",
+              "ru": "замена",
+              "pos": "noun",
+              "group": "В аптеке",
+              "gender": "fem"
+            },
+            {
+              "sk": "doplatok",
+              "ru": "доплата",
+              "pos": "noun",
+              "group": "В аптеке",
+              "gender": "masc_inanimate"
+            },
+            {
+              "sk": "tabletka",
+              "ru": "таблетка",
+              "pos": "noun",
+              "group": "Лекарства",
+              "gender": "fem"
+            },
+            {
+              "sk": "sirup",
+              "ru": "сироп",
+              "pos": "noun",
+              "group": "Лекарства",
+              "gender": "masc_inanimate"
+            },
+            {
+              "sk": "kvapky",
+              "ru": "капли",
+              "pos": "noun",
+              "group": "Лекарства",
+              "gender": "plural_only"
+            },
+            {
+              "sk": "náplasť",
+              "ru": "пластырь",
+              "pos": "noun",
+              "group": "Лекарства",
+              "gender": "fem"
+            },
+            {
+              "sk": "fľaštička",
+              "ru": "бутылочка",
+              "pos": "noun",
+              "group": "Лекарства",
+              "gender": "fem"
+            },
+            {
+              "sk": "prechladnutie",
+              "ru": "простуда",
+              "pos": "noun",
+              "group": "Простуда",
+              "gender": "neut"
+            },
+            {
+              "sk": "kašeľ",
+              "ru": "кашель",
+              "pos": "noun",
+              "group": "Простуда",
+              "gender": "masc_inanimate"
+            },
+            {
+              "sk": "nádcha",
+              "ru": "насморк",
+              "pos": "noun",
+              "group": "Простуда",
+              "gender": "fem"
+            },
+            {
+              "sk": "zdravý",
+              "ru": "здоровый",
+              "pos": "adjective",
+              "group": "Простуда"
+            },
+            {
+              "sk": "užívať",
+              "ru": "принимать (лекарство)",
+              "pos": "verb",
+              "group": "Как принимать"
+            },
+            {
+              "sk": "denne",
+              "ru": "в день, ежедневно",
+              "pos": "adverb",
+              "group": "Как принимать"
+            },
+            {
+              "sk": "po jedle",
+              "ru": "после еды",
+              "pos": "phrase",
+              "group": "Как принимать"
+            },
+            {
+              "sk": "pripraviť",
+              "ru": "приготовить",
+              "pos": "verb",
+              "group": "Как принимать"
+            },
+            {
+              "sk": "skladovať",
+              "ru": "хранить",
+              "pos": "verb",
+              "group": "Как принимать"
+            }
+          ]
+        },
+        {
+          "id": "s1-4-3",
+          "level": "a2",
+          "unitOrder": 4,
+          "order": 3,
+          "title": "Поликлиника и травма",
+          "kind": "vocabulary",
+          "pageCount": 1,
+          "vocabulary": [
+            {
+              "sk": "nemocnica",
+              "ru": "больница",
+              "pos": "noun",
+              "group": "Поликлиника",
+              "gender": "fem"
+            },
+            {
+              "sk": "sestrička",
+              "ru": "медсестра",
+              "pos": "noun",
+              "group": "Поликлиника",
+              "gender": "fem"
+            },
+            {
+              "sk": "zubár",
+              "ru": "стоматолог",
+              "pos": "noun",
+              "group": "Поликлиника",
+              "gender": "masc_animate"
+            },
+            {
+              "sk": "termín",
+              "ru": "запись (на приём)",
+              "pos": "noun",
+              "group": "Поликлиника",
+              "gender": "masc_inanimate"
+            },
+            {
+              "sk": "voľný",
+              "ru": "свободный",
+              "pos": "adjective",
+              "group": "Поликлиника"
+            },
+            {
+              "sk": "výmenný lístok",
+              "ru": "направление (к врачу)",
+              "pos": "phrase",
+              "group": "Поликлиника"
+            },
+            {
+              "sk": "pohotovosť",
+              "ru": "неотложка",
+              "pos": "noun",
+              "group": "Срочно",
+              "gender": "fem"
+            },
+            {
+              "sk": "záchranka",
+              "ru": "скорая",
+              "pos": "noun",
+              "group": "Срочно",
+              "gender": "fem"
+            },
+            {
+              "sk": "úraz",
+              "ru": "травма",
+              "pos": "noun",
+              "group": "Срочно",
+              "gender": "masc_inanimate"
+            },
+            {
+              "sk": "ruka",
+              "ru": "рука",
+              "pos": "noun",
+              "group": "Травма",
+              "gender": "fem"
+            },
+            {
+              "sk": "noha",
+              "ru": "нога",
+              "pos": "noun",
+              "group": "Травма",
+              "gender": "fem"
+            },
+            {
+              "sk": "koleno",
+              "ru": "колено",
+              "pos": "noun",
+              "group": "Травма",
+              "gender": "neut"
+            },
+            {
+              "sk": "spadnúť",
+              "ru": "упасть",
+              "pos": "verb",
+              "group": "Травма"
+            },
+            {
+              "sk": "zlomený",
+              "ru": "сломанный",
+              "pos": "adjective",
+              "group": "Травма"
+            },
+            {
+              "sk": "röntgen",
+              "ru": "рентген",
+              "pos": "noun",
+              "group": "Травма",
+              "gender": "masc_inanimate"
+            },
+            {
+              "sk": "sadra",
+              "ru": "гипс",
+              "pos": "noun",
+              "group": "Травма",
+              "gender": "fem"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
