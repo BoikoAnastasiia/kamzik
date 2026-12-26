@@ -1,38 +1,91 @@
-// Builds a practice session from lessons already done: words that are due
-// for review come first (spaced repetition), weakest first.
+// Builds a practice session (тренировка) from every lesson already done: a third are
+// words due for review (spaced repetition), the rest are random and spread over all
+// the units, so things that seem long settled come back too.
 import type { Exercise } from '@sk/shared';
 import { loadLesson } from '../content';
 import type { LessonResult, WordStat } from '../store';
-import { shuffleSeeded } from '../components/util';
 
 const SIZE = 15;
+const DUE = 5;
+/** Lessons opened per unit (and for the due words): enough variety, few downloads. */
+const LESSONS_PER_UNIT = 2;
+const DUE_LESSONS = 4;
+
+type Rand = () => number;
+
+function shuffled<T>(items: T[], rand: Rand): T[] {
+  const a = [...items];
+  for (let i = a.length - 1; i > 0; i--) {
+    const j = Math.floor(rand() * (i + 1));
+    [a[i], a[j]] = [a[j], a[i]];
+  }
+  return a;
+}
+
+/** "s1-4-review" → "s1-4". */
+const unitOf = (lessonId: string) => lessonId.replace(/-[^-]+$/, '');
+
+/** The same task in a lesson and in the unit's review has different ids. */
+function sameTask(e: Exercise): string {
+  const { id: _id, ...task } = e;
+  return JSON.stringify('options' in task ? { ...task, options: [...task.options].sort() } : task);
+}
+
+/** Random lessons of every unit that has a finished one. */
+export function pickLessons(done: string[], rand: Rand): string[] {
+  const units = new Map<string, string[]>();
+  for (const id of done) units.set(unitOf(id), [...(units.get(unitOf(id)) ?? []), id]);
+  return [...units.values()].flatMap((ids) => shuffled(ids, rand).slice(0, LESSONS_PER_UNIT));
+}
+
+/** Up to DUE exercises with due words, then one from each unit in turn. */
+export function mixPractice(byLesson: Map<string, Exercise[]>, dueWords: Set<string>, rand: Rand): Exercise[] {
+  const taken = new Set<string>();
+  const out: Exercise[] = [];
+  const take = (e: Exercise) => {
+    if (taken.has(sameTask(e))) return false;
+    taken.add(sameTask(e));
+    out.push(e);
+    return true;
+  };
+
+  const all = [...byLesson.values()].flat();
+  for (const e of shuffled(all.filter((x) => x.words.some((w) => dueWords.has(w))), rand)) {
+    if (out.length >= DUE) break;
+    take(e);
+  }
+
+  const units = new Map<string, Exercise[]>();
+  for (const [id, list] of byLesson) units.set(unitOf(id), [...(units.get(unitOf(id)) ?? []), ...list]);
+  let queues = shuffled([...units.values()].map((list) => shuffled(list, rand)), rand);
+  while (out.length < SIZE && queues.length > 0) {
+    for (const q of queues) {
+      if (out.length >= SIZE) break;
+      while (q.length > 0 && !take(q.pop()!));
+    }
+    queues = queues.filter((q) => q.length > 0);
+  }
+  return shuffled(out, rand);
+}
 
 export async function buildPractice(
   words: Record<string, WordStat>,
   lessons: Record<string, LessonResult>,
 ): Promise<Exercise[]> {
   const now = Date.now();
-  const due = Object.entries(words)
-    .filter(([, s]) => s.due <= now)
-    .sort(([, a], [, b]) => a.level - b.level || a.due - b.due);
-  const dueWords = new Set(due.map(([w]) => w));
+  const due = Object.entries(words).filter(([, s]) => s.due <= now);
+  const dueLessons = shuffled([...new Set(due.map(([, s]) => s.lessonId))], Math.random).slice(0, DUE_LESSONS);
+  const ids = [...new Set([...pickLessons(Object.keys(lessons), Math.random), ...dueLessons])];
 
-  // Lessons that hold the due words; if nothing is due, the latest lessons.
-  let ids = [...new Set(due.map(([, s]) => s.lessonId))].slice(0, 4);
-  if (ids.length === 0) {
-    ids = Object.entries(lessons)
-      .sort(([, a], [, b]) => b.completedAt.localeCompare(a.completedAt))
-      .slice(0, 3)
-      .map(([id]) => id);
-  }
-  if (ids.length === 0) return [];
-
-  const pool = (await Promise.all(ids.map((id) => loadLesson(id).catch(() => null))))
-    .flatMap((l) => l?.exercises ?? [])
-    // Match pairs is a warm-up, not much of a review.
-    .filter((e) => e.type !== 'match_pairs');
-  const seed = new Date().toISOString().slice(0, 13);
-  const dueFirst = shuffleSeeded(pool.filter((e) => e.words.some((w) => dueWords.has(w))), seed);
-  const rest = shuffleSeeded(pool.filter((e) => !dueFirst.includes(e)), seed);
-  return [...dueFirst, ...rest].slice(0, SIZE);
+  const byLesson = new Map<string, Exercise[]>();
+  await Promise.all(
+    ids.map(async (id) => {
+      const lesson = await loadLesson(id).catch(() => null);
+      // Match pairs is a warm-up, not much of a review; a question about a piece of a scene
+      // makes little sense without the rest of it.
+      const list = lesson?.exercises.filter((e) => e.type !== 'match_pairs' && e.type !== 'listen_question') ?? [];
+      if (list.length > 0) byLesson.set(id, list);
+    }),
+  );
+  return mixPractice(byLesson, new Set(due.map(([w]) => w)), Math.random);
 }
