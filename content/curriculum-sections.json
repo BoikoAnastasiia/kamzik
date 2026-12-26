@@ -1757,6 +1757,293 @@
           ]
         }
       ]
+    },
+    {
+      "id": "s2-1",
+      "level": "a2",
+      "order": 6,
+      "title": "Дом и почта",
+      "lessons": [
+        {
+          "id": "s2-1-1",
+          "level": "a2",
+          "unitOrder": 6,
+          "order": 1,
+          "title": "Звонит хозяин",
+          "kind": "vocabulary",
+          "vocabulary": [
+            {
+              "sk": "prenajímateľ",
+              "ru": "хозяин квартиры",
+              "pos": "noun",
+              "group": "Люди",
+              "gender": "masc_animate"
+            },
+            {
+              "sk": "suseda",
+              "ru": "соседка",
+              "pos": "noun",
+              "group": "Люди",
+              "gender": "fem"
+            },
+            {
+              "sk": "inštalatér",
+              "ru": "сантехник",
+              "pos": "noun",
+              "group": "Люди",
+              "gender": "masc_animate"
+            },
+            {
+              "sk": "nájom",
+              "ru": "аренда (плата)",
+              "pos": "noun",
+              "group": "Плата",
+              "gender": "masc_inanimate"
+            },
+            {
+              "sk": "energie",
+              "ru": "коммуналка",
+              "pos": "noun",
+              "group": "Плата",
+              "gender": "plural_only"
+            },
+            {
+              "sk": "kúpeľňa",
+              "ru": "ванная",
+              "pos": "noun",
+              "group": "Ванная",
+              "gender": "fem"
+            },
+            {
+              "sk": "vaňa",
+              "ru": "ванна",
+              "pos": "noun",
+              "group": "Ванная",
+              "gender": "fem"
+            },
+            {
+              "sk": "práčka",
+              "ru": "стиральная машина",
+              "pos": "noun",
+              "group": "Ванная",
+              "gender": "fem"
+            },
+            {
+              "sk": "strop",
+              "ru": "потолок",
+              "pos": "noun",
+              "group": "Ванная",
+              "gender": "masc_inanimate"
+            },
+            {
+              "sk": "tiecť",
+              "ru": "течь",
+              "pos": "verb",
+              "group": "Ванная"
+            },
+            {
+              "sk": "mokrý",
+              "ru": "мокрый",
+              "pos": "adjective",
+              "group": "Ванная"
+            },
+            {
+              "sk": "kľúč",
+              "ru": "ключ",
+              "pos": "noun",
+              "group": "Люди",
+              "gender": "masc_inanimate"
+            }
+          ],
+          "pageCount": 1
+        },
+        {
+          "id": "s2-1-2",
+          "level": "a2",
+          "unitOrder": 6,
+          "order": 2,
+          "title": "На почте",
+          "kind": "vocabulary",
+          "vocabulary": [
+            {
+              "sk": "pošta",
+              "ru": "почта",
+              "pos": "noun",
+              "group": "Посылка",
+              "gender": "fem"
+            },
+            {
+              "sk": "balík",
+              "ru": "посылка",
+              "pos": "noun",
+              "group": "Посылка",
+              "gender": "masc_inanimate"
+            },
+            {
+              "sk": "oznámenie",
+              "ru": "извещение",
+              "pos": "noun",
+              "group": "Посылка",
+              "gender": "neut"
+            },
+            {
+              "sk": "vyzdvihnúť",
+              "ru": "забрать (посылку)",
+              "pos": "verb",
+              "group": "Посылка"
+            },
+            {
+              "sk": "zahraničie",
+              "ru": "заграница",
+              "pos": "noun",
+              "group": "Посылка",
+              "gender": "neut"
+            },
+            {
+              "sk": "clo",
+              "ru": "пошлина",
+              "pos": "noun",
+              "group": "Посылка",
+              "gender": "neut"
+            },
+            {
+              "sk": "doplatiť",
+              "ru": "доплатить",
+              "pos": "verb",
+              "group": "Посылка"
+            },
+            {
+              "sk": "list",
+              "ru": "письмо",
+              "pos": "noun",
+              "group": "Письмо",
+              "gender": "masc_inanimate"
+            },
+            {
+              "sk": "doporučene",
+              "ru": "заказным (письмом)",
+              "pos": "adverb",
+              "group": "Письмо"
+            },
+            {
+              "sk": "známka",
+              "ru": "марка",
+              "pos": "noun",
+              "group": "Письмо",
+              "gender": "fem"
+            },
+            {
+              "sk": "lístok",
+              "ru": "бланк, квитанция",
+              "pos": "noun",
+              "group": "Письмо",
+              "gender": "masc_inanimate"
+            },
+            {
+              "sk": "potvrdenie",
+              "ru": "подтверждение",
+              "pos": "noun",
+              "group": "Письмо",
+              "gender": "neut"
+            }
+          ],
+          "pageCount": 1
+        },
+        {
+          "id": "s2-1-3",
+          "level": "a2",
+          "unitOrder": 6,
+          "order": 3,
+          "title": "Квартира и подъезд",
+          "kind": "vocabulary",
+          "vocabulary": [
+            {
+              "sk": "výťah",
+              "ru": "лифт",
+              "pos": "noun",
+              "group": "Подъезд",
+              "gender": "masc_inanimate"
+            },
+            {
+              "sk": "vchod",
+              "ru": "подъезд, вход",
+              "pos": "noun",
+              "group": "Подъезд",
+              "gender": "masc_inanimate"
+            },
+            {
+              "sk": "schránka",
+              "ru": "почтовый ящик",
+              "pos": "noun",
+              "group": "Подъезд",
+              "gender": "fem"
+            },
+            {
+              "sk": "zvonček",
+              "ru": "звонок (дверной)",
+              "pos": "noun",
+              "group": "Подъезд",
+              "gender": "masc_inanimate"
+            },
+            {
+              "sk": "hlučný",
+              "ru": "шумный",
+              "pos": "adjective",
+              "group": "Подъезд"
+            },
+            {
+              "sk": "kúrenie",
+              "ru": "отопление",
+              "pos": "noun",
+              "group": "Квартира",
+              "gender": "neut"
+            },
+            {
+              "sk": "kohútik",
+              "ru": "кран",
+              "pos": "noun",
+              "group": "Квартира",
+              "gender": "masc_inanimate"
+            },
+            {
+              "sk": "zásuvka",
+              "ru": "розетка",
+              "pos": "noun",
+              "group": "Квартира",
+              "gender": "fem"
+            },
+            {
+              "sk": "žiarovka",
+              "ru": "лампочка",
+              "pos": "noun",
+              "group": "Квартира",
+              "gender": "fem"
+            },
+            {
+              "sk": "skriňa",
+              "ru": "шкаф",
+              "pos": "noun",
+              "group": "Квартира",
+              "gender": "fem"
+            },
+            {
+              "sk": "koberec",
+              "ru": "ковёр",
+              "pos": "noun",
+              "group": "Квартира",
+              "gender": "masc_inanimate"
+            },
+            {
+              "sk": "podlaha",
+              "ru": "пол",
+              "pos": "noun",
+              "group": "Квартира",
+              "gender": "fem"
+            }
+          ],
+          "pageCount": 1
+        }
+      ]
     }
   ]
 }

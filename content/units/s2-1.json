@@ -1,0 +1,332 @@
+{
+  "_about": "Unit 1 of section 2. Same order as s1-1. Dialog: scene 5 (the landlord calls), the learner answers for the tenant. Scene: scene 6 (post office). Built by npm run build-units.",
+  "section": {
+    "id": "s2",
+    "order": 2,
+    "title": "Жизнь в Словакии"
+  },
+  "unit": {
+    "id": "s2-1",
+    "order": 1,
+    "title": "Дом и почта"
+  },
+  "lessons": [
+    {
+      "id": "s2-1-1",
+      "icon": "lesson"
+    },
+    {
+      "id": "s2-1-dialog",
+      "icon": "dialog",
+      "title": "Помогите ответить: звонит хозяин"
+    },
+    {
+      "id": "s2-1-2",
+      "icon": "lesson"
+    },
+    {
+      "id": "s2-1-scene",
+      "icon": "scene",
+      "title": "Сценка: посылка из Китая"
+    },
+    {
+      "id": "s2-1-3",
+      "icon": "lesson"
+    },
+    {
+      "id": "s2-1-review",
+      "icon": "trophy",
+      "title": "Закрепление раздела"
+    }
+  ],
+  "dialog": {
+    "scene": 5,
+    "me": "N",
+    "turns": [
+      {
+        "choice": [
+          "Áno, veľkosť štyridsať, prosím.",
+          "Nie, ja mám radšej čokoládovú tortu."
+        ]
+      },
+      {
+        "tiles": [
+          "Nie",
+          "u",
+          "nás",
+          "je",
+          "všetko",
+          "suché",
+          "Aspoň",
+          "si",
+          "myslím"
+        ],
+        "distractors": [
+          "nám",
+          "suchý",
+          "sa"
+        ],
+        "notes": {
+          "nám": "«У нас» — u + родительный: u nás.",
+          "suchý": "všetko — средний род → suché.",
+          "sa": "«Мне кажется» — myslím si, а не sa."
+        }
+      },
+      {
+        "tiles": [
+          "Moment",
+          "Áno",
+          "pod",
+          "vaňou",
+          "je",
+          "trochu",
+          "vody"
+        ],
+        "distractors": [
+          "vaňu",
+          "voda",
+          "sú"
+        ],
+        "notes": {
+          "vaňu": "Где? pod + творительный: pod vaňou.",
+          "voda": "trochu + родительный: trochu vody.",
+          "sú": "trochu vody — одно целое → je."
+        }
+      },
+      {
+        "tiles": [
+          "Vo",
+          "štvrtok",
+          "som",
+          "v",
+          "práci",
+          "do",
+          "štyroch"
+        ],
+        "distractors": [
+          "práca",
+          "štyri",
+          "Na"
+        ],
+        "notes": {
+          "práca": "Где? v + местный: v práci.",
+          "štyri": "do + родительный: do štyroch.",
+          "na": "Когда? vo štvrtok."
+        }
+      },
+      {
+        "tiles": [
+          "Nie",
+          "v",
+          "poriadku",
+          "Len",
+          "mi",
+          "prosím",
+          "zavolajte",
+          "keď",
+          "odídete"
+        ],
+        "distractors": [
+          "ma",
+          "zavoláte",
+          "odídeš"
+        ],
+        "notes": {
+          "ma": "Позвоните кому? Дательный: zavolajte mi.",
+          "zavoláte": "Просьба: zavolajte. zavoláte — «вы позвоните».",
+          "odídeš": "С хозяином на «вы»: odídete."
+        }
+      },
+      {
+        "choice": [
+          "Dobre, hneď ju pustím.",
+          "Áno, je veľmi chutná."
+        ]
+      },
+      {
+        "choice": [
+          "Výborne, takže budem platiť menej.",
+          "O tridsať minút? To stihnem."
+        ]
+      },
+      {
+        "tiles": [
+          "Dobre",
+          "pošlite",
+          "A",
+          "koľko",
+          "teda",
+          "budem",
+          "platiť",
+          "od",
+          "januára"
+        ],
+        "distractors": [
+          "pošlete",
+          "zaplatiť",
+          "január"
+        ],
+        "notes": {
+          "pošlete": "Просьба: pošlite. pošlete — «вы пришлёте».",
+          "zaplatiť": "budem + несовершенный вид: budem platiť.",
+          "január": "od + родительный: od januára."
+        }
+      },
+      {
+        "choice": [
+          "Výborne, takže to bude zadarmo.",
+          "Áno, na meno Nováková."
+        ]
+      },
+      {
+        "tiles": [
+          "Vodomery",
+          "sú",
+          "v",
+          "kúpeľni",
+          "však"
+        ],
+        "distractors": [
+          "Vodomer",
+          "je",
+          "kúpeľňa"
+        ],
+        "notes": {
+          "vodomer": "Счётчики — несколько: vodomery.",
+          "je": "vodomery — множественное число → sú.",
+          "kúpeľňa": "Где? v + местный: v kúpeľni."
+        }
+      },
+      {
+        "choice": [
+          "Dobrý deň, ďalší, prosím.",
+          "Nech sa páči, poďte ďalej."
+        ]
+      }
+    ]
+  },
+  "scene": {
+    "scene": 6,
+    "parts": [
+      {
+        "lines": [
+          1,
+          4
+        ],
+        "question": {
+          "q": "Зачем он пришёл на почту?",
+          "options": [
+            "Забрать посылку",
+            "Отправить посылку",
+            "Купить конверт"
+          ],
+          "answer": "Забрать посылку",
+          "note": "Prišiel som si vyzdvihnúť balík."
+        }
+      },
+      {
+        "lines": [
+          5,
+          7
+        ],
+        "question": {
+          "q": "За что нужно доплатить?",
+          "options": [
+            "Пошлину и налог",
+            "Доставку на дом",
+            "Хранение на складе"
+          ],
+          "answer": "Пошлину и налог",
+          "note": "Musíte doplatiť clo a daň."
+        }
+      },
+      {
+        "lines": [
+          8,
+          10
+        ],
+        "question": {
+          "q": "Куда он отправляет письмо?",
+          "options": [
+            "В Чехию",
+            "По Словакии",
+            "В Китай"
+          ],
+          "answer": "В Чехию",
+          "note": "Do Česka, do Brna."
+        }
+      },
+      {
+        "lines": [
+          11,
+          12
+        ],
+        "question": {
+          "q": "Зачем нужно уведомление о вручении?",
+          "options": [
+            "Будет подтверждение, что письмо получили",
+            "Письмо дойдёт быстрее",
+            "Не придётся платить налог"
+          ],
+          "answer": "Будет подтверждение, что письмо получили",
+          "note": "Budete mať potvrdenie, že ho adresát prevzal."
+        }
+      },
+      {
+        "lines": [
+          13,
+          17
+        ],
+        "question": {
+          "q": "Как нужно заполнить бланк?",
+          "options": [
+            "Печатными буквами",
+            "По-английски",
+            "Чёрной ручкой"
+          ],
+          "answer": "Печатными буквами",
+          "note": "Paličkovým písmom — veľkými tlačenými písmenami."
+        }
+      },
+      {
+        "lines": [
+          18,
+          19
+        ],
+        "question": {
+          "q": "Как узнать, где письмо?",
+          "options": [
+            "По номеру в интернете",
+            "Позвонить на почту",
+            "Спросить у почтальона"
+          ],
+          "answer": "По номеру в интернете",
+          "note": "Podľa čísla môžete list sledovať na internete."
+        }
+      },
+      {
+        "lines": [
+          20,
+          22
+        ],
+        "question": {
+          "q": "Для чего ему марки?",
+          "options": [
+            "Для открыток",
+            "Для посылки в Китай",
+            "Для заказного письма"
+          ],
+          "answer": "Для открыток",
+          "note": "A ešte päť známok na pohľadnice."
+        }
+      }
+    ]
+  },
+  "review": {
+    "from": [
+      "s2-1-1",
+      "s2-1-2",
+      "s2-1-3"
+    ]
+  }
+}

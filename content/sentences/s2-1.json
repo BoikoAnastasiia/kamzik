@@ -1,0 +1,982 @@
+{
+  "unitId": "s2-1",
+  "lessons": {
+    "s2-1-1": [
+      {
+        "sk": "Volal mi prenajímateľ.",
+        "ru": "Мне звонил хозяин квартиры.",
+        "ruAlternatives": [
+          "Мне позвонил хозяин квартиры."
+        ],
+        "targetWords": [
+          "prenajímateľ"
+        ],
+        "gap": {
+          "form": "mi",
+          "baseForm": "ja",
+          "otherForms": [
+            "ma",
+            "mnou"
+          ],
+          "noteRu": "Звонил кому? Дательный: volal mi. ma — «меня»."
+        }
+      },
+      {
+        "sk": "Od januára bude nájom vyšší.",
+        "ru": "С января аренда будет выше.",
+        "ruAlternatives": [
+          "Аренда с января будет выше."
+        ],
+        "targetWords": [
+          "nájom"
+        ],
+        "gap": {
+          "form": "vyšší",
+          "baseForm": "vyšší",
+          "otherForms": [
+            "vyššia",
+            "vyššie"
+          ],
+          "noteRu": "nájom — мужской род → vyšší."
+        }
+      },
+      {
+        "sk": "Nájom platíme každý mesiac.",
+        "ru": "Мы платим аренду каждый месяц.",
+        "ruAlternatives": [
+          "Аренду мы платим каждый месяц."
+        ],
+        "targetWords": [
+          "nájom"
+        ],
+        "gap": {
+          "form": "každý",
+          "baseForm": "každý",
+          "otherForms": [
+            "každá",
+            "každé"
+          ],
+          "noteRu": "mesiac — мужской род → každý mesiac."
+        }
+      },
+      {
+        "sk": "Suseda býva pod nami.",
+        "ru": "Соседка живёт под нами.",
+        "targetWords": [
+          "suseda"
+        ],
+        "gap": {
+          "form": "nami",
+          "baseForm": "my",
+          "otherForms": [
+            "nás",
+            "nám"
+          ],
+          "noteRu": "Где? pod + творительный: pod nami."
+        }
+      },
+      {
+        "sk": "Voda tečie zo stropu.",
+        "ru": "Вода течёт с потолка.",
+        "ruAlternatives": [
+          "С потолка течёт вода."
+        ],
+        "targetWords": [
+          "tiecť",
+          "strop"
+        ],
+        "gap": {
+          "form": "stropu",
+          "baseForm": "strop",
+          "otherForms": [
+            "strop",
+            "strope"
+          ],
+          "noteRu": "Откуда? zo + родительный: zo stropu."
+        }
+      },
+      {
+        "sk": "Uterák je ešte mokrý.",
+        "ru": "Полотенце ещё мокрое.",
+        "targetWords": [
+          "mokrý"
+        ],
+        "gap": {
+          "form": "mokrý",
+          "baseForm": "mokrý",
+          "otherForms": [
+            "mokré",
+            "mokrá"
+          ],
+          "noteRu": "По-русски средний род, а uterák — мужской → mokrý."
+        }
+      },
+      {
+        "sk": "Práčka je v kúpeľni.",
+        "ru": "Стиральная машина в ванной.",
+        "ruAlternatives": [
+          "Стиральная машина стоит в ванной."
+        ],
+        "targetWords": [
+          "práčka",
+          "kúpeľňa"
+        ],
+        "gap": {
+          "form": "kúpeľni",
+          "baseForm": "kúpeľňa",
+          "otherForms": [
+            "kúpeľňa",
+            "kúpeľňu"
+          ],
+          "noteRu": "Где? v + местный: v kúpeľni."
+        }
+      },
+      {
+        "sk": "Pod vaňou je trochu vody.",
+        "ru": "Под ванной немного воды.",
+        "targetWords": [
+          "vaňa"
+        ],
+        "gap": {
+          "form": "vody",
+          "baseForm": "voda",
+          "otherForms": [
+            "voda",
+            "vodu"
+          ],
+          "noteRu": "trochu + родительный: trochu vody."
+        }
+      },
+      {
+        "sk": "Dnes radšej nepúšťajte práčku.",
+        "ru": "Сегодня лучше не включайте стиральную машину.",
+        "skAlternatives": [
+          "Dnes radšej nezapínajte práčku."
+        ],
+        "ruAlternatives": [
+          "Стиральную машину сегодня лучше не включайте."
+        ],
+        "targetWords": [
+          "práčka"
+        ],
+        "gap": {
+          "form": "práčku",
+          "baseForm": "práčka",
+          "otherForms": [
+            "práčka",
+            "práčkou"
+          ],
+          "noteRu": "Не включайте что? Винительный: práčku."
+        }
+      },
+      {
+        "sk": "Inštalatér príde vo štvrtok.",
+        "ru": "Сантехник придёт в четверг.",
+        "ruAlternatives": [
+          "В четверг придёт сантехник."
+        ],
+        "targetWords": [
+          "inštalatér"
+        ],
+        "gap": {
+          "form": "štvrtok",
+          "baseForm": "štvrtok",
+          "otherForms": [
+            "štvrtku",
+            "štvrtky"
+          ],
+          "noteRu": "Когда? vo + винительный: vo štvrtok."
+        }
+      },
+      {
+        "sk": "Zavolajte, prosím, inštalatérovi.",
+        "ru": "Позвоните, пожалуйста, сантехнику.",
+        "ruAlternatives": [
+          "Пожалуйста, позвоните сантехнику."
+        ],
+        "targetWords": [
+          "inštalatér"
+        ],
+        "gap": {
+          "form": "inštalatérovi",
+          "baseForm": "inštalatér",
+          "otherForms": [
+            "inštalatéra",
+            "inštalatér"
+          ],
+          "noteRu": "Позвонить кому? Дательный: inštalatérovi."
+        }
+      },
+      {
+        "sk": "Mám vlastný kľúč.",
+        "ru": "У меня есть свой ключ.",
+        "skAlternatives": [
+          "Mám svoj kľúč."
+        ],
+        "ruAlternatives": [
+          "У меня свой ключ."
+        ],
+        "targetWords": [
+          "kľúč"
+        ],
+        "gap": {
+          "form": "vlastný",
+          "baseForm": "vlastný",
+          "otherForms": [
+            "vlastná",
+            "vlastné"
+          ],
+          "noteRu": "kľúč — мужской род → vlastný."
+        }
+      },
+      {
+        "sk": "Kľúče od bytu má suseda.",
+        "ru": "Ключи от квартиры у соседки.",
+        "ruAlternatives": [
+          "У соседки ключи от квартиры."
+        ],
+        "targetWords": [
+          "kľúč",
+          "suseda"
+        ],
+        "gap": {
+          "form": "bytu",
+          "baseForm": "byt",
+          "otherForms": [
+            "byt",
+            "byte"
+          ],
+          "noteRu": "od + родительный: od bytu."
+        }
+      },
+      {
+        "sk": "Platíme aj za energie.",
+        "ru": "Мы платим и за коммуналку.",
+        "ruAlternatives": [
+          "Мы платим ещё и за коммуналку.",
+          "За коммуналку мы тоже платим."
+        ],
+        "targetWords": [
+          "energie"
+        ],
+        "gap": {
+          "form": "energie",
+          "baseForm": "energie",
+          "otherForms": [
+            "energií",
+            "energiami"
+          ],
+          "noteRu": "za + винительный: za energie."
+        }
+      },
+      {
+        "sk": "Energie znovu zdraželi.",
+        "ru": "Коммуналка снова подорожала.",
+        "skAlternatives": [
+          "Energie zase zdraželi.",
+          "Energie opäť zdraželi.",
+          "Energie znova zdraželi."
+        ],
+        "ruAlternatives": [
+          "Коммуналка опять подорожала."
+        ],
+        "targetWords": [
+          "energie"
+        ],
+        "gap": {
+          "form": "zdraželi",
+          "baseForm": "zdražieť",
+          "otherForms": [
+            "zdražela",
+            "zdraželo"
+          ],
+          "noteRu": "energie — множественное число → zdraželi."
+        }
+      },
+      {
+        "sk": "Koľko budem platiť za nájom?",
+        "ru": "Сколько я буду платить за аренду?",
+        "targetWords": [
+          "nájom"
+        ],
+        "gap": {
+          "form": "platiť",
+          "baseForm": "platiť",
+          "otherForms": [
+            "zaplatiť",
+            "platím"
+          ],
+          "noteRu": "budem + несовершенный вид: budem platiť. «Заплачу» — zaplatím."
+        }
+      },
+      {
+        "sk": "Topánky mám úplne mokré.",
+        "ru": "Туфли у меня совсем мокрые.",
+        "ruAlternatives": [
+          "У меня совсем мокрые туфли.",
+          "У меня туфли совсем мокрые."
+        ],
+        "targetWords": [
+          "mokrý"
+        ],
+        "gap": {
+          "form": "mokré",
+          "baseForm": "mokrý",
+          "otherForms": [
+            "mokrí",
+            "mokrá"
+          ],
+          "noteRu": "О вещах — mokré. mokrí — только о мужчинах."
+        }
+      }
+    ],
+    "s2-1-2": [
+      {
+        "sk": "Prišla som si vyzdvihnúť balík.",
+        "ru": "Я пришла забрать посылку.",
+        "skAlternatives": [
+          "Prišiel som si vyzdvihnúť balík.",
+          "Prišla som vyzdvihnúť balík."
+        ],
+        "ruAlternatives": [
+          "Я пришёл забрать посылку."
+        ],
+        "targetWords": [
+          "vyzdvihnúť",
+          "balík"
+        ],
+        "gap": {
+          "form": "vyzdvihnúť",
+          "baseForm": "vyzdvihnúť",
+          "otherForms": [
+            "vyzdvihla",
+            "vyzdvihnem"
+          ],
+          "noteRu": "Пришла что сделать? Инфинитив: vyzdvihnúť."
+        }
+      },
+      {
+        "sk": "Balík je zo zahraničia.",
+        "ru": "Посылка из-за границы.",
+        "targetWords": [
+          "balík",
+          "zahraničie"
+        ],
+        "gap": {
+          "form": "zahraničia",
+          "baseForm": "zahraničie",
+          "otherForms": [
+            "zahraničie",
+            "zahraničí"
+          ],
+          "noteRu": "Откуда? zo + родительный: zo zahraničia."
+        }
+      },
+      {
+        "sk": "Pošta je otvorená do šiestej.",
+        "ru": "Почта открыта до шести.",
+        "ruAlternatives": [
+          "Почта работает до шести."
+        ],
+        "targetWords": [
+          "pošta"
+        ],
+        "gap": {
+          "form": "šiestej",
+          "baseForm": "šiesty",
+          "otherForms": [
+            "šiesta",
+            "šiestu"
+          ],
+          "noteRu": "До скольки? do + родительный: do šiestej."
+        }
+      },
+      {
+        "sk": "Našla som oznámenie pri dverách.",
+        "ru": "Я нашла извещение у двери.",
+        "skAlternatives": [
+          "Našiel som oznámenie pri dverách."
+        ],
+        "ruAlternatives": [
+          "Я нашёл извещение у двери.",
+          "Я нашла извещение возле двери.",
+          "Я нашла извещение около двери."
+        ],
+        "targetWords": [
+          "oznámenie"
+        ],
+        "gap": {
+          "form": "dverách",
+          "baseForm": "dvere",
+          "otherForms": [
+            "dvere",
+            "dverí"
+          ],
+          "noteRu": "pri + местный: pri dverách."
+        }
+      },
+      {
+        "sk": "Musíte doplatiť clo.",
+        "ru": "Вам нужно доплатить пошлину.",
+        "skAlternatives": [
+          "Treba doplatiť clo.",
+          "Potrebujete doplatiť clo."
+        ],
+        "ruAlternatives": [
+          "Вы должны доплатить пошлину.",
+          "Нужно доплатить пошлину."
+        ],
+        "targetWords": [
+          "doplatiť",
+          "clo"
+        ],
+        "gap": {
+          "form": "doplatiť",
+          "baseForm": "doplatiť",
+          "otherForms": [
+            "doplatíte",
+            "doplatili"
+          ],
+          "noteRu": "musieť + инфинитив: musíte doplatiť."
+        }
+      },
+      {
+        "sk": "Clo sa platí na pošte.",
+        "ru": "Пошлину платят на почте.",
+        "ruAlternatives": [
+          "Пошлина платится на почте."
+        ],
+        "targetWords": [
+          "clo",
+          "pošta"
+        ],
+        "gap": {
+          "form": "pošte",
+          "baseForm": "pošta",
+          "otherForms": [
+            "pošta",
+            "poštu"
+          ],
+          "noteRu": "Где? na + местный: na pošte."
+        }
+      },
+      {
+        "sk": "Chcem poslať tento list doporučene.",
+        "ru": "Я хочу отправить это письмо заказным.",
+        "ruAlternatives": [
+          "Хочу отправить это письмо заказным."
+        ],
+        "targetWords": [
+          "list",
+          "doporučene"
+        ],
+        "gap": {
+          "form": "tento",
+          "baseForm": "tento",
+          "otherForms": [
+            "toto",
+            "táto"
+          ],
+          "noteRu": "По-русски средний род, а list — мужской → tento list."
+        }
+      },
+      {
+        "sk": "List príde za tri dni.",
+        "ru": "Письмо придёт через три дня.",
+        "skAlternatives": [
+          "List príde o tri dni."
+        ],
+        "targetWords": [
+          "list"
+        ],
+        "gap": {
+          "form": "dni",
+          "baseForm": "deň",
+          "otherForms": [
+            "dní",
+            "deň"
+          ],
+          "noteRu": "До четырёх — dni, с пяти — dní."
+        }
+      },
+      {
+        "sk": "Potrebujem päť známok.",
+        "ru": "Мне нужно пять марок.",
+        "ruAlternatives": [
+          "Мне нужны пять марок."
+        ],
+        "targetWords": [
+          "známka"
+        ],
+        "gap": {
+          "form": "známok",
+          "baseForm": "známka",
+          "otherForms": [
+            "známky",
+            "známka"
+          ],
+          "noteRu": "С пяти — známok, до четырёх — známky."
+        }
+      },
+      {
+        "sk": "Tieto známky sú na pohľadnice.",
+        "ru": "Эти марки для открыток.",
+        "targetWords": [
+          "známka"
+        ],
+        "gap": {
+          "form": "Tieto",
+          "baseForm": "tento",
+          "otherForms": [
+            "Títo",
+            "Táto"
+          ],
+          "noteRu": "О вещах во множественном — tieto. títo — о мужчинах."
+        }
+      },
+      {
+        "sk": "Vyplňte tento lístok, prosím.",
+        "ru": "Заполните, пожалуйста, этот бланк.",
+        "ruAlternatives": [
+          "Заполните этот бланк, пожалуйста.",
+          "Пожалуйста, заполните этот бланк."
+        ],
+        "targetWords": [
+          "lístok"
+        ],
+        "gap": {
+          "form": "Vyplňte",
+          "baseForm": "vyplniť",
+          "otherForms": [
+            "Vyplníte",
+            "Vyplniť"
+          ],
+          "noteRu": "Просьба: vyplňte. vyplníte — «вы заполните»."
+        }
+      },
+      {
+        "sk": "Lístok si odložte.",
+        "ru": "Квитанцию сохраните.",
+        "ruAlternatives": [
+          "Сохраните квитанцию."
+        ],
+        "targetWords": [
+          "lístok"
+        ],
+        "gap": {
+          "form": "odložte",
+          "baseForm": "odložiť",
+          "otherForms": [
+            "odložíte",
+            "odložiť"
+          ],
+          "noteRu": "Просьба: odložte. odložíte — «вы сохраните»."
+        }
+      },
+      {
+        "sk": "Dostanem aj potvrdenie?",
+        "ru": "Я получу и подтверждение?",
+        "ruAlternatives": [
+          "Я ещё и подтверждение получу?",
+          "А подтверждение я получу?"
+        ],
+        "targetWords": [
+          "potvrdenie"
+        ],
+        "gap": {
+          "form": "Dostanem",
+          "baseForm": "dostať",
+          "otherForms": [
+            "Dostane",
+            "Dostanete"
+          ],
+          "noteRu": "«Я получу» — dostanem. dostane — «он получит»."
+        }
+      },
+      {
+        "sk": "Bez potvrdenia vám peniaze nevrátia.",
+        "ru": "Без подтверждения вам не вернут деньги.",
+        "ruAlternatives": [
+          "Без подтверждения деньги вам не вернут."
+        ],
+        "targetWords": [
+          "potvrdenie"
+        ],
+        "gap": {
+          "form": "potvrdenia",
+          "baseForm": "potvrdenie",
+          "otherForms": [
+            "potvrdenie",
+            "potvrdení"
+          ],
+          "noteRu": "bez + родительный: bez potvrdenia."
+        }
+      },
+      {
+        "sk": "Môžem vyzdvihnúť balík za manžela?",
+        "ru": "Можно забрать посылку за мужа?",
+        "skAlternatives": [
+          "Môžem si vyzdvihnúť balík za manžela?"
+        ],
+        "ruAlternatives": [
+          "Могу я забрать посылку за мужа?",
+          "Я могу забрать посылку за мужа?"
+        ],
+        "targetWords": [
+          "vyzdvihnúť",
+          "balík"
+        ],
+        "gap": {
+          "form": "manžela",
+          "baseForm": "manžel",
+          "otherForms": [
+            "manžel",
+            "manželovi"
+          ],
+          "noteRu": "За кого? za + винительный: za manžela."
+        }
+      },
+      {
+        "sk": "Pošlite to radšej doporučene.",
+        "ru": "Лучше отправьте это заказным.",
+        "ruAlternatives": [
+          "Отправьте это лучше заказным."
+        ],
+        "targetWords": [
+          "doporučene"
+        ]
+      },
+      {
+        "sk": "V zahraničí platím kartou.",
+        "ru": "За границей я плачу картой.",
+        "ruAlternatives": [
+          "Я плачу картой за границей."
+        ],
+        "targetWords": [
+          "zahraničie"
+        ],
+        "gap": {
+          "form": "zahraničí",
+          "baseForm": "zahraničie",
+          "otherForms": [
+            "zahraničie",
+            "zahraničia"
+          ],
+          "noteRu": "Где? v + местный: v zahraničí."
+        }
+      }
+    ],
+    "s2-1-3": [
+      {
+        "sk": "Výťah zase nefunguje.",
+        "ru": "Лифт опять не работает.",
+        "skAlternatives": [
+          "Výťah opäť nefunguje.",
+          "Výťah znovu nefunguje.",
+          "Výťah zase nejde."
+        ],
+        "ruAlternatives": [
+          "Лифт снова не работает."
+        ],
+        "targetWords": [
+          "výťah"
+        ]
+      },
+      {
+        "sk": "Bývame v dome bez výťahu.",
+        "ru": "Мы живём в доме без лифта.",
+        "targetWords": [
+          "výťah"
+        ],
+        "gap": {
+          "form": "výťahu",
+          "baseForm": "výťah",
+          "otherForms": [
+            "výťah",
+            "výťahom"
+          ],
+          "noteRu": "bez + родительный: bez výťahu."
+        }
+      },
+      {
+        "sk": "Stojím pred vchodom.",
+        "ru": "Я стою перед подъездом.",
+        "ruAlternatives": [
+          "Я стою у подъезда."
+        ],
+        "targetWords": [
+          "vchod"
+        ],
+        "gap": {
+          "form": "vchodom",
+          "baseForm": "vchod",
+          "otherForms": [
+            "vchod",
+            "vchodu"
+          ],
+          "noteRu": "Где? pred + творительный: pred vchodom."
+        }
+      },
+      {
+        "sk": "V schránke je list pre teba.",
+        "ru": "В почтовом ящике письмо для тебя.",
+        "ruAlternatives": [
+          "Письмо для тебя в почтовом ящике."
+        ],
+        "targetWords": [
+          "schránka"
+        ],
+        "gap": {
+          "form": "teba",
+          "baseForm": "ty",
+          "otherForms": [
+            "tebe",
+            "tebou"
+          ],
+          "noteRu": "pre + винительный: pre teba."
+        }
+      },
+      {
+        "sk": "Zvonček nefunguje, zaklopte.",
+        "ru": "Звонок не работает, постучите.",
+        "skAlternatives": [
+          "Zvonček nejde, zaklopte."
+        ],
+        "targetWords": [
+          "zvonček"
+        ],
+        "gap": {
+          "form": "zaklopte",
+          "baseForm": "zaklopať",
+          "otherForms": [
+            "zaklopete",
+            "zaklopať"
+          ],
+          "noteRu": "Просьба: zaklopte. zaklopete — «вы постучите»."
+        }
+      },
+      {
+        "sk": "Nejde kúrenie a je mi zima.",
+        "ru": "Отопление не работает, и мне холодно.",
+        "skAlternatives": [
+          "Nefunguje kúrenie a je mi zima."
+        ],
+        "ruAlternatives": [
+          "Не работает отопление, и мне холодно."
+        ],
+        "targetWords": [
+          "kúrenie"
+        ],
+        "gap": {
+          "form": "mi",
+          "baseForm": "ja",
+          "otherForms": [
+            "ma",
+            "mnou"
+          ],
+          "noteRu": "Холодно кому? Дательный: je mi zima."
+        }
+      },
+      {
+        "sk": "V kuchyni kvapká kohútik.",
+        "ru": "На кухне капает кран.",
+        "ruAlternatives": [
+          "Кран на кухне капает."
+        ],
+        "targetWords": [
+          "kohútik"
+        ],
+        "gap": {
+          "form": "kuchyni",
+          "baseForm": "kuchyňa",
+          "otherForms": [
+            "kuchyňa",
+            "kuchyňu"
+          ],
+          "noteRu": "Где? v + местный: v kuchyni."
+        }
+      },
+      {
+        "sk": "Treba vymeniť celý kohútik.",
+        "ru": "Нужно поменять весь кран.",
+        "ruAlternatives": [
+          "Надо поменять весь кран.",
+          "Нужно заменить весь кран."
+        ],
+        "targetWords": [
+          "kohútik"
+        ],
+        "gap": {
+          "form": "celý",
+          "baseForm": "celý",
+          "otherForms": [
+            "celá",
+            "celé"
+          ],
+          "noteRu": "kohútik — мужской род → celý."
+        }
+      },
+      {
+        "sk": "Zásuvka je za skriňou.",
+        "ru": "Розетка за шкафом.",
+        "targetWords": [
+          "zásuvka",
+          "skriňa"
+        ],
+        "gap": {
+          "form": "skriňou",
+          "baseForm": "skriňa",
+          "otherForms": [
+            "skriňa",
+            "skriňu"
+          ],
+          "noteRu": "Где? za + творительный: za skriňou."
+        }
+      },
+      {
+        "sk": "V izbe sú dve zásuvky.",
+        "ru": "В комнате две розетки.",
+        "targetWords": [
+          "zásuvka"
+        ],
+        "gap": {
+          "form": "dve",
+          "baseForm": "dva",
+          "otherForms": [
+            "dva",
+            "dvoch"
+          ],
+          "noteRu": "Розетка → dve zásuvky."
+        }
+      },
+      {
+        "sk": "Kúpila som tri nové žiarovky.",
+        "ru": "Я купила три новые лампочки.",
+        "skAlternatives": [
+          "Kúpil som tri nové žiarovky."
+        ],
+        "ruAlternatives": [
+          "Я купил три новые лампочки.",
+          "Я купила три новых лампочки."
+        ],
+        "targetWords": [
+          "žiarovka"
+        ],
+        "gap": {
+          "form": "žiarovky",
+          "baseForm": "žiarovka",
+          "otherForms": [
+            "žiaroviek",
+            "žiarovka"
+          ],
+          "noteRu": "До четырёх — žiarovky, с пяти — žiaroviek."
+        }
+      },
+      {
+        "sk": "Skriňa sa do výťahu nezmestí.",
+        "ru": "Шкаф не влезет в лифт.",
+        "ruAlternatives": [
+          "Шкаф в лифт не влезет.",
+          "Шкаф не поместится в лифт."
+        ],
+        "targetWords": [
+          "skriňa",
+          "výťah"
+        ],
+        "gap": {
+          "form": "výťahu",
+          "baseForm": "výťah",
+          "otherForms": [
+            "výťah",
+            "výťahom"
+          ],
+          "noteRu": "Куда? do + родительный: do výťahu."
+        }
+      },
+      {
+        "sk": "Koberec je príliš malý.",
+        "ru": "Ковёр слишком маленький.",
+        "targetWords": [
+          "koberec"
+        ],
+        "gap": {
+          "form": "malý",
+          "baseForm": "malý",
+          "otherForms": [
+            "malá",
+            "malé"
+          ],
+          "noteRu": "koberec — мужской род → malý."
+        }
+      },
+      {
+        "sk": "Podlaha je studená.",
+        "ru": "Пол холодный.",
+        "targetWords": [
+          "podlaha"
+        ],
+        "gap": {
+          "form": "studená",
+          "baseForm": "studený",
+          "otherForms": [
+            "studený",
+            "studené"
+          ],
+          "noteRu": "По-русски мужской род, а podlaha — женский → studená."
+        }
+      },
+      {
+        "sk": "Na podlahe leží koberec.",
+        "ru": "На полу лежит ковёр.",
+        "ruAlternatives": [
+          "Ковёр лежит на полу."
+        ],
+        "targetWords": [
+          "podlaha",
+          "koberec"
+        ],
+        "gap": {
+          "form": "podlahe",
+          "baseForm": "podlaha",
+          "otherForms": [
+            "podlaha",
+            "podlahu"
+          ],
+          "noteRu": "Где? na + местный: na podlahe."
+        }
+      },
+      {
+        "sk": "Noví susedia sú hluční.",
+        "ru": "Новые соседи шумные.",
+        "targetWords": [
+          "hlučný"
+        ],
+        "gap": {
+          "form": "hluční",
+          "baseForm": "hlučný",
+          "otherForms": [
+            "hlučné",
+            "hlučný"
+          ],
+          "noteRu": "О людях — hluční. hlučné — о вещах и женщинах."
+        }
+      },
+      {
+        "sk": "Sused zhora je veľmi hlučný.",
+        "ru": "Сосед сверху очень шумный.",
+        "targetWords": [
+          "hlučný"
+        ],
+        "gap": {
+          "form": "hlučný",
+          "baseForm": "hlučný",
+          "otherForms": [
+            "hlučná",
+            "hlučné"
+          ],
+          "noteRu": "sused — мужской род → hlučný."
+        }
+      }
+    ]
+  }
+}
