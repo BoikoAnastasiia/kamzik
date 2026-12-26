@@ -1,5 +1,5 @@
 {
-  "_about": "The whole new path, also the units not built yet. A unit with a file in content/units is playable; the others show on the path in grey with 'скоро'. Each unit: lesson, dialog, lesson, scene, lesson, review. After every 4 units comes a revision unit: only words and voices already met. scenes = trainer scenes (already voiced) for its two audio lessons; trainerLessons = trainer lessons whose voiced phrases fit the unit's words.",
+  "_about": "The whole new path, also the units not built yet. A unit with a file in content/units is playable; the others show on the path in grey with 'скоро'. Each unit: lesson, dialog, lesson, scene, lesson, review. A section is 4 topics + a revision unit that closes it: only words and voices already met. scenes = trainer scenes (already voiced) for its two audio lessons; trainerLessons = trainer lessons whose voiced phrases fit the unit's words.",
   "sections": [
     {
       "id": "s1",
@@ -10,8 +10,7 @@
         { "order": 2, "title": "Еда и ресторан", "scenes": [13, 16], "trainerLessons": [138, 150, 163] },
         { "order": 3, "title": "Покупки и подарки", "scenes": [20, 19], "trainerLessons": [137, 146, 176, 179] },
         { "order": 4, "title": "Здоровье: врач и аптека", "scenes": [2, 9], "trainerLessons": [152, 154, 167, 188, 194] },
-        { "order": 5, "title": "Повторение: разделы 1–4", "scenes": [20, 15], "trainerLessons": [] },
-        { "order": 6, "title": "Дом и почта", "scenes": [5, 6], "trainerLessons": [148, 158, 177, 186, 187, 192] }
+        { "order": 5, "title": "Повторение: разделы 1–4", "scenes": [20, 15], "trainerLessons": [] }
       ]
     },
     {
@@ -19,12 +18,23 @@
       "order": 2,
       "title": "Жизнь в Словакии",
       "units": [
-        { "order": 1, "title": "Документы и полиция", "scenes": [3, 4], "trainerLessons": [149, 189] },
-        { "order": 2, "title": "Работа", "scenes": [10], "trainerLessons": [140, 164, 180, 190, 193] },
-        { "order": 3, "title": "Машина и дорога", "scenes": [7], "trainerLessons": [157, 162] },
-        { "order": 4, "title": "Праздники и традиции", "scenes": [8, 18], "trainerLessons": [153, 175, 178] },
-        { "order": 5, "title": "Отдых и путешествия", "scenes": [1, 12], "trainerLessons": [144, 168, 195] },
-        { "order": 6, "title": "Свободное время и сказки", "scenes": [14, 11], "trainerLessons": [182, 183, 184] }
+        { "order": 1, "title": "Дом и почта", "scenes": [5, 6], "trainerLessons": [148, 158, 177, 186, 187, 192] },
+        { "order": 2, "title": "Документы и полиция", "scenes": [3, 4], "trainerLessons": [149, 189] },
+        { "order": 3, "title": "Работа", "scenes": [10], "trainerLessons": [140, 164, 180, 190, 193] },
+        { "order": 4, "title": "Машина и дорога", "scenes": [7], "trainerLessons": [157, 162] },
+        { "order": 5, "title": "Повторение: разделы 1–4", "scenes": [], "trainerLessons": [] }
+      ]
+    },
+    {
+      "id": "s3",
+      "order": 3,
+      "title": "Праздники и отдых",
+      "units": [
+        { "order": 1, "title": "Праздники и традиции", "scenes": [8, 18], "trainerLessons": [153, 175, 178] },
+        { "order": 2, "title": "Отдых и путешествия", "scenes": [1, 12], "trainerLessons": [144, 168, 195] },
+        { "order": 3, "title": "Свободное время и сказки", "scenes": [14, 11], "trainerLessons": [182, 183, 184] },
+        { "order": 4, "title": "Друзья и свидания", "scenes": [22], "trainerLessons": [] },
+        { "order": 5, "title": "Повторение: разделы 1–4", "scenes": [], "trainerLessons": [] }
       ]
     }
   ]

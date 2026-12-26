@@ -72,6 +72,7 @@ const NODE_LABEL: Partial<Record<NonNullable<CourseLesson['icon']>, string>> = {
 const LEVEL_COLORS: Record<string, { banner: string; node: string; ring: string }> = {
   s1: { banner: 'bg-green-500 border-green-600', node: 'bg-green-500 border-green-700', ring: 'ring-green-500' },
   s2: { banner: 'bg-sky-500 border-sky-600', node: 'bg-sky-500 border-sky-700', ring: 'ring-sky-500' },
+  s3: { banner: 'bg-violet-500 border-violet-600', node: 'bg-violet-500 border-violet-700', ring: 'ring-violet-500' },
   a2: { banner: 'bg-green-500 border-green-600', node: 'bg-green-500 border-green-700', ring: 'ring-green-500' },
   b1: { banner: 'bg-sky-500 border-sky-600', node: 'bg-sky-500 border-sky-700', ring: 'ring-sky-500' },
   b2: { banner: 'bg-violet-500 border-violet-600', node: 'bg-violet-500 border-violet-700', ring: 'ring-violet-500' },
