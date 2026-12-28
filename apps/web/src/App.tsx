@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react';
+import { useEffect, useLayoutEffect, useState } from 'react';
 import { PathScreen } from './screens/PathScreen';
 import { LessonScreen } from './screens/LessonScreen';
 import { AchievementsScreen } from './screens/AchievementsScreen';
@@ -22,6 +22,11 @@ export function navigate(path: string) {
 
 export function App() {
   const [page, id] = useRoute();
+  // Every screen opens from its top; the path then scrolls to the current lesson by itself.
+  // Braces matter: newer browsers return a promise from scrollTo, and React would take it for a clean-up.
+  useLayoutEffect(() => {
+    scrollTo(0, 0);
+  }, [page, id]);
   if (page === 'lesson' && id) return <LessonScreen key={id} mode={{ kind: 'lesson', lessonId: id }} />;
   if (page === 'practice') return <LessonScreen key="practice" mode={{ kind: 'practice' }} />;
   if (page === 'achievements') return <AchievementsScreen />;

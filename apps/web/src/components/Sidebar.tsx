@@ -9,7 +9,7 @@ import { ThemeSwitch } from './ThemeSwitch';
 import { AccountButton } from './Account';
 import { Mascot } from './Mascot';
 import { Badge } from './Badge';
-import { ACHIEVEMENTS, FAMILIES, goalText, useFamilyValues } from '../achievements';
+import { ACHIEVEMENTS, FAMILIES, goalText, useFamilyValues, type Achievement } from '../achievements';
 import { Icon } from './Icon';
 
 export function Sidebar() {
@@ -100,24 +100,27 @@ function Profile() {
   );
 }
 
-/** The next four badges to get (or the last ones, when all are open). */
+/** Earned badges in colour, the hardest first; the next ones to get (grey) only while there are none. */
 export function Achievements() {
   const values = useFamilyValues();
-  const open = ACHIEVEMENTS.filter((a) => values[a.family] >= a.goal).length;
-  const next = FAMILIES.map((f) => ACHIEVEMENTS.find((a) => a.family === f.id && values[a.family] < a.goal))
-    .filter((a) => a !== undefined)
-    .slice(0, 4);
+  const earned = ACHIEVEMENTS.filter((a) => values[a.family] >= a.goal);
+  const step = (a: Achievement) => ACHIEVEMENTS.filter((b) => b.family === a.family && b.goal < a.goal).length;
+  const shown = (
+    earned.length > 0
+      ? [...earned].sort((a, b) => step(b) - step(a))
+      : FAMILIES.flatMap((f) => ACHIEVEMENTS.find((a) => a.family === f.id) ?? [])
+  ).slice(0, 4);
   return (
     <Card title="Ачивки">
-      <div className="flex justify-between">
-        {next.map((a) => (
+      <div className={`flex ${shown.length === 4 ? 'justify-between' : 'gap-4'}`}>
+        {shown.map((a) => (
           <span key={a.id} className="badge-card" title={goalText(a.family, a.goal)}>
-            <Badge family={a.family} goal={a.goal} locked size={56} />
+            <Badge family={a.family} goal={a.goal} locked={earned.length === 0} size={56} />
           </span>
         ))}
       </div>
       <button type="button" onClick={() => navigate('achievements')} className="mt-3 text-sm font-bold text-sky-500 hover:text-sky-600">
-        Все ачивки ({open}/{ACHIEVEMENTS.length}) →
+        Все ачивки ({earned.length}/{ACHIEVEMENTS.length}) →
       </button>
     </Card>
   );
