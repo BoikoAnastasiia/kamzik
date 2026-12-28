@@ -17,6 +17,7 @@ import { isHole, isTwin, keepRight, requeue } from './retry';
 import { useScreenHeight } from './useScreenHeight';
 import { ScrollHint } from './ScrollHint';
 import { LeaveSheet } from './LeaveSheet';
+import { MascotCue } from '../components/mascotActs';
 
 export interface SessionStats {
   total: number;
@@ -28,6 +29,11 @@ const lessonOf = (ex: Exercise) => ex.id.split(':')[0];
 /** A step of a dialog (answer for one speaker) or of a scene (question about a piece): part of a running conversation. */
 const isDialogStep = (ex: Exercise) =>
   (ex.type === 'word_bank' && ex.mode === 'dialog') || (ex.type === 'multiple_choice' && !!ex.context) || ex.type === 'listen_question';
+
+/** Kamzík stands in the task itself and reacts to the answer there, so the feedback needs no second one. */
+const hasMascot = (ex: Exercise) =>
+  ex.type === 'translate_ru_sk' || ex.type === 'translate_sk_ru' || ex.type === 'gap_choice' || ex.type === 'spell_choice' ||
+  (ex.type === 'word_bank' && ex.mode !== 'dialog');
 
 /** "Мой ответ тоже верный" is for other correct wordings: not for accent
  * mistakes, and not for a gap answer that is one of the known wrong forms. */
@@ -227,6 +233,7 @@ export function LessonPlayer({
         {/* On phones the task is at the top and the answers are centred below it (Middle in exercises/types). */}
         <div className="mx-auto flex min-h-full w-full max-w-2xl flex-col px-4 py-4 sm:justify-center sm:px-6 sm:py-12">
         {mistakes.has(ex.id) && !fb && <p className="mb-3 flex items-center gap-1.5 text-sm font-bold uppercase text-amber-600"><Icon name="repeat" size={18} /> Ещё раз</p>}
+        <MascotCue value={fb ? (fb.verdict === 'correct' ? 'yes' : 'oops') : undefined}>
         {ex.type === 'multiple_choice' && <MultipleChoice ex={ex} {...props} />}
         {ex.type === 'match_pairs' && <MatchPairs ex={ex} {...props} />}
         {ex.type === 'translate_ru_sk' && <TranslateRuSk ex={ex} {...props} />}
@@ -237,6 +244,7 @@ export function LessonPlayer({
         {ex.type === 'gap_choice' && <GapChoice ex={ex} {...props} />}
         {ex.type === 'spell_choice' && <SpellChoice ex={ex} {...props} />}
         {ex.type === 'listen_question' && <ListenQuestion ex={ex} {...props} />}
+        </MascotCue>
         </div>
         {covered > 0 && <div style={{ height: covered }} />}
       </main>
@@ -246,7 +254,7 @@ export function LessonPlayer({
       <footer ref={footer} className="border-t-2 border-slate-100">
         {fb && (
           <div ref={sheet} className="absolute inset-x-0 bottom-0 z-10">
-            <Feedback fb={fb} onContinue={next} onMineIsRight={canClaim(ex, fb) ? mineIsRight : undefined} />
+            <Feedback fb={fb} mascot={!hasMascot(ex)} onContinue={next} onMineIsRight={canClaim(ex, fb) ? mineIsRight : undefined} />
           </div>
         )}
           <div className={`${fb ? 'invisible' : ''} mx-auto flex max-w-5xl flex-col-reverse gap-1 px-4 pb-[max(0.75rem,env(safe-area-inset-bottom))] pt-3 sm:flex-row sm:items-center sm:px-10 sm:py-8`}>

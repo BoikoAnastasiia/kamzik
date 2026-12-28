@@ -28,7 +28,7 @@ export function AboutScreen() {
           ← К урокам
         </button>
         <div className="mb-8 flex items-center gap-4">
-          <Mascot size={96} mood="happy" />
+          <Mascot size={96} lively />
           <h1 className="text-3xl font-extrabold">О проекте</h1>
         </div>
 

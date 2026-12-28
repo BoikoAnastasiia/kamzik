@@ -73,6 +73,7 @@ export function WordBank({ ex, checked, answer, onChange, retry }: ExerciseProps
           <div className="mb-4 flex items-center justify-center gap-4 sm:mb-8">
             <Mascot
               headphones
+              lively
               size={96}
               className="h-16 w-16 shrink-0 sm:h-24 sm:w-24"
               action={sound?.text === ex.prompt ? (sound.slow ? 'music-slow' : 'music') : undefined}

@@ -12,10 +12,13 @@ const TITLES = {
 /** Bottom sheet after "Проверить": verdict, the right answer and a word diff. */
 export function Feedback({
   fb,
+  mascot,
   onContinue,
   onMineIsRight,
 }: {
   fb: FB;
+  /** Kamzík beside the verdict; not when one already reacts in the task. */
+  mascot: boolean;
   onContinue: () => void;
   onMineIsRight?: () => void;
 }) {
@@ -34,7 +37,7 @@ export function Feedback({
   return (
     <div className={`animate-pop ${tone} px-4 pb-[max(0.75rem,env(safe-area-inset-bottom))] pt-3 sm:px-10 sm:py-8`}>
       <div className="mx-auto flex max-w-5xl flex-col gap-3 sm:flex-row sm:items-center sm:gap-6">
-        <Mascot size={80} mood={ok ? 'happy' : 'sad'} className="hidden shrink-0 sm:block" />
+        {mascot && <Mascot size={80} mood={ok ? 'happy' : 'sad'} className="hidden shrink-0 sm:block" />}
         {/* On phones a long explanation scrolls inside, so the exercise above stays visible. */}
         <div className="max-h-[38dvh] min-w-0 flex-1 space-y-2 overflow-y-auto sm:max-h-none">
         <p className="flex items-center gap-2 text-xl font-extrabold">
