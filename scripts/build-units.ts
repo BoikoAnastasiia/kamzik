@@ -7,8 +7,8 @@
 // Run build-exercises for the regular lessons first.
 //   npm run build-units
 import { existsSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
-import { LessonExercises, checkAnswer, type DialogLine, type Exercise } from '@sk/shared';
-import { exportAudio, findAudio, readScene, shown, type SceneLine } from './lib/audio';
+import { LessonExercises, checkAnswer, isWoman, type DialogLine, type Exercise } from '@sk/shared';
+import { VIKTORIA, exportAudio, findAudio, readScene, shown, type SceneLine } from './lib/audio';
 import { rng, shuffle } from './lib/lessons';
 
 interface Turn {
@@ -42,6 +42,8 @@ export interface UnitFile {
 let voiced = 0;
 let silent = 0;
 function line(l: SceneLine): DialogLine {
+  if (isWoman(l.who) !== (l.voice === VIKTORIA))
+    throw new Error(`"${l.who}" would get the wrong face for the voice ${l.voice}: see packages/shared/src/speakers.ts`);
   const key = findAudio(l.sk, l.voice);
   if (key) voiced++;
   else silent++;

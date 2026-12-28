@@ -1,11 +1,11 @@
 // The people of the dialogs, drawn close up: men are kamzíks in a shepherd's hat, women are slim
 // goats with a flower. They look at each other, not at the learner. Animated in index.css (persona-*).
+import { isWoman } from '@sk/shared';
+
 export type Action = 'talk' | 'nod';
 
 const INK = '#33251E';
 const COLORS = ['#E0525B', '#3F86DB', '#8E62C9', '#E58A2E'];
-/** Russian names and roles of women end in -а/-я. */
-const isWoman = (who: string) => /[ая]$/i.test(who);
 const colorOf = (who: string) => COLORS[[...who].reduce((n, c) => n + c.charCodeAt(0), 0) % COLORS.length];
 
 /** White of the eye, a pupil that glances about, and an eyelid that softens the look. */
