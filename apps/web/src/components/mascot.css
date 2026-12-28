@@ -31,11 +31,14 @@
 
 /* flag: up with the flag, swings it from side to side, bouncing */
 .act-flag .mascot-arm-l { animation: m-flag 4s ease-in-out both; }
+/* the flag opens once the paw is up, so the edge of the screen never cuts it */
+.mascot-flag { animation: m-unfurl 4s ease-out both; }
+@keyframes m-unfurl { 0%,9% { transform: scale(0) } 17%,85% { transform: scale(1) } 91%,100% { transform: scale(0) } }
 .act-flag .mascot-arm-r { animation: m-fist 4s ease-in-out both; }
 .act-flag .mascot-all { animation: m-bounce 4s ease-in-out both; }
 .act-flag .mascot-head { animation: m-nod .8s ease-in-out infinite; }
 .mascot-cloth { animation: m-cloth .9s ease-in-out infinite; }
-@keyframes m-flag { 0% { transform: rotate(12deg) scale(1,.4) } 14%,38%,62%,86% { transform: rotate(163deg) } 26%,50%,74% { transform: rotate(138deg) } 100% { transform: rotate(12deg) scale(1,.4) } }
+@keyframes m-flag { 0% { transform: rotate(12deg) scale(1,.4) } 14%,38%,62%,86% { transform: rotate(178deg) } 26%,50%,74% { transform: rotate(160deg) } 100% { transform: rotate(12deg) scale(1,.4) } }
 @keyframes m-fist { 0%,100% { transform: rotate(-12deg) } 14%,86% { transform: rotate(-60deg) } 26%,50%,74% { transform: rotate(-95deg) } 38%,62% { transform: rotate(-60deg) } }
 @keyframes m-bounce { 0%,8%,92%,100% { transform: scale(1,1) } 12%,32%,52%,72% { transform: scale(1.05,.94) } 22%,42%,62%,82% { transform: translateY(-6px) scale(.98,1.03) } }
 @keyframes m-nod { 0%,100% { transform: rotate(-4deg) } 50% { transform: rotate(4deg) } }

@@ -96,13 +96,15 @@ function Arm({ side, children }: { side: 'l' | 'r'; children?: ReactNode }) {
 }
 
 const STRIPS = [0, 1, 2, 3, 4, 5, 6];
-/** The Slovak flag on a pole. The cloth is cut into strips that rise and fall one after another. */
+/** The Slovak flag on a pole. The cloth flies over his head: to the left the edge of a phone would cut it off.
+ * It is cut into strips that rise and fall one after another. */
 function Flag() {
   return (
     <g transform="translate(0 17) rotate(180)">
-      <rect x="-1.2" y="-46" width="2.4" height="54" rx="1.2" fill="#B98B5E" />
-      <circle cy="-47" r="2.2" fill="#F2B632" />
-      <g transform="translate(-1 -45) scale(-1 1)">
+      <g className="mascot-flag">
+      <rect x="-1.2" y="-57" width="2.4" height="65" rx="1.2" fill="#B98B5E" />
+      <circle cy="-58" r="2.2" fill="#F2B632" />
+      <g transform="translate(1 -56)">
         {STRIPS.map((i) => (
           <g key={i} className="mascot-cloth" style={{ animationDelay: `${-0.9 + i * 0.12}s` }}>
             <rect x={i * 5} width="5.4" height="8.2" fill="#fff" />
@@ -117,6 +119,7 @@ function Flag() {
           <path d="M7 14.800 Q9 12.600 10.400 13.900 Q12 11.700 13.600 13.900 Q15 12.600 17 14.800 Q15.500 17.700 12 19.200 Q8.500 17.700 7 14.800 Z" fill="#1F4FA3" />
           <path d="M12 6.300 V13.500 M9.900 8.300 H14.100 M9.100 10.700 H14.900" stroke="#fff" strokeWidth="1.3" />
         </g>
+      </g>
       </g>
     </g>
   );
