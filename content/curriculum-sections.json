@@ -2044,6 +2044,290 @@
           "pageCount": 1
         }
       ]
+    },
+    {
+      "id": "s2-2",
+      "level": "a2",
+      "order": 7,
+      "title": "Документы и полиция",
+      "lessons": [
+        {
+          "id": "s2-2-1",
+          "level": "a2",
+          "unitOrder": 7,
+          "order": 1,
+          "title": "В иностранной полиции",
+          "kind": "vocabulary",
+          "vocabulary": [
+            {
+              "sk": "cudzinecká polícia",
+              "ru": "иностранная полиция",
+              "pos": "noun",
+              "group": "В полиции",
+              "gender": "fem"
+            },
+            {
+              "sk": "cudzinec",
+              "ru": "иностранец",
+              "pos": "noun",
+              "group": "В полиции",
+              "gender": "masc_animate"
+            },
+            {
+              "sk": "okienko",
+              "ru": "окошко",
+              "pos": "noun",
+              "group": "В полиции",
+              "gender": "neut"
+            },
+            {
+              "sk": "poplatok",
+              "ru": "пошлина, сбор",
+              "pos": "noun",
+              "group": "В полиции",
+              "gender": "masc_inanimate"
+            },
+            {
+              "sk": "pobyt",
+              "ru": "пребывание, ВНЖ",
+              "pos": "noun",
+              "group": "Документы",
+              "gender": "masc_inanimate"
+            },
+            {
+              "sk": "povolenie",
+              "ru": "разрешение",
+              "pos": "noun",
+              "group": "Документы",
+              "gender": "neut"
+            },
+            {
+              "sk": "žiadosť",
+              "ru": "заявление",
+              "pos": "noun",
+              "group": "Документы",
+              "gender": "fem"
+            },
+            {
+              "sk": "doklad",
+              "ru": "документ",
+              "pos": "noun",
+              "group": "Документы",
+              "gender": "masc_inanimate"
+            },
+            {
+              "sk": "pas",
+              "ru": "паспорт",
+              "pos": "noun",
+              "group": "Документы",
+              "gender": "masc_inanimate"
+            },
+            {
+              "sk": "predĺžiť",
+              "ru": "продлить",
+              "pos": "verb",
+              "group": "Что делаем"
+            },
+            {
+              "sk": "chýbať",
+              "ru": "не хватать",
+              "pos": "verb",
+              "group": "Что делаем"
+            },
+            {
+              "sk": "priniesť",
+              "ru": "принести",
+              "pos": "verb",
+              "group": "Что делаем"
+            }
+          ],
+          "pageCount": 1
+        },
+        {
+          "id": "s2-2-2",
+          "level": "a2",
+          "unitOrder": 7,
+          "order": 2,
+          "title": "Справки и подписи",
+          "kind": "vocabulary",
+          "vocabulary": [
+            {
+              "sk": "zmluva",
+              "ru": "договор",
+              "pos": "noun",
+              "group": "Договор",
+              "gender": "fem"
+            },
+            {
+              "sk": "vlastník",
+              "ru": "владелец",
+              "pos": "noun",
+              "group": "Договор",
+              "gender": "masc_animate"
+            },
+            {
+              "sk": "podpis",
+              "ru": "подпись",
+              "pos": "noun",
+              "group": "Договор",
+              "gender": "masc_inanimate"
+            },
+            {
+              "sk": "podpísať",
+              "ru": "подписать",
+              "pos": "verb",
+              "group": "Договор"
+            },
+            {
+              "sk": "overiť",
+              "ru": "заверить",
+              "pos": "verb",
+              "group": "Договор"
+            },
+            {
+              "sk": "notár",
+              "ru": "нотариус",
+              "pos": "noun",
+              "group": "Договор",
+              "gender": "masc_animate"
+            },
+            {
+              "sk": "živnosť",
+              "ru": "ИП, самозанятость",
+              "pos": "noun",
+              "group": "Справки",
+              "gender": "fem"
+            },
+            {
+              "sk": "výpis",
+              "ru": "выписка",
+              "pos": "noun",
+              "group": "Справки",
+              "gender": "masc_inanimate"
+            },
+            {
+              "sk": "poisťovňa",
+              "ru": "страховая (компания)",
+              "pos": "noun",
+              "group": "Справки",
+              "gender": "fem"
+            },
+            {
+              "sk": "fotografia",
+              "ru": "фотография",
+              "pos": "noun",
+              "group": "Справки",
+              "gender": "fem"
+            },
+            {
+              "sk": "platný",
+              "ru": "действительный",
+              "pos": "adjective",
+              "group": "Справки"
+            },
+            {
+              "sk": "úrad",
+              "ru": "учреждение, ведомство",
+              "pos": "noun",
+              "group": "Справки",
+              "gender": "masc_inanimate"
+            }
+          ],
+          "pageCount": 1
+        },
+        {
+          "id": "s2-2-3",
+          "level": "a2",
+          "unitOrder": 7,
+          "order": 3,
+          "title": "Права, штраф и кража",
+          "kind": "vocabulary",
+          "vocabulary": [
+            {
+              "sk": "policajt",
+              "ru": "полицейский",
+              "pos": "noun",
+              "group": "На дороге",
+              "gender": "masc_animate"
+            },
+            {
+              "sk": "vodičský preukaz",
+              "ru": "водительские права",
+              "pos": "noun",
+              "group": "На дороге",
+              "gender": "masc_inanimate"
+            },
+            {
+              "sk": "rýchlosť",
+              "ru": "скорость",
+              "pos": "noun",
+              "group": "На дороге",
+              "gender": "fem"
+            },
+            {
+              "sk": "značka",
+              "ru": "дорожный знак",
+              "pos": "noun",
+              "group": "На дороге",
+              "gender": "fem"
+            },
+            {
+              "sk": "pokuta",
+              "ru": "штраф",
+              "pos": "noun",
+              "group": "На дороге",
+              "gender": "fem"
+            },
+            {
+              "sk": "policajná stanica",
+              "ru": "отделение полиции",
+              "pos": "noun",
+              "group": "Что-то случилось",
+              "gender": "fem"
+            },
+            {
+              "sk": "občiansky preukaz",
+              "ru": "удостоверение личности",
+              "pos": "noun",
+              "group": "Что-то случилось",
+              "gender": "masc_inanimate"
+            },
+            {
+              "sk": "peňaženka",
+              "ru": "кошелёк",
+              "pos": "noun",
+              "group": "Что-то случилось",
+              "gender": "fem"
+            },
+            {
+              "sk": "stratiť",
+              "ru": "потерять",
+              "pos": "verb",
+              "group": "Что-то случилось"
+            },
+            {
+              "sk": "ukradnúť",
+              "ru": "украсть",
+              "pos": "verb",
+              "group": "Что-то случилось"
+            },
+            {
+              "sk": "nahlásiť",
+              "ru": "заявить, сообщить",
+              "pos": "verb",
+              "group": "Что-то случилось"
+            },
+            {
+              "sk": "svedok",
+              "ru": "свидетель",
+              "pos": "noun",
+              "group": "Что-то случилось",
+              "gender": "masc_animate"
+            }
+          ],
+          "pageCount": 1
+        }
+      ]
     }
   ]
 }

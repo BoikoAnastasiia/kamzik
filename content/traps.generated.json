@@ -47,7 +47,10 @@
   "s1-5-3",
   "s2-1-1",
   "s2-1-2",
-  "s2-1-3"
+  "s2-1-3",
+  "s2-2-1",
+  "s2-2-2",
+  "s2-2-3"
  ],
  "words": {
   "Aké": [
@@ -7870,6 +7873,668 @@
    [
     "žiárovky",
     "diphthong"
+   ]
+  ],
+  "automate": [
+   [
+    "automaťe",
+    "softEI"
+   ]
+  ],
+  "Cudzinec": [
+   [
+    "Cudziňec",
+    "softEI"
+   ]
+  ],
+  "cudzineckú": [
+   [
+    "cudzinecku",
+    "longEnd"
+   ],
+   [
+    "cudziňeckú",
+    "softEI"
+   ]
+  ],
+  "číslo": [
+   [
+    "čísló",
+    "rhythm"
+   ],
+   [
+    "čislo",
+    "rootLong"
+   ]
+  ],
+  "čitateľne": [
+   [
+    "čitaťeľne",
+    "softEI"
+   ],
+   [
+    "čitatelne",
+    "soft"
+   ]
+  ],
+  "dajú": [
+   [
+    "daju",
+    "longEnd"
+   ]
+  ],
+  "doľava": [
+   [
+    "dolava",
+    "soft"
+   ]
+  ],
+  "fotografie": [
+   [
+    "fotografié",
+    "diphthong"
+   ]
+  ],
+  "hovorím": [
+   [
+    "hovorim",
+    "verbLong"
+   ]
+  ],
+  "Choďte": [
+   [
+    "Choďťe",
+    "softEI"
+   ],
+   [
+    "Chodte",
+    "soft"
+   ]
+  ],
+  "Chýba": [
+   [
+    "Chýbá",
+    "rhythm"
+   ]
+  ],
+  "Krádež": [
+   [
+    "Krádéž",
+    "rhythm"
+   ],
+   [
+    "Kráďež",
+    "softEI"
+   ]
+  ],
+  "mája": [
+   [
+    "májá",
+    "rhythm"
+   ],
+   [
+    "maja",
+    "rootLong"
+   ]
+  ],
+  "mesiace": [
+   [
+    "mesiacé",
+    "rhythm"
+   ],
+   [
+    "mesiáce",
+    "diphthong"
+   ]
+  ],
+  "môžete": [
+   [
+    "môžeťe",
+    "softEI"
+   ],
+   [
+    "možete",
+    "oDiph"
+   ]
+  ],
+  "musí": [
+   [
+    "musi",
+    "longEnd"
+   ]
+  ],
+  "musím": [
+   [
+    "musim",
+    "verbLong"
+   ]
+  ],
+  "nahlásiť": [
+   [
+    "nahlásíť",
+    "rhythm"
+   ],
+   [
+    "nahlásit",
+    "soft"
+   ]
+  ],
+  "najbližšia": [
+   [
+    "najbľižšia",
+    "softEI"
+   ],
+   [
+    "najbližšiá",
+    "diphthong"
+   ]
+  ],
+  "nájomnú": [
+   [
+    "nájomnu",
+    "longEnd"
+   ],
+   [
+    "najomnú",
+    "rootLong"
+   ]
+  ],
+  "nehody": [
+   [
+    "ňehody",
+    "softEI"
+   ]
+  ],
+  "nesmie": [
+   [
+    "ňesmie",
+    "softEI"
+   ],
+   [
+    "nesmié",
+    "diphthong"
+   ]
+  ],
+  "Nevidela": [
+   [
+    "Ňevidela",
+    "softEI"
+   ]
+  ],
+  "Notár": [
+   [
+    "Notar",
+    "rootLong"
+   ]
+  ],
+  "notára": [
+   [
+    "notárá",
+    "rhythm"
+   ],
+   [
+    "notara",
+    "rootLong"
+   ]
+  ],
+  "občiansky": [
+   [
+    "občianský",
+    "rhythm"
+   ],
+   [
+    "občiánsky",
+    "diphthong"
+   ]
+  ],
+  "odbočte": [
+   [
+    "odbočťe",
+    "softEI"
+   ]
+  ],
+  "okienku": [
+   [
+    "okienkú",
+    "rhythm"
+   ],
+   [
+    "okiénku",
+    "diphthong"
+   ]
+  ],
+  "otvoriť": [
+   [
+    "otvorit",
+    "soft"
+   ]
+  ],
+  "overený": [
+   [
+    "overeny",
+    "longEnd"
+   ]
+  ],
+  "overiť": [
+   [
+    "overit",
+    "soft"
+   ]
+  ],
+  "peňaženku": [
+   [
+    "penaženku",
+    "soft"
+   ]
+  ],
+  "piatej": [
+   [
+    "piatéj",
+    "rhythm"
+   ],
+   [
+    "piaťej",
+    "softEI"
+   ]
+  ],
+  "platný": [
+   [
+    "platny",
+    "longEnd"
+   ]
+  ],
+  "podať": [
+   [
+    "podat",
+    "soft"
+   ]
+  ],
+  "podpísať": [
+   [
+    "podpísáť",
+    "rhythm"
+   ],
+   [
+    "podpísat",
+    "soft"
+   ]
+  ],
+  "Poisťovňa": [
+   [
+    "Poistovňa",
+    "soft"
+   ]
+  ],
+  "poisťovni": [
+   [
+    "poisťovňi",
+    "softEI"
+   ],
+   [
+    "poistovni",
+    "soft"
+   ]
+  ],
+  "policajná": [
+   [
+    "policajna",
+    "longEnd"
+   ],
+   [
+    "poľicajná",
+    "softEI"
+   ]
+  ],
+  "policajnú": [
+   [
+    "policajnu",
+    "longEnd"
+   ],
+   [
+    "poľicajnú",
+    "softEI"
+   ]
+  ],
+  "Policajt": [
+   [
+    "Poľicajt",
+    "softEI"
+   ]
+  ],
+  "policajti": [
+   [
+    "poľicajti",
+    "softEI"
+   ]
+  ],
+  "políciu": [
+   [
+    "poľíciu",
+    "softEI"
+   ],
+   [
+    "políciú",
+    "diphthong"
+   ]
+  ],
+  "Potvrdenie": [
+   [
+    "Potvrďenie",
+    "softEI"
+   ],
+   [
+    "Potvrdenié",
+    "diphthong"
+   ]
+  ],
+  "povolenie": [
+   [
+    "povoľenie",
+    "softEI"
+   ],
+   [
+    "povolenié",
+    "diphthong"
+   ]
+  ],
+  "Povolenie": [
+   [
+    "Povoľenie",
+    "softEI"
+   ],
+   [
+    "Povolenié",
+    "diphthong"
+   ]
+  ],
+  "povolenú": [
+   [
+    "povolenu",
+    "longEnd"
+   ],
+   [
+    "povoľenú",
+    "softEI"
+   ]
+  ],
+  "predĺženie": [
+   [
+    "predĺženié",
+    "diphthong"
+   ]
+  ],
+  "predĺžili": [
+   [
+    "predĺžiľi",
+    "softEI"
+   ]
+  ],
+  "predĺžiť": [
+   [
+    "predĺžit",
+    "soft"
+   ]
+  ],
+  "Prekročili": [
+   [
+    "Prekročiľi",
+    "softEI"
+   ]
+  ],
+  "prevziať": [
+   [
+    "prevziáť",
+    "diphthong"
+   ],
+   [
+    "prevziat",
+    "soft"
+   ]
+  ],
+  "prinesiem": [
+   [
+    "priňesiem",
+    "softEI"
+   ],
+   [
+    "prinesiém",
+    "diphthong"
+   ]
+  ],
+  "priniesť": [
+   [
+    "priniésť",
+    "diphthong"
+   ],
+   [
+    "priniest",
+    "soft"
+   ]
+  ],
+  "rýchlosť": [
+   [
+    "rýchlósť",
+    "rhythm"
+   ],
+   [
+    "rýchlost",
+    "soft"
+   ]
+  ],
+  "stanica": [
+   [
+    "staňica",
+    "softEI"
+   ]
+  ],
+  "stanicu": [
+   [
+    "staňicu",
+    "softEI"
+   ]
+  ],
+  "starší": [
+   [
+    "starši",
+    "longEnd"
+   ]
+  ],
+  "Stratila": [
+   [
+    "Straťila",
+    "softEI"
+   ]
+  ],
+  "súhlasí": [
+   [
+    "súhlasi",
+    "longEnd"
+   ],
+   [
+    "suhlasí",
+    "rootLong"
+   ]
+  ],
+  "tlmočníka": [
+   [
+    "tlmočníká",
+    "rhythm"
+   ],
+   [
+    "tlmočňíka",
+    "softEI"
+   ]
+  ],
+  "tridsať": [
+   [
+    "tridsat",
+    "soft"
+   ]
+  ],
+  "tým": [
+   [
+    "tym",
+    "rootLong"
+   ]
+  ],
+  "ubytovaní": [
+   [
+    "ubytovani",
+    "longEnd"
+   ],
+   [
+    "ubytovaňí",
+    "softEI"
+   ]
+  ],
+  "ukradli": [
+   [
+    "ukradľi",
+    "softEI"
+   ]
+  ],
+  "úrad": [
+   [
+    "úrád",
+    "rhythm"
+   ],
+   [
+    "urad",
+    "rootLong"
+   ]
+  ],
+  "vezmite": [
+   [
+    "vezmiťe",
+    "softEI"
+   ]
+  ],
+  "videl": [
+   [
+    "viďel",
+    "softEI"
+   ]
+  ],
+  "vidieť": [
+   [
+    "vidiéť",
+    "diphthong"
+   ],
+   [
+    "vidiet",
+    "soft"
+   ]
+  ],
+  "Vlastník": [
+   [
+    "Vlastnik",
+    "rootLong"
+   ],
+   [
+    "Vlastňík",
+    "softEI"
+   ]
+  ],
+  "vlastníka": [
+   [
+    "vlastníká",
+    "rhythm"
+   ],
+   [
+    "vlastňíka",
+    "softEI"
+   ]
+  ],
+  "vodičský": [
+   [
+    "vodičsky",
+    "longEnd"
+   ],
+   [
+    "voďičský",
+    "softEI"
+   ]
+  ],
+  "výpis": [
+   [
+    "výpís",
+    "rhythm"
+   ],
+   [
+    "vypis",
+    "rootLong"
+   ]
+  ],
+  "Výpis": [
+   [
+    "Výpís",
+    "rhythm"
+   ],
+   [
+    "Vypis",
+    "rootLong"
+   ]
+  ],
+  "vyplňte": [
+   [
+    "vyplňťe",
+    "softEI"
+   ],
+   [
+    "vyplnte",
+    "soft"
+   ]
+  ],
+  "zaplatíte": [
+   [
+    "zaplatíté",
+    "rhythm"
+   ],
+   [
+    "zaplaťíte",
+    "softEI"
+   ]
+  ],
+  "Zastavili": [
+   [
+    "Zastaviľi",
+    "softEI"
+   ]
+  ],
+  "žiadosť": [
+   [
+    "žiadósť",
+    "rhythm"
+   ],
+   [
+    "žiádosť",
+    "diphthong"
+   ]
+  ],
+  "Žiadosť": [
+   [
+    "Žiadósť",
+    "rhythm"
+   ],
+   [
+    "Žiádosť",
+    "diphthong"
+   ]
+  ],
+  "živnosť": [
+   [
+    "živnost",
+    "soft"
+   ]
+  ],
+  "živnostenského": [
+   [
+    "živnostenskéhó",
+    "rhythm"
+   ],
+   [
+    "živnosťenského",
+    "softEI"
    ]
   ]
  }

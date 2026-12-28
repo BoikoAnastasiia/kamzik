@@ -1,0 +1,1075 @@
+{
+  "unitId": "s2-2",
+  "lessons": {
+    "s2-2-1": [
+      {
+        "sk": "Aké doklady potrebujem?",
+        "ru": "Какие документы мне нужны?",
+        "targetWords": [
+          "doklad"
+        ],
+        "gap": {
+          "form": "Aké",
+          "baseForm": "aký",
+          "otherForms": [
+            "Akí",
+            "Aký"
+          ],
+          "noteRu": "О вещах во множественном — aké. akí — о мужчинах."
+        }
+      },
+      {
+        "sk": "Chýba vám potvrdenie o ubytovaní.",
+        "ru": "У вас не хватает подтверждения о проживании.",
+        "ruAlternatives": [
+          "Вам не хватает подтверждения о проживании."
+        ],
+        "targetWords": [
+          "chýbať"
+        ],
+        "gap": {
+          "form": "vám",
+          "baseForm": "vy",
+          "otherForms": [
+            "vás",
+            "vami"
+          ],
+          "noteRu": "Не хватает кому? Дательный: chýba vám."
+        }
+      },
+      {
+        "sk": "Poplatok zaplatíte v automate.",
+        "ru": "Пошлину оплатите в автомате.",
+        "ruAlternatives": [
+          "Пошлину заплатите в автомате.",
+          "Пошлину вы оплатите в автомате."
+        ],
+        "targetWords": [
+          "poplatok"
+        ],
+        "gap": {
+          "form": "automate",
+          "baseForm": "automat",
+          "otherForms": [
+            "automat",
+            "automatu"
+          ],
+          "noteRu": "Где? v + местный: v automate."
+        }
+      },
+      {
+        "sk": "Povolenie si môžete prevziať o tridsať dní.",
+        "ru": "Разрешение можно забрать через тридцать дней.",
+        "skAlternatives": [
+          "Povolenie si môžete prevziať za tridsať dní.",
+          "Povolenie si môžete vyzdvihnúť o tridsať dní."
+        ],
+        "ruAlternatives": [
+          "Разрешение вы можете забрать через тридцать дней.",
+          "Разрешение можете забрать через тридцать дней."
+        ],
+        "targetWords": [
+          "povolenie"
+        ],
+        "gap": {
+          "form": "dní",
+          "baseForm": "deň",
+          "otherForms": [
+            "dni",
+            "deň"
+          ],
+          "noteRu": "С пяти — dní, до четырёх — dni."
+        }
+      },
+      {
+        "sk": "Prišla som si podať žiadosť o predĺženie pobytu.",
+        "ru": "Я пришла подать заявление на продление вида на жительство.",
+        "skAlternatives": [
+          "Prišiel som si podať žiadosť o predĺženie pobytu.",
+          "Prišla som podať žiadosť o predĺženie pobytu.",
+          "Prišiel som podať žiadosť o predĺženie pobytu."
+        ],
+        "ruAlternatives": [
+          "Я пришёл подать заявление на продление вида на жительство."
+        ],
+        "targetWords": [
+          "žiadosť",
+          "pobyt"
+        ],
+        "gap": {
+          "form": "pobytu",
+          "baseForm": "pobyt",
+          "otherForms": [
+            "pobyt",
+            "pobyte"
+          ],
+          "noteRu": "Продление чего? Родительный: predĺženie pobytu."
+        }
+      },
+      {
+        "sk": "Máte so sebou pas a povolenie na pobyt?",
+        "ru": "У вас с собой паспорт и вид на жительство?",
+        "ruAlternatives": [
+          "У вас есть с собой паспорт и вид на жительство?"
+        ],
+        "targetWords": [
+          "pas",
+          "povolenie",
+          "pobyt"
+        ],
+        "gap": {
+          "form": "sebou",
+          "baseForm": "seba",
+          "otherForms": [
+            "seba",
+            "sebe"
+          ],
+          "noteRu": "so + творительный: so sebou."
+        }
+      },
+      {
+        "sk": "V práci hovorím s cudzincami po anglicky.",
+        "ru": "На работе я говорю с иностранцами по-английски.",
+        "ruAlternatives": [
+          "На работе я разговариваю с иностранцами по-английски.",
+          "С иностранцами на работе я говорю по-английски."
+        ],
+        "targetWords": [
+          "cudzinec"
+        ],
+        "gap": {
+          "form": "cudzincami",
+          "baseForm": "cudzinec",
+          "otherForms": [
+            "cudzinci",
+            "cudzincov"
+          ],
+          "noteRu": "С кем? s + творительный: s cudzincami."
+        }
+      },
+      {
+        "sk": "Na cudzineckú políciu si vezmite tlmočníka.",
+        "ru": "В иностранную полицию возьмите с собой переводчика.",
+        "skAlternatives": [
+          "Na cudzineckú políciu si zoberte tlmočníka."
+        ],
+        "ruAlternatives": [
+          "Возьмите с собой переводчика в иностранную полицию."
+        ],
+        "targetWords": [
+          "cudzinecká polícia"
+        ],
+        "gap": {
+          "form": "cudzineckú",
+          "baseForm": "cudzinecký",
+          "otherForms": [
+            "cudzinecká",
+            "cudzineckej"
+          ],
+          "noteRu": "Куда? na + винительный: na cudzineckú políciu."
+        }
+      },
+      {
+        "sk": "Potrebujem si predĺžiť pobyt.",
+        "ru": "Мне нужно продлить вид на жительство.",
+        "skAlternatives": [
+          "Musím si predĺžiť pobyt.",
+          "Potrebujem predĺžiť pobyt.",
+          "Musím predĺžiť pobyt."
+        ],
+        "ruAlternatives": [
+          "Мне надо продлить вид на жительство."
+        ],
+        "targetWords": [
+          "predĺžiť",
+          "pobyt"
+        ],
+        "gap": {
+          "form": "predĺžiť",
+          "baseForm": "predĺžiť",
+          "otherForms": [
+            "predĺžim",
+            "predĺžila"
+          ],
+          "noteRu": "potrebujem + инфинитив: predĺžiť."
+        }
+      },
+      {
+        "sk": "Pobyt mi predĺžili o dva roky.",
+        "ru": "Вид на жительство мне продлили на два года.",
+        "skAlternatives": [
+          "Pobyt mi predĺžili na dva roky."
+        ],
+        "ruAlternatives": [
+          "Мне продлили вид на жительство на два года."
+        ],
+        "targetWords": [
+          "predĺžiť",
+          "pobyt"
+        ],
+        "gap": {
+          "form": "roky",
+          "baseForm": "rok",
+          "otherForms": [
+            "rokov",
+            "rok"
+          ],
+          "noteRu": "До четырёх — roky, с пяти — rokov."
+        }
+      },
+      {
+        "sk": "Choďte k okienku číslo päť.",
+        "ru": "Подойдите к окошку номер пять.",
+        "skAlternatives": [
+          "Poďte k okienku číslo päť."
+        ],
+        "ruAlternatives": [
+          "Идите к окошку номер пять."
+        ],
+        "targetWords": [
+          "okienko"
+        ],
+        "gap": {
+          "form": "okienku",
+          "baseForm": "okienko",
+          "otherForms": [
+            "okienko",
+            "okienka"
+          ],
+          "noteRu": "Куда? k + дательный: k okienku."
+        }
+      },
+      {
+        "sk": "Pri okienku čaká veľa ľudí.",
+        "ru": "У окошка ждёт много людей.",
+        "ruAlternatives": [
+          "Возле окошка ждёт много людей.",
+          "У окошка много людей ждёт.",
+          "Много людей ждёт у окошка."
+        ],
+        "targetWords": [
+          "okienko"
+        ],
+        "gap": {
+          "form": "ľudí",
+          "baseForm": "ľudia",
+          "otherForms": [
+            "ľudia",
+            "ľuďom"
+          ],
+          "noteRu": "veľa + родительный: veľa ľudí."
+        }
+      },
+      {
+        "sk": "Zajtra vám prinesiem všetky doklady.",
+        "ru": "Завтра я принесу вам все документы.",
+        "skAlternatives": [
+          "Zajtra vám donesiem všetky doklady."
+        ],
+        "ruAlternatives": [
+          "Завтра принесу вам все документы."
+        ],
+        "targetWords": [
+          "priniesť",
+          "doklad"
+        ],
+        "gap": {
+          "form": "všetky",
+          "baseForm": "všetok",
+          "otherForms": [
+            "všetci",
+            "všetko"
+          ],
+          "noteRu": "О вещах — všetky. všetci — о людях."
+        }
+      },
+      {
+        "sk": "Môžem to priniesť neskôr?",
+        "ru": "Можно принести это позже?",
+        "skAlternatives": [
+          "Môžem to doniesť neskôr?"
+        ],
+        "ruAlternatives": [
+          "Можно это принести позже?",
+          "Я могу принести это позже?",
+          "Могу я принести это позже?"
+        ],
+        "targetWords": [
+          "priniesť"
+        ],
+        "gap": {
+          "form": "priniesť",
+          "baseForm": "priniesť",
+          "otherForms": [
+            "prinesiem",
+            "priniesla"
+          ],
+          "noteRu": "môcť + инфинитив: môžem priniesť."
+        }
+      },
+      {
+        "sk": "Pas mi platí do mája.",
+        "ru": "Паспорт у меня действует до мая.",
+        "skAlternatives": [
+          "Pas mám platný do mája.",
+          "Môj pas platí do mája."
+        ],
+        "ruAlternatives": [
+          "Мой паспорт действует до мая.",
+          "У меня паспорт действует до мая."
+        ],
+        "targetWords": [
+          "pas"
+        ],
+        "gap": {
+          "form": "mája",
+          "baseForm": "máj",
+          "otherForms": [
+            "máj",
+            "máji"
+          ],
+          "noteRu": "do + родительный: do mája."
+        }
+      },
+      {
+        "sk": "Žiadosť vyplňte čitateľne.",
+        "ru": "Заявление заполните разборчиво.",
+        "ruAlternatives": [
+          "Заполните заявление разборчиво."
+        ],
+        "targetWords": [
+          "žiadosť"
+        ],
+        "gap": {
+          "form": "vyplňte",
+          "baseForm": "vyplniť",
+          "otherForms": [
+            "vyplníte",
+            "vyplniť"
+          ],
+          "noteRu": "Просьба: vyplňte. vyplníte — «вы заполните»."
+        }
+      },
+      {
+        "sk": "Cudzinec musí mať pri sebe doklady.",
+        "ru": "Иностранец должен иметь при себе документы.",
+        "skAlternatives": [
+          "Cudzinec musí mať so sebou doklady."
+        ],
+        "ruAlternatives": [
+          "Иностранец должен иметь с собой документы."
+        ],
+        "targetWords": [
+          "cudzinec",
+          "doklad"
+        ],
+        "gap": {
+          "form": "sebe",
+          "baseForm": "seba",
+          "otherForms": [
+            "seba",
+            "sebou"
+          ],
+          "noteRu": "pri + местный: pri sebe."
+        }
+      }
+    ],
+    "s2-2-2": [
+      {
+        "sk": "Mám nájomnú zmluvu.",
+        "ru": "У меня есть договор аренды.",
+        "ruAlternatives": [
+          "У меня договор аренды."
+        ],
+        "targetWords": [
+          "zmluva"
+        ],
+        "gap": {
+          "form": "zmluvu",
+          "baseForm": "zmluva",
+          "otherForms": [
+            "zmluva",
+            "zmluvy"
+          ],
+          "noteRu": "У меня есть что? mám + винительный: zmluvu."
+        }
+      },
+      {
+        "sk": "Zmluvu ešte musím podpísať.",
+        "ru": "Договор мне ещё нужно подписать.",
+        "skAlternatives": [
+          "Zmluvu ešte potrebujem podpísať."
+        ],
+        "ruAlternatives": [
+          "Мне ещё нужно подписать договор.",
+          "Договор я ещё должна подписать.",
+          "Договор я ещё должен подписать."
+        ],
+        "targetWords": [
+          "zmluva",
+          "podpísať"
+        ],
+        "gap": {
+          "form": "podpísať",
+          "baseForm": "podpísať",
+          "otherForms": [
+            "podpíšem",
+            "podpísal"
+          ],
+          "noteRu": "musieť + инфинитив: musím podpísať."
+        }
+      },
+      {
+        "sk": "Podpis musí byť overený.",
+        "ru": "Подпись должна быть заверена.",
+        "targetWords": [
+          "podpis"
+        ],
+        "gap": {
+          "form": "overený",
+          "baseForm": "overený",
+          "otherForms": [
+            "overená",
+            "overené"
+          ],
+          "noteRu": "По-русски женский род, а podpis — мужской → overený."
+        }
+      },
+      {
+        "sk": "Kde si môžem dať overiť podpis?",
+        "ru": "Где я могу заверить подпись?",
+        "skAlternatives": [
+          "Kde môžem overiť podpis?",
+          "Kde si môžem overiť podpis?",
+          "Kde môžem dať overiť podpis?"
+        ],
+        "ruAlternatives": [
+          "Где можно заверить подпись?"
+        ],
+        "targetWords": [
+          "overiť",
+          "podpis"
+        ]
+      },
+      {
+        "sk": "Notár má dnes otvorené do piatej.",
+        "ru": "Нотариус сегодня работает до пяти.",
+        "skAlternatives": [
+          "Notár dnes pracuje do piatej."
+        ],
+        "ruAlternatives": [
+          "Сегодня нотариус работает до пяти."
+        ],
+        "targetWords": [
+          "notár"
+        ],
+        "gap": {
+          "form": "piatej",
+          "baseForm": "piaty",
+          "otherForms": [
+            "piata",
+            "piatu"
+          ],
+          "noteRu": "До скольки? do + родительный: do piatej."
+        }
+      },
+      {
+        "sk": "Boli sme spolu u notára.",
+        "ru": "Мы вместе были у нотариуса.",
+        "ruAlternatives": [
+          "Мы были вместе у нотариуса."
+        ],
+        "targetWords": [
+          "notár"
+        ],
+        "gap": {
+          "form": "notára",
+          "baseForm": "notár",
+          "otherForms": [
+            "notár",
+            "notárovi"
+          ],
+          "noteRu": "У кого? u + родительный: u notára."
+        }
+      },
+      {
+        "sk": "Vlastník bytu s tým súhlasí.",
+        "ru": "Владелец квартиры с этим согласен.",
+        "ruAlternatives": [
+          "Хозяин квартиры с этим согласен."
+        ],
+        "targetWords": [
+          "vlastník"
+        ],
+        "gap": {
+          "form": "tým",
+          "baseForm": "to",
+          "otherForms": [
+            "to",
+            "tom"
+          ],
+          "noteRu": "С чем? s + творительный: s tým."
+        }
+      },
+      {
+        "sk": "Potrebujem podpis od vlastníka.",
+        "ru": "Мне нужна подпись владельца.",
+        "skAlternatives": [
+          "Potrebujem podpis vlastníka."
+        ],
+        "ruAlternatives": [
+          "Мне нужна подпись от владельца."
+        ],
+        "targetWords": [
+          "podpis",
+          "vlastník"
+        ],
+        "gap": {
+          "form": "vlastníka",
+          "baseForm": "vlastník",
+          "otherForms": [
+            "vlastník",
+            "vlastníkom"
+          ],
+          "noteRu": "od + родительный: od vlastníka."
+        }
+      },
+      {
+        "sk": "Mám živnosť už druhý rok.",
+        "ru": "У меня ИП уже второй год.",
+        "ruAlternatives": [
+          "У меня уже второй год ИП."
+        ],
+        "targetWords": [
+          "živnosť"
+        ],
+        "gap": {
+          "form": "druhý",
+          "baseForm": "druhý",
+          "otherForms": [
+            "druhá",
+            "druhé"
+          ],
+          "noteRu": "rok — мужской род → druhý rok."
+        }
+      },
+      {
+        "sk": "Chcem si otvoriť živnosť.",
+        "ru": "Я хочу открыть ИП.",
+        "skAlternatives": [
+          "Chcem si založiť živnosť.",
+          "Chcem otvoriť živnosť.",
+          "Chcem založiť živnosť."
+        ],
+        "ruAlternatives": [
+          "Хочу открыть ИП."
+        ],
+        "targetWords": [
+          "živnosť"
+        ],
+        "gap": {
+          "form": "otvoriť",
+          "baseForm": "otvoriť",
+          "otherForms": [
+            "otvorím",
+            "otvoril"
+          ],
+          "noteRu": "chcieť + инфинитив: chcem otvoriť."
+        }
+      },
+      {
+        "sk": "Máte výpis zo živnostenského registra?",
+        "ru": "У вас есть выписка из реестра предпринимателей?",
+        "targetWords": [
+          "výpis"
+        ],
+        "gap": {
+          "form": "registra",
+          "baseForm": "register",
+          "otherForms": [
+            "register",
+            "registri"
+          ],
+          "noteRu": "Откуда? zo + родительный: z registra."
+        }
+      },
+      {
+        "sk": "Výpis nesmie byť starší ako tri mesiace.",
+        "ru": "Выписка не должна быть старше трёх месяцев.",
+        "skAlternatives": [
+          "Výpis nesmie byť starší než tri mesiace.",
+          "Výpis nemôže byť starší ako tri mesiace."
+        ],
+        "targetWords": [
+          "výpis"
+        ],
+        "gap": {
+          "form": "starší",
+          "baseForm": "starý",
+          "otherForms": [
+            "staršia",
+            "staršie"
+          ],
+          "noteRu": "По-русски женский род, а výpis — мужской → starší."
+        }
+      },
+      {
+        "sk": "Potvrdenie vám dajú v poisťovni.",
+        "ru": "Справку вам дадут в страховой.",
+        "ruAlternatives": [
+          "Вам дадут справку в страховой.",
+          "Подтверждение вам дадут в страховой."
+        ],
+        "targetWords": [
+          "poisťovňa"
+        ],
+        "gap": {
+          "form": "poisťovni",
+          "baseForm": "poisťovňa",
+          "otherForms": [
+            "poisťovňa",
+            "poisťovňu"
+          ],
+          "noteRu": "Где? v + местный: v poisťovni."
+        }
+      },
+      {
+        "sk": "Poisťovňa mi poslala list.",
+        "ru": "Страховая прислала мне письмо.",
+        "ruAlternatives": [
+          "Страховая отправила мне письмо."
+        ],
+        "targetWords": [
+          "poisťovňa"
+        ],
+        "gap": {
+          "form": "poslala",
+          "baseForm": "poslať",
+          "otherForms": [
+            "poslal",
+            "poslalo"
+          ],
+          "noteRu": "poisťovňa — женский род → poslala."
+        }
+      },
+      {
+        "sk": "Potrebujem ešte dve fotografie.",
+        "ru": "Мне нужны ещё две фотографии.",
+        "ruAlternatives": [
+          "Мне ещё нужны две фотографии."
+        ],
+        "targetWords": [
+          "fotografia"
+        ],
+        "gap": {
+          "form": "dve",
+          "baseForm": "dva",
+          "otherForms": [
+            "dva",
+            "dvaja"
+          ],
+          "noteRu": "Фотография → dve fotografie."
+        }
+      },
+      {
+        "sk": "Môj pas už nie je platný.",
+        "ru": "Мой паспорт уже недействителен.",
+        "skAlternatives": [
+          "Môj pas už neplatí."
+        ],
+        "ruAlternatives": [
+          "Мой паспорт больше не действителен.",
+          "Мой паспорт уже не действителен.",
+          "Мой паспорт больше недействителен."
+        ],
+        "targetWords": [
+          "platný"
+        ],
+        "gap": {
+          "form": "platný",
+          "baseForm": "platný",
+          "otherForms": [
+            "platná",
+            "platné"
+          ],
+          "noteRu": "pas — мужской род → platný."
+        }
+      },
+      {
+        "sk": "Dnes musím ísť na úrad.",
+        "ru": "Сегодня мне нужно пойти в учреждение.",
+        "ruAlternatives": [
+          "Мне сегодня нужно пойти в учреждение.",
+          "Сегодня я должна пойти в учреждение.",
+          "Сегодня я должен пойти в учреждение."
+        ],
+        "targetWords": [
+          "úrad"
+        ],
+        "gap": {
+          "form": "úrad",
+          "baseForm": "úrad",
+          "otherForms": [
+            "úrade",
+            "úradu"
+          ],
+          "noteRu": "Куда? na + винительный: na úrad."
+        }
+      }
+    ],
+    "s2-2-3": [
+      {
+        "sk": "Zabudla som peňaženku.",
+        "ru": "Я забыла кошелёк.",
+        "skAlternatives": [
+          "Zabudol som peňaženku.",
+          "Zabudla som si peňaženku.",
+          "Zabudol som si peňaženku."
+        ],
+        "ruAlternatives": [
+          "Я забыл кошелёк."
+        ],
+        "targetWords": [
+          "peňaženka"
+        ],
+        "gap": {
+          "form": "peňaženku",
+          "baseForm": "peňaženka",
+          "otherForms": [
+            "peňaženka",
+            "peňaženky"
+          ],
+          "noteRu": "Забыла что? Винительный: peňaženku."
+        }
+      },
+      {
+        "sk": "Stratila som občiansky preukaz.",
+        "ru": "Я потеряла удостоверение личности.",
+        "skAlternatives": [
+          "Stratil som občiansky preukaz."
+        ],
+        "ruAlternatives": [
+          "Я потерял удостоверение личности."
+        ],
+        "targetWords": [
+          "stratiť",
+          "občiansky preukaz"
+        ],
+        "gap": {
+          "form": "občiansky",
+          "baseForm": "občiansky",
+          "otherForms": [
+            "občianske",
+            "občianska"
+          ],
+          "noteRu": "По-русски средний род, а preukaz — мужской → občiansky."
+        }
+      },
+      {
+        "sk": "V autobuse mi ukradli peňaženku.",
+        "ru": "В автобусе у меня украли кошелёк.",
+        "ruAlternatives": [
+          "У меня в автобусе украли кошелёк.",
+          "У меня украли кошелёк в автобусе."
+        ],
+        "targetWords": [
+          "ukradnúť",
+          "peňaženka"
+        ],
+        "gap": {
+          "form": "mi",
+          "baseForm": "ja",
+          "otherForms": [
+            "ma",
+            "mnou"
+          ],
+          "noteRu": "Украли у кого? По-словацки дательный: ukradli mi."
+        }
+      },
+      {
+        "sk": "Krádež treba hneď nahlásiť.",
+        "ru": "О краже нужно сразу заявить.",
+        "skAlternatives": [
+          "Krádež je potrebné hneď nahlásiť.",
+          "Krádež treba ihneď nahlásiť."
+        ],
+        "ruAlternatives": [
+          "О краже надо сразу заявить.",
+          "О краже нужно сразу сообщить."
+        ],
+        "targetWords": [
+          "nahlásiť"
+        ],
+        "gap": {
+          "form": "nahlásiť",
+          "baseForm": "nahlásiť",
+          "otherForms": [
+            "nahlásim",
+            "nahlásil"
+          ],
+          "noteRu": "treba + инфинитив: treba nahlásiť."
+        }
+      },
+      {
+        "sk": "Chcem nahlásiť stratu pasu.",
+        "ru": "Я хочу заявить о потере паспорта.",
+        "ruAlternatives": [
+          "Хочу заявить о потере паспорта.",
+          "Я хочу сообщить о потере паспорта."
+        ],
+        "targetWords": [
+          "nahlásiť"
+        ],
+        "gap": {
+          "form": "stratu",
+          "baseForm": "strata",
+          "otherForms": [
+            "strata",
+            "straty"
+          ],
+          "noteRu": "По-русски «о чём», а nahlásiť — что? Винительный: stratu."
+        }
+      },
+      {
+        "sk": "Kde je najbližšia policajná stanica?",
+        "ru": "Где ближайшее отделение полиции?",
+        "ruAlternatives": [
+          "Где находится ближайшее отделение полиции?"
+        ],
+        "targetWords": [
+          "policajná stanica"
+        ],
+        "gap": {
+          "form": "najbližšia",
+          "baseForm": "blízky",
+          "otherForms": [
+            "najbližší",
+            "najbližšie"
+          ],
+          "noteRu": "stanica — женский род → najbližšia."
+        }
+      },
+      {
+        "sk": "Idem na policajnú stanicu.",
+        "ru": "Я иду в отделение полиции.",
+        "ruAlternatives": [
+          "Иду в отделение полиции.",
+          "Я еду в отделение полиции."
+        ],
+        "targetWords": [
+          "policajná stanica"
+        ],
+        "gap": {
+          "form": "stanicu",
+          "baseForm": "stanica",
+          "otherForms": [
+            "stanica",
+            "stanici"
+          ],
+          "noteRu": "Куда? na + винительный: na stanicu."
+        }
+      },
+      {
+        "sk": "Máte pri sebe vodičský preukaz?",
+        "ru": "У вас при себе водительские права?",
+        "skAlternatives": [
+          "Máte so sebou vodičský preukaz?"
+        ],
+        "ruAlternatives": [
+          "У вас с собой водительские права?",
+          "У вас есть при себе водительские права?"
+        ],
+        "targetWords": [
+          "vodičský preukaz"
+        ],
+        "gap": {
+          "form": "vodičský",
+          "baseForm": "vodičský",
+          "otherForms": [
+            "vodičské",
+            "vodičská"
+          ],
+          "noteRu": "По-русски «права», а preukaz — один, мужской род → vodičský."
+        }
+      },
+      {
+        "sk": "Policajt chcel vidieť moje doklady.",
+        "ru": "Полицейский хотел посмотреть мои документы.",
+        "ruAlternatives": [
+          "Полицейский хотел видеть мои документы.",
+          "Полицейский хотел увидеть мои документы."
+        ],
+        "targetWords": [
+          "policajt"
+        ],
+        "gap": {
+          "form": "moje",
+          "baseForm": "môj",
+          "otherForms": [
+            "moji",
+            "moja"
+          ],
+          "noteRu": "О вещах — moje. moji — о людях."
+        }
+      },
+      {
+        "sk": "Zastavili nás dvaja policajti.",
+        "ru": "Нас остановили двое полицейских.",
+        "ruAlternatives": [
+          "Нас остановили два полицейских."
+        ],
+        "targetWords": [
+          "policajt"
+        ],
+        "gap": {
+          "form": "dvaja",
+          "baseForm": "dva",
+          "otherForms": [
+            "dva",
+            "dve"
+          ],
+          "noteRu": "О мужчинах — dvaja: dvaja policajti."
+        }
+      },
+      {
+        "sk": "Prekročili ste povolenú rýchlosť.",
+        "ru": "Вы превысили разрешённую скорость.",
+        "targetWords": [
+          "rýchlosť"
+        ],
+        "gap": {
+          "form": "povolenú",
+          "baseForm": "povolený",
+          "otherForms": [
+            "povolená",
+            "povolený"
+          ],
+          "noteRu": "Превысили что? Винительный: povolenú rýchlosť."
+        }
+      },
+      {
+        "sk": "Dostala som pokutu za rýchlosť.",
+        "ru": "Я получила штраф за скорость.",
+        "skAlternatives": [
+          "Dostal som pokutu za rýchlosť."
+        ],
+        "ruAlternatives": [
+          "Я получил штраф за скорость.",
+          "Мне дали штраф за скорость."
+        ],
+        "targetWords": [
+          "pokuta",
+          "rýchlosť"
+        ],
+        "gap": {
+          "form": "pokutu",
+          "baseForm": "pokuta",
+          "otherForms": [
+            "pokuta",
+            "pokuty"
+          ],
+          "noteRu": "Получила что? Винительный: pokutu."
+        }
+      },
+      {
+        "sk": "Pokutu môžete zaplatiť kartou.",
+        "ru": "Штраф можно оплатить картой.",
+        "skAlternatives": [
+          "Pokutu môžete platiť kartou."
+        ],
+        "ruAlternatives": [
+          "Штраф вы можете оплатить картой.",
+          "Штраф можно заплатить картой.",
+          "Штраф можете оплатить картой."
+        ],
+        "targetWords": [
+          "pokuta"
+        ],
+        "gap": {
+          "form": "kartou",
+          "baseForm": "karta",
+          "otherForms": [
+            "karta",
+            "kartu"
+          ],
+          "noteRu": "Чем? Творительный: kartou."
+        }
+      },
+      {
+        "sk": "Nevidela som tú značku.",
+        "ru": "Я не видела этот знак.",
+        "skAlternatives": [
+          "Nevidel som tú značku.",
+          "Nevidela som túto značku.",
+          "Nevidel som túto značku."
+        ],
+        "ruAlternatives": [
+          "Я не видел этот знак.",
+          "Я не видела этого знака.",
+          "Я не видел этого знака.",
+          "Я не видела тот знак."
+        ],
+        "targetWords": [
+          "značka"
+        ],
+        "gap": {
+          "form": "tú",
+          "baseForm": "ten",
+          "otherForms": [
+            "ten",
+            "tá"
+          ],
+          "noteRu": "По-русски мужской род, а značka — женский: vidieť tú značku."
+        }
+      },
+      {
+        "sk": "Za značkou odbočte doľava.",
+        "ru": "За знаком поверните налево.",
+        "skAlternatives": [
+          "Za značkou zabočte doľava."
+        ],
+        "ruAlternatives": [
+          "После знака поверните налево."
+        ],
+        "targetWords": [
+          "značka"
+        ],
+        "gap": {
+          "form": "značkou",
+          "baseForm": "značka",
+          "otherForms": [
+            "značka",
+            "značku"
+          ],
+          "noteRu": "Где? za + творительный: za značkou."
+        }
+      },
+      {
+        "sk": "Svedok všetko videl.",
+        "ru": "Свидетель всё видел.",
+        "targetWords": [
+          "svedok"
+        ]
+      },
+      {
+        "sk": "Hľadáme svedkov nehody.",
+        "ru": "Мы ищем свидетелей аварии.",
+        "ruAlternatives": [
+          "Ищем свидетелей аварии."
+        ],
+        "targetWords": [
+          "svedok"
+        ],
+        "gap": {
+          "form": "svedkov",
+          "baseForm": "svedok",
+          "otherForms": [
+            "svedkovia",
+            "svedok"
+          ],
+          "noteRu": "Ищем кого? Винительный: svedkov."
+        }
+      }
+    ]
+  }
+}

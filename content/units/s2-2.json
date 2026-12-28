@@ -1,0 +1,287 @@
+{
+  "_about": "Unit 2 of section 2. Same order as s1-1. Dialog: scene 3 (foreign police), the learner answers for the visitor. Scene: scene 4 (traffic police). Built by npm run build-units.",
+  "section": {
+    "id": "s2",
+    "order": 2,
+    "title": "Жизнь в Словакии"
+  },
+  "unit": {
+    "id": "s2-2",
+    "order": 2,
+    "title": "Документы и полиция"
+  },
+  "lessons": [
+    {
+      "id": "s2-2-1",
+      "icon": "lesson"
+    },
+    {
+      "id": "s2-2-dialog",
+      "icon": "dialog",
+      "title": "Помогите ответить: продлеваем ВНЖ"
+    },
+    {
+      "id": "s2-2-2",
+      "icon": "lesson"
+    },
+    {
+      "id": "s2-2-scene",
+      "icon": "scene",
+      "title": "Сценка: остановила полиция"
+    },
+    {
+      "id": "s2-2-3",
+      "icon": "lesson"
+    },
+    {
+      "id": "s2-2-review",
+      "icon": "trophy",
+      "title": "Закрепление раздела"
+    }
+  ],
+  "dialog": {
+    "scene": 3,
+    "me": "Z",
+    "turns": [
+      {
+        "choice": [
+          "Áno, topánky mám číslo tridsaťosem.",
+          "Ďakujem, ale už som jedla."
+        ]
+      },
+      {
+        "choice": [
+          "Dobrú chuť.",
+          "Nie, ďakujem, nie som hladná."
+        ]
+      },
+      {
+        "choice": [
+          "Bývam na treťom poschodí.",
+          "Najradšej mám zimu."
+        ]
+      },
+      {
+        "choice": [
+          "Nie, živnosť nemám.",
+          "Áno, polievku si dám neskôr."
+        ]
+      },
+      {
+        "tiles": [
+          "Mám",
+          "nájomnú",
+          "zmluvu"
+        ],
+        "distractors": [
+          "nájomná",
+          "zmluva",
+          "Máme"
+        ],
+        "notes": {
+          "nájomná": "mám + винительный: nájomnú zmluvu.",
+          "zmluva": "mám + винительный: zmluvu.",
+          "máme": "«У меня» — mám. máme — «у нас»."
+        }
+      },
+      {
+        "tiles": [
+          "Prepáčte",
+          "nerozumiem",
+          "Čo",
+          "musí",
+          "byť",
+          "overené"
+        ],
+        "distractors": [
+          "overený",
+          "musím",
+          "nerozumiete"
+        ],
+        "notes": {
+          "overený": "čo — средний род → overené.",
+          "musím": "«Должно» — musí. musím — «я должна».",
+          "nerozumiete": "«Я не понимаю» — nerozumiem."
+        }
+      },
+      {
+        "choice": [
+          "Výborne, takže podpis netreba.",
+          "Ďakujem, ale kávu nepijem."
+        ]
+      },
+      {
+        "tiles": [
+          "Nie",
+          "kde",
+          "ho",
+          "kúpim"
+        ],
+        "distractors": [
+          "ju",
+          "kúpiť",
+          "mu"
+        ],
+        "notes": {
+          "ju": "kolok — мужской род → ho.",
+          "kúpiť": "«Где я куплю» — kde kúpim.",
+          "mu": "Куплю что? Винительный: ho. mu — «ему»."
+        }
+      },
+      {
+        "tiles": [
+          "Kedy",
+          "bude",
+          "karta",
+          "hotová"
+        ],
+        "distractors": [
+          "hotový",
+          "kartu",
+          "budem"
+        ],
+        "notes": {
+          "hotový": "karta — женский род → hotová.",
+          "kartu": "Что будет готово? Именительный: karta.",
+          "budem": "Карточка будет — bude. budem — «я буду»."
+        }
+      },
+      {
+        "choice": [
+          "Takže karta je hotová už teraz?",
+          "Dobre, žiadnu SMS nečakám."
+        ]
+      },
+      {
+        "choice": [
+          "Dobrý deň, som tu prvýkrát.",
+          "Dobre, hneď ho vyhodím."
+        ]
+      }
+    ]
+  },
+  "scene": {
+    "scene": 4,
+    "parts": [
+      {
+        "lines": [
+          1,
+          2
+        ],
+        "question": {
+          "q": "Что нужно показать?",
+          "options": [
+            "Документы",
+            "Аптечку",
+            "Багажник"
+          ],
+          "answer": "Документы",
+          "note": "Vodičský preukaz, technický preukaz a doklad totožnosti."
+        }
+      },
+      {
+        "lines": [
+          3,
+          4
+        ],
+        "question": {
+          "q": "Почему его остановили?",
+          "options": [
+            "Он ехал слишком быстро",
+            "Он проехал на красный",
+            "Он не пристегнулся"
+          ],
+          "answer": "Он ехал слишком быстро",
+          "note": "Išli ste osemdesiatkou, povolená je päťdesiatka."
+        }
+      },
+      {
+        "lines": [
+          5,
+          6
+        ],
+        "question": {
+          "q": "Где у него жилет?",
+          "options": [
+            "Под сиденьем",
+            "В багажнике",
+            "Дома"
+          ],
+          "answer": "Под сиденьем",
+          "note": "Lekárničku mám v kufri a vestu pod sedadlom."
+        }
+      },
+      {
+        "lines": [
+          7,
+          10
+        ],
+        "question": {
+          "q": "Что показала проверка на алкоголь?",
+          "options": [
+            "Он не пил",
+            "Он немного выпил",
+            "Прибор не сработал"
+          ],
+          "answer": "Он не пил",
+          "note": "Nula, v poriadku."
+        }
+      },
+      {
+        "lines": [
+          11,
+          14
+        ],
+        "question": {
+          "q": "Как он заплатит штраф?",
+          "options": [
+            "Картой, сразу",
+            "Наличными, сразу",
+            "Позже на почте"
+          ],
+          "answer": "Картой, сразу",
+          "note": "Tak radšej kartou, hneď."
+        }
+      },
+      {
+        "lines": [
+          15,
+          17
+        ],
+        "question": {
+          "q": "Что ему дали в конце?",
+          "options": [
+            "Квитанцию об оплате",
+            "Новые права",
+            "Повестку в суд"
+          ],
+          "answer": "Квитанцию об оплате",
+          "note": "Tu máte doklad o zaplatení."
+        }
+      },
+      {
+        "lines": [
+          18,
+          21
+        ],
+        "question": {
+          "q": "Что не в порядке в машине?",
+          "options": [
+            "Не горит задний фонарь",
+            "Не работают тормоза",
+            "Не закрывается багажник"
+          ],
+          "answer": "Не горит задний фонарь",
+          "note": "Nesvieti vám ľavé zadné svetlo."
+        }
+      }
+    ]
+  },
+  "review": {
+    "from": [
+      "s2-2-1",
+      "s2-2-2",
+      "s2-2-3"
+    ]
+  }
+}
