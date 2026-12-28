@@ -3,7 +3,7 @@
 // (mascot.css). At rest he smiles and looks at the phrase beside him; now and then he does a short
 // act (waves a flag, dances, sniffs a butterfly), and he reacts to the answer. When he is sad,
 // only his face is shown (SadFace).
-import type { ReactNode } from 'react';
+import { useId, type ReactNode } from 'react';
 import { SadFace } from './SadFace';
 import { useAct, type Act } from './mascotActs';
 import './mascot.css';
@@ -184,6 +184,7 @@ const Mouth = ({ kind }: { kind: NonNullable<(typeof FACES)[Act]['mouth']> }) =>
 
 function Head({ act, happy, headphones, listening }: { act?: Act; happy: boolean; headphones: boolean; listening: boolean }) {
   const face = act ? FACES[act] : happy ? FACES.yes : {};
+  const clip = useId();
   const closed = listening || face.eyes === 'happy';
   return (
     <g transform={HEAD_AT}>
@@ -197,9 +198,20 @@ function Head({ act, happy, headphones, listening }: { act?: Act; happy: boolean
         <ellipse cx="0" cy="0" rx="21" ry="19" fill={C.coat} />
         <path d={FACE} fill={C.face} />
         {/* the face slides over the head, which reads as turning it */}
+        {/* stripes and cheeks never leave the light part of the face */}
+        <clipPath id={clip}>
+          <path d={FACE} />
+        </clipPath>
+        <g clipPath={`url(#${clip})`}>
+          <g className="mascot-look">
+            <path d={BAND} fill={C.band} transform="scale(-1 1)" />
+            <path d={BAND} fill={C.band} />
+          </g>
+          {/* the cheeks stay put when he looks aside */}
+          <ellipse cx="-11.2" cy="10.2" rx="3.4" ry="2.2" fill={C.blush} opacity=".9" />
+          <ellipse cx="11.2" cy="10.2" rx="3.4" ry="2.2" fill={C.blush} opacity=".9" />
+        </g>
         <g className="mascot-look">
-          <path d={BAND} fill={C.band} transform="scale(-1 1)" />
-          <path d={BAND} fill={C.band} />
           <g className="mascot-eyes">
             {closed ? (
               <>
@@ -219,8 +231,6 @@ function Head({ act, happy, headphones, listening }: { act?: Act; happy: boolean
           {act === 'oops' && (
             <path d="M-13 -5 Q-9 -7.200 -5.500 -5.400 M5 -8.200 Q9.500 -11.500 13.500 -7.600" stroke={C.leg} strokeWidth="1.800" fill="none" strokeLinecap="round" />
           )}
-          <ellipse cx="-14.500" cy="9.800" rx="3.600" ry="2.400" fill={C.blush} opacity=".85" />
-          <ellipse cx="14.500" cy="9.800" rx="3.600" ry="2.400" fill={C.blush} opacity=".85" />
           <ellipse cx="0" cy="8.400" rx="2.600" ry="1.800" fill={C.horn} />
           <Mouth kind={face.mouth ?? 'smile'} />
           {act === 'munch' && <Flower />}
