@@ -69,14 +69,15 @@ const NODE_LABEL: Partial<Record<NonNullable<CourseLesson['icon']>, string>> = {
   trophy: 'Закрепление',
 };
 
-const LEVEL_COLORS: Record<string, { banner: string; node: string; ring: string }> = {
-  s1: { banner: 'bg-green-500 border-green-600', node: 'bg-green-500 border-green-700', ring: 'ring-green-500' },
-  s2: { banner: 'bg-sky-500 border-sky-600', node: 'bg-sky-500 border-sky-700', ring: 'ring-sky-500' },
-  s3: { banner: 'bg-violet-500 border-violet-600', node: 'bg-violet-500 border-violet-700', ring: 'ring-violet-500' },
-  a2: { banner: 'bg-green-500 border-green-600', node: 'bg-green-500 border-green-700', ring: 'ring-green-500' },
-  b1: { banner: 'bg-sky-500 border-sky-600', node: 'bg-sky-500 border-sky-700', ring: 'ring-sky-500' },
-  b2: { banner: 'bg-violet-500 border-violet-600', node: 'bg-violet-500 border-violet-700', ring: 'ring-violet-500' },
-};
+// Colours of the sections, in order; after the last one they start again. Kept away from yellow
+// (gold means "passed without mistakes") and never red or pink (red means "wrong").
+const SECTION_COLORS = [
+  { banner: 'bg-green-500 border-green-600', node: 'bg-green-500 border-green-700', ring: 'ring-green-500' },
+  { banner: 'bg-sky-500 border-sky-600', node: 'bg-sky-500 border-sky-700', ring: 'ring-sky-500' },
+  { banner: 'bg-violet-500 border-violet-600', node: 'bg-violet-500 border-violet-700', ring: 'ring-violet-500' },
+  { banner: 'bg-teal-500 border-teal-600', node: 'bg-teal-500 border-teal-700', ring: 'ring-teal-500' },
+  { banner: 'bg-indigo-500 border-indigo-600', node: 'bg-indigo-500 border-indigo-700', ring: 'ring-indigo-500' },
+];
 
 // Horizontal offsets that make the path snake left and right.
 const SNAKE = [0, 44, 66, 44, 0, -44, -66, -44];
@@ -113,7 +114,7 @@ export function PathScreen() {
               unit.planned ? (
                 <PlannedUnit key={unit.id} title={unit.title} label={`Секция ${section.order}, раздел ${unit.order}`} />
               ) : (
-                <UnitBlock key={unit.id} unit={unit} levelId={section.id} label={`Секция ${section.order}, раздел ${unit.order}`} current={current} done={done} />
+                <UnitBlock key={unit.id} unit={unit} color={SECTION_COLORS[(section.order - 1) % SECTION_COLORS.length]} label={`Секция ${section.order}, раздел ${unit.order}`} current={current} done={done} />
               )
             ))}
           </section>
@@ -196,8 +197,7 @@ function PlannedUnit({ title, label }: { title: string; label: string }) {
   );
 }
 
-function UnitBlock({ unit, levelId, label, current, done }: { unit: CourseUnit; levelId: string; label: string; current?: string; done: Set<string> }) {
-  const colors = LEVEL_COLORS[levelId] ?? LEVEL_COLORS.a2;
+function UnitBlock({ unit, color: colors, label, current, done }: { unit: CourseUnit; color: (typeof SECTION_COLORS)[number]; label: string; current?: string; done: Set<string> }) {
   return (
     <div className="mb-6">
       {/* Sticky only on wide screens: on a phone the top bar already takes the room the "Начать" hint needs. */}
