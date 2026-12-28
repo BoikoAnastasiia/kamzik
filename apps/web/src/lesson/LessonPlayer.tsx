@@ -13,7 +13,7 @@ import { ListenQuestion } from './exercises/Dialog';
 import { Icon } from '../components/Icon';
 import { needsListening, pauseListening, withoutListening } from './listening';
 import { clearSession, loadSession, saveSession } from './session';
-import { isHole, isTwin, keepRight, requeue } from './retry';
+import { dropSpareHoles, isHole, isTwin, keepRight, requeue } from './retry';
 import { useScreenHeight } from './useScreenHeight';
 import { ScrollHint } from './ScrollHint';
 import { LeaveSheet } from './LeaveSheet';
@@ -67,7 +67,11 @@ export function LessonPlayer({
   const [queue, setQueue] = useState(() => saved?.queue ?? withoutListening(exercises));
   // Counts shown steps, so a step asked again right away starts fresh.
   const [step, setStep] = useState(saved?.step ?? 0);
-  const [answer, setAnswer] = useState<Answer | null>(saved?.answer ?? null);
+  const [answer, setAnswer] = useState<Answer | null>(() => {
+    const start = saved && saved.kept?.[saved.queue[0].id];
+    // A lesson saved with a spare empty place (an old bug) could not be checked.
+    return start && Array.isArray(saved.answer) ? dropSpareHoles(saved.answer, start.length) : (saved?.answer ?? null);
+  });
   const [fb, setFb] = useState<FB | null>(saved?.fb ?? null);
   const [mistakes, setMistakes] = useState<Set<string>>(new Set(saved?.mistakes));
   const [seen, setSeen] = useState<Set<string>>(new Set(saved?.seen));
@@ -240,7 +244,7 @@ export function LessonPlayer({
         {ex.type === 'translate_sk_ru' && <TranslateSkRu ex={ex} {...props} />}
         {ex.type === 'listen_type' && <ListenType ex={ex} {...props} />}
         {ex.type === 'fill_gap' && <FillGap ex={ex} {...props} />}
-        {ex.type === 'word_bank' && <WordBank ex={ex} {...props} retry={!!kept[ex.id]} />}
+        {ex.type === 'word_bank' && <WordBank ex={ex} {...props} retry={kept[ex.id]?.length ?? 0} />}
         {ex.type === 'gap_choice' && <GapChoice ex={ex} {...props} />}
         {ex.type === 'spell_choice' && <SpellChoice ex={ex} {...props} />}
         {ex.type === 'listen_question' && <ListenQuestion ex={ex} {...props} />}

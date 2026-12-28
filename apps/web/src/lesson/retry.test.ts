@@ -1,6 +1,6 @@
 import { expect, test } from 'vitest';
 import type { Exercise } from '@sk/shared';
-import { isTwin, keepRight, requeue } from './retry';
+import { dropSpareHoles, isTwin, keepRight, requeue } from './retry';
 
 const tiles = ['Vezmem', 'si', 'dva', 'kúsky', 'dve', 'kusky', 'sa'];
 const accepted = ['Vezmem si dva kúsky.', 'Vezmem dva kúsky.'];
@@ -20,6 +20,10 @@ test('mostly wrong: from the start', () => expect(next('sa dve kusky')).toBeUnde
 test('the learner’s own word order is kept', () => expect(next('dve kúsky si Vezmem', accepted.slice(0, 1))).toBe('_ kúsky si Vezmem'));
 test('empty places left from the last try are not words', () =>
   expect(keepRight(tiles, ['0', '1', '-1', '5'], accepted.slice(0, 1))).toEqual(['0', '1', '-1', '-2']));
+
+test('the right word was added next to the wrong one: no spare empty place is left', () =>
+  expect(dropSpareHoles([4, -1, 0, 1, 2], 4)).toEqual([4, 0, 1, 2]));
+test('a word is still missing: its place stays', () => expect(dropSpareHoles([-1, 0, 1, 2], 4)).toEqual([-1, 0, 1, 2]));
 
 const step = (id: string, twin?: Exercise) => ({ id, type: 'gap_choice', ...(twin && { twin }) }) as Exercise;
 const ids = (q: Exercise[]) => q.map((e) => e.id).join(' ');

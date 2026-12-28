@@ -7,12 +7,12 @@ import { shuffleSeeded } from '../../components/util';
 import { Mascot } from '../../components/Mascot';
 import { AFTER_SOUND, playLine, speak, useSounding } from '../../speech';
 import { Bubble } from './Typing';
-import { isHole } from '../retry';
+import { dropSpareHoles, isHole } from '../retry';
 import { DialogContext, MyFace } from './Dialog';
 import { Middle, Title, exerciseCls, type ExerciseProps } from './types';
 
-/** `retry`: the right words of the last try are in place, the others are empty places. */
-export function WordBank({ ex, checked, answer, onChange, retry }: ExerciseProps<'word_bank'> & { retry: boolean }) {
+/** `retry`: how many places the retry started with (the right words of the last try and the empty ones); 0 on a first try. */
+export function WordBank({ ex, checked, answer, onChange, retry }: ExerciseProps<'word_bank'> & { retry: number }) {
   // Tiles are identified by index, because the same word can appear twice.
   const tiles = useMemo(() => wordBankTiles(ex), [ex]);
   const chosen: number[] = useMemo(() => (Array.isArray(answer) ? (answer as unknown as string[]).map(Number) : []), [answer]);
@@ -45,10 +45,15 @@ export function WordBank({ ex, checked, answer, onChange, retry }: ExerciseProps
     const at = chosen.findIndex(isHole);
     emit(at < 0 ? [...chosen, i] : chosen.map((c, j) => (j === at ? i : c)));
   };
-  // On a retry a word sent back leaves its place empty, so the next one lands there.
+  // On a retry a word sent back leaves its place empty, so the next one lands there
+  // (unless enough words are chosen already).
   // Tapping an empty place removes it.
   const remove = (i: number) =>
-    emit(retry && !isHole(i) ? chosen.map((c) => (c === i ? Math.min(0, ...chosen) - 1 : c)) : chosen.filter((c) => c !== i));
+    emit(
+      retry && !isHole(i)
+        ? dropSpareHoles(chosen.map((c) => (c === i ? Math.min(0, ...chosen) - 1 : c)), retry)
+        : chosen.filter((c) => c !== i),
+    );
   // Chosen tiles can be dragged into another order (mouse or finger). A tap without
   // moving is still a click, which sends the tile back.
   const sensors = useSensors(useSensor(PointerSensor, { activationConstraint: { distance: 6 } }));

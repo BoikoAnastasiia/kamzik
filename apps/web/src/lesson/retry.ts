@@ -6,6 +6,15 @@ const MAX_HOLES = 2;
 /** An empty place in a word-bank answer. Tiles are 0, 1, 2…, places are -1, -2… */
 export const isHole = (tile: string | number) => Number(tile) < 0;
 
+/**
+ * Drops empty places once there are as many words as the retry started with places (`size`):
+ * the right word may stand next to the place of a wrong one, and "Проверить" waits for every place.
+ */
+export function dropSpareHoles<T extends string | number>(answer: T[], size: number): T[] {
+  const chosen = answer.filter((c) => !isHole(c));
+  return chosen.length >= size ? chosen : answer;
+}
+
 const key = (w: string) => words(w).join(' ');
 
 /**
