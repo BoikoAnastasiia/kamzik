@@ -1,6 +1,9 @@
 // 20 achievements in 7 families. Every badge of a family looks the same; only
 // the number on the ribbon changes. Pictures: components/Badge.tsx.
+import { ACHIEVEMENTS, earnedIds, familyValues, type Achievement } from './earned';
 import { useProgress, useStreak } from './store';
+
+export { ACHIEVEMENTS, type Achievement };
 
 export type Family = 'gerlach' | 'slovak' | 'halusky' | 'kofola' | 'makcen' | 'cicmany' | 'kroj';
 
@@ -59,37 +62,19 @@ export const FAMILIES: FamilyInfo[] = [
   },
 ];
 
-export interface Achievement {
-  id: string;
-  family: Family;
-  goal: number;
-}
-
-const tiers: [Family, number[]][] = [
-  ['gerlach', [3, 7, 30, 100]],
-  ['slovak', [3, 5, 10]],
-  ['halusky', [50, 100, 250, 500]],
-  ['kofola', [1000, 2500, 5000]],
-  ['makcen', [10, 25]],
-  ['cicmany', [10, 25]],
-  ['kroj', [10, 25]],
-];
-
-export const ACHIEVEMENTS: Achievement[] = tiers.flatMap(([family, goals]) =>
-  goals.map((goal) => ({ id: `${family}-${goal}`, family, goal })),
-);
-
 export const familyOf = (f: Family) => FAMILIES.find((x) => x.id === f)!;
 
-/**
- * Current value per family. Best-ever streaks of perfect lessons, diacritics,
- * cases and adjectives are not counted yet (0): that comes with the next step.
- */
+/** Current value per family, for the progress bars (a broken streak is 0). */
 export function useFamilyValues(): Record<Family, number> {
   const streak = useStreak();
-  const xp = useProgress((s) => s.xp);
-  const words = useProgress((s) => Object.values(s.words).filter((w) => w.level >= 1).length);
-  return { gerlach: streak.count, slovak: 0, halusky: words, kofola: xp, makcen: 0, cicmany: 0, kroj: 0 };
+  const values = familyValues(useProgress());
+  return { ...values, gerlach: streak.count };
+}
+
+/** Earned badges, easiest first within a family. */
+export function useEarned(): Achievement[] {
+  const ids = earnedIds(useProgress());
+  return ACHIEVEMENTS.filter((a) => ids.includes(a.id));
 }
 
 /** "3 дня подряд", "25 падежей подряд без ошибок". */

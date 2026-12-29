@@ -10,6 +10,7 @@ const base: ProgressData = {
   lessons: {},
   words: {},
   extraAnswers: {},
+  earned: [],
   updatedAt: 0,
 };
 const p = (x: Partial<ProgressData>): ProgressData => ({ ...base, ...x });
@@ -50,6 +51,17 @@ describe('mergeProgress', () => {
     expect(m.streak).toEqual({ count: 5, lastDay: '2026-12-21' });
     expect(m.dailyGoal).toBe(10);
     expect(m.updatedAt).toBe(9);
+  });
+
+  it('keeps badges earned on either device, also those of a broken streak', () => {
+    const phone = p({ streak: { count: 1, lastDay: '2026-12-21' }, earned: ['kofola-1000'] });
+    const laptop = p({ streak: { count: 7, lastDay: '2026-12-15' } });
+    expect(mergeProgress(phone, laptop).earned.sort()).toEqual(['gerlach-3', 'gerlach-7', 'kofola-1000']);
+  });
+
+  it('accepts a server copy saved before badges were stored', () => {
+    const { earned: _, ...old } = p({ xp: 1200 });
+    expect(mergeProgress(p({}), old as ProgressData).earned).toEqual(['kofola-1000']);
   });
 
   it('is the same in both directions for lessons, words and answers', () => {

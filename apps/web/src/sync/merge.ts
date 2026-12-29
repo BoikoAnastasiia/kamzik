@@ -1,3 +1,4 @@
+import { earnedIds } from '../earned';
 import type { ProgressData } from '../store';
 
 /**
@@ -47,6 +48,7 @@ export function mergeProgress(a: ProgressData, b: ProgressData): ProgressData {
     lessons,
     words,
     extraAnswers,
+    earned: [...new Set([...earnedIds(a), ...earnedIds(b)])],
     updatedAt: Math.max(a.updatedAt, b.updatedAt),
   };
 }

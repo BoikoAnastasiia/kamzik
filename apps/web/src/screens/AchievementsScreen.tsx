@@ -1,14 +1,14 @@
 // #/achievements: all 20 badges by family, with progress to each.
 import { useState } from 'react';
 import { navigate } from '../App';
-import { ACHIEVEMENTS, FAMILIES, goalText, useFamilyValues } from '../achievements';
+import { ACHIEVEMENTS, FAMILIES, goalText, useEarned, useFamilyValues } from '../achievements';
 import { Badge } from '../components/Badge';
 import { DecorStrip, Sidebar } from '../components/Sidebar';
 
 export function AchievementsScreen() {
   const values = useFamilyValues();
   const [showAll, setShowAll] = useState(false);
-  const done = ACHIEVEMENTS.filter((a) => values[a.family] >= a.goal).length;
+  const earned = useEarned();
 
   return (
     <div className="min-h-full bg-surface lg:pl-80 lg:pr-20 xl:pr-80">
@@ -22,7 +22,7 @@ export function AchievementsScreen() {
           <div>
             <h1 className="text-3xl font-extrabold">Ачивки</h1>
             <p className="text-slate-500">
-              Открыто {done} из {ACHIEVEMENTS.length}.
+              Открыто {earned.length} из {ACHIEVEMENTS.length}.
             </p>
           </div>
           <label className="flex cursor-pointer items-center gap-2 text-sm text-slate-500">
@@ -40,7 +40,7 @@ export function AchievementsScreen() {
               <div className="grid grid-cols-2 gap-3 sm:grid-cols-4">
                 {list.map((a) => {
                   const value = values[a.family];
-                  const open = showAll || value >= a.goal;
+                  const open = showAll || earned.includes(a);
                   return (
                     <div key={a.id} className="badge-card flex flex-col items-center rounded-2xl border-2 border-slate-100 p-3 text-center">
                       <Badge family={a.family} goal={a.goal} locked={!open} />

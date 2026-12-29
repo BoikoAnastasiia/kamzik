@@ -9,7 +9,7 @@ import { ThemeSwitch } from './ThemeSwitch';
 import { AccountButton } from './Account';
 import { Mascot } from './Mascot';
 import { Badge } from './Badge';
-import { ACHIEVEMENTS, FAMILIES, goalText, useFamilyValues, type Achievement } from '../achievements';
+import { ACHIEVEMENTS, FAMILIES, goalText, useEarned, type Achievement } from '../achievements';
 import { Icon } from './Icon';
 
 export function Sidebar() {
@@ -102,8 +102,7 @@ function Profile() {
 
 /** Earned badges in colour, the hardest first; the next ones to get (grey) only while there are none. */
 export function Achievements() {
-  const values = useFamilyValues();
-  const earned = ACHIEVEMENTS.filter((a) => values[a.family] >= a.goal);
+  const earned = useEarned();
   const step = (a: Achievement) => ACHIEVEMENTS.filter((b) => b.family === a.family && b.goal < a.goal).length;
   const shown = (
     earned.length > 0

@@ -2,6 +2,7 @@
 // to the C# API (see sync.ts). Same shape as UserProgress in apps/api.
 import { create } from 'zustand';
 import { persist } from 'zustand/middleware';
+import { earnedIds } from './earned';
 
 const DAY = 24 * 60 * 60 * 1000;
 
@@ -40,13 +41,15 @@ export interface ProgressData {
   lessons: Record<string, LessonResult>;
   words: Record<string, WordStat>;
   extraAnswers: Record<string, string[]>;
+  /** Badges earned at least once (achievement ids); never removed. */
+  earned: string[];
   /** Last local change (ms). */
   updatedAt: number;
 }
 
 export function dataOf(s: ProgressData): ProgressData {
-  const { xp, dailyGoal, todayXp, streak, lessons, words, extraAnswers, updatedAt } = s;
-  return { xp, dailyGoal, todayXp, streak, lessons, words, extraAnswers, updatedAt };
+  const { xp, dailyGoal, todayXp, streak, lessons, words, extraAnswers, earned, updatedAt } = s;
+  return { xp, dailyGoal, todayXp, streak, lessons, words, extraAnswers, earned, updatedAt };
 }
 
 interface ProgressState extends ProgressData {
@@ -77,6 +80,7 @@ export const useProgress = create<ProgressState>()(
       lessons: {},
       words: {},
       extraAnswers: {},
+      earned: [],
       updatedAt: 0,
 
       finishSession: ({ lessonId, xp, accuracy }) =>
@@ -95,8 +99,11 @@ export const useProgress = create<ProgressState>()(
               bestAccuracy: Math.max(prev?.bestAccuracy ?? 0, accuracy),
             };
           }
+          const total = s.xp + xp;
           return {
-            xp: s.xp + xp,
+            xp: total,
+            // Before and after: a new streak would hide what the old one had reached.
+            earned: earnedIds({ xp: total, streak, words: s.words, earned: earnedIds(s) }),
             todayXp: { day, xp: (s.todayXp.day === day ? s.todayXp.xp : 0) + xp },
             streak,
             lessons,
@@ -113,7 +120,7 @@ export const useProgress = create<ProgressState>()(
             const level = ok ? Math.min((prev?.level ?? -1) + 1, 8) : 0;
             next[w] = { level, due: now + (ok ? 2 ** level * DAY : 0), lessonId, at: now };
           }
-          return { words: next, updatedAt: now };
+          return { words: next, earned: earnedIds({ ...s, words: next, earned: earnedIds(s) }), updatedAt: now };
         }),
 
       addExtraAnswer: (id, answer) =>
