@@ -1,13 +1,24 @@
 import { useEffect, useState, type RefObject } from 'react';
 
+/** Is a part hidden below? The last 16 px are only padding; less than half a tile below them does not count. */
+const hiddenBelow = (el: HTMLElement) => el.scrollHeight - el.scrollTop - el.clientHeight > 40;
+
+/** Goes down to the words hidden below (where the arrow points), as far as `answer` stays in view. */
+export function showWordsBelow(answer: HTMLElement | null) {
+  const el = answer?.closest('main');
+  if (!answer || !el || !hiddenBelow(el)) return;
+  const keep = el.scrollTop + answer.getBoundingClientRect().top - el.getBoundingClientRect().top - 8;
+  const top = Math.min(el.scrollHeight - el.clientHeight, keep);
+  if (top > el.scrollTop) el.scrollTo({ top, behavior: 'smooth' });
+}
+
 /** A bouncing arrow while a part of the exercise is hidden below the button bar; tap to go there. */
 export function ScrollHint({ target }: { target: RefObject<HTMLElement | null> }) {
   const [more, setMore] = useState(false);
   useEffect(() => {
     const el = target.current;
     if (!el) return;
-    // The last 16 px are only padding; less than half a tile below them needs no arrow.
-    const update = () => setMore(el.scrollHeight - el.scrollTop - el.clientHeight > 40);
+    const update = () => setMore(hiddenBelow(el));
     update();
     el.addEventListener('scroll', update, { passive: true });
     const ro = new ResizeObserver(update);

@@ -1,4 +1,4 @@
-import { useEffect, useMemo } from 'react';
+import { useEffect, useMemo, useRef } from 'react';
 import { DndContext, PointerSensor, closestCenter, useSensor, useSensors, type DragEndEvent } from '@dnd-kit/core';
 import { SortableContext, arrayMove, rectSortingStrategy, useSortable } from '@dnd-kit/sortable';
 import { CSS } from '@dnd-kit/utilities';
@@ -8,6 +8,7 @@ import { Mascot } from '../../components/Mascot';
 import { AFTER_SOUND, playLine, speak, useSounding } from '../../speech';
 import { Bubble } from './Typing';
 import { dropSpareHoles, isHole } from '../retry';
+import { showWordsBelow } from '../ScrollHint';
 import { DialogContext, MyFace, ReplyText } from './Dialog';
 import { Middle, Title, exerciseCls, type ExerciseProps } from './types';
 
@@ -20,6 +21,7 @@ export function WordBank({ ex, checked, answer, onChange, retry }: ExerciseProps
   const emit = (idx: number[]) => onChange(idx.length ? (idx.map(String) as string[]) : null);
 
   const sound = useSounding();
+  const row = useRef<HTMLDivElement>(null);
   const slovakTiles = ex.mode !== 'sk_ru';
   // Tile indexes of the main answer (a repeated word takes the next free tile).
   const right = useMemo(() => {
@@ -44,6 +46,8 @@ export function WordBank({ ex, checked, answer, onChange, retry }: ExerciseProps
     if (slovakTiles && ex.mode !== 'dialog') speak(tiles[i]);
     const at = chosen.findIndex(isHole);
     emit(at < 0 ? [...chosen, i] : chosen.map((c, j) => (j === at ? i : c)));
+    // Started building: the task is read, so bring the rest of the words up.
+    showWordsBelow(row.current);
   };
   // On a retry a word sent back leaves its place empty, so the next one lands there
   // (unless enough words are chosen already).
@@ -114,7 +118,7 @@ export function WordBank({ ex, checked, answer, onChange, retry }: ExerciseProps
       <Middle>
       <DndContext sensors={sensors} collisionDetection={closestCenter} onDragEnd={onDragEnd}>
         <SortableContext items={chosen} strategy={rectSortingStrategy} disabled={checked}>
-          <div data-answer className="mb-4 grid border-y-2 border-slate-200 py-2 *:[grid-area:1/1] sm:mb-8 sm:min-h-28 sm:py-3">
+          <div ref={row} data-answer className="mb-4 grid border-y-2 border-slate-200 py-2 *:[grid-area:1/1] sm:mb-8 sm:min-h-28 sm:py-3">
             <div className={`${rowCls} invisible`} aria-hidden>
               {[...ex.answer, ...(spare ? [spare] : [])].map((w, i) => (
                 <span key={i} className={tileCls}>{w}</span>
