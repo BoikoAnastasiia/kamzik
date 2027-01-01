@@ -8,7 +8,7 @@ import { Mascot } from '../../components/Mascot';
 import { AFTER_SOUND, playLine, speak, useSounding } from '../../speech';
 import { Bubble } from './Typing';
 import { dropSpareHoles, isHole } from '../retry';
-import { DialogContext, MyFace } from './Dialog';
+import { DialogContext, MyFace, ReplyText } from './Dialog';
 import { Middle, Title, exerciseCls, type ExerciseProps } from './types';
 
 /** `retry`: how many places the retry started with (the right words of the last try and the empty ones); 0 on a first try. */
@@ -96,7 +96,12 @@ export function WordBank({ ex, checked, answer, onChange, retry }: ExerciseProps
             {ex.me && <MyFace who={ex.me} reply={ex.acceptedAnswers[0]} lines={ex.context ?? []} />}
             <div className="min-w-0">
               <p className="mb-0.5 text-xs font-bold uppercase text-slate-400">Ваша реплика — {ex.me}:</p>
-              <p className="text-base text-slate-600 sm:text-lg">{ex.prompt}</p>
+              <ReplyText
+                text={ex.prompt}
+                reply={{ sk: ex.acceptedAnswers[0], audio: ex.audio }}
+                checked={checked}
+                className="text-base text-slate-600 sm:text-lg"
+              />
             </div>
           </div>
         </>

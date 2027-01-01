@@ -104,10 +104,31 @@ export function speak(text: string, slow = false) {
 let current: HTMLAudioElement | null = null;
 let queueId = 0;
 
+/** The dialog line being played, or held on pause: its bubble shows the pause or play icon. */
+export interface PlayerLine {
+  sk: string;
+  paused: boolean;
+}
+let playerLine: PlayerLine | null = null;
+function setPlayerLine(l: PlayerLine | null) {
+  playerLine = l;
+  listeners.forEach((f) => f());
+}
+export const usePlayerLine = () => useSyncExternalStore(subscribe, () => playerLine);
+
+/** Tap on a line: pauses it while it plays, goes on from the same place when paused,
+ * otherwise plays it. A queue of lines waits for the paused one and then goes on too. */
+export function toggleLine(line: { sk: string; audio?: string }) {
+  if (!current || playerLine?.sk !== line.sk) void playLine(line);
+  else if (playerLine.paused) current.play().catch(() => {});
+  else current.pause();
+}
+
 /** Silences whatever is playing, without cancelling a queue of lines. */
 function halt() {
   current?.pause();
   current = null;
+  if (playerLine) setPlayerLine(null);
   if (canSpeak()) speechSynthesis.cancel();
 }
 
@@ -145,21 +166,30 @@ function playOne(line: { sk: string; audio?: string }, id: number): Promise<void
     const a = new Audio(audioUrl(audio));
     track(a, line.sk);
     current = a;
-    a.onended = () => resolve();
-    a.onerror = () => resolve();
-    a.play().catch(() => resolve());
+    setPlayerLine({ sk: line.sk, paused: false });
+    const over = () => {
+      if (current === a) setPlayerLine(null);
+      resolve();
+    };
+    // From the events, so a pause made by the phone itself (a call) shows as well.
+    a.onplay = () => current === a && setPlayerLine({ sk: line.sk, paused: false });
+    a.onpause = () => current === a && !a.ended && setPlayerLine({ sk: line.sk, paused: true });
+    a.onended = over;
+    a.onerror = over;
+    a.play().catch((e: DOMException) => {
+      // Paused before the sound had loaded: still waiting, not over.
+      if (e.name !== 'AbortError' || current !== a) over();
+    });
   });
 }
 
-/** Plays lines one after another; onLine tells which one is playing (-1 at the end). */
-export async function playLines(lines: { sk: string; audio?: string }[], onLine?: (i: number) => void) {
+/** Plays lines one after another. */
+export async function playLines(lines: { sk: string; audio?: string }[]) {
   stopAudio();
   const id = queueId;
   for (let i = 0; i < lines.length; i++) {
     if (id !== queueId) return;
-    onLine?.(i);
     await playOne(lines[i], id);
     await new Promise((r) => setTimeout(r, 350));
   }
-  if (id === queueId) onLine?.(-1);
 }

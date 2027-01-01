@@ -1,17 +1,22 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 import type { DialogLine } from '@sk/shared';
-import { lastPlayedLine, lineAudioUrl, playLine, playLines, speak, stopAudio, useSounding } from '../../speech';
+import { lastPlayedLine, lineAudioUrl, playLines, speak, stopAudio, toggleLine, usePlayerLine, useSounding } from '../../speech';
 import { Options } from './Choice';
 import { Middle, Title, exerciseCls, type ExerciseProps } from './types';
 import { Icon } from '../../components/Icon';
 import { LettersScene } from '../../components/LettersScene';
 import { Persona, type Action } from '../../components/Persona';
 
+type LineState = 'playing' | 'paused' | undefined;
+const LINE_ICON = { playing: 'pause', paused: 'play', idle: 'speaker' } as const;
+const LINE_TITLE = { playing: 'Пауза', paused: 'Продолжить', idle: 'Прослушать' };
+
 /** Chat bubbles of a dialog; the learner's own lines sit on the right. */
 export function DialogLines({
   lines,
   me,
   playing = -1,
+  paused = false,
   showText = true,
   showRu = false,
   onLine,
@@ -19,15 +24,22 @@ export function DialogLines({
 }: {
   lines: DialogLine[];
   me?: string;
+  /** The line played by the owner of `onLine`, and whether it is on pause. */
   playing?: number;
+  paused?: boolean;
   showText?: boolean;
   showRu?: boolean;
-  /** Tap on a line; by default it just plays that line. */
+  /** Tap on a line; by default it plays, pauses or resumes that line. */
   onLine?: (i: number) => void;
   /** The speakers' faces next to their lines. */
   faces?: boolean;
 }) {
   const sound = useSounding();
+  const player = usePlayerLine();
+  const stateOf = (i: number): LineState => {
+    const [here, held] = onLine ? [playing === i, paused] : [player?.sk === lines[i].sk, player?.paused];
+    return here ? (held ? 'paused' : 'playing') : undefined;
+  };
   // The one whose line is heard talks, everybody else listens.
   const talking = lines.findIndex((l) => l.sk === sound?.text);
   const action = (i: number): Action | undefined =>
@@ -36,6 +48,7 @@ export function DialogLines({
     <div className="mb-3 grid gap-2 sm:mb-6 sm:gap-3">
       {lines.map((l, i) => {
         const mine = l.who === me;
+        const state = stateOf(i);
         return (
           <div key={i} className={`flex items-end gap-2 ${mine ? 'flex-row-reverse' : ''}`}>
             {faces && <Persona who={l.who} action={action(i)} left={mine} />}
@@ -43,13 +56,13 @@ export function DialogLines({
             <span className="px-1 text-xs sm:mb-1 font-bold uppercase text-slate-400">{l.who}</span>
             <button
               type="button"
-              onClick={() => (onLine ? onLine(i) : playLine(l))}
+              onClick={() => (onLine ? onLine(i) : toggleLine(l))}
               className={`${faces ? '' : 'max-w-[85%]'} rounded-2xl border-2 px-3 py-1.5 text-left text-base transition sm:px-4 sm:py-2 sm:text-lg ${
-                playing === i ? 'border-sky-400 bg-sky-50' : mine ? 'border-green-200 bg-green-50' : 'border-slate-200 bg-surface'
+                state ? 'border-sky-400 bg-sky-50' : mine ? 'border-green-200 bg-green-50' : 'border-slate-200 bg-surface'
               }`}
-              title="Прослушать"
+              title={LINE_TITLE[state ?? 'idle']}
             >
-              <Icon name="speaker" size={20} className="mr-2 text-sky-500" />
+              <Icon name={LINE_ICON[state ?? 'idle']} size={20} className="mr-2 text-sky-500" />
               {showText ? <span lang="sk">{l.sk}</span> : <span className="text-slate-400">• • •</span>}
               {showRu && <span className="mt-1 block text-sm text-slate-500">{l.ru}</span>}
             </button>
@@ -64,23 +77,21 @@ export function DialogLines({
 /** Plays the context once when the exercise opens. Lines up to the one just heard
  * (the reply played after checking the previous step) are not played again. */
 function useAutoplay(lines: DialogLine[]) {
-  const [playing, setPlaying] = useState(-1);
   useEffect(() => {
     const heardUpTo = lines.map((l) => l.sk).lastIndexOf(lastPlayedLine());
     const rest = lines.slice(heardUpTo + 1);
     // A timer, so a mount that is undone at once (React's development double run) plays nothing.
-    const t = setTimeout(() => void playLines(rest, (i) => setPlaying(i < 0 ? -1 : i + heardUpTo + 1)), 0);
+    const t = setTimeout(() => void playLines(rest), 0);
     return () => {
       clearTimeout(t);
       stopAudio();
     };
   }, [lines]);
-  return playing;
 }
 
 export function DialogContext({ lines, me, checked }: { lines: DialogLine[]; me?: string; checked: boolean }) {
-  const playing = useAutoplay(lines);
-  return <DialogLines faces lines={lines} me={me} playing={playing} showRu={checked} />;
+  useAutoplay(lines);
+  return <DialogLines faces lines={lines} me={me} showRu={checked} />;
 }
 
 /** The learner's side of the talk: listens to the others, says the reply once it is checked. */
@@ -88,6 +99,20 @@ export function MyFace({ who, reply, lines }: { who: string; reply: string; line
   const sound = useSounding();
   const own = lines.some((l) => l.who === who && l.sk === sound?.text);
   return <Persona left who={who} action={!sound || own ? undefined : sound.text === reply ? 'talk' : 'nod'} />;
+}
+
+/** The Russian text of the learner's reply. Once checked, the reply is said aloud,
+ * and a tap here pauses it, resumes it or plays it again. */
+export function ReplyText({ text, reply, checked, className }: { text: string; reply: { sk: string; audio?: string }; checked: boolean; className: string }) {
+  const player = usePlayerLine();
+  if (!checked) return <p className={className}>{text}</p>;
+  const state = player?.sk !== reply.sk ? 'idle' : player.paused ? 'paused' : 'playing';
+  return (
+    <button type="button" onClick={() => toggleLine(reply)} className={`text-left ${className}`} title={LINE_TITLE[state]}>
+      <Icon name={LINE_ICON[state]} size={20} className="mr-2 text-sky-500" />
+      {text}
+    </button>
+  );
 }
 
 type PlayerState = 'idle' | 'playing' | 'paused' | 'done';
@@ -101,11 +126,13 @@ function useScenePlayer(lines: DialogLine[]) {
   const [state, setState] = useState<PlayerState>('idle');
   const audio = useRef<HTMLAudioElement | null>(null);
   const run = useRef(0);
+  const held = useRef(false);
   // Resolves the line that is waiting to end, so a stopped run never hangs.
   const release = useRef<(() => void) | null>(null);
 
   const stop = useCallback(() => {
     run.current++;
+    held.current = false;
     audio.current?.pause();
     audio.current = null;
     release.current?.();
@@ -131,8 +158,10 @@ function useScenePlayer(lines: DialogLine[]) {
             a.onended = () => resolve(true);
             a.onerror = () => resolve(true);
             // The browser may refuse to play before the user has tapped anything.
-            a.play().catch(() => resolve(false));
+            // Paused before the sound had loaded: still waiting, not refused.
+            a.play().catch(() => held.current || resolve(false));
           });
+          if (id === run.current) audio.current = null;
           if (!ok) {
             if (id === run.current) {
               setLine(-1);
@@ -144,7 +173,9 @@ function useScenePlayer(lines: DialogLine[]) {
           speak(lines[i].sk);
           await new Promise((r) => setTimeout(r, 400 + lines[i].sk.length * 70));
         }
-        await new Promise((r) => setTimeout(r, 350));
+        // The pause between lines; lasts while the learner holds the scene.
+        do await new Promise((r) => setTimeout(r, 350));
+        while (held.current && id === run.current);
       }
       if (id === run.current) {
         setLine(-1);
@@ -155,14 +186,16 @@ function useScenePlayer(lines: DialogLine[]) {
   );
 
   const pause = () => {
+    held.current = true;
     audio.current?.pause();
     if (typeof speechSynthesis !== 'undefined') speechSynthesis.pause();
     setState('paused');
   };
   const resume = () => {
+    held.current = false;
     setState('playing');
     if (typeof speechSynthesis !== 'undefined') speechSynthesis.resume();
-    if (audio.current) void audio.current.play();
+    if (audio.current) audio.current.play().catch(() => {});
   };
 
   useEffect(() => stop, [stop]);
@@ -235,7 +268,13 @@ export function ListenQuestion({ ex, checked, answer, onChange }: ExerciseProps<
 
       {/* The text opens only on request, also after checking (then with the translation). */}
       {showText && (
-        <DialogLines lines={ex.lines} playing={p.line} showRu={checked} onLine={(i) => void p.playFrom(i)} />
+        <DialogLines
+          lines={ex.lines}
+          playing={p.line}
+          paused={p.state === 'paused'}
+          showRu={checked}
+          onLine={(i) => (i !== p.line ? void p.playFrom(i) : p.state === 'paused' ? p.resume() : p.pause())}
+        />
       )}
       <Middle>
         <Options options={ex.options} right={ex.answer} checked={checked} answer={answer} onChange={onChange} lang="ru" />
