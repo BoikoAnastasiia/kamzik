@@ -1,4 +1,5 @@
 import { useSyncExternalStore } from 'react';
+import { letGo, showCover } from './nowPlaying';
 
 // Slovak voice. Phrases recorded with Azure (content/voice.json maps a phrase
 // to its MP3 in /audio) play as recordings; anything else falls back to the
@@ -68,7 +69,11 @@ function track(a: HTMLAudioElement, text: string, slow = false) {
   const over = () => {
     if (sounding === mine) setSounding(null);
   };
-  a.addEventListener('playing', () => setSounding(mine));
+  a.addEventListener('playing', () => {
+    setSounding(mine);
+    showCover();
+  });
+  a.addEventListener('ended', () => letGo(a));
   for (const e of ['ended', 'pause', 'error']) a.addEventListener(e, over);
 }
 
@@ -126,7 +131,10 @@ export function toggleLine(line: { sk: string; audio?: string }) {
 
 /** Silences whatever is playing, without cancelling a queue of lines. */
 function halt() {
-  current?.pause();
+  if (current) {
+    current.pause();
+    letGo(current);
+  }
   current = null;
   if (playerLine) setPlayerLine(null);
   if (canSpeak()) speechSynthesis.cancel();

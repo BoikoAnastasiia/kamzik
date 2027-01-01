@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 import type { DialogLine } from '@sk/shared';
+import { letGo, showCover } from '../../nowPlaying';
 import { lastPlayedLine, lineAudioUrl, playLines, speak, stopAudio, toggleLine, usePlayerLine, useSounding } from '../../speech';
 import { Options } from './Choice';
 import { Middle, Title, exerciseCls, type ExerciseProps } from './types';
@@ -133,7 +134,10 @@ function useScenePlayer(lines: DialogLine[]) {
   const stop = useCallback(() => {
     run.current++;
     held.current = false;
-    audio.current?.pause();
+    if (audio.current) {
+      audio.current.pause();
+      letGo(audio.current);
+    }
     audio.current = null;
     release.current?.();
     release.current = null;
@@ -155,7 +159,11 @@ function useScenePlayer(lines: DialogLine[]) {
             const a = new Audio(url);
             audio.current = a;
             release.current = () => resolve(true);
-            a.onended = () => resolve(true);
+            a.onplaying = showCover;
+            a.onended = () => {
+              letGo(a);
+              resolve(true);
+            };
             a.onerror = () => resolve(true);
             // The browser may refuse to play before the user has tapped anything.
             // Paused before the sound had loaded: still waiting, not refused.
