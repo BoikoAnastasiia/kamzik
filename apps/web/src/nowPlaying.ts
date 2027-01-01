@@ -11,11 +11,19 @@ export function showCover() {
   });
 }
 
+const waiting = new Set<HTMLAudioElement>();
+function drop(a: HTMLAudioElement) {
+  if (!waiting.delete(a)) return;
+  a.removeAttribute('src');
+  a.load();
+}
+
 /** Lets go of a finished or stopped recording: while an element holds one, the phone keeps the player. */
 export function letGo(a: HTMLAudioElement) {
+  waiting.add(a);
   // A moment later: letting go at once would drop its own "pause" event, and the mascots would go on talking.
-  setTimeout(() => {
-    a.removeAttribute('src');
-    a.load();
-  }, 100);
+  setTimeout(() => drop(a), 100);
 }
+
+/** The screen is being locked: timers may not run any more, so let go at once. */
+export const letGoNow = () => waiting.forEach(drop);

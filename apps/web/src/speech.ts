@@ -1,5 +1,5 @@
 import { useSyncExternalStore } from 'react';
-import { letGo, showCover } from './nowPlaying';
+import { letGo, letGoNow, showCover } from './nowPlaying';
 
 // Slovak voice. Phrases recorded with Azure (content/voice.json maps a phrase
 // to its MP3 in /audio) play as recordings; anything else falls back to the
@@ -139,6 +139,17 @@ function halt() {
   if (playerLine) setPlayerLine(null);
   if (canSpeak()) speechSynthesis.cancel();
 }
+
+// Locking the phone during an ordinary exercise: a single word is not worth a player on the
+// lock screen. Dialogs and scenes may go on.
+document.addEventListener('visibilitychange', () => {
+  if (document.visibilityState !== 'hidden') return;
+  if (current && !playerLine) {
+    halt();
+    setSounding(null);
+  }
+  letGoNow();
+});
 
 export function stopAudio() {
   queueId++;
