@@ -7,6 +7,7 @@ import { useProgress, useStreak, useTodayXp } from '../store';
 import { MenuButton } from '../components/MobileMenu';
 import { DecorStrip, Sidebar } from '../components/Sidebar';
 import { Icon } from '../components/Icon';
+import { PracticeButtons } from '../components/PracticeButtons';
 
 const KIND: Record<LessonKind, { label: string }> = {
   vocabulary: { label: 'Новые слова' },
@@ -130,12 +131,11 @@ function TopBar() {
   const goal = useProgress((s) => s.dailyGoal);
   const setGoal = useProgress((s) => s.setDailyGoal);
   const todayXp = useTodayXp();
-  const hasDone = useProgress((s) => Object.keys(s.lessons).length > 0);
   const nextGoal = { 10: 20, 20: 30, 30: 50, 50: 10 }[goal] ?? 30;
 
   return (
     <header className="sticky top-0 z-10 border-b-2 border-slate-100 bg-surface/95 backdrop-blur lg:hidden">
-      <div className="mx-auto flex max-w-xl items-center gap-4 px-4 py-3 font-bold">
+      <div className="mx-auto flex max-w-xl items-center gap-4 px-4 py-3 font-bold max-[359px]:gap-2">
         <Icon name="flagSk" size={30} title="Словацкий" />
         <span className={`flex items-center gap-1 text-lg ${streak.activeToday ? 'text-orange-500' : 'text-slate-400'}`} title="Дней подряд">
           <Icon name="flame" size={26} className={streak.activeToday ? '' : 'grayscale'} /> {streak.count}
@@ -146,23 +146,17 @@ function TopBar() {
         <button
           type="button"
           onClick={() => setGoal(nextGoal)}
-          className="ml-auto flex items-center gap-2 text-xs text-slate-500"
+          className="ml-auto flex min-w-0 items-center gap-2 text-xs text-slate-500"
           title="Дневная цель (нажмите, чтобы изменить)"
         >
-          <span className="h-2.5 w-20 overflow-hidden rounded-full bg-slate-200">
+          <span className="h-2.5 w-20 min-w-4 overflow-hidden rounded-full bg-slate-200">
             <span className="block h-full rounded-full bg-amber-400" style={{ width: `${Math.min(100, (todayXp / goal) * 100)}%` }} />
           </span>
           {todayXp}/{goal}
         </button>
         <MenuButton />
       </div>
-      {hasDone && (
-        <div className="mx-auto max-w-xl px-4 pb-3">
-          <button type="button" onClick={() => navigate('practice')} className="btn w-full border-amber-500 bg-amber-400 py-2 text-white">
-            <Icon name="dumbbell" size={22} className="mr-2" /> Тренировка
-          </button>
-        </div>
-      )}
+      <PracticeButtons row className="mx-auto max-w-xl px-4 pb-3" />
     </header>
   );
 }

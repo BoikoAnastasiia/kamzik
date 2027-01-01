@@ -22,15 +22,16 @@ public sealed class MongoProgressStoreTests : IAsyncLifetime
     public Task DisposeAsync() => _mongo.DisposeAsync().AsTask();
 
     [Fact]
-    public async Task Reads_progress_saved_before_badges_were_stored()
+    public async Task Reads_progress_saved_before_badges_and_mistakes_were_stored()
     {
         await _store.SaveAsync("old@example.com", 0, new UserProgress { Xp = 40, Earned = ["gerlach-3"] });
         await _db.GetCollection<BsonDocument>("progress").UpdateOneAsync(
-            new BsonDocument("_id", "old@example.com"), new BsonDocument("$unset", new BsonDocument("progress.earned", "")));
+            new BsonDocument("_id", "old@example.com"), new BsonDocument("$unset", new BsonDocument { { "progress.earned", "" }, { "progress.mistakes", "" } }));
 
         var doc = await _store.GetAsync("old@example.com");
         Assert.Equal(40, doc!.Progress.Xp);
         Assert.Empty(doc.Progress.Earned);
+        Assert.Empty(doc.Progress.Mistakes);
         Assert.Empty(doc.Progress.Validate());
     }
 
@@ -44,6 +45,7 @@ public sealed class MongoProgressStoreTests : IAsyncLifetime
             Lessons = { ["a2-1-1"] = new LessonResult { CompletedAt = "2026-12-21", Times = 2, BestAccuracy = 0.76 } },
             ExtraAnswers = { ["a2-1-1:ru-sk-3"] = ["Môj telefón je úplne nový"] },
             Earned = ["gerlach-3"],
+            Mistakes = { ["s1-1-1:mc-1"] = new Mistake { Open = true, At = 7 } },
         };
         Assert.IsType<SaveResult.Saved>(await _store.SaveAsync("me@example.com", 0, p));
 
@@ -54,6 +56,8 @@ public sealed class MongoProgressStoreTests : IAsyncLifetime
         Assert.Equal(0.76, doc.Progress.Lessons["a2-1-1"].BestAccuracy);
         Assert.Equal("Môj telefón je úplne nový", doc.Progress.ExtraAnswers["a2-1-1:ru-sk-3"][0]);
         Assert.Equal(["gerlach-3"], doc.Progress.Earned);
+        Assert.True(doc.Progress.Mistakes["s1-1-1:mc-1"].Open);
+        Assert.Equal(7, doc.Progress.Mistakes["s1-1-1:mc-1"].At);
     }
 
     [Fact]

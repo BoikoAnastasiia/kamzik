@@ -11,6 +11,7 @@ import { Mascot } from './Mascot';
 import { Badge } from './Badge';
 import { ACHIEVEMENTS, FAMILIES, goalText, useEarned, type Achievement } from '../achievements';
 import { Icon } from './Icon';
+import { PracticeButtons } from './PracticeButtons';
 
 export function Sidebar() {
   return (
@@ -45,7 +46,6 @@ function Profile() {
   const goal = useProgress((s) => s.dailyGoal);
   const setGoal = useProgress((s) => s.setDailyGoal);
   const todayXp = useTodayXp();
-  const hasDone = useProgress((s) => Object.keys(s.lessons).length > 0);
   const nextGoal = { 10: 20, 20: 30, 30: 50, 50: 10 }[goal] ?? 30;
 
   return (
@@ -87,11 +87,7 @@ function Profile() {
           <span className="block h-full rounded-full bg-amber-400" style={{ width: `${Math.min(100, (todayXp / goal) * 100)}%` }} />
         </span>
       </button>
-      {hasDone && (
-        <button type="button" onClick={() => navigate('practice')} className="btn w-full border-amber-500 bg-amber-400 py-2 text-white">
-          <Icon name="dumbbell" size={22} className="mr-2" /> Тренировка
-        </button>
-      )}
+      <PracticeButtons />
       <div className="mt-4">
         <ThemeSwitch />
       </div>

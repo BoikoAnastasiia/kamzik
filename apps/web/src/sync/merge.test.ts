@@ -11,6 +11,7 @@ const base: ProgressData = {
   words: {},
   extraAnswers: {},
   earned: [],
+  mistakes: {},
   updatedAt: 0,
 };
 const p = (x: Partial<ProgressData>): ProgressData => ({ ...base, ...x });
@@ -62,6 +63,20 @@ describe('mergeProgress', () => {
   it('accepts a server copy saved before badges were stored', () => {
     const { earned: _, ...old } = p({ xp: 1200 });
     expect(mergeProgress(p({}), old as ProgressData).earned).toEqual(['kofola-1000']);
+  });
+
+  it('a mistake fixed on one device does not come back from the other', () => {
+    const phone = p({ mistakes: { x: { open: false, at: 9 }, y: { open: true, at: 3 } } });
+    const laptop = p({ mistakes: { x: { open: true, at: 5 }, z: { open: true, at: 4 } } });
+    for (const m of [mergeProgress(phone, laptop), mergeProgress(laptop, phone)])
+      expect(m.mistakes).toEqual({ x: { open: false, at: 9 }, y: { open: true, at: 3 }, z: { open: true, at: 4 } });
+  });
+
+  it('accepts a server copy saved before mistakes were stored', () => {
+    const { mistakes: _, ...old } = p({});
+    const mine = { x: { open: true, at: 1 } };
+    expect(mergeProgress(p({ mistakes: mine }), old as ProgressData).mistakes).toEqual(mine);
+    expect(mergeProgress(old as ProgressData, p({ mistakes: mine })).mistakes).toEqual(mine);
   });
 
   it('is the same in both directions for lessons, words and answers', () => {

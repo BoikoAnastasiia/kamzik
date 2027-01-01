@@ -26,6 +26,11 @@ export function mergeProgress(a: ProgressData, b: ProgressData): ProgressData {
     if (!words[w] || (stat.at ?? 0) > (words[w].at ?? 0)) words[w] = stat;
   }
 
+  const mistakes = { ...a.mistakes };
+  for (const [id, m] of Object.entries(b.mistakes ?? {})) {
+    if (!mistakes[id] || m.at > mistakes[id].at) mistakes[id] = m;
+  }
+
   const extraAnswers: Record<string, string[]> = { ...a.extraAnswers };
   for (const [id, list] of Object.entries(b.extraAnswers)) {
     extraAnswers[id] = [...new Set([...(extraAnswers[id] ?? []), ...list])];
@@ -49,6 +54,7 @@ export function mergeProgress(a: ProgressData, b: ProgressData): ProgressData {
     words,
     extraAnswers,
     earned: [...new Set([...earnedIds(a), ...earnedIds(b)])],
+    mistakes,
     updatedAt: Math.max(a.updatedAt, b.updatedAt),
   };
 }

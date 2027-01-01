@@ -4,13 +4,29 @@ import type { Exercise } from '@sk/shared';
 import { navigate } from '../App';
 import { allLessons, lessonXp, loadCourse, loadLesson, PERFECT_BONUS, PRACTICE_XP } from '../content';
 import { LessonPlayer, type SessionStats } from '../lesson/LessonPlayer';
-import { buildPractice } from '../lesson/practice';
+import { buildMistakes, buildPractice } from '../lesson/practice';
+import { loadSession } from '../lesson/session';
 import { playSound } from '../sounds';
 import { stopAudio } from '../speech';
 import { useProgress, useStreak } from '../store';
 import { Icon } from '../components/Icon';
 
-type Mode = { kind: 'lesson'; lessonId: string } | { kind: 'practice' };
+type Mode = { kind: 'lesson'; lessonId: string } | { kind: 'practice' } | { kind: 'mistakes' };
+
+/** What a reload resumes: the lesson's id, "practice" or "mistakes". */
+const sessionIdOf = (mode: Mode) => (mode.kind === 'lesson' ? mode.lessonId : mode.kind);
+
+async function exercisesOf(mode: Mode): Promise<Exercise[]> {
+  const { words, lessons, mistakes, closeMistakes } = useProgress.getState();
+  if (mode.kind === 'lesson') return (await loadLesson(mode.lessonId)).exercises;
+  if (mode.kind === 'practice') return buildPractice(words, lessons);
+  // After a reload the last mistake may be fixed already: the saved session still has its steps.
+  const saved = loadSession('mistakes');
+  if (saved) return saved.queue;
+  const { exercises, closed } = await buildMistakes(mistakes);
+  closeMistakes(closed);
+  return exercises;
+}
 
 export function LessonScreen({ mode }: { mode: Mode }) {
   const [exercises, setExercises] = useState<Exercise[] | null>(null);
@@ -19,9 +35,11 @@ export function LessonScreen({ mode }: { mode: Mode }) {
   const finishSession = useProgress((s) => s.finishSession);
 
   useEffect(() => {
-    const { words, lessons } = useProgress.getState();
-    (mode.kind === 'lesson' ? loadLesson(mode.lessonId).then((l) => l.exercises) : buildPractice(words, lessons))
-      .then((ex) => (ex.length ? setExercises(ex) : setError('Пока нечего повторять: сначала пройдите урок.')))
+    exercisesOf(mode)
+      .then((ex) => {
+        if (ex.length) setExercises(ex);
+        else setError(mode.kind === 'mistakes' ? 'Ошибок нет, всё исправлено!' : 'Пока нечего повторять: сначала пройдите урок.');
+      })
       .catch((e: Error) => setError(e.message));
   }, [mode]);
 
@@ -58,7 +76,7 @@ export function LessonScreen({ mode }: { mode: Mode }) {
         <p className="animate-pulse text-slate-400">Загрузка…</p>
       </Centered>
     );
-  return <LessonPlayer sessionId={mode.kind === 'lesson' ? mode.lessonId : 'practice'} exercises={exercises} onFinish={finish} onExit={() => navigate('')} />;
+  return <LessonPlayer sessionId={sessionIdOf(mode)} exercises={exercises} onFinish={finish} onExit={() => navigate('')} />;
 }
 
 function Result({ total, mistakes, xp }: SessionStats & { xp: number }) {

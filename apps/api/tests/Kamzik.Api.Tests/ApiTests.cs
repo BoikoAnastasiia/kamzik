@@ -21,6 +21,7 @@ public sealed class ApiTests(ApiFactory factory) : IClassFixture<ApiFactory>
         Words = { ["e-mail, mail. mejl $x"] = new WordStat { Level = 2, Due = 1, LessonId = "a2-1-1", At = 5 } },
         ExtraAnswers = { ["a2-1-1:ru-sk-3"] = ["Môj telefón je úplne nový"] },
         Earned = ["gerlach-3"],
+        Mistakes = { ["s1-1-1:mc-1"] = new Mistake { Open = true, At = 5 } },
     };
 
     [Fact]
@@ -110,6 +111,7 @@ public sealed class ApiTests(ApiFactory factory) : IClassFixture<ApiFactory>
         Assert.Equal(20, saved.Progress!.Xp);
         Assert.Equal(["Môj telefón je úplne nový"], saved.Progress.ExtraAnswers["a2-1-1:ru-sk-3"]);
         Assert.Equal(["gerlach-3"], saved.Progress.Earned);
+        Assert.True(saved.Progress.Mistakes["s1-1-1:mc-1"].Open);
     }
 
     [Fact]

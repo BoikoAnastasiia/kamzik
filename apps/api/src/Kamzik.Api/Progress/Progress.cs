@@ -14,17 +14,19 @@ public sealed class UserProgress
     public Dictionary<string, List<string>> ExtraAnswers { get; init; } = [];
     /// <summary>Badges earned at least once (achievement ids); never removed.</summary>
     public List<string> Earned { get; init; } = [];
+    /// <summary>"Работа над ошибками": exercises missed on the first try, by id.</summary>
+    public Dictionary<string, Mistake> Mistakes { get; init; } = [];
     /// <summary>When the client last changed it (ms since 1970).</summary>
     public long UpdatedAt { get; init; }
 
-    public const int MaxWords = 50_000, MaxLessons = 1_000, MaxExtra = 5_000, MaxAnswerLength = 500, MaxEarned = 200;
+    public const int MaxWords = 50_000, MaxLessons = 1_000, MaxExtra = 5_000, MaxAnswerLength = 500, MaxEarned = 200, MaxMistakes = 20_000;
 
     /// <summary>Basic sanity checks, so a broken client can't store garbage.</summary>
     public IEnumerable<string> Validate()
     {
         if (Xp < 0) yield return "xp must not be negative";
         if (DailyGoal is < 1 or > 1000) yield return "dailyGoal must be 1–1000";
-        if (TodayXp is null || Streak is null || Lessons is null || Words is null || ExtraAnswers is null || Earned is null)
+        if (TodayXp is null || Streak is null || Lessons is null || Words is null || ExtraAnswers is null || Earned is null || Mistakes is null)
         {
             yield return "missing fields";
             yield break;
@@ -35,6 +37,7 @@ public sealed class UserProgress
         if (ExtraAnswers.Values.Any(a => a is null || a.Count > 50 || a.Any(s => s is null || s.Length > MaxAnswerLength)))
             yield return "extra answer too long";
         if (Earned.Count > MaxEarned || Earned.Any(id => id is null || id.Length > 50)) yield return "bad badges";
+        if (Mistakes.Count > MaxMistakes || Mistakes.Any(m => m.Value is null || m.Key.Length > 200)) yield return "bad mistakes";
         if (Words.Values.Any(w => w is null || w.Level is < 0 or > 20)) yield return "bad word level";
         if (Lessons.Values.Any(l => l is null || l.Times < 0 || l.BestAccuracy is < 0 or > 1))
             yield return "bad lesson result";
@@ -66,6 +69,14 @@ public sealed class WordStat
     public long Due { get; init; }
     public string LessonId { get; init; } = "";
     /// <summary>When it was last practised (ms), used to merge two devices.</summary>
+    public long At { get; init; }
+}
+
+public sealed class Mistake
+{
+    /// <summary>False once it was answered right on a first try.</summary>
+    public bool Open { get; init; }
+    /// <summary>When it was answered (ms), used to merge two devices.</summary>
     public long At { get; init; }
 }
 

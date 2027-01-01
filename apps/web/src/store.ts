@@ -3,6 +3,7 @@
 import { create } from 'zustand';
 import { persist } from 'zustand/middleware';
 import { earnedIds } from './earned';
+import { withAnswer, type Mistakes } from './mistakes';
 
 const DAY = 24 * 60 * 60 * 1000;
 
@@ -43,13 +44,15 @@ export interface ProgressData {
   extraAnswers: Record<string, string[]>;
   /** Badges earned at least once (achievement ids); never removed. */
   earned: string[];
+  /** Exercises missed on the first try, by id (see mistakes.ts). */
+  mistakes: Mistakes;
   /** Last local change (ms). */
   updatedAt: number;
 }
 
 export function dataOf(s: ProgressData): ProgressData {
-  const { xp, dailyGoal, todayXp, streak, lessons, words, extraAnswers, earned, updatedAt } = s;
-  return { xp, dailyGoal, todayXp, streak, lessons, words, extraAnswers, earned, updatedAt };
+  const { xp, dailyGoal, todayXp, streak, lessons, words, extraAnswers, earned, mistakes, updatedAt } = s;
+  return { xp, dailyGoal, todayXp, streak, lessons, words, extraAnswers, earned, mistakes, updatedAt };
 }
 
 interface ProgressState extends ProgressData {
@@ -64,6 +67,10 @@ interface ProgressState extends ProgressData {
 
   finishSession(r: { lessonId?: string; xp: number; accuracy: number }): void;
   recordWords(words: string[], lessonId: string, firstTryCorrect: boolean): void;
+  /** A first try of an exercise: a miss opens it in "Работа над ошибками", a right answer closes it. */
+  recordAnswer(exerciseId: string, right: boolean): void;
+  /** Takes exercises off the list: copies of another one, or gone from their lesson. */
+  closeMistakes(exerciseIds: string[]): void;
   addExtraAnswer(exerciseId: string, answer: string): void;
   setDailyGoal(xp: number): void;
   /** Replace everything (after merging with the server). */
@@ -81,6 +88,7 @@ export const useProgress = create<ProgressState>()(
       words: {},
       extraAnswers: {},
       earned: [],
+      mistakes: {},
       updatedAt: 0,
 
       finishSession: ({ lessonId, xp, accuracy }) =>
@@ -122,6 +130,15 @@ export const useProgress = create<ProgressState>()(
           }
           return { words: next, earned: earnedIds({ ...s, words: next, earned: earnedIds(s) }), updatedAt: now };
         }),
+
+      recordAnswer: (id, right) =>
+        set((s) => {
+          const mistakes = withAnswer(s.mistakes, id, right);
+          return mistakes === s.mistakes ? {} : { mistakes, updatedAt: Date.now() };
+        }),
+
+      closeMistakes: (ids) =>
+        set((s) => (ids.length ? { mistakes: ids.reduce((m, id) => withAnswer(m, id, true), s.mistakes), updatedAt: Date.now() } : {})),
 
       addExtraAnswer: (id, answer) =>
         set((s) => ({

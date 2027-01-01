@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useLayoutEffect, useRef, useState } from 'react';
 import type { Exercise } from '@sk/shared';
+import { worksAlone } from '../mistakes';
 import { useProgress } from '../store';
 import { playSound } from '../sounds';
 import { evaluate, isTyping, type Answer, type Feedback as FB } from './evaluate';
@@ -56,7 +57,7 @@ export function LessonPlayer({
   onFinish,
   onExit,
 }: {
-  /** Lesson id, or "practice": what a reload resumes. */
+  /** Lesson id, "practice" or "mistakes": what a reload resumes. */
   sessionId: string;
   exercises: Exercise[];
   onFinish: (s: SessionStats) => void;
@@ -90,6 +91,7 @@ export function LessonPlayer({
   const over = useRef(false);
   const extraAnswers = useProgress((s) => s.extraAnswers);
   const recordWords = useProgress((s) => s.recordWords);
+  const recordAnswer = useProgress((s) => s.recordAnswer);
   const addExtraAnswer = useProgress((s) => s.addExtraAnswer);
 
   const ex = queue[0];
@@ -149,10 +151,11 @@ export function LessonPlayer({
     if (!seen.has(ex.id)) {
       setSeen(new Set(seen).add(ex.id));
       if (ex.words.length) recordWords(ex.words, lessonOf(ex), right);
+      if (worksAlone(ex) && !isTwin(ex)) recordAnswer(ex.id, right);
     }
     // The phrase it repeats is already counted.
     if (!right && !isTwin(ex)) setMistakes(new Set(mistakes).add(ex.id));
-  }, [ex, answer, ready, fb, extraAnswers, seen, mistakes, recordWords, accentSlips]);
+  }, [ex, answer, ready, fb, extraAnswers, seen, mistakes, recordWords, recordAnswer, accentSlips]);
 
   const next = useCallback(() => {
     if (!fb) return;
@@ -179,7 +182,8 @@ export function LessonPlayer({
     pauseListening();
     const q = queue.filter((e) => !needsListening(e));
     setAnswer((q[0] && kept[q[0].id]) ?? null);
-    if (q.length === 0) finish();
+    // Nothing but listening, and nothing answered: that is not a finished session.
+    if (q.length === 0) (seen.size === 0 ? leave : finish)();
     else setQueue(q);
   };
 
@@ -191,6 +195,7 @@ export function LessonPlayer({
     m.delete(ex.id);
     setMistakes(m);
     if (ex.words.length) recordWords(ex.words, lessonOf(ex), true);
+    recordAnswer(ex.id, true);
     setFb({ verdict: 'correct', note: 'Ответ добавлен в список правильных.' });
   };
 

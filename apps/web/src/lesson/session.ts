@@ -6,7 +6,7 @@ import type { Answer, Feedback } from './evaluate';
 const KEY = 'sk-lesson-session';
 
 export interface LessonSession {
-  /** Lesson id, or "practice". */
+  /** Lesson id, "practice" or "mistakes". */
   id: string;
   total: number;
   queue: Exercise[];

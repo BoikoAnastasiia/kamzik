@@ -3,7 +3,9 @@
 // the units, so things that seem long settled come back too.
 import type { Exercise } from '@sk/shared';
 import { loadLesson } from '../content';
+import { openMistakes, worksAlone, type Mistakes } from '../mistakes';
 import type { LessonResult, WordStat } from '../store';
+import { withoutListening } from './listening';
 
 const SIZE = 15;
 const DUE = 5;
@@ -81,11 +83,44 @@ export async function buildPractice(
   await Promise.all(
     ids.map(async (id) => {
       const lesson = await loadLesson(id).catch(() => null);
-      // Match pairs is a warm-up, not much of a review; a question about a piece of a scene
-      // makes little sense without the rest of it.
-      const list = lesson?.exercises.filter((e) => e.type !== 'match_pairs' && e.type !== 'listen_question') ?? [];
+      const list = lesson?.exercises.filter(worksAlone) ?? [];
       if (list.length > 0) byLesson.set(id, list);
     }),
   );
   return mixPractice(byLesson, new Set(due.map(([w]) => w)), Math.random);
+}
+
+/**
+ * The exercises of a "Работа над ошибками" session, in the order of `ids`. `closed` are ids to take off
+ * the list: a second copy of the same task (a lesson and its review share some), or one no longer in its
+ * lesson. A lesson that did not load (null) says nothing about its exercises, so they stay.
+ */
+export function pickMistakes(ids: string[], byLesson: Map<string, Exercise[] | null>): { exercises: Exercise[]; closed: string[] } {
+  const taken = new Set<string>();
+  const exercises: Exercise[] = [];
+  const closed: string[] = [];
+  for (const id of ids) {
+    const list = byLesson.get(id.split(':')[0]);
+    if (!list) continue;
+    const e = list.find((x) => x.id === id);
+    if (!e || taken.has(sameTask(e))) closed.push(id);
+    else {
+      taken.add(sameTask(e));
+      exercises.push(e);
+    }
+  }
+  return { exercises, closed };
+}
+
+export async function buildMistakes(mistakes: Mistakes): Promise<{ exercises: Exercise[]; closed: string[] }> {
+  const ids = openMistakes(mistakes);
+  const byLesson = new Map<string, Exercise[] | null>();
+  await Promise.all(
+    [...new Set(ids.map((id) => id.split(':')[0]))].map(async (id) => {
+      byLesson.set(id, await loadLesson(id).then((l) => l.exercises, () => null));
+    }),
+  );
+  const { exercises, closed } = pickMistakes(ids, byLesson);
+  if (ids.length > 0 && exercises.length === 0 && closed.length === 0) throw new Error('Не получилось загрузить задания. Проверьте интернет.');
+  return { exercises: withoutListening(exercises).slice(0, SIZE), closed };
 }
