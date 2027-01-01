@@ -7,7 +7,7 @@ export function showCover() {
   navigator.mediaSession.metadata ??= new MediaMetadata({
     title: 'Kamzík',
     artist: 'Учим словацкий на слух',
-    artwork: [{ src: `${import.meta.env.BASE_URL}cover.png`, sizes: '512x512', type: 'image/png' }],
+    artwork: [{ src: `${import.meta.env.BASE_URL}cover-dialog.png`, sizes: '512x512', type: 'image/png' }],
   });
 }
 
