@@ -54,9 +54,16 @@ export function schedule(ctx: BaseAudioContext, sound: Sound, start = ctx.curren
 }
 
 let ctx: AudioContext | undefined;
+let idle: ReturnType<typeof setTimeout> | undefined;
 
-/** Phones allow sound only after a tap: the first one wakes the audio up. */
-function wake(): AudioContext | undefined {
+// The audio runs only while a sound plays. An iPhone takes a page whose audio is always on for a
+// music player: it then shows one on the lock screen, even for a single spoken word.
+function sleep() {
+  clearTimeout(idle);
+  if (ctx?.state === 'running') void ctx.suspend().catch(() => {});
+}
+
+function wake(ms: number): AudioContext | undefined {
   if (typeof AudioContext === 'undefined') return undefined;
   if (!ctx) {
     // iPhone: play like the voices do, also with the ringer switched off.
@@ -65,13 +72,30 @@ function wake(): AudioContext | undefined {
     ctx = new AudioContext();
   }
   if (ctx.state !== 'running') void ctx.resume().catch(() => {});
+  clearTimeout(idle);
+  idle = setTimeout(sleep, ms);
   return ctx;
 }
+
 if (typeof document !== 'undefined') {
-  for (const e of ['pointerup', 'keydown']) document.addEventListener(e, () => wake(), { capture: true });
+  // Phones allow sound only after a tap: the first one unlocks the audio, later sounds need no tap.
+  const unlock = () => {
+    void wake(500)
+      ?.resume()
+      .then(() => {
+        for (const e of ['pointerup', 'keydown']) document.removeEventListener(e, unlock, { capture: true });
+      })
+      .catch(() => {});
+  };
+  for (const e of ['pointerup', 'keydown']) document.addEventListener(e, unlock, { capture: true });
+  document.addEventListener('visibilitychange', () => {
+    if (document.visibilityState === 'hidden') sleep();
+  });
 }
 
 export function playSound(sound: Sound) {
-  const c = wake();
+  const length = Math.max(...SOUNDS[sound].map((n) => n.at + n.len));
+  // Half a second more: waking up takes a moment.
+  const c = wake(length * 1000 + 500);
   if (c) schedule(c, sound, c.currentTime + 0.02);
 }
